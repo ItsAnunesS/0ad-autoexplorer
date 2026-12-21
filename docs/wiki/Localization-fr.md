@@ -1,0 +1,32 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization) | [Français](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-fr) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#localization)
+
+> Traduction automatique initiale. Une révision par des locuteurs parlant couramment est toujours nécessaire.
+
+# Localisation
+
+## Dans le jeu
+
+Le texte de la commande d'exécution utilise `translateWithContext("Auto Explorer", "Complete English message")`. Le jeu sélectionne la langue active et fournit la solution de secours en anglais. Les actions individuelles, d'équipe et d'arrêt sont des messages complets distincts ; les fragments traduits ne doivent pas être joints pour construire des phrases grammaticales.
+
+`mod/l10n/` contient des catalogues pour les 27 paramètres régionaux de traduction fournis dans la version 0 A.D. 0.28.0 prise en charge. L'anglais américain est la source. Les traductions initiales doivent être révisées par des locuteurs parlant couramment. Le nom du mod et les métadonnées restent en anglais car le sélecteur de mod affiche les métadonnées textuellement. La sortie CLI du programme de mise à jour de l’hôte reste également en anglais.
+
+Après avoir modifié les messages sources :
+
+```sh
+npm run translations:extract
+npm run check
+npm test
+npm run build
+```
+
+Mettez à jour chaque fichier PO de langue cible avant la validation. Les contrôles rejettent les modèles périmés, les messages manquants ou obsolètes, les traductions vides, les entrées en double et les entrées floues. `msgfmt --check` fournit une vérification supplémentaire de la syntaxe gettext lorsqu'elle est disponible. La sonde native de l'interface graphique vérifie le chargement et le repli réels du dictionnaire ; cela ne prouve pas la qualité linguistique.
+
+## Dans le wiki
+
+Les pages en anglais utilisent des noms sans suffixe, avec `Home` comme point d'entrée. Tous les autres paramètres régionaux pris en charge comportent un ensemble complet de pages avec un suffixe de paramètres régionaux, par exemple `Installation-pt-BR` et `Installation-ja`. Le wiki couvre l'anglais américain ainsi que toutes les régions avec un catalogue PO en `mod/l10n/`, y compris l'anglais britannique. `docs/wiki-locales.json` enregistre les noms de langue native et les suffixes de page stables. La barre latérale partagée présente d'abord les sujets en anglais, suivis des points d'entrée linguistiques.
+
+Chaque page de contenu renvoie à son édition anglaise et au sélecteur de langue du sujet sur la page Langues. Ce sélecteur renvoie directement au même sujet dans toutes les langues. GitHub héberge des pages distinctes ; ce projet fournit une navigation explicite au lieu d'une détection automatique des paramètres régionaux. Les traductions du wiki sont conservées en Markdown, indépendamment du texte du message PO du jeu, tandis que les ensembles de paramètres régionaux pris en charge doivent correspondre.
+
+Lors de l'ajout d'un paramètre régional de mod, mettez à jour le manifeste des paramètres régionaux Wiki, traduisez les sept sujets de documentation et mettez à jour la navigation dans les pages, le sélecteur de langue et la barre latérale. Les tests Wiki comparent la couverture avec les catalogues de mods réels, valident les destinations et les exemples techniques et rejettent les éditions locales manquantes. Lorsque vous modifiez une page, mettez à jour chaque traduction existante avant de la publier. Les traductions automatiques initiales doivent être révisées par des locuteurs parlant couramment ; les contrôles automatisés vérifient la structure et la couverture, et non la signification ou la terminologie.
+
+Source et instructions de publication : [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).

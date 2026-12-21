@@ -1,0 +1,142 @@
+[
+  {
+    "locale": "en_US",
+    "name": "English",
+    "suffix": ""
+  },
+  {
+    "locale": "ca",
+    "name": "Català",
+    "suffix": "-ca"
+  },
+  {
+    "locale": "cs",
+    "name": "Čeština",
+    "suffix": "-cs"
+  },
+  {
+    "locale": "de",
+    "name": "Deutsch",
+    "suffix": "-de"
+  },
+  {
+    "locale": "el",
+    "name": "Ελληνικά",
+    "suffix": "-el"
+  },
+  {
+    "locale": "en_GB",
+    "name": "English (United Kingdom)",
+    "suffix": "-en-GB"
+  },
+  {
+    "locale": "es",
+    "name": "Español",
+    "suffix": "-es"
+  },
+  {
+    "locale": "eu",
+    "name": "Euskara",
+    "suffix": "-eu"
+  },
+  {
+    "locale": "fi",
+    "name": "Suomi",
+    "suffix": "-fi"
+  },
+  {
+    "locale": "fr",
+    "name": "Français",
+    "suffix": "-fr"
+  },
+  {
+    "locale": "gl",
+    "name": "Galego",
+    "suffix": "-gl"
+  },
+  {
+    "locale": "hu",
+    "name": "Magyar",
+    "suffix": "-hu"
+  },
+  {
+    "locale": "id",
+    "name": "Bahasa Indonesia",
+    "suffix": "-id"
+  },
+  {
+    "locale": "it",
+    "name": "Italiano",
+    "suffix": "-it"
+  },
+  {
+    "locale": "ja",
+    "name": "日本語",
+    "suffix": "-ja"
+  },
+  {
+    "locale": "ko",
+    "name": "한국어",
+    "suffix": "-ko"
+  },
+  {
+    "locale": "nl",
+    "name": "Nederlands",
+    "suffix": "-nl"
+  },
+  {
+    "locale": "pl",
+    "name": "Polski",
+    "suffix": "-pl"
+  },
+  {
+    "locale": "pt_BR",
+    "name": "Português (Brasil)",
+    "suffix": "-pt-BR"
+  },
+  {
+    "locale": "pt_PT",
+    "name": "Português (Portugal)",
+    "suffix": "-pt-PT"
+  },
+  {
+    "locale": "ru",
+    "name": "Русский",
+    "suffix": "-ru"
+  },
+  {
+    "locale": "sk",
+    "name": "Slovenčina",
+    "suffix": "-sk"
+  },
+  {
+    "locale": "sv",
+    "name": "Svenska",
+    "suffix": "-sv"
+  },
+  {
+    "locale": "tr",
+    "name": "Türkçe",
+    "suffix": "-tr"
+  },
+  {
+    "locale": "uk",
+    "name": "Українська",
+    "suffix": "-uk"
+  },
+  {
+    "locale": "vi",
+    "name": "Tiếng Việt",
+    "suffix": "-vi"
+  },
+  {
+    "locale": "zh",
+    "name": "简体中文",
+    "suffix": "-zh"
+  },
+  {
+    "locale": "zh_TW",
+    "name": "繁體中文",
+    "suffix": "-zh-TW"
+  }
+]

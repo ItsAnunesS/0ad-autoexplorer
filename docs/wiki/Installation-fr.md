@@ -1,0 +1,30 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation) | [Français](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-fr) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#installation)
+
+> Traduction automatique initiale. Une révision par des locuteurs parlant couramment est toujours nécessaire.
+
+# Installation
+
+Utilisez **0 A.D. 0.28.0**. Les versions épinglent exactement cette dépendance du jeu ; ne modifiez pas la dépendance pour contourner les contrôles de compatibilité.
+
+1. Téléchargez le package `.pyromod` à partir de la [dernière version](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest).
+2. Ouvrez-le avec 0 A.D. pour installer le package.
+3. Dans le gestionnaire de modules, activez **0 A.D. Empires Ascendant** puis **Auto Explorer**.
+4. Enregistrez la configuration et redémarrez le jeu.
+5. Démarrez un match solo, sélectionnez votre cavalerie et recherchez la commande **AUTO**. L'étiquette et l'info-bulle suivent le langage du jeu.
+
+## Installation manuelle
+
+Extrayez le package dans `local-autoscout` sous votre répertoire de mods utilisateur. Ce dossier doit contenir directement `mod.json`, sans autre dossier imbriqué.
+
+| Plateforme | Annuaire typique |
+| --- | --- |
+| Linux | `~/.local/share/0ad/mods/local-autoscout/` |
+| Linux Flatpak | `~/.var/app/com.play0ad.zeroad/data/0ad/mods/local-autoscout/` |
+| Windows | `%USERPROFILE%\Documents\My Games\0ad\mods\local-autoscout\` |
+| macOS | `~/Library/Application Support/0ad/mods/local-autoscout/` |
+
+Les chemins XDG personnalisés et les installations portables peuvent différer. Ne copiez pas de fichiers dans l'installation du système du jeu. Enregistrez votre match et fermez le jeu avant de remplacer un mod installé.
+
+Pour désactiver le mod, désélectionnez Auto Explorer dans le gestionnaire de mods, enregistrez et redémarrez. Les sauvegardes et les rediffusions créées avec le mod doivent être ouvertes avec une version compatible activée.
+
+Suivant : [Utilisation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr) ou [Mises à jour automatiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-fr).

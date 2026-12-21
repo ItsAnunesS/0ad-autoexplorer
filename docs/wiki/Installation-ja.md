@@ -1,0 +1,30 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation) | [日本語](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ja) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#installation)
+
+> 初期の自動翻訳。流暢な話者によるレビューが依然として必要です。
+
+# インストール
+
+**0 A.D. 0.28.0**を使用してください。リリースでは、まさにこのゲームの依存関係が固定されています。互換性チェックをバイパスするために依存関係を編集しないでください。
+
+1. [最新リリース](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) から `.pyromod` パッケージをダウンロードします。
+2. 0 A.D. で開き、パッケージをインストールします。
+3. MOD マネージャーで **0 A.D. Empires Ascendant** を有効にし、次に **Auto Explorer** を有効にします。
+4. 設定を保存し、ゲームを再起動します。
+5. シングルプレイヤー マッチを開始し、騎兵を選択し、**自動** コマンドを探します。ラベルとツールチップはゲーム言語に従います。
+
+## 手動インストール
+
+パッケージをユーザー MOD ディレクトリの下の `local-autoscout` に抽出します。このフォルダーには、別のネストされたフォルダーを含めずに、`mod.json` が直接含まれている必要があります。
+
+|プラットフォーム |典型的なディレクトリ |
+| --- | --- |
+| Linux | `~/.local/share/0ad/mods/local-autoscout/` |
+| Linux | Flatpak | `~/.var/app/com.play0ad.zeroad/data/0ad/mods/local-autoscout/` |
+| Windows | `%USERPROFILE%\Documents\My Games\0ad\mods\local-autoscout\` |
+| macOS | `~/Library/Application Support/0ad/mods/local-autoscout/` |
+
+カスタム XDG パスとポータブル インストールは異なる場合があります。ゲームのシステム インストールにファイルをコピーしないでください。インストールされている MOD を置き換える前に、マッチを保存してゲームを閉じてください。
+
+MOD を無効にするには、MOD マネージャーで Auto Explorer の選択を解除し、保存して再起動します。 MOD で作成されたセーブとリプレイは、互換性のあるバージョンを有効にして開く必要があります。
+
+次へ: [使用方法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja) または [自動更新](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ja)。

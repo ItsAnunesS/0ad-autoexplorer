@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pt-BR) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#installation)
 
 # Instalação
 

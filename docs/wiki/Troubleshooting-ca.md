@@ -1,0 +1,31 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting) | [Català](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ca) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting)
+
+> Traducció automàtica inicial. Encara es necessita una revisió per part de parlants fluids.
+
+# Resolució de problemes
+
+## Falta el botó AUTO
+
+Comproveu que Auto Explorer estigui habilitat després del joc base, reinicieu i seleccioneu la cavalleria de propietat. Queden exclosos els comerciants a cavall i els que no siguin de cavalleria. Les seleccions mixtes mostren l'ordre quan hi ha cavalleria elegible. La insígnia es pot traduir a l'idioma del vostre joc.
+
+## Mod incompatible o que falta
+
+Utilitzeu 0 A.D. 0.28.0. Activa el joc base i Auto Explorer junts. Per a instal·lacions manuals, confirmeu que `local-autoscout/mod.json` existeix directament al vostre directori de modificacions d'usuari. Baixeu la versió coincident en lloc de canviar-ne les metadades de dependència.
+
+## L'escolta s'atura o s'atura
+
+Un equip pot esperar un reagrupament, un membre bloquejat o una ruta. Una comanda manual cancel·la l'exploració per als seus destinataris. L'exploració completa o la manca de destinacions accessibles poden aturar-ho. No es travessa l'aigua i les zones aïllades. Vegeu [Ús](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca) per al comportament esperat.
+
+Si l'exploració s'atura repetidament malgrat un terreny inexplorat accessible i sense ordres manuals, informa del mapa, les versions del joc i del mod, les unitats seleccionades, els passos de reproducció i els registres rellevants. No assumeixis que totes les parades tenen la mateixa causa.
+
+## L'Actualitzador omet una versió
+
+Tanca el joc després de desar i, a continuació, executa `--check` o `--update`. Comproveu la connectivitat i la compatibilitat del joc. Un actualitzador d'amfitrió v0.2.0 necessita una reinstal·lació manual abans de poder acceptar catàlegs de traducció. Les actualitzacions fallides conserven el mod instal·lat. Consulteu [Actualitzacions automàtiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ca).
+
+## Problemes amb la posició del ratolí o els gràfics
+
+Aquest mod no configura l'escala de la pantalla, el mode de finestra, els controladors o la selecció de GPU. Aquests problemes requereixen un diagnòstic separat de jocs i d'escriptori. Informa de la teva plataforma, versió del joc, mode de visualització, resolució, escala i si el problema també es produeix amb Auto Explorer desactivat. No substituïu la configuració de gràfics com a drecera de resolució de problemes de modificacions.
+
+## Registres i suport
+
+Al perfil estàndard Linux Flatpak, els registres solen estar sota `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Els camins personalitzats poden variar. Revisa els registres abans de compartir-los i elimina les dades personals. Utilitzeu les [plantilles de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) per obtenir informes reproduïbles.

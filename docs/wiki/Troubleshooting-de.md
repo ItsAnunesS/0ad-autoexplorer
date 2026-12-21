@@ -1,0 +1,31 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting) | [Deutsch](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-de) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting)
+
+> Erste automatisierte Übersetzung. Eine Überprüfung durch fließende Redner ist noch erforderlich.
+
+# Fehlerbehebung
+
+## Fehlende AUTO-Schaltfläche
+
+Überprüfen Sie, ob Auto Explorer nach dem Basisspiel aktiviert ist, starten Sie es neu und wählen Sie die eigene Kavallerie aus. Berittene Händler und Nichtkavalleristen sind ausgeschlossen. Bei gemischten Auswahlen wird der Befehl angezeigt, wenn berechtigte Kavallerie anwesend ist. Das Abzeichen kann in die Sprache Ihres Spiels übersetzt werden.
+
+## Inkompatibler oder fehlender Mod
+
+Verwenden Sie 0 A.D. 0.28.0. Aktivieren Sie das Basisspiel und Auto Explorer zusammen. Bestätigen Sie bei manuellen Installationen, dass `local-autoscout/mod.json` direkt in Ihrem Benutzer-Mods-Verzeichnis vorhanden ist. Laden Sie die passende Version herunter, anstatt ihre Abhängigkeitsmetadaten zu ändern.
+
+## Scout pausiert oder stoppt
+
+Ein Trupp kann auf eine Neugruppierung, ein blockiertes Mitglied oder eine Route warten. Bei einer manuellen Bestellung wird die Erkundung für die Empfänger abgebrochen. Eine vollständige Erkundung oder ein Mangel an zugänglichen Zielen kann dies verhindern. Gewässer und isolierte Gebiete werden nicht durchquert. Informationen zum erwarteten Verhalten finden Sie unter [Verwendung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de).
+
+Wenn die Erkundung wiederholt stoppt, obwohl zugängliches unerforschtes Land und keine manuellen Befehle vorliegen, melden Sie die Karte, die Spiel- und Mod-Versionen, die ausgewählten Einheiten, die Reproduktionsschritte und relevante Protokolle. Gehen Sie nicht davon aus, dass jeder Stopp die gleiche Ursache hat.
+
+## Updater überspringt eine Veröffentlichung
+
+Schließen Sie das Spiel nach dem Speichern und führen Sie dann `--check` oder `--update` aus. Überprüfen Sie die Konnektivität und Spielekompatibilität. Ein Host-Updater der Version 0.2.0 muss manuell neu installiert werden, bevor er Übersetzungskataloge akzeptieren kann. Bei fehlgeschlagenen Updates bleibt der installierte Mod erhalten. Siehe [Automatische Updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-de).
+
+## Mauspositions- oder Grafikprobleme
+
+Dieser Mod konfiguriert keine Anzeigeskalierung, Fenstermodus, Treiber oder GPU-Auswahl. Diese Probleme erfordern eine separate Spiel- und Desktop-Diagnose. Melden Sie Ihre Plattform, Spielversion, Anzeigemodus, Auflösung, Skalierung und ob das Problem auch bei deaktiviertem Auto Explorer auftritt. Ersetzen Sie die Grafikeinstellungen nicht als Verknüpfung zur Mod-Fehlerbehebung.
+
+## Protokolle und Support
+
+Im Standardprofil Linux Flatpak befinden sich Protokolle normalerweise unter `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Benutzerdefinierte Pfade können unterschiedlich sein. Überprüfen Sie Protokolle, bevor Sie sie weitergeben, und entfernen Sie personenbezogene Daten. Verwenden Sie die [Problemvorlagen](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) für reproduzierbare Berichte.

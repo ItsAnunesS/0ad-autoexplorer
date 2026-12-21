@@ -1,0 +1,40 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates) | [Português (Portugal)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pt-PT) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#automatic-updates)
+
+# Atualizações automáticas
+
+O atualizador externo opcional atende ao **Flatpak no Linux** (`com.play0ad.zeroad`) e exige Python 3. Outras instalações podem usar o pacote `.pyromod` manualmente. Primeiro instale o mod seguindo [Instalação](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pt-PT).
+
+## Ativar a integração com o launcher
+
+Descarregue `autoexplorer-updater.py` da [release mais recente](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) e execute:
+
+```sh
+python3 autoexplorer-updater.py --install-launcher
+```
+
+O atalho normal do 0 A.D. verifica releases estáveis antes de abrir o jogo. Comandos diretos com `flatpak run` não passam por esse launcher. Nenhum serviço ou tarefa agendada é instalado.
+
+## Verificações e recuperação
+
+O atualizador confere a versão instalada do jogo, a soma de verificação da release, os caminhos do pacote e os metadados. Faz backup do mod anterior antes da ativação e o restaura se ela falhar. Adia atualizações enquanto uma instância do jogo estiver aberta, inclusive se o jogo abrir durante o download. Sem conexão, mantém o mod instalado e abre o jogo normalmente.
+
+Não instala versões de pré-lançamento, não regride versões, não substitui um checkout de desenvolvimento e não atualiza seu próprio código automaticamente. A confiança depende do HTTPS e do controle do repositório; as somas de verificação detectam downloads danificados.
+
+```sh
+python3 ~/.local/share/0ad-autoexplorer/updater.py --check
+python3 ~/.local/share/0ad-autoexplorer/updater.py --update
+```
+
+Backups: `~/.local/share/0ad-autoexplorer/backups/`.
+
+## Atualizar um atualizador antigo
+
+O atualizador da v0.2.0 rejeita pacotes com `l10n/` e preserva o mod atual. Descarregue o ficheiro atual do atualizador e execute novamente `--install-launcher`. Ele nunca executa código descarregado para substituir a si mesmo.
+
+## Restaurar o launcher original
+
+```sh
+python3 ~/.local/share/0ad-autoexplorer/updater.py --uninstall-launcher
+```
+
+Isso restaura o atalho anterior e não desinstala o mod. Consulte [Solução de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-PT) em caso de falha.

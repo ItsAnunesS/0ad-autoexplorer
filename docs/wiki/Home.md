@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
 
 # Auto Explorer Wiki
 
@@ -21,6 +21,8 @@ Exploration follows already explored terrain boundaries without revealing hidden
 
 ## Documentation languages
 
-English is the default and canonical documentation. The language links at the top of each page let you switch to Brazilian Portuguese. Wiki translation coverage is separate from the game's 27 translation catalogs. Pages do not automatically switch based on your GitHub or game language.
+English is the default and canonical documentation. The language selector provides the same seven documentation topics in US English and all 27 translation locales supported by the mod, including British English. Wiki editions use the locale list in `docs/wiki-locales.json`, checked against the actual mod catalogs. Pages do not automatically switch based on your GitHub or game language.
+
+New translated editions were produced with automated translation and need review by fluent speakers. Coverage and navigation checks do not prove linguistic accuracy.
 
 [Releases](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) | [Source code](https://github.com/ItsAnunesS/0ad-autoexplorer) | [Report an issue](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)

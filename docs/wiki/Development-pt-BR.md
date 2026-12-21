@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
 
 # Desenvolvimento
 
@@ -30,7 +30,7 @@ Alterações de simulação também exigem teste no 0 A.D. 0.28.0 real quando di
 
 ## Toda alteração de código
 
-Adicione testes automatizados relevantes para o comportamento ou contrato alterado, incluindo regressões ao corrigir bugs. Atualize a documentação existente afetada e as páginas em inglês correspondentes da Wiki na mesma alteração. Atualize também as traduções dessas páginas. Isso vale para mudanças internas: documente contratos, restrições ou procedimentos de verificação relevantes. A revisão precisa incluir testes, documentação existente e Wiki.
+Adicione testes automatizados relevantes para o comportamento ou contrato alterado, incluindo regressões ao corrigir bugs. Atualize a documentação existente afetada e as páginas em inglês correspondentes da Wiki na mesma alteração. Atualize também as traduções dessas páginas em todos os idiomas suportados. Isso vale para mudanças internas: documente contratos, restrições ou procedimentos de verificação relevantes. A revisão precisa incluir testes, documentação existente e Wiki. O manifesto de idiomas da Wiki deve coincidir com os catálogos do jogo; os testes também conferem exemplos técnicos e navegação por idioma.
 
 O repositório principal guarda as fontes da Wiki para revisão. Depois que as alterações estáveis chegarem à `master`, um mantenedor publica as páginas no repositório Git separado da Wiki e confere as páginas publicadas. Alterar apenas as fontes não conclui a publicação. O procedimento está em [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

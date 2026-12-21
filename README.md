@@ -7,7 +7,7 @@ Automatic exploration for owned cavalry in **0 A.D. 0.28.0**. Send one horse to 
 
 ## Wiki
 
-The [GitHub Wiki](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki) provides installation, usage, updater, troubleshooting, development, and translation guides. English is the default, with [Brazilian Portuguese](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR) available through language links. The [versioned Wiki sources](docs/wiki/Home.md) are reviewed alongside code; see [CONTRIBUTING.md](CONTRIBUTING.md#wiki-sources-and-publication) for publication and translation maintenance. GitHub hosts the language editions as separate pages.
+The [GitHub Wiki](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki) provides installation, usage, updater, troubleshooting, development, and translation guides. English is the default. The [language selector](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages) provides every topic in US English and all 27 translation locales available in the mod, including British English. The [versioned Wiki sources](docs/wiki/Home.md) are reviewed alongside code; see [CONTRIBUTING.md](CONTRIBUTING.md#wiki-sources-and-publication) for publication and translation maintenance. GitHub hosts the language editions as separate pages. New automated translations need review by fluent speakers; tests verify locale coverage, navigation, and unchanged technical examples.
 
 ## Features
 

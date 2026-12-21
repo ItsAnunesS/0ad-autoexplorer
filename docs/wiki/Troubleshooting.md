@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting)
 
 # Troubleshooting
 

@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
 
 # Development
 
@@ -13,7 +13,7 @@ Use Node.js 24 and Python 3. Prefer Docker for reproducible local checks. The mo
 | `mod/l10n/` | Native gettext catalogs and template |
 | `updater/` | Optional external Flatpak launcher updater |
 | `tests/` | Unit, packaging, updater, localization, and Wiki checks; disposable engine probes |
-| `docs/wiki/` | Reviewed Wiki page sources, including translations |
+| `docs/wiki/` | Reviewed Wiki page sources, including all supported locale editions |
 
 Reuse native movement and formation APIs. Keep routing deterministic, state serializable, and processing bounded. Do not inspect hidden terrain, issue commands to foreign units, or introduce downloaded host code execution.
 
@@ -30,7 +30,7 @@ Simulation changes also need a real 0 A.D. 0.28.0 test when available. Disposabl
 
 ## Every code change
 
-Add meaningful automated tests for the changed behavior or contract, including regression coverage for fixes. Update the affected existing documentation and the relevant English Wiki pages in the same change. Update their translated counterparts too. This requirement also applies to internal changes: document relevant contracts, constraints, or verification procedures. Code review must include tests, existing documentation, and Wiki updates.
+Add meaningful automated tests for the changed behavior or contract, including regression coverage for fixes. Update the affected existing documentation and the relevant English Wiki pages in the same change. Update their translated counterparts in every supported locale too. This requirement also applies to internal changes: document relevant contracts, constraints, or verification procedures. Code review must include tests, existing documentation, and Wiki updates. The Wiki locale manifest must match the game catalogs; tests also check technical examples and language navigation.
 
 The main repository stores Wiki sources for review. After stable changes reach `master`, a maintainer publishes those pages to the Wiki's separate Git repository and verifies the live pages. Do not treat source-only edits as a completed Wiki publication. The publication procedure is in [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

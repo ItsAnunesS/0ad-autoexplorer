@@ -1,10 +1,10 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#usage)
 
 # Usage
 
 ## One scout
 
-Select one owned cavalry unit and click **AUTO**. The English tooltip is **Explore automatically**. The unit explores accessible land along the frontier of known terrain and uses a passive stance. Its previous stance is restored when exploration stops.
+Select one owned cavalry unit and click **AUTO**. The tooltip is **Explore automatically**. The unit explores accessible land along the frontier of known terrain and uses a passive stance. Its previous stance is restored when exploration stops.
 
 ## A squad
 

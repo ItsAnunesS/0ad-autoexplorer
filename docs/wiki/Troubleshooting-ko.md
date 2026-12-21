@@ -1,0 +1,31 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting) | [한국어](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ko) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting)
+
+> 초기 자동 번역. 유창한 사용자의 검토가 여전히 필요합니다.
+
+# 문제 해결
+
+## 자동 버튼 누락
+
+기본 게임 후 Auto Explorer가 활성화되었는지 확인하고 다시 시작한 후 소유한 기병을 선택하세요. 기마상인과 기병이 아닌 사람은 제외됩니다. 혼합 선택은 적합한 기병이 있을 때 명령을 표시합니다. 배지는 귀하의 게임 언어로 번역될 수 있습니다.
+
+## 모드가 호환되지 않거나 누락되었습니다.
+
+0 A.D. 0.28.0를 사용하세요. 기본 게임과 Auto Explorer를 함께 활성화합니다. 수동 설치의 경우 `local-autoscout/mod.json`가 사용자 mods 디렉터리 바로 아래에 있는지 확인하세요. 종속성 메타데이터를 변경하는 대신 일치하는 릴리스를 다운로드하세요.
+
+## 스카우트가 일시 중지되거나 중지됩니다.
+
+분대는 재편성, 차단된 멤버 또는 경로를 기다릴 수 있습니다. 수동 명령은 수신자의 탐색을 취소합니다. 완전한 탐험이나 접근 가능한 목적지의 부족으로 인해 중단될 수 있습니다. 물과 고립된 지역은 횡단되지 않습니다. 예상되는 동작은 [사용법](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko)을 참조하세요.
+
+접근 가능한 미지의 땅과 수동 명령이 없음에도 불구하고 탐색이 반복적으로 중단되는 경우 지도, 게임 및 모드 버전, 선택한 유닛, 재생 단계 및 관련 로그를 보고하십시오. 모든 정류장이 동일한 원인을 가지고 있다고 가정하지 마십시오.
+
+## 업데이터가 릴리스를 건너뜁니다.
+
+저장 후 게임을 종료한 후 `--check` 또는 `--update`를 실행하세요. 연결성과 게임 호환성을 확인하세요. v0.2.0 호스트 업데이터는 번역 카탈로그를 수용하기 전에 수동으로 다시 설치해야 합니다. 실패한 업데이트는 설치된 모드를 유지합니다. [자동 업데이트](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ko)를 참조하세요.
+
+## 마우스 위치 또는 그래픽 문제
+
+이 모드는 디스플레이 크기 조정, 창 모드, 드라이버 또는 GPU 선택을 구성하지 않습니다. 이러한 문제에는 별도의 게임 및 데스크톱 진단이 필요합니다. 플랫폼, 게임 버전, 디스플레이 모드, 해상도, 크기 조정 및 Auto Explorer가 비활성화된 상태에서도 문제가 발생하는지 여부를 보고하십시오. 모드 문제 해결 바로가기로 그래픽 설정을 교체하지 마십시오.
+
+## 로그 및 지원
+
+표준 Linux Flatpak 프로필에서 로그는 일반적으로 `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/` 아래에 있습니다. 사용자 정의 경로는 다를 수 있습니다. 공유하기 전에 로그를 검토하고 개인 데이터를 제거하세요. 재현 가능한 보고서를 위해 [문제 템플릿](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)을 사용하세요.

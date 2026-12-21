@@ -1,0 +1,32 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization) | [Čeština](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-cs) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#localization)
+
+> Počáteční automatický překlad. Stále je zapotřebí kontrola plynulými řečníky.
+
+# Lokalizace
+
+## Ve hře
+
+Text příkazu za běhu používá `translateWithContext("Auto Explorer", "Complete English message")`. Hra vybere aktivní národní prostředí a poskytne anglickou záložní verzi. Individuální, skupinové a zastavovací akce jsou samostatné kompletní zprávy; přeložené fragmenty se nesmí spojovat do gramatických vět.
+
+`mod/l10n/` obsahuje katalogy pro všech 27 překladových lokalit dodávaných v podporovaném sestavení 0 A.D. 0.28.0. Zdrojem je americká angličtina. Počáteční překlady vyžadují kontrolu plynulými mluvčími. Název modu a metadata zůstávají v angličtině, protože selektor modu zobrazuje metadata doslovně. Výstup CLI aktualizátoru hostitele také zůstává anglický.
+
+Po změně zdrojových zpráv:
+
+```sh
+npm run translations:extract
+npm run check
+npm test
+npm run build
+```
+
+Před ověřením aktualizujte každý soubor PO v cílovém jazyce. Kontroly odmítají zastaralé šablony, chybějící nebo zastaralé zprávy, prázdné překlady, duplicitní položky a nejasné položky. `msgfmt --check` poskytuje další kontrolu syntaxe gettextu, pokud je k dispozici. Nativní GUI sonda kontroluje skutečné načítání slovníku a nouzové řešení; nedokazuje to jazykovou kvalitu.
+
+## Na Wiki
+
+Anglické stránky používají názvy bez přípon, přičemž vstupním bodem je `Home`. Každé další podporované národní prostředí má kompletní sadu stránek s příponou národního prostředí, například `Installation-pt-BR` a `Installation-ja`. Wiki pokrývá americkou angličtinu a každé národní prostředí s katalogem PO v `mod/l10n/`, včetně britské angličtiny. `docs/wiki-locales.json` zaznamenává názvy v nativním jazyce a stabilní přípony stránek. Na sdíleném postranním panelu jsou nejprve zobrazena anglická témata, poté následují vstupní body jazyka.
+
+Každá stránka s obsahem odkazuje na své anglické vydání a na výběr jazyka tématu na stránce Jazyky. Tento selektor odkazuje přímo na stejné téma v každém jazyce. GitHub hostí samostatné stránky; tento projekt poskytuje explicitní navigaci namísto automatické detekce národního prostředí. Překlady Wiki jsou udržovány jako Markdown, nezávisle na textu zprávy PO ve hře, přičemž podporované sady národního prostředí se musí shodovat.
+
+Při přidávání národního prostředí modu aktualizujte manifest národního prostředí Wiki, přeložte všech sedm témat dokumentace a aktualizujte navigaci na stránce, selektor jazyka a postranní panel. Wiki testy porovnávají pokrytí se skutečnými katalogy modů, ověřují cíle a technické příklady a odmítají chybějící edice národního prostředí. Při změně stránky aktualizujte před publikováním každý existující překlad. Počáteční automatizované překlady vyžadují kontrolu plynulými mluvčími; automatické kontroly ověřují strukturu a pokrytí, nikoli význam nebo terminologii.
+
+Zdroj a pokyny k publikaci: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).

@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
 
 # Wiki do Auto Explorer
 
@@ -21,6 +21,8 @@ A exploração segue os limites do terreno já explorado, sem revelar informaç�
 
 ## Idiomas da documentação
 
-O inglês é o idioma padrão e a referência da documentação. Os links no topo de cada página permitem alternar para português brasileiro. Os idiomas da Wiki são independentes dos 27 catálogos de tradução do jogo. As páginas não mudam automaticamente conforme o idioma do GitHub ou do jogo.
+O inglês é o idioma padrão e a referência da documentação. O seletor de idiomas oferece os mesmos sete temas em inglês americano e nos 27 idiomas de tradução suportados pelo mod, incluindo inglês britânico. A lista em `docs/wiki-locales.json` é comparada com os catálogos reais do mod. As páginas não mudam automaticamente conforme o idioma do GitHub ou do jogo.
+
+As novas edições traduzidas foram produzidas com tradução automática e precisam de revisão por falantes de cada idioma. As verificações de cobertura e navegação não comprovam a qualidade linguística.
 
 [Releases](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) | [Código-fonte](https://github.com/ItsAnunesS/0ad-autoexplorer) | [Relatar um problema](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)

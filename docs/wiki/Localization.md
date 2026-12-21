@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#localization)
 
 # Localization
 
@@ -21,10 +21,10 @@ Update every target-language PO file before validation. Checks reject stale temp
 
 ## In the Wiki
 
-English pages use unsuffixed names, with `Home` as the entry point. Brazilian Portuguese uses `-pt-BR` suffixes, for example `Installation-pt-BR`. Every content page begins with links to both languages. The shared sidebar presents English first.
+English pages use unsuffixed names, with `Home` as the entry point. Every other supported locale has a complete set of pages with a locale suffix, for example `Installation-pt-BR` and `Installation-ja`. The Wiki covers US English plus every locale with a PO catalog in `mod/l10n/`, including British English. `docs/wiki-locales.json` records native language names and stable page suffixes. The shared sidebar presents English topics first, followed by language entry points.
 
-GitHub Wiki hosts separate pages; this project provides language navigation instead of automatic locale detection. Wiki translations are not loaded from the game's PO catalogs. Currently the Wiki supports English and Brazilian Portuguese, independently of in-game language coverage.
+Each content page links to its English edition and the topic's language selector on the Languages page. That selector links directly to the same topic in every language. GitHub hosts separate pages; this project supplies explicit navigation instead of automatic locale detection. Wiki translations are maintained as Markdown, independently of the game's PO message text, while the supported locale sets must match.
 
-To add a documentation language, translate each English content page, use consistent locale suffixes, update language links and the sidebar, and extend `tests/test_wiki.py` to cover the new locale. Review meaning and terminology with fluent speakers. When changing a page, update every existing translation before publishing.
+When adding a mod locale, update the Wiki locale manifest, translate all seven documentation topics, and update page navigation, the language selector, and the sidebar. The Wiki tests compare coverage against the actual mod catalogs, validate destinations and technical examples, and reject missing locale editions. When changing a page, update every existing translation before publishing. Initial automated translations need review by fluent speakers; automated checks verify structure and coverage, not meaning or terminology.
 
 Source and publication instructions: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).

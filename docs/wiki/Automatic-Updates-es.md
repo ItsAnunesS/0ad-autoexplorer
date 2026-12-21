@@ -1,0 +1,42 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates) | [Español](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-es) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#automatic-updates)
+
+> Traducción automática inicial. Aún es necesaria la revisión por parte de hablantes fluidos.
+
+# Actualizaciones automáticas
+
+El actualizador externo opcional admite **Linux Flatpak** (`com.play0ad.zeroad`) y Python 3. Otras instalaciones pueden utilizar el paquete `.pyromod` manualmente. Instale el mod primero usando [Instalación](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-es).
+
+## Habilitar la integración del iniciador
+
+Descargue `autoexplorer-updater.py` de la [última versión](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) y ejecute:
+
+```sh
+python3 autoexplorer-updater.py --install-launcher
+```
+
+La entrada normal de escritorio 0 A.D. comprueba las versiones estables antes de iniciar el juego. Los comandos directos `flatpak run` omiten este iniciador. No hay ningún servicio ni tarea programada instalada.
+
+## Comprobaciones y recuperación
+
+El actualizador verifica la versión instalada del juego, la suma de verificación de la versión, las rutas de archivo y los metadatos. Realiza una copia de seguridad del mod anterior antes de la activación y lo restaura si la activación falla. Pospone las actualizaciones mientras se ejecuta una instancia de juego, incluso cuando se inicia un juego durante la descarga. Un inicio sin conexión mantiene el mod instalado y aún inicia el juego.
+
+No instala versiones preliminares, no degrada versiones, no reemplaza una versión de desarrollo ni actualiza el código del actualizador del host automáticamente. HTTPS y la propiedad del repositorio proporcionan el límite de confianza; Las sumas de comprobación detectan descargas dañadas.
+
+```sh
+python3 ~/.local/share/0ad-autoexplorer/updater.py --check
+python3 ~/.local/share/0ad-autoexplorer/updater.py --update
+```
+
+Copias de seguridad: `~/.local/share/0ad-autoexplorer/backups/`.
+
+## Actualizar un actualizador anterior
+
+El actualizador v0.2.0 rechaza los paquetes que contienen `l10n/` y conserva el mod actual. Descargue el recurso de actualización actual y ejecute `--install-launcher` nuevamente. El actualizador nunca ejecuta intencionalmente el código de host descargado para reemplazarse a sí mismo.
+
+## Restaurar el lanzador original
+
+```sh
+python3 ~/.local/share/0ad-autoexplorer/updater.py --uninstall-launcher
+```
+
+Esto restaura la entrada anterior del escritorio y no desinstala el mod. Consulte [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-es) para conocer los errores de actualización.

@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pt-BR) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#localization)
 
 # Tradução
 
@@ -21,10 +21,10 @@ Atualize todos os arquivos PO antes da validação. As verificações rejeitam m
 
 ## Na Wiki
 
-As páginas em inglês usam nomes sem sufixo, com `Home` como entrada. O português brasileiro usa o sufixo `-pt-BR`, por exemplo `Installation-pt-BR`. Toda página de conteúdo começa com links para os dois idiomas. A barra lateral compartilhada apresenta o inglês primeiro.
+As páginas em inglês usam nomes sem sufixo, com `Home` como entrada. Cada outro idioma suportado tem todas as páginas com um sufixo de idioma, por exemplo `Installation-pt-BR` e `Installation-ja`. A Wiki cobre inglês americano e todos os idiomas com um catálogo PO em `mod/l10n/`, incluindo inglês britânico. `docs/wiki-locales.json` registra os nomes nativos dos idiomas e os sufixos estáveis. A barra lateral apresenta primeiro os temas em inglês, seguidos das entradas por idioma.
 
-O GitHub Wiki hospeda páginas separadas; este projeto fornece navegação por idioma em vez de detecção automática. As traduções da Wiki não vêm dos catálogos PO do jogo. Atualmente a Wiki oferece inglês e português brasileiro, independentemente dos idiomas disponíveis dentro do jogo.
+Cada página de conteúdo aponta para sua edição em inglês e para o seletor de idiomas do tema na página Languages. O seletor leva diretamente ao mesmo tema em cada idioma. O GitHub hospeda páginas separadas; o projeto fornece navegação explícita em vez de detecção automática. As traduções da Wiki são mantidas em Markdown, separadamente das mensagens PO do jogo, mas os conjuntos de idiomas suportados devem coincidir.
 
-Para adicionar um idioma à documentação, traduza todas as páginas de conteúdo em inglês, use sufixos consistentes, atualize os links de idioma e a barra lateral e amplie `tests/test_wiki.py` para cobrir o novo idioma. Revise o significado e a terminologia com falantes fluentes. Ao alterar uma página, atualize todas as traduções existentes antes de publicar.
+Ao adicionar um idioma ao mod, atualize o manifesto da Wiki, traduza todos os sete temas e atualize a navegação, o seletor e a barra lateral. Os testes comparam a cobertura com os catálogos reais do mod, validam destinos e exemplos técnicos e rejeitam edições ausentes. Ao alterar uma página, atualize todas as traduções existentes antes de publicar. Traduções automáticas iniciais precisam de revisão por falantes fluentes; as verificações automatizadas conferem estrutura e cobertura, não significado ou terminologia.
 
 Fontes e procedimento de publicação: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).

@@ -1,0 +1,43 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Bahasa Indonesia](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+
+> Terjemahan otomatis awal. Review oleh pembicara yang fasih tetap diperlukan.
+
+# Perkembangan
+
+Gunakan Node.js 24 dan Python 3. Lebih suka Docker untuk pemeriksaan lokal yang dapat direproduksi. Mod tidak memiliki ketergantungan waktu proses npm; alat rilis adalah dependensi pengembangan yang disematkan.
+
+## Arsitektur
+
+| Jalur | Tanggung jawab |
+| --- | --- |
+| `mod/gui/session/zz_local_autoscout.js` | Visibilitas perintah, pemilihan kavaleri, dan tooltip lokal lokal |
+| `mod/simulation/components/zz_local_autoscout.js` | Perutean deterministik, regu, pembatalan, dan kueri status GUI tepercaya |
+| `mod/l10n/` | Katalog dan templat gettext asli |
+| `updater/` | Pembaru peluncur Flatpak eksternal opsional |
+| `tests/` | Unit, pengemasan, pembaru, lokalisasi, dan pemeriksaan Wiki; probe mesin sekali pakai |
+| `docs/wiki/` | Sumber halaman Wiki yang ditinjau, termasuk semua edisi lokal yang didukung |
+
+Gunakan kembali API gerakan dan formasi asli. Jaga agar perutean tetap deterministik, status dapat diserialkan, dan pemrosesan dibatasi. Jangan memeriksa medan tersembunyi, mengeluarkan perintah ke unit asing, atau memasukkan eksekusi kode host yang diunduh.
+
+## Pemeriksaan yang diperlukan
+
+```sh
+npm ci --ignore-scripts
+npm run check
+npm test
+npm run build
+```
+
+Perubahan simulasi juga memerlukan tes 0 A.D. 0.28.0 yang sebenarnya bila tersedia. Probe sekali pakai tidak boleh dikirimkan. Jalankan pemeriksaan pelokalan saat mengubah integrasi pelokalan asli. Catat apa yang lulus dan apa yang tidak bisa dijalankan.
+
+## Setiap kode berubah
+
+Tambahkan pengujian otomatis yang bermakna untuk perubahan perilaku atau kontrak, termasuk cakupan regresi untuk perbaikan. Perbarui dokumentasi yang ada dan halaman Wiki berbahasa Inggris yang relevan dalam perubahan yang sama. Perbarui juga terjemahan terjemahannya di setiap lokal yang didukung. Persyaratan ini juga berlaku untuk perubahan internal: mendokumentasikan kontrak, batasan, atau prosedur verifikasi yang relevan. Peninjauan kode harus mencakup pengujian, dokumentasi yang ada, dan pembaruan Wiki. Manifes lokal Wiki harus cocok dengan katalog permainan; tes juga memeriksa contoh teknis dan navigasi bahasa.
+
+Repositori utama menyimpan sumber Wiki untuk ditinjau. Setelah perubahan stabil mencapai `master`, pengelola menerbitkan halaman tersebut ke repositori Git terpisah di Wiki dan memverifikasi halaman aktif. Jangan perlakukan pengeditan sumber saja sebagai publikasi Wiki yang telah selesai. Tata cara publikasinya ada di [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Rilis
+
+`master` stabil dan `dev` adalah integrasi. Tetap di cabang Anda saat ini kecuali perubahan cabang diizinkan. Gunakan Komitmen Konvensional. CI yang berhasil di `master` menggunakan rilis-itu untuk menentukan versi, memperbarui metadata dan log perubahan, membuat tag, dan menerbitkan aset. Jangan mengubah versi atau tag rilis secara manual. Komitmen hanya dokumentasi tidak memerlukan rilis game.
+
+Lihat [petunjuk repositori](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) dan [pedoman kontribusi](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).

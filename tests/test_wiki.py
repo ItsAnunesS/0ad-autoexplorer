@@ -1,5 +1,6 @@
 """Check documentation language coverage and navigation before Wiki publication."""
 
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -11,14 +12,15 @@ WIKI = ROOT / "docs/wiki"
 BASE_URL = "https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/"
 CONTENT_PAGES = {"Home", "Installation", "Usage", "Automatic-Updates",
                  "Troubleshooting", "Development", "Localization"}
-LOCALE_SUFFIXES = ("", "-pt-BR")
+LOCALES = json.loads((ROOT / "docs/wiki-locales.json").read_text(encoding="utf-8"))
+LOCALE_SUFFIXES = tuple(locale["suffix"] for locale in LOCALES)
 
 
 class WikiTests(unittest.TestCase):
-    def test_every_documentation_topic_has_both_language_editions(self):
+    def test_every_documentation_topic_has_every_mod_locale_edition(self):
         expected = {page + suffix for page in CONTENT_PAGES for suffix in LOCALE_SUFFIXES}
         actual = {page.stem for page in WIKI.glob("*.md") if not page.stem.startswith("_")}
-        self.assertEqual(actual, expected)
+        self.assertEqual(actual, expected | {"Languages"})
         self.assertTrue((WIKI / "_Sidebar.md").is_file())
         self.assertTrue((WIKI / "_Footer.md").is_file())
 
@@ -37,16 +39,83 @@ class WikiTests(unittest.TestCase):
                         destinations.add(slug)
         self.assertTrue(CONTENT_PAGES <= destinations)
 
-    def test_language_switches_are_reciprocal_and_english_is_first(self):
-        for page in CONTENT_PAGES:
-            navigation = f"[English]({BASE_URL}{page}) | [Português (Brasil)]({BASE_URL}{page}-pt-BR)"
-            for suffix in LOCALE_SUFFIXES:
-                with self.subTest(page=page + suffix):
-                    text = (WIKI / (page + suffix + ".md")).read_text(encoding="utf-8")
-                    self.assertEqual(text.splitlines()[0], navigation)
-                    self.assertIn("\n# ", text)
+    def test_wiki_locales_match_actual_mod_catalogs(self):
+        catalog_locales = {path.name.removesuffix(".autoexplorer.po")
+                           for path in (ROOT / "mod/l10n").glob("*.autoexplorer.po")}
+        self.assertEqual({locale["locale"] for locale in LOCALES}, catalog_locales | {"en_US"})
+        self.assertEqual(len({locale["locale"] for locale in LOCALES}), len(LOCALES))
+        self.assertEqual(len(set(LOCALE_SUFFIXES)), len(LOCALES))
+        self.assertEqual(LOCALES[0]["locale"], "en_US")
+        self.assertEqual(LOCALES[0]["suffix"], "")
+        for locale in LOCALES[1:]:
+            self.assertEqual(locale["suffix"], "-" + locale["locale"].replace("_", "-"))
+
+    def test_topic_language_selector_and_page_navigation_cover_every_locale(self):
+        selector = (WIKI / "Languages.md").read_text(encoding="utf-8")
         sidebar = (WIKI / "_Sidebar.md").read_text(encoding="utf-8")
-        self.assertLess(sidebar.index("## English"), sidebar.index("## Português (Brasil)"))
+        for page in CONTENT_PAGES:
+            self.assertIn("## " + page + "\n", selector)
+            for locale in LOCALES:
+                with self.subTest(page=page, locale=locale["locale"]):
+                    link = f"[{locale['name']}]({BASE_URL}{page}{locale['suffix']})"
+                    self.assertIn(link, selector)
+                    text = (WIKI / (page + locale["suffix"] + ".md")).read_text(encoding="utf-8")
+                    navigation = text.splitlines()[0]
+                    self.assertTrue(navigation.startswith(f"[English]({BASE_URL}{page})"))
+                    self.assertIn(f"[🌐]({BASE_URL}Languages#{page.lower()})", navigation)
+                    if locale["locale"] != "en_US":
+                        self.assertIn(link, navigation)
+                    self.assertIn("\n# ", text)
+                    self.assertNotRegex(text, r"ZXQAE\d+QXZ", "Translation placeholder leaked")
+        for locale in LOCALES:
+            self.assertIn(f"[{locale['name']}]({BASE_URL}Home{locale['suffix']})", sidebar)
+        self.assertTrue(sidebar.startswith("## English\n"))
+
+    def test_translations_preserve_executable_examples_paths_and_link_targets(self):
+        patterns = [r"```[^\n]*\n.*?```", r"`[^`\n]+`", r"(?<=\]\()[^\s)]+(?=\))"]
+        for page in CONTENT_PAGES:
+            source = (WIKI / (page + ".md")).read_text(encoding="utf-8").split("\n\n", 1)[1]
+            for locale in LOCALES[1:]:
+                translated = (WIKI / (page + locale["suffix"] + ".md")).read_text(encoding="utf-8").split("\n\n", 1)[1]
+                for pattern in patterns:
+                    with self.subTest(page=page, locale=locale["locale"], pattern=pattern):
+                        expected = re.findall(pattern, source, re.S)
+                        actual = re.findall(pattern, translated, re.S)
+                        if pattern == patterns[-1]:
+                            # Localized cross-references must keep the topic and change only its locale suffix.
+                            actual = [re.sub(re.escape(locale["suffix"]) + r"(?=#|$)", "", target)
+                                      if target.startswith(BASE_URL) else target for target in actual]
+                        self.assertEqual(sorted(actual), sorted(expected))
+
+    def test_translations_preserve_the_heading_structure(self):
+        for page in CONTENT_PAGES:
+            source = (WIKI / (page + ".md")).read_text(encoding="utf-8")
+            levels = re.findall(r"^(#{1,6}) ", source, re.M)
+            for locale in LOCALES:
+                text = (WIKI / (page + locale["suffix"] + ".md")).read_text(encoding="utf-8")
+                with self.subTest(page=page, locale=locale["locale"]):
+                    self.assertEqual(re.findall(r"^(#{1,6}) ", text, re.M), levels)
+
+    def test_internal_topic_links_keep_the_readers_locale(self):
+        for locale in LOCALES:
+            for page in CONTENT_PAGES:
+                text = (WIKI / (page + locale["suffix"] + ".md")).read_text(encoding="utf-8").split("\n\n", 1)[1]
+                for target in re.findall(r'\]\(([^)]+)\)', text):
+                    if target.startswith(BASE_URL):
+                        slug = urlparse(target).path.removeprefix("/ItsAnunesS/0ad-autoexplorer/wiki/")
+                        with self.subTest(page=page, locale=locale["locale"], target=target):
+                            self.assertIn(slug, {topic + locale["suffix"] for topic in CONTENT_PAGES})
+
+    def test_usage_guides_quote_the_actual_translated_command_labels(self):
+        spec = importlib.util.spec_from_file_location("wiki_translation_catalogs", ROOT / "scripts/translations.py")
+        catalogs = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(catalogs)
+        for locale in LOCALES[1:]:
+            _, messages = catalogs.read_catalog(ROOT / f"mod/l10n/{locale['locale']}.autoexplorer.po")
+            text = (WIKI / ("Usage" + locale["suffix"] + ".md")).read_text(encoding="utf-8")
+            for label in ("Explore automatically", "Explore automatically as a squad", "Stop automatic exploration", "AUTO"):
+                with self.subTest(locale=locale["locale"], label=label):
+                    self.assertIn("**" + messages[("Auto Explorer", label)] + "**", text)
 
     def test_installation_guides_match_the_required_game_version(self):
         metadata = json.loads((ROOT / "mod/mod.json").read_text(encoding="utf-8"))

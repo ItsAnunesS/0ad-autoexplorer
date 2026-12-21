@@ -1,4 +1,4 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR)
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#usage)
 
 # Como usar
 

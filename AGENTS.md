@@ -12,7 +12,8 @@ These instructions apply only to this repository. Target-language gettext catalo
 - `tests/`: Node unit tests, archive tests, and a real-engine probe that must never ship.
 - `scripts/`: validation, reproducible packaging, and release metadata preparation.
 - `updater/`: optional Linux Flatpak launcher integration; never include host updater code in the game mod archive.
-- `docs/wiki/`: canonical, reviewed Wiki sources; English is the default, with locale-suffixed translations.
+- `docs/wiki/`: canonical Wiki sources; English is the default, with locale-suffixed translations for every mod locale.
+- `docs/wiki-locales.json`: native language names and stable Wiki suffixes, checked against actual mod catalogs.
 
 The `zz_` prefix is intentional: extensions load after the game components and session commands they extend. Reuse the game's native movement and formation APIs. Do not copy or replace large upstream components.
 
@@ -61,6 +62,6 @@ Use native contextual translation for every runtime UI message. Keep source mess
 
 Every code change must include new meaningful automated tests for the changed behavior or contract. Bug fixes must add regression coverage. Extend existing suites when appropriate; do not add tests that merely repeat implementation details, weaken assertions, or mark required tests as skipped to pass CI.
 
-Every code change must also update the affected existing documentation and the relevant Wiki pages in `docs/wiki/` in the same change. For internal changes, document relevant contracts, constraints, or verification procedures. Update all existing translated counterparts alongside the canonical English pages. Keep the README, contribution guidelines, Wiki, and actual behavior consistent. Include notable changes in the changelog through the established automatic release workflow.
+Every code change must also update the affected existing documentation and the relevant Wiki pages in `docs/wiki/` in the same change. For internal changes, document relevant contracts, constraints, or verification procedures. Update all translated counterparts alongside the canonical English pages. Every Wiki topic must exist in US English and every locale available in the mod, including British English. Keep `docs/wiki-locales.json`, the topic language selector, and the sidebar synchronized with the actual PO catalogs. Preserve executable examples, technical paths, and external link targets verbatim. Initial automated translations must be clearly identified and must not be presented as reviewed by fluent speakers. Keep the README, contribution guidelines, Wiki, and actual behavior consistent. Include notable changes in the changelog through the established automatic release workflow.
 
 After stable changes reach `master`, publish the reviewed Wiki sources to the separate GitHub Wiki repository and verify the live pages using the procedure in CONTRIBUTING.md. Do not report the Wiki as updated when only its source files were changed. If authentication or Wiki initialization blocks publication, complete and commit the reviewable sources, then report the precise blocker. Documentation-only changes do not need artificial runtime tests; run the Wiki checks and required repository verification.

@@ -1,0 +1,43 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [한국어](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+
+> 초기 자동 번역. 유창한 사용자의 검토가 여전히 필요합니다.
+
+# 개발
+
+Node.js 24 및 Python 3를 사용합니다. 재현 가능한 로컬 검사를 위해서는 Docker를 선호합니다. 모드에는 npm 런타임 종속성이 없습니다. 릴리스 도구는 고정된 개발 종속성입니다.
+
+## 아키텍처
+
+| 경로 | 책임 |
+| --- | --- |
+| `mod/gui/session/zz_local_autoscout.js` | 명령 가시성, 기병대 선택 및 현지화된 기본 툴팁 |
+| `mod/simulation/components/zz_local_autoscout.js` | 결정적 라우팅, 분대, 취소 및 신뢰할 수 있는 GUI 상태 쿼리 |
+| `mod/l10n/` | 기본 gettext 카탈로그 및 템플릿 |
+| `updater/` | 외부 Flatpak 런처 업데이트 옵션(옵션) |
+| `tests/` | 유닛, 패키징, 업데이트 프로그램, 현지화 및 Wiki 검사 일회용 엔진 프로브 |
+| `docs/wiki/` | 지원되는 모든 로캘 버전을 포함한 Wiki 페이지 소스 검토 |
+
+기본 이동 및 형성 API를 재사용합니다. 라우팅 결정론적, 상태 직렬화 가능 및 제한된 처리를 유지하세요. 숨겨진 지형을 조사하거나, 외부 유닛에 명령을 내리거나, 다운로드한 호스트 코드 실행을 도입하지 마세요.
+
+## 필수 확인 사항
+
+```sh
+npm ci --ignore-scripts
+npm run check
+npm test
+npm run build
+```
+
+시뮬레이션 변경에는 가능한 경우 실제 0 A.D. 0.28.0 테스트도 필요합니다. 일회용 프로브는 배송되어서는 안 됩니다. 기본 현지화 통합을 변경할 때 현지화 프로브를 실행하세요. 통과한 것과 실행할 수 없는 것을 기록합니다.
+
+## 모든 코드 변경
+
+수정 사항에 대한 회귀 적용 범위를 포함하여 변경된 동작 또는 계약에 대한 의미 있는 자동화 테스트를 추가합니다. 동일한 변경 사항으로 영향을 받는 기존 문서와 관련 영어 Wiki 페이지를 업데이트합니다. 지원되는 모든 로캘에서도 번역된 내용을 업데이트하세요. 이 요구 사항은 내부 변경 사항(문서 관련 계약, 제약 사항 또는 확인 절차)에도 적용됩니다. 코드 검토에는 테스트, 기존 문서 및 Wiki 업데이트가 포함되어야 합니다. Wiki 로캘 매니페스트는 게임 카탈로그와 일치해야 합니다. 테스트에서는 기술적인 예시와 언어 탐색도 확인합니다.
+
+기본 저장소는 검토를 위해 Wiki 소스를 저장합니다. 안정적인 변경 사항이 `master`에 도달한 후 관리자는 해당 페이지를 Wiki의 별도 Git 저장소에 게시하고 라이브 페이지를 확인합니다. 소스만 편집한 내용을 완성된 Wiki 출판물로 취급하지 마십시오. 출판 절차는 [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)에 있습니다.
+
+## 출시
+
+`master`는 안정적이고 `dev`는 통합되어 있습니다. 분기 변경이 승인되지 않는 한 현재 분기를 유지하세요. 기존 커밋을 사용하세요. `master`의 성공적인 CI는 release-it을 사용하여 버전을 확인하고, 메타데이터 및 변경 로그를 업데이트하고, 태그를 생성하고, 자산을 게시합니다. 릴리스 버전이나 태그를 수동으로 범프하지 마십시오. 문서 전용 커밋에는 게임 출시가 필요하지 않습니다.
+
+[저장소 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 및 [기여 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)을 참조하세요.

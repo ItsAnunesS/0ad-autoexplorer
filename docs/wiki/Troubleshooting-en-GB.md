@@ -1,0 +1,29 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting) | [English (United Kingdom)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-en-GB) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting)
+
+# Troubleshooting
+
+## Missing AUTO button
+
+Check that Auto Explorer is enabled after the base game, restart, and select owned cavalry. Mounted traders and non-cavalry are excluded. Mixed selections display the command when eligible cavalry is present. The badge may be translated in your game language.
+
+## Incompatible or missing mod
+
+Use 0 A.D. 0.28.0. Enable the base game and Auto Explorer together. For manual installs, confirm `local-autoscout/mod.json` exists directly under your user mods directory. Download the matching release instead of changing its dependency metadata.
+
+## Scout pauses or stops
+
+A squad can wait for regrouping, a blocked member, or a route. A manual order cancels exploration for its recipients. Full exploration or a lack of accessible destinations can stop it. Water and isolated areas are not traversed. See [Usage](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-en-GB) for expected behavior.
+
+If exploration repeatedly stops despite accessible unexplored land and no manual commands, report the map, game and mod versions, selected units, reproduction steps, and relevant logs. Do not assume every stop has the same cause.
+
+## Updater skips a release
+
+Close the game after saving, then run `--check` or `--update`. Check connectivity and game compatibility. A v0.2.0 host updater needs manual reinstallation before it can accept translation catalogs. Failed updates preserve the installed mod. See [Automatic updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-en-GB).
+
+## Mouse position or graphics problems
+
+This mod does not configure display scaling, window mode, drivers, or GPU selection. These issues require separate game and desktop diagnosis. Report your platform, game version, display mode, resolution, scaling, and whether the issue also occurs with Auto Explorer disabled. Do not replace graphics settings as a mod troubleshooting shortcut.
+
+## Logs and support
+
+On the standard Linux Flatpak profile, logs are usually under `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Custom paths can differ. Review logs before sharing them and remove personal data. Use the [issue templates](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) for reproducible reports.

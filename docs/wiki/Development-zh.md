@@ -1,0 +1,43 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [简体中文](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+
+> 初始自动翻译。仍然需要流利的演讲者进行审阅。
+
+# 开发
+
+使用 Node.js 24 和 Python 3。首选 Docker 进行可重复的本地检查。该 mod 没有 npm 运行时依赖项；发布工具是固定的开发依赖项。
+
+## 架构
+
+|路径|责任|
+| --- | --- |
+| `mod/gui/session/zz_local_autoscout.js` |命令可见性、骑兵选择和本地化工具提示 |
+| `mod/simulation/components/zz_local_autoscout.js` |确定性路由、分组、取消和可信 GUI 状态查询 |
+| `mod/l10n/` |原生 gettext 目录和模板 |
+| `updater/` |可选外部 Flatpak 启动器更新程序 |
+| `tests/` |单元、打包、更新程序、本地化和 Wiki 检查；一次性发动机探头|
+| `docs/wiki/` |审查了 Wiki 页面源，包括所有受支持的语言环境版本 |
+
+重用本机移动和编队 API。保持路由确定性、状态可序列化和处理有界。不要检查隐藏地形、向外国单位发出命令或引入下载的主机代码执行。
+
+## 必要的检查
+
+```sh
+npm ci --ignore-scripts
+npm run check
+npm test
+npm run build
+```
+
+模拟更改还需要真实的 0 A.D. 0.28.0 测试（如果可用）。不得运输一次性探头。更改本机本地化集成时运行本地化探测。记录哪些通过，哪些无法运行。
+
+## 每次代码更改
+
+为更改的行为或合同添加有意义的自动化测试，包括修复的回归覆盖率。在同一更改中更新受影响的现有文档和相关英文维基页面。也更新每个受支持的语言环境中的翻译版本。此要求也适用于内部变更：记录相关合同、约束或验证程序。代码审查必须包括测试、现有文档和 Wiki 更新。 Wiki 区域设置清单必须与游戏目录匹配；测试还检查技术示例和语言导航。
+
+主存储库存储 Wiki 资源以供审阅。在稳定的更改达到 `master` 后，维护人员将这些页面发布到 Wiki 的单独 Git 存储库并验证实时页面。不要将纯源代码编辑视为完整的 Wiki 出版物。发布流程见[CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)。
+
+## 发布
+
+`master` 稳定，`dev` 集成。留在当前的分支机构，除非分支机构变更获得授权。使用常规提交。 `master` 上成功的 CI 使用release-it 来确定版本、更新元数据和变更日志、创建标签并发布资产。不要手动更改发布版本或标签。仅文档提交不需要游戏发布。
+
+请参阅[存储库说明](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 和[贡献指南](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)。
