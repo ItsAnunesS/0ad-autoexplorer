@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.7.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.6.0...v0.7.0) (2026-12-21)
+
+### Features
+
+* avoid observed danger during exploration ([9f67384](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/9f6738449dc9a6da224879036fda34ef6dbfadd5))
+
 ## [0.6.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.5.0...v0.6.0) (2026-12-21)
 
 ### Features
