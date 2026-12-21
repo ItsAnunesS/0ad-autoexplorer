@@ -15,6 +15,7 @@ Automatic exploration for owned cavalry in **0 A.D. 0.28.0**. Send one horse to 
 - Scouts use a passive stance while exploring. Their previous stance is restored when scouting stops.
 - Destinations follow the frontier of already explored terrain. The mod does not reveal the map or inspect hidden terrain and enemy ownership.
 - Temporary failures cause the squad to try a different destination.
+- Waypoint handoff accounts for cavalry speed and simulation timing to reduce stop-start movement.
 
 ## Install
 
@@ -72,6 +73,8 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
 Use the installed game's APIs for integration checks. `tests/engine-probe.js` is a test-only script that creates extra cavalry and checks actual movement, formation cohesion, mixed-selection filtering, and partial manual cancellation. Never ship this script in the mod package.
+
+`tests/continuity-probe.js` measures a single scout for five simulated minutes, including stationary time, idle samples, and explored area. Load each probe separately in a disposable test mod after the runtime component. The `-autostart-nonvisual` option can accelerate controlled simulation tests without affecting the graphical settings. Stop the test process after its result is logged. Test probes are excluded from release archives.
 
 ## Branches and automatic releases
 

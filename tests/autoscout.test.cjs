@@ -11,8 +11,10 @@ function createWorld()
 	let nextTimer = 0;
 	const cancelled = [];
 	const movements = [];
+	const timerUpdates = [];
 	const timer = { GetTime: () => now, SetInterval: () => ++nextTimer,
-		CancelTimer: id => cancelled.push(id) };
+		CancelTimer: id => cancelled.push(id), GetLatestTurnLength: () => 200,
+		UpdateRepeatTime: (id, interval) => timerUpdates.push({ id, interval }) };
 	const world = {
 		Player: function() {}, GuiInterface: function() {}, SYSTEM_ENTITY: 0,
 		g_Commands: { walk: (player, cmd, data) => {
@@ -28,7 +30,7 @@ function createWorld()
 			{ IsEnemy: owner => owner !== player } : world.player
 	};
 	for (const name of ['Ownership', 'Identity', 'Position', 'UnitAI', 'Timer', 'RangeManager',
-		'Terrain', 'WaterManager', 'TerritoryManager', 'Diplomacy', 'Player'])
+		'Terrain', 'WaterManager', 'TerritoryManager', 'Diplomacy', 'Player', 'UnitMotion'])
 		world['IID_' + name] = name;
 	world.GuiInterface.prototype.exposedFunctions = {};
 	world.player = new world.Player();
@@ -48,6 +50,8 @@ function createWorld()
 		unit.Ownership = { GetOwner: () => unit.owner };
 		unit.Identity = { GetClassesList: () => unit.classes };
 		unit.Position = { IsInWorld: () => unit.inWorld, GetPosition2D: () => unit.position };
+		unit.walkSpeed = 14;
+		unit.UnitMotion = { GetWalkSpeed: () => unit.walkSpeed };
 		unit.UnitAI = {
 			GetStanceName: () => unit.stance, SwitchToStance: value => { unit.stance = value; },
 			LeaveFormation: () => {}, Stop: () => { unit.orders = []; unit.idle = true; },
@@ -61,7 +65,7 @@ function createWorld()
 	vm.createContext(world);
 	vm.runInContext(fs.readFileSync(path.join(__dirname,
 		'../mod/simulation/components/zz_local_autoscout.js'), 'utf8'), world);
-	return { world, components, addUnit, cancelled, movements, advance: ms => { now += ms; },
+	return { world, components, addUnit, cancelled, movements, timerUpdates, advance: ms => { now += ms; },
 		group: entity => world.player.localAutoScoutGroups[world.player.localAutoScouts[entity].groupId],
 		toggle: entities => world.g_Commands['local-auto-scout'](1, {},
 			{ cmpPlayer: world.player, entities }) };
@@ -255,4 +259,32 @@ test('older individual scouting state migrates into a squad without losing its o
 	assert.ok(w.group(1).target);
 	w.toggle([1]);
 	assert.equal(unit.stance, 'standground');
+});
+
+test('a moving scout receives the next destination before reaching the current waypoint', () => {
+	const w = createWorld(); const unit = w.addUnit(1);
+	w.toggle([1]); w.world.player.LocalAutoScoutTick();
+	const previous = w.group(1).target;
+	unit.position = { x: previous.x - 9, y: previous.z };
+	assert.equal(unit.idle, false);
+	w.advance(250); w.world.player.LocalAutoScoutTick();
+	assert.notEqual(w.group(1).target.key, previous.key);
+	assert.equal(unit.idle, false);
+});
+
+test('lookahead accounts for fast cavalry and simulation-turn rounding', () => {
+	const w = createWorld(); const unit = w.addUnit(1); unit.walkSpeed = 28;
+	w.toggle([1]); w.world.player.LocalAutoScoutTick();
+	const previous = w.group(1).target;
+	unit.position = { x: previous.x - 12, y: previous.z };
+	w.advance(250); w.world.player.LocalAutoScoutTick();
+	assert.notEqual(w.group(1).target.key, previous.key);
+});
+
+test('saved scouting timers adopt the new interval only once', () => {
+	const w = createWorld(); w.addUnit(1); w.toggle([1]);
+	w.world.player.localAutoScoutInterval = 1000;
+	w.world.player.LocalAutoScoutTick();
+	w.advance(250); w.world.player.LocalAutoScoutTick();
+	assert.deepEqual(w.timerUpdates, [{ id: 1, interval: 250 }]);
 });

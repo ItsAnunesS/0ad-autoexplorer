@@ -1,6 +1,6 @@
 /** Automatic exploration for 0 A.D. 0.28. All decisions run in the simulation. */
 var LocalAutoScout = {
-	"interval": 1000,
+	"interval": 250,
 	"gridStep": 24,
 	"walkCommand": g_Commands.walk,
 	"isCavalry": function(entity, player)
@@ -101,6 +101,7 @@ var LocalAutoScout = {
 		{
 			Engine.QueryInterface(SYSTEM_ENTITY, IID_Timer).CancelTimer(playerComponent.localAutoScoutTimer);
 			delete playerComponent.localAutoScoutTimer;
+			delete playerComponent.localAutoScoutInterval;
 		}
 	}
 };
@@ -112,6 +113,12 @@ Player.prototype.LocalAutoScoutTick = function()
 	const player = this.GetPlayerID();
 	const timer = Engine.QueryInterface(SYSTEM_ENTITY, IID_Timer);
 	const now = timer.GetTime();
+	if (this.localAutoScoutTimer && this.localAutoScoutInterval !== LocalAutoScout.interval)
+	{
+		// Existing saved timers must adopt the shorter interval as well.
+		timer.UpdateRepeatTime(this.localAutoScoutTimer, LocalAutoScout.interval);
+		this.localAutoScoutInterval = LocalAutoScout.interval;
+	}
 	const range = Engine.QueryInterface(SYSTEM_ENTITY, IID_RangeManager);
 	const terrain = Engine.QueryInterface(SYSTEM_ENTITY, IID_Terrain);
 	const water = Engine.QueryInterface(SYSTEM_ENTITY, IID_WaterManager);
@@ -164,7 +171,13 @@ Player.prototype.LocalAutoScoutTick = function()
 			group.lastPosition = position;
 			group.lastProgress = now;
 		}
-		const radius = entities.length > 1 ? 12 + Math.sqrt(entities.length) * 3 : 8;
+		// Plan before arrival, including timer rounding to the next simulation turn.
+		// Otherwise fast cavalry can finish a walk and idle before the next timer fires.
+		const lookahead = (LocalAutoScout.interval + timer.GetLatestTurnLength()) / 1000;
+		const fastestSpeed = Math.max(...entities.map(entity =>
+			Engine.QueryInterface(entity, IID_UnitMotion)?.GetWalkSpeed() || 0));
+		const radius = Math.max(10, fastestSpeed * lookahead + 2,
+			entities.length > 1 ? 12 + Math.sqrt(entities.length) * 3 : 0);
 		const arrived = group.target && positions.every(point =>
 			(point.x - group.target.x) ** 2 + (point.y - group.target.z) ** 2 < radius ** 2);
 		if (group.target && group.needsRefresh)
@@ -243,8 +256,11 @@ g_Commands["local-auto-scout"] = function(player, command, data)
 		}
 	}
 	if (Object.keys(component.localAutoScouts).length && !component.localAutoScoutTimer)
+	{
 		component.localAutoScoutTimer = Engine.QueryInterface(SYSTEM_ENTITY, IID_Timer).SetInterval(
 			component.entity, IID_Player, "LocalAutoScoutTick", 250, LocalAutoScout.interval, null);
+		component.localAutoScoutInterval = LocalAutoScout.interval;
+	}
 };
 
 // Every manual entity order takes precedence, including queued orders and the Stop button.
