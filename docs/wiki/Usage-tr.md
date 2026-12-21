@@ -89,3 +89,22 @@ Kaşifler, tehlikeli çevrelerden geçen hedefleri ve düz ara nokta bölümleri
 Manuel komutlar ve şifacı kurtarma, önceliği ve yerel hareket davranışlarını korur. Korumalar, elle verdiğiniz emirler veya şifacının geri çekilme rotası için değil, keşif için geçerlidir. Dar bir geçit hâlâ kapalıysa eşikleri değiştirin veya korumalardan birini devre dışı bırakın. Hafıza süresinin değiştirilmesi yeni hasar kayıtlarını etkiler; yarıçap mevcut kayıtlar için de geçerlidir.
 
 Risk kontrolleri, aktif kaşiflerin 192 metre yakınında halihazırda görülebilen düşmanları, hareket alanı başına 64'e kadar tehdit alanını ve oyuncu başına en fazla 64 hatırlanan hasar alanını kullanır. Hasar yerleri 32 metrelik hücrelerde birleştirilir. Kontroller ara nokta seçimi için koruyucu buluşsal yöntemlerdir. Yerel yol bulma hala araziyi ve engelleri ele alıyor ve rotayı bükebilir; bu kontroller hayatta kalmayı garanti etmez veya görünmeyen takviyeleri öngörmez.
+
+## Tamamlayıcı ekip rotaları
+
+Koordine etmek istediğiniz her ekip için araştırmaya ayrı ayrı başlayın. Birlikte etkinleştirilen birimler, hareket alanı başına bir manga olarak kalır. Farklı kara ekipleri farklı bölgeleri tercih ediyor; deniz ekipleri diğer deniz ekipleriyle bağımsız olarak koordinasyon sağlar. Bu özellik, AutoExplorer seçeneklerinde varsayılan olarak etkindir.
+
+| Ayar | Varsayılan | İzin verilen değerler |
+| --- | --- | --- |
+| İstenilen keşif ayrımı | 96 metre | 48 ila 240 metre |
+| Son kapsama alanı belleği | 90 saniye | 15 ila 300 saniye |
+
+Yeni destinasyonlar diğer takımların hedeflerinden uzak alanları ve düz rota koridorlarını tercih ediyor. Diğer takımların ziyaret ettiği son konumlar daha küçük bir kaçınma tercihine sahiptir. Bir takım kendi izini cezalandırmaz. Planlanan her koridorun ilk 32 metresi koridor karşılaştırmasının dışında tutularak grupların aynı üssü terk etmelerine olanak sağlanıyor. Hedefler hâlâ oradaki alan seçimini etkiliyor.
+
+Bunlar özel bölgelerden ziyade tercihlerdir. Yalnızca tek bir güvenli sınır veya dar geçit mevcutsa ekipler durmak yerine onu paylaşabilir. Mevcut yönlendirme modları hala geçerlidir. Koordinasyon bir mangayı bölmez, mangaları birleştirmez, gizli araziyi ortaya çıkarmaz veya sıfır örtüşmeyi garanti etmez. Yerel yol bulma, engellerin etrafından dolaşabilir ve paylaşılan geçitleri kullanabilir.
+
+Tehlike kontrolleri, yerel kaçınma, şifacı kurtarma ve manuel komutlar önceliği korur. Açığa çıkan ekipler kaçarken koordinasyonu göz ardı ediyor. İyileşme, yeniden toplanma, tehlike veya hazine toplama için duraklayan ekipler, canlı sınır iddialarını yayınlar; yakın zamanda gözlemlenen teminatlar sona erene kadar kalır. Hazine sahipliği ve tahsilat rezervasyonları mevcut davranışlarını koruyor.
+
+Alan ve koridor tercihlerini kaldırmak ve kapsama belleğini temizlemek için tamamlayıcı rotaları devre dışı bırakın. Daha eski olan kesin varış noktasından kaçınma hâlâ devam ediyor. Değişiklikler, bir sonraki varış noktası planlandığında, hareketli ekipleri sürekli kesintiye uğratmadan uygulanır. Kapsama süresi değişiklikleri yeni veya yenilenen numuneleri etkiler. Ayırma değişiklikleri bir sonraki varış noktası seçimini etkiler.
+
+Kapsam, oyuncu başına en fazla 256 kayıt ve her kayıtta ayrı bir grup kimliği olacak şekilde, 48 metrelik hücrelerde simülasyon saniyesi başına bir kez gerçek sahip olunan kaşif konumlarını örnekler. Süresi dolan kayıtlar otomatik olarak kaybolur. Kapsama belleği, ziyaret edilmemiş varış noktalarını değil, gözlemlenen konumları kaydeder. Koordinasyon asla düşman meta verilerini veya gizli araziyi okumaz.

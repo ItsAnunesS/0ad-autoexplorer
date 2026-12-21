@@ -32,6 +32,16 @@ init = function(...args)
 	memory.onPress();
 	if (Engine.ConfigDB_GetValue("user", "autoexplorer.disableDangerMemory") !== "true")
 		throw new Error("OPTIONS_PROBE: memory preference change failed");
+	for (const [index, value] of [[12, "96"], [13, "90"]])
+		if (Engine.GetGUIObjectByName("option_control_number[" + index + "]").caption !== value)
+			throw new Error("OPTIONS_PROBE: complementary route defaults unavailable");
+	const coordination = Engine.GetGUIObjectByName("option_control_boolean[11]");
+	if (coordination.hidden || coordination.checked)
+		throw new Error("OPTIONS_PROBE: complementary route toggle unavailable");
+	coordination.checked = true;
+	coordination.onPress();
+	if (Engine.ConfigDB_GetValue("user", "autoexplorer.disableCoordination") !== "true")
+		throw new Error("OPTIONS_PROBE: complementary route preference change failed");
 	warn("AUTOEXPLORER_OPTIONS_OK");
 	Engine.Exit();
 };

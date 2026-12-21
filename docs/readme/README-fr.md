@@ -84,6 +84,8 @@ La collecte automatique de trésors est activée pour les explorateurs actifs. U
 
 La mémoire des dégâts et l'évaluation des risques visibles de l'ennemi aident les explorateurs à éviter les zones dangereuses et les détours au trésor. Les deux sont configurables dans les options d’AutoExplorer. S'il n'existe aucune destination sûre connue, l'équipe attend et réessaye au lieu de mettre fin à l'exploration.
 
+Des itinéraires complémentaires permettent à des escouades distinctes de couvrir différentes zones. Les escouades terrestres et maritimes se coordonnent de manière indépendante en utilisant leurs destinations actuelles, leurs couloirs de route et les mouvements récemment observés. La coordination est activée par défaut, avec une mémoire de séparation et de couverture configurable ; les passages étroits et les frontières sûres limitées peuvent toujours être partagés.
+
 ## Documentation
 
 | Documentation | Objectif |

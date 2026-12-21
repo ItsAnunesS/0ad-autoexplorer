@@ -89,3 +89,22 @@ A felfedezők elutasítják az úticélokat és az egyenes útpontszakaszokat, a
 A kézi parancsok és a gyógyító helyreállítás megtartják az elsőbbséget és a natív mozgási viselkedésüket. A biztosítékok a feltárásra vonatkoznak, nem pedig a manuálisan adott parancsokra vagy a gyógyító visszavonulási útvonalára. Módosítsa a küszöbértékeket, vagy kapcsolja ki valamelyik biztosítékot, ha egy keskeny átjáró blokkolva marad. A memória időtartamának módosítása hatással van az új kárrekordokra; a sugár a meglévő rekordokra is vonatkozik.
 
 A kockázatellenőrzések az aktív felfedezők 192 méteres körzetében jelenleg látható ellenségeket, mozgási tartományonként legfeljebb 64 fenyegetett területet és játékosonként legfeljebb 64 emlékezett sebzési területet használnak. A kárhelyek 32 méteres cellákban vannak összevonva. Az ellenőrzések konzervatív heurisztikák az útpontok kiválasztásához. A natív útkeresés továbbra is kezeli a terepet és az akadályokat, és kanyaríthatja az útvonalat; ezek az ellenőrzések nem garantálják a túlélést, és nem jósolnak előre láthatatlan erősítést.
+
+## Kiegészítő csapatútvonalak
+
+Kezdje el a felfedezést minden egyes koordinálni kívánt osztagnál külön. Az együtt aktivált egységek mozgástartományonként egy osztag marad. A különböző szárazföldi osztagok különböző területeket részesítenek előnyben; a haditengerészeti osztagok egymástól függetlenül koordinálják a többi haditengerészeti osztagot. A funkció alapértelmezés szerint engedélyezve van az AutoExplorer beállításainál.
+
+| Beállítás | Alapértelmezett | Engedélyezett értékek |
+| --- | --- | --- |
+| A kívánt feltárási elkülönítés | 96 méter | 48-240 méter |
+| Legutóbbi lefedettség memória | 90 másodperc | 15-300 másodperc |
+
+Az új célpontok előnyben részesítik a más osztagok céljaitól távol eső területeket és az egyenes útvonalak folyosóit. A többi osztag által meglátogatott legutóbbi pozíciók kisebb elkerülési preferenciát kapnak. Egy osztag nem bünteti a saját nyomát. Minden tervezett folyosó első 32 métere nem szerepel a folyosók összehasonlításában, így a csoportok elhagyhatják ugyanazt a bázist. A gólok továbbra is befolyásolják a terület kiválasztását.
+
+Ezek inkább preferenciák, semmint kizárólagos területek. Ha csak egy biztonságos határ vagy szűk átjáró áll rendelkezésre, az osztagok megállás helyett megoszthatják azt. A meglévő útválasztási módok továbbra is érvényesek. A koordináció nem oszt fel egy osztagot, nem egyesít osztagokat, nem tár fel rejtett terepeket, és nem garantálja az átfedés nullaságát. A natív útkeresés képes megkerülni az akadályokat, és megosztott átjárókat használhat.
+
+A veszélyellenőrzés, a natív kijátszás, a gyógyító helyreállítása és a kézi parancsok továbbra is prioritást élveznek. A szabadon álló osztagok figyelmen kívül hagyják a koordinációt menekülés közben. Azok az osztagok, amelyek a gyógyulás, az átcsoportosítás, a veszély vagy a kincsgyűjtés miatt szünetelnek, elengedik élő határigényeiket; a közelmúltban megfigyelt lefedettség a lejáratig megmarad. A kincsek tulajdonjoga és a gyűjtemény fenntartása megtartja meglévő viselkedését.
+
+Tiltsa le a kiegészítő útvonalakat a terület- és folyosópreferenciák eltávolításához és a lefedettségi memória törléséhez. Marad a régebbi pontos úti cél elkerülése. A változások a következő úti cél megtervezésekor érvényesek, anélkül, hogy folyamatosan megzavarnák a mozgó osztagokat. A lefedettség időtartamának változásai az új vagy frissített mintákat érintik. Az elválasztás módosításai hatással vannak a következő úti cél kiválasztására.
+
+A lefedettség szimulációs másodpercenként egyszer mintát vesz a tényleges felfedezői pozíciókból a 48 méteres cellákban, játékosonként legfeljebb 256 rekorddal, és minden rekordban külön csoportazonosítóval. A lejárt rekordok automatikusan eltűnnek. A lefedettségi memória a megfigyelt pozíciókat rögzíti, nem a meglátogatott célpontokat. A koordináció soha nem olvassa be az ellenség metaadatait vagy rejtett terepet.

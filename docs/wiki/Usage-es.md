@@ -89,3 +89,22 @@ Los exploradores rechazan destinos y segmentos de puntos de referencia rectos qu
 Los comandos manuales y la recuperación del sanador conservan la prioridad y su comportamiento de movimiento nativo. Las salvaguardas se aplican a la exploración, no a las órdenes que das manualmente ni a la ruta de retirada del sanador. Cambie los umbrales o desactive cualquiera de las salvaguardas si un pasaje estrecho permanece bloqueado. Cambiar la duración de la memoria afecta los nuevos registros de daño; el radio también se aplica a los registros existentes.
 
 Las comprobaciones de riesgo utilizan enemigos actualmente visibles dentro de 192 metros de los exploradores activos, hasta 64 áreas de amenaza por dominio de movimiento y como máximo 64 áreas de daño recordadas por jugador. Los lugares de daño se fusionan en celdas de 32 metros. Las comprobaciones son heurísticas conservadoras para la selección de puntos de referencia. La búsqueda de caminos nativa todavía maneja el terreno y los obstáculos y puede doblar una ruta; Estos controles no garantizan la supervivencia ni predicen refuerzos invisibles.
+
+## Rutas de escuadrón complementarias
+
+Comienza la exploración por separado para cada escuadrón que quieras coordinar. Las unidades activadas juntas siguen siendo un escuadrón por dominio de movimiento. Diferentes escuadrones terrestres prefieren diferentes áreas; Los escuadrones navales se coordinan con otros escuadrones navales de forma independiente. La función está habilitada de forma predeterminada en las opciones de AutoExplorer.
+
+| Configuración | Predeterminado | Valores permitidos |
+| --- | --- | --- |
+| Separación de exploración deseada | 96 metros | 48 a 240 metros |
+| Memoria de cobertura reciente | 90 segundos | 15 a 300 segundos |
+
+Los nuevos destinos prefieren áreas alejadas de las porterías de otros equipos y corredores de ruta recta. Las posiciones recientes visitadas por otros escuadrones reciben una menor preferencia de evasión. Una escuadra no penaliza su propio recorrido. Los primeros 32 metros de cada corredor planificado se excluyen de la comparación de corredores, lo que permite a los grupos salir de la misma base. Allí los objetivos todavía influyen en la selección del área.
+
+Se trata de preferencias más que de territorios exclusivos. Si sólo hay disponible una frontera segura o un paso estrecho, los escuadrones pueden compartirlo en lugar de detenerse. Los modos de enrutamiento existentes aún se aplican. La coordinación no divide un escuadrón, ni fusiona escuadrones, no revela terreno oculto ni garantiza cero superposiciones. La búsqueda de caminos nativa puede sortear obstáculos y utilizar pasajes compartidos.
+
+Las comprobaciones de peligro, la evasión nativa, la recuperación del sanador y los comandos manuales mantienen la prioridad. Los escuadrones expuestos ignoran la coordinación mientras escapan. Los escuadrones que hacen una pausa para curarse, reagruparse, estar en peligro o recolectar tesoros liberan sus reclamos de frontera viva; la cobertura observada recientemente se mantiene hasta su vencimiento. Las reservas de propiedad y colección de tesoros mantienen su comportamiento actual.
+
+Desactive rutas complementarias para eliminar preferencias de áreas y corredores y borrar la memoria de cobertura. La antigua evitación del destino exacto persiste. Los cambios se aplican cuando se planifica el próximo destino, sin interrumpir constantemente a los escuadrones en movimiento. Los cambios en la duración de la cobertura afectan a las muestras nuevas o actualizadas. Los cambios de separación afectan la elección del próximo destino.
+
+La cobertura muestra las posiciones reales de los exploradores una vez por segundo de simulación en celdas de 48 metros, con un máximo de 256 registros por jugador y una identidad de grupo separada en cada registro. Los registros caducados desaparecen automáticamente. La memoria de cobertura registra las posiciones observadas, no los destinos no visitados. La coordinación nunca lee metadatos enemigos o terreno oculto.

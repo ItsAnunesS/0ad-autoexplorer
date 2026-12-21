@@ -84,6 +84,8 @@ La recollida automàtica de tresors està activada per als exploradors actius. U
 
 La memòria de danys i l'avaluació del risc visible dels enemics ajuden els exploradors a evitar zones perilloses i desviaments de tresors. Tots dos es poden configurar a les opcions de l'Explorer automàtic. Si no hi ha una destinació segura coneguda, l'equip espera i torna a provar en lloc d'acabar l'exploració.
 
+Les rutes complementàries ajuden a equips separats a cobrir diferents àrees. Els equips terrestres i aquàtics es coordinen de manera independent utilitzant les seves destinacions actuals, els corredors de ruta i el moviment observat recentment. La coordinació està habilitada per defecte, amb memòria de separació i cobertura configurable; Els passatges estrets i les fronteres segures limitades encara es poden compartir.
+
 ## Documentació
 
 | Documentació | Finalitat |

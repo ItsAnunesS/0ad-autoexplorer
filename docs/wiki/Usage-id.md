@@ -89,3 +89,22 @@ Penjelajah menolak tujuan dan segmen titik jalan lurus yang melintasi lingkaran 
 Perintah manual dan pemulihan penyembuh tetap mempertahankan prioritas dan perilaku gerakan aslinya. Perlindungan ini berlaku pada eksplorasi, bukan pada perintah yang Anda berikan secara manual atau pada rute retret penyembuh. Ubah ambang batas atau nonaktifkan salah satu pengamanan jika jalur sempit tetap diblokir. Mengubah durasi memori mempengaruhi catatan kerusakan baru; radius juga berlaku untuk catatan yang ada.
 
 Pemeriksaan risiko menggunakan musuh yang terlihat saat ini dalam jarak 192 meter dari penjelajah aktif, hingga 64 area ancaman per domain pergerakan, dan paling banyak 64 area kerusakan yang diingat per pemain. Lokasi kerusakan digabungkan dalam sel sepanjang 32 meter. Pemeriksaan tersebut merupakan heuristik konservatif untuk pemilihan titik jalan. Pencarian jalan secara asli masih menangani medan dan rintangan serta mungkin membengkokkan rute; pemeriksaan ini tidak menjamin kelangsungan hidup atau memprediksi penguatan yang tidak terlihat.
+
+## Rute pasukan pelengkap
+
+Mulailah eksplorasi secara terpisah untuk setiap regu yang ingin Anda koordinasikan. Unit yang diaktifkan bersama tetap menjadi satu regu per domain pergerakan. Pasukan darat yang berbeda menyukai wilayah yang berbeda; regu angkatan laut berkoordinasi dengan regu angkatan laut lainnya secara mandiri. Fitur ini diaktifkan secara default di opsi AutoExplorer.
+
+| Pengaturan | Bawaan | Nilai yang diperbolehkan |
+| --- | --- | --- |
+| Pemisahan eksplorasi yang diinginkan | 96 meter | 48 hingga 240 meter |
+| Memori liputan terkini | 90 detik | 15 hingga 300 detik |
+
+Destinasi baru lebih memilih area yang jauh dari gawang squad lain dan koridor rute yang lurus. Posisi terakhir yang dikunjungi oleh regu lain menerima preferensi penghindaran yang lebih kecil. Skuad tidak menghukum jejaknya sendiri. 32 meter pertama dari setiap koridor yang direncanakan tidak termasuk dalam perbandingan koridor, sehingga memungkinkan kelompok untuk meninggalkan pangkalan yang sama. Tujuan masih mempengaruhi pemilihan area di sana.
+
+Ini lebih merupakan preferensi dan bukan wilayah eksklusif. Jika hanya ada satu perbatasan aman atau jalan sempit yang tersedia, regu dapat membaginya alih-alih berhenti. Mode perutean yang ada masih berlaku. Koordinasi tidak memecah regu, menggabungkan regu, mengungkap medan tersembunyi, atau menjamin tidak ada tumpang tindih. Pencarian jalan secara asli dapat melewati rintangan dan menggunakan jalur bersama.
+
+Pemeriksaan bahaya, penghindaran asli, pemulihan penyembuh, dan perintah manual tetap diprioritaskan. Pasukan yang terpapar mengabaikan koordinasi saat melarikan diri. Pasukan yang berhenti sejenak untuk penyembuhan, pengelompokan kembali, bahaya, atau pengumpulan harta karun melepaskan klaim perbatasan hidup mereka; cakupan yang baru-baru ini diamati tetap ada sampai habis masa berlakunya. Kepemilikan harta karun dan reservasi koleksi mempertahankan perilaku yang ada.
+
+Nonaktifkan rute pelengkap untuk menghapus preferensi area dan koridor serta menghapus memori cakupan. Penghindaran tujuan pasti yang lama masih ada. Perubahan berlaku ketika tujuan berikutnya direncanakan, tanpa terus-menerus mengganggu pergerakan regu. Perubahan durasi cakupan memengaruhi sampel baru atau sampel yang disegarkan. Perubahan pemisahan mempengaruhi pilihan tujuan selanjutnya.
+
+Sampel cakupan posisi penjelajah yang dimiliki sebenarnya satu kali per detik simulasi dalam sel 48 meter, dengan paling banyak 256 rekaman per pemain dan identitas grup terpisah di setiap rekaman. Catatan kadaluarsa akan hilang secara otomatis. Memori cakupan mencatat posisi yang diamati, bukan tujuan yang belum dikunjungi. Koordinasi tidak pernah membaca metadata musuh atau medan tersembunyi.

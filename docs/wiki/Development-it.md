@@ -80,6 +80,16 @@ I test puramente circolari e dei segmenti convalidano il corridoio rettilineo pr
 
 `tests/risk.test.cjs` copre i limiti di visibilità, proprietà, compatibilità di attacco, impronte, attraversamenti di percorsi, fuga, attesa, scadenza, limiti di stato, serializzazione e interruzione del tesoro. `tests/risk-probe.js` funziona su `random/mainland` in un profilo isolato 0 d.C. 0.28.0. Utilizza due unità di cavalleria e una vera torre di difesa nemica, controlla il rilevamento nativo, le destinazioni sicure o l'attesa della squadra, la memoria dei danni, la scadenza e la cancellazione manuale parziale. Non spedire mai le sonde.
 
+## Contratti di tratta complementari
+
+`mod/simulation/components/zz_local_scout_coordination.js` crea preferenze di percorso transitorio per dominio dalle destinazioni di frontiera attive di altre squadre di proprietà e dalle posizioni attuali. I membri in guarigione, in evasione, in raggruppamento, in tesoro, bloccati, invalidi e stranieri non devono possedere rivendicazioni di frontiera vive. Le prenotazioni per la destinazione esatta vengono conteggiate indipendentemente per terra e acqua. Le prenotazioni duplicate non devono essere perse quando una squadra riprogramma.
+
+Il timer di esplorazione condiviso campiona le posizioni di esplorazione effettive una volta al secondo in celle di 48 metri specifiche del gruppo. Lo stato del giocatore contiene al massimo 256 record di copertura semplice, scadenza deterministica e sfratto e l'orario di campionamento successivo. Conserva lo stato salvato; le vecchie impostazioni senza campi di coordinamento utilizzano le impostazioni predefinite documentate. La disabilitazione del coordinamento cancella la copertura e la relativa scadenza del campione.
+
+Il pianificatore della frontiera applica il coordinamento solo dopo i controlli di visibilità, terreno, proprietà, percorso bloccato e rischio. La pressione sugli obiettivi in ​​tempo reale e sul percorso è più forte della recente pressione sulla copertura. I corridoi rettilinei vengono confrontati dopo aver tagliato i primi 32 metri. Le preferenze non rendono mai idoneo l’unico candidato sicuro. Le vie di fuga aggirano il coordinamento. Ricalcola le preferenze solo per le nuove destinazioni, senza introdurre timer aggiuntivi o ignorare il movimento attivo.
+
+`tests/coordination.test.cjs` copre separazione, attraversamento di corridoi, proprietà, isolamento del dominio, copertura osservata, scadenza, serializzazione, stato delimitato, rivendicazioni in pausa, cancellazione manuale, alternative limitate e impostazioni disabilitate. `tests/coordination-probe.js` funziona su `scenarios/treasure_islands` in un profilo isolato 0 d.C. 0.28.0. Avvia due squadre terrestri e due navali, controlla lo stato del gruppo distinto, le aree di destinazione separate, il progresso dell'esplorazione, la copertura e il rilascio manuale delle rivendicazioni. Non spedire mai le sonde.
+
 <!-- documentation-tooling:start -->
 
 ## Progettazione della documentazione

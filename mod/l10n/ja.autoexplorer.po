@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "デフォルト: 85%。退却閾値を超えなければなりません。無効な組み合わせではデフォルトが使用されます。"
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "デフォルト: 90 秒。他の分隊が訪れた最近探索したエリアは避けてください。レコードは自動的に期限切れになり、調整が無効になるとクリアされます。"
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "デフォルト: 96 メートル。他の分隊の目標から離れた目的地を好み、回廊を経由します。共用通路は引き続き可能です。"
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "異なる分隊は別々の探索エリアを好みます。陸上部隊と水上部隊は独立して調整します。安全と手動の命令が優先されます。"
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "ヒーラーの自動退却を無効にする"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "宝物の自動収集を無効にする"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "補完的な分隊ルートを無効にする"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "所有されている軍隊と村人は互換性のあるヒーラーのところに退却し、以前の命令を再開します。手動命令は回復を 10 秒間無効にします。"
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "最近のカバレッジを数秒で記憶"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "健康を回復する"
 
@@ -190,6 +210,10 @@ msgstr "体力の割合で撤退"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "ヒーラーのもとへ撤退"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "分隊探査間隔（メートル単位）"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

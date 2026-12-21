@@ -89,3 +89,22 @@ Utforskare avvisar destinationer och raka waypointsegment som korsar farocirklar
 Manuella kommandon och healeråterställning behåller prioritet och deras inhemska rörelsebeteende. Skyddsåtgärderna gäller för utforskning, inte för order du ger manuellt eller för healers reträttväg. Ändra tröskelvärdena eller inaktivera antingen skyddet om en smal passage förblir blockerad. Ändring av minneslängden påverkar nya skadeposter; radien gäller även för befintliga poster.
 
 Riskkontroller använder för närvarande synliga fiender inom 192 meter från aktiva upptäcktsresande, upp till 64 hotområden per rörelsedomän och högst 64 minns skadade områden per spelare. Skadeplatser slås samman i 32-metersceller. Kontrollerna är konservativa heuristik för val av waypoint. Native pathfinding hanterar fortfarande terräng och hinder och kan böja en rutt; dessa kontroller garanterar inte överlevnad eller förutsäger osynliga förstärkningar.
+
+## Kompletterande trupprutter
+
+Starta utforskning separat för varje lag du vill koordinera. Enheter som aktiveras tillsammans förblir en trupp per rörelsedomän. Olika landslag föredrar olika områden; marin squads koordinerar med andra marin squads oberoende. Funktionen är aktiverad som standard i AutoExplorer-alternativen.
+
+| Inställning | Standard | Tillåtna värden |
+| --- | --- | --- |
+| Önskad prospekteringsseparering | 96 meter | 48 till 240 meter |
+| Senaste täckningsminne | 90 sekunder | 15 till 300 sekunder |
+
+Nya destinationer föredrar områden borta från andra lags mål och raka vägkorridorer. Nyligen besökta positioner av andra lag får en mindre preferens för undvikande. En trupp straffar inte sin egen spår. De första 32 metrarna av varje planerad korridor är exkluderade från korridorjämförelse, vilket gör att grupper kan lämna samma bas. Mål påverkar fortfarande områdesvalet där.
+
+Dessa är preferenser snarare än exklusiva territorier. Om bara en säker gräns eller smal passage är tillgänglig, kan trupper dela på den istället för att stanna. Befintliga ruttlägen gäller fortfarande. Koordination delar inte upp en trupp, slår ihop grupper, avslöjar inte dold terräng eller garanterar ingen överlappning. Native pathfinding kan kurva runt hinder och använda delade passager.
+
+Farokontroller, inhemsk evasion, healer recovery och manuella kommandon behåller prioritet. Utsatta trupper ignorerar koordination när de flyr. Squads som pausar för helande, omgruppering, fara eller insamling av skatter släpper sina gränsanspråk; nyligen observerad täckning kvarstår tills den löper ut. Skattägande och samlingsreservationer behåller sitt befintliga beteende.
+
+Inaktivera kompletterande rutter för att ta bort områdes- och korridorpreferenser och rensa täckningsminne. Det äldre undvikandet av exakta destinationer kvarstår. Ändringar gäller när nästa destination planeras, utan att ständigt avbryta rörliga trupper. Ändringar i täckningslängden påverkar nya eller uppdaterade prover. Separationsändringar påverkar nästa destinationsval.
+
+Täckning samplar verkligt ägda utforskarpositioner en gång per simuleringssekund i 48-metersceller, med högst 256 poster per spelare och en separat gruppidentitet i varje post. Utgångna poster försvinner automatiskt. Täckningsminnet registrerar observerade positioner, inte obesökta destinationer. Koordination läser aldrig fiendens metadata eller dold terräng.

@@ -80,6 +80,16 @@ Les tests de cercle pur et de segment valident le couloir droit proposé par cha
 
 `tests/risk.test.cjs` couvre les limites de visibilité, la propriété, la compatibilité des attaques, les empreintes, les croisements d'itinéraires, l'évasion, l'attente, l'expiration, les limites d'état, la sérialisation et l'interruption du trésor. `tests/risk-probe.js` s'exécute sur `random/mainland` dans un profil isolé 0 A.D. 0.28.0. Il utilise deux cavaleries et une véritable tour de défense ennemie, vérifie la détection native, les destinations ou l'attente sûres des escouades, la mémoire des dommages, l'expiration et l'annulation manuelle partielle. N’expédiez jamais de sondes.
 
+## Contrats de lignes complémentaires
+
+`mod/simulation/components/zz_local_scout_coordination.js` crée des préférences d'itinéraire transitoires par domaine à partir des destinations frontalières actives et des positions actuelles d'autres escouades détenues. Les membres de guérison, d'évasion, de regroupement, de trésor, bloqués, invalides et étrangers ne doivent pas détenir de revendications de frontière en direct. Les réservations à destination exacte sont comptées indépendamment pour la terre et l’eau. Les réservations en double ne doivent pas être perdues lorsqu'une équipe replanifie.
+
+Le minuteur d'exploration partagé échantillonne les positions de reconnaissance réelles une fois par seconde dans des cellules de 48 mètres spécifiques au groupe. L’état du joueur contient au maximum 256 enregistrements de couverture simple, l’expiration et l’expulsion déterministes, ainsi que l’heure d’échantillonnage suivante. Préserver l'état enregistré ; les anciens paramètres sans champs de coordination utilisent les valeurs par défaut documentées. La désactivation de la coordination efface la couverture et sa date limite d'échantillonnage.
+
+Le planificateur des frontières applique la coordination uniquement après avoir vérifié la visibilité, le terrain, la propriété, les chemins bloqués et les risques. La pression des buts en direct et des itinéraires est plus forte que la pression de couverture récente. Les couloirs droits sont comparés après avoir coupé leurs 32 premiers mètres. Les préférences ne rendent jamais inéligible le seul candidat sûr. Les issues de secours contournent la coordination. Recalculez les préférences uniquement pour les nouvelles destinations, sans introduire de minuteries supplémentaires ni remplacer les mouvements actifs.
+
+`tests/coordination.test.cjs` couvre la séparation, le croisement des couloirs, la propriété, l'isolement du domaine, la couverture observée, l'expiration, la sérialisation, l'état limité, les revendications suspendues, l'annulation manuelle, les alternatives limitées et les paramètres désactivés. `tests/coordination-probe.js` s'exécute sur `scenarios/treasure_islands` dans un profil isolé 0 A.D. 0.28.0. Il démarre deux escouades terrestres et deux escouades navales, vérifie l'état des groupes distincts, les zones de destination séparées, la progression de l'exploration, la couverture et la libération manuelle des revendications. N’expédiez jamais de sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Conception de la documentation

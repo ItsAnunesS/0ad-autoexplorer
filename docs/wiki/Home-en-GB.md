@@ -43,6 +43,8 @@ Automatic treasure collection is enabled for active explorers. A squad member co
 
 Damage memory and visible enemy risk assessment help explorers avoid dangerous areas and treasure detours. Both are configurable in AutoExplorer options. If no safe known destination exists, the squad waits and retries instead of ending exploration.
 
+Complementary routes help separate squads cover different areas. Land and water squads coordinate independently using their current destinations, route corridors, and recent observed movement. Coordination is enabled by default, with configurable separation and coverage memory; narrow passages and limited safe frontiers can still be shared.
+
 ## Documentation languages
 
 English is the default and canonical documentation. The language selector provides the same seven documentation topics in US English and all 27 translation locales supported by the mod, including British English. Wiki editions use the locale list in `docs/wiki-locales.json`, checked against the actual mod catalogs. Pages do not automatically switch based on your GitHub or game language.

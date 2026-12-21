@@ -114,7 +114,7 @@ test('explorers temporarily leave and then rejoin their original squad', () => {
 test('validated settings reject invalid percentages and unknown modes without changing preferences', () => {
 	const w = recoveryWorld(); w.settings(); const before = JSON.stringify(w.world.player.localExplorerSettings);
 	for (const settings of [{ trigger: NaN }, { trigger: 76 }, { resume: 20 }, { mode: '__proto__' }, { recovery: 'true' }, { treasures: 'true' }, { dangerMemory: 'true' }, { riskAvoidance: 0 }, { dangerSeconds: 0 },
-		{ dangerSeconds: NaN }, { dangerRadius: 129 }, { riskMargin: 7 }])
+		{ dangerSeconds: NaN }, { dangerRadius: 129 }, { riskMargin: 7 }, { coordination: "true" }, { squadSeparation: 47 }, { coverageSeconds: 301 }])
 	{
 		w.settings(settings); assert.equal(JSON.stringify(w.world.player.localExplorerSettings), before);
 	}
@@ -219,4 +219,16 @@ test('disabling danger controls clears remembered and visible risk state', () =>
 	assert.equal(w.world.player.localScoutDangerMemory, undefined);
 	assert.equal(w.world.player.localScoutVisibleRisk, undefined);
 	assert.equal(w.world.player.localExplorerSettings.dangerSeconds, 120);
+});
+
+test('disabling coordination clears coverage and older settings receive coordination defaults', () => {
+	const w = recoveryWorld(); w.settings();
+	assert.equal(w.world.player.localExplorerSettings.coordination, true);
+	assert.equal(w.world.player.localExplorerSettings.squadSeparation, 96);
+	assert.equal(w.world.player.localExplorerSettings.coverageSeconds, 90);
+	w.world.player.localScoutCoverage = { test: { expires: 10000 } };
+	w.world.player.localScoutCoverageNextSample = 1000;
+	w.settings({ coordination: false });
+	assert.equal(w.world.player.localScoutCoverage, undefined);
+	assert.equal(w.world.player.localScoutCoverageNextSample, undefined);
 });

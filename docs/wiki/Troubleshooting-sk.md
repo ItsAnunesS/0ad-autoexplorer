@@ -59,3 +59,9 @@ Jednotka zotavujúca sa zo zdravia alebo vyhýbajúca sa nebezpečenstvu nezbier
 Skontrolujte, či v blízkosti nie sú viditeľní ozbrojení nepriatelia alebo nedávne poškodenie prieskumníka. Jednotka zostane aktívna počas čakania a zopakuje to, keď sa hrozba pohne, skryje sa alebo vyprší platnosť zapamätanej oblasti. Truhlica môže byť dosiahnuteľná, ale odmietnutá, pretože jej cesta prechádza nebezpečenstvom. Natívne manuálne príkazy vždy okamžite prevezmú kontrolu.
 
 Možnosti AutoExplorer nezávisle deaktivujú pamäť poškodenia a viditeľné vyhýbanie sa nepriateľom. Predvolená hodnota pamäte je 120 sekúnd a 48 metrov; viditeľní nepriatelia získajú 24-metrovú rezervu za dostrel zbraní a navyše vyčistia stopy. Ak chcete, znížte tieto hodnoty pre úzke priechody. Vypnutím pamäte sa vymažú jej záznamy. Obnova k liečiteľovi má prioritu a tieto záruky prieskumu ju nepresmerujú.
+
+## Jednotky stále zdieľajú trasu alebo oblasť
+
+Vytvorte samostatné aktivácie prieskumu; jednotky aktivované spoločne patria do rovnakého tímu v rámci oblasti pohybu. Pozemné a vodné čaty koordinujú oddelene. Ak chcete silnejšie oddelenie oblastí, zväčšite požadované oddelenie alebo pamäť pokrytia v možnostiach AutoExplorer.
+
+Funkcia uprednostňuje doplnkové destinácie a koridory bez vyhradenia výhradného územia. Úzke priechody, obmedzené bezpečné hranice, prirodzené hľadanie ciest a bezpečnostné úniky sa môžu stále prekrývať. Pohybujúca sa čata prijme aktualizované preferencie pri výbere ďalšieho cieľa. Pozastavené jednotky zverejňujú aktuálne nároky, zatiaľ čo už pozorované pozície zostávajú v pamäti pokrytia až do vypršania platnosti. Zakázanie doplnkových trás vymaže túto pamäť a obnoví predchádzajúce preferencie smerovania.

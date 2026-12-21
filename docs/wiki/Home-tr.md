@@ -43,6 +43,8 @@ Aktif kaşifler için otomatik hazine toplama etkinleştirildi. Bir ekip üyesi 
 
 Hasar hafızası ve görünür düşman risk değerlendirmesi, kaşiflerin tehlikeli alanlardan ve hazine yollarından kaçınmasına yardımcı olur. Her ikisi de AutoExplorer seçeneklerinde yapılandırılabilir. Bilinen güvenli bir varış noktası yoksa ekip, keşfi bitirmek yerine bekler ve yeniden dener.
 
+Tamamlayıcı rotalar, ayrı ekiplerin farklı alanları kapsamasına yardımcı olur. Kara ve su ekipleri, mevcut varış noktalarını, rota koridorlarını ve yakın zamanda gözlemlenen hareketleri kullanarak bağımsız olarak koordinasyon sağlar. Koordinasyon, yapılandırılabilir ayırma ve kapsama belleğiyle varsayılan olarak etkindir; dar geçitler ve sınırlı güvenli sınırlar hâlâ paylaşılabilir.
+
 ## Belgeleme dilleri
 
 İngilizce, varsayılan ve kanonik belgelerdir. Dil seçici, aynı yedi belge konusunu ABD İngilizcesinde ve İngiliz İngilizcesi de dahil olmak üzere mod tarafından desteklenen 27 çeviri yerel ayarının tümünde sağlar. Wiki sürümleri, gerçek mod kataloglarıyla karşılaştırılarak kontrol edilen `docs/wiki-locales.json`'deki yerel ayar listesini kullanır. Sayfalar GitHub'unuza veya oyun dilinize göre otomatik olarak değişmez.

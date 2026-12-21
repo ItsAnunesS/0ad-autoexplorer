@@ -64,11 +64,27 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr ""
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
 msgstr ""
 
 msgctxt "Auto Explorer"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr ""
 
@@ -189,6 +209,10 @@ msgstr ""
 
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
 msgstr ""
 
 msgctxt "Auto Explorer"

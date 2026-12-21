@@ -43,6 +43,8 @@ A recollida automática de tesouros está habilitada para os exploradores activo
 
 A memoria de danos e a avaliación do risco visible dos inimigos axudan aos exploradores a evitar zonas perigosas e desvíos do tesouro. Ambos son configurables nas opcións de AutoExplorer. Se non existe un destino seguro coñecido, o escuadrón espera e reinténtao en lugar de finalizar a exploración.
 
+As rutas complementarias axudan a escuadróns separados a cubrir diferentes áreas. Os escuadróns terrestres e acuáticos coordinen de forma independente utilizando os seus destinos actuais, os corredores de rutas e os movementos observados recentes. A coordinación está habilitada por defecto, con separación configurable e memoria de cobertura; Aínda se poden compartir pasos estreitos e fronteiras seguras limitadas.
+
 ## Idiomas de documentación
 
 O inglés é a documentación predeterminada e canónica. O selector de idiomas ofrece os mesmos sete temas de documentación en inglés dos Estados Unidos e as 27 locais de tradución admitidas polo mod, incluído o inglés británico. As edicións do wiki usan a lista de configuración reais en `docs/wiki-locales.json`, contrastada cos catálogos de modificacións reais. As páxinas non cambian automaticamente segundo o idioma do teu xogo ou GitHub.

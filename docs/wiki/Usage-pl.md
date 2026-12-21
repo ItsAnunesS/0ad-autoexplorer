@@ -89,3 +89,22 @@ Odkrywcy odrzucają cele i proste segmenty punktów trasy, które przecinają ni
 Polecenia ręczne i przywracanie uzdrowiciela zachowują priorytet i natywne zachowanie ruchu. Zabezpieczenia dotyczą eksploracji, a nie rozkazów wydawanych ręcznie lub trasy odwrotu uzdrowicieli. Zmień progi lub wyłącz którekolwiek zabezpieczenie, jeśli wąskie przejście pozostaje zablokowane. Zmiana czasu trwania pamięci wpływa na nowe zapisy obrażeń; promień dotyczy również istniejących rekordów.
 
 Kontrole ryzyka wykorzystują aktualnie widocznych wrogów w promieniu 192 metrów od aktywnych odkrywców, do 64 obszarów zagrożenia na domenę ruchu i maksymalnie 64 zapamiętane obszary obrażeń na gracza. Lokalizacje uszkodzeń są łączone w 32-metrowe komórki. Kontrole opierają się na konserwatywnej heurystyce wyboru punktu trasy. Natywne wyszukiwanie ścieżki nadal uwzględnia teren i przeszkody i może zakrzywiać trasę; kontrole te nie gwarantują przetrwania ani nie przewidują niewidzialnych posiłków.
+
+## Uzupełniające trasy drużyn
+
+Rozpocznij eksplorację osobno dla każdej drużyny, którą chcesz koordynować. Jednostki aktywowane razem pozostają jednym oddziałem na domenę ruchu. Różne drużyny lądowe preferują różne obszary; oddziały marynarki wojennej niezależnie koordynują działania z innymi oddziałami marynarki wojennej. Ta funkcja jest domyślnie włączona w opcjach AutoExplorera.
+
+| Ustawienie | Domyślne | Dozwolone wartości |
+| --- | --- | --- |
+| Pożądana separacja poszukiwań | 96 metrów | 48 do 240 metrów |
+| Ostatnie wspomnienie z relacji | 90 sekund | 15 do 300 sekund |
+
+Nowe miejsca docelowe preferują obszary oddalone od celów innych drużyn i proste korytarze tras. Niedawne pozycje odwiedzane przez inne drużyny mają mniejszą preferencję unikania. Oddział nie karze własnego śladu. Z porównania korytarzy wyłączone są pierwsze 32 metry każdego planowanego korytarza, co umożliwia grupom opuszczenie tej samej bazy. Cele w dalszym ciągu wpływają na wybór obszaru.
+
+Są to raczej preferencje niż terytoria wyłączne. Jeśli dostępna jest tylko jedna bezpieczna granica lub wąskie przejście, drużyny mogą je dzielić zamiast się zatrzymywać. Istniejące tryby routingu nadal obowiązują. Koordynacja nie dzieli oddziału, nie łączy oddziałów, nie ujawnia ukrytego terenu ani nie gwarantuje zerowego nakładania się. Natywne wyszukiwanie ścieżki może ominąć przeszkody i korzystać ze wspólnych przejść.
+
+Sprawdzanie zagrożeń, natywne uniki, przywracanie uzdrowicieli i polecenia ręczne zachowują priorytet. Odsłonięte oddziały ignorują koordynację podczas ucieczki. Oddziały, które zatrzymują się w celu leczenia, przegrupowania, zagrożenia lub zebrania skarbów, rezygnują ze swoich roszczeń do granicy na żywo; niedawno zaobserwowany zasięg pozostaje do wygaśnięcia. Własność skarbów i rezerwacje dotyczące kolekcji zachowują dotychczasowe zachowanie.
+
+Wyłącz trasy uzupełniające, aby usunąć preferencje obszaru i korytarza oraz wyczyścić pamięć zasięgu. Starsze unikanie dokładnego celu pozostaje. Zmiany obowiązują, gdy planowany jest następny cel, bez ciągłego przerywania poruszających się oddziałów. Zmiany czasu trwania ochrony wpływają na nowe lub odświeżone próbki. Zmiany separacji wpływają na wybór kolejnego miejsca docelowego.
+
+Próbki pokrycia faktycznie posiadanych pozycji odkrywców raz na sekundę symulacji w 48-metrowych komórkach, z maksymalnie 256 rekordami na gracza i oddzielną tożsamością grupy w każdym rekordzie. Wygasłe rekordy znikają automatycznie. Pamięć zasięgu rejestruje zaobserwowane pozycje, a nie nieodwiedzone miejsca docelowe. Koordynacja nigdy nie odczytuje metadanych wroga ani ukrytego terenu.

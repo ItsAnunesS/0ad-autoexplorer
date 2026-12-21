@@ -80,6 +80,16 @@ Pure circle and segment tests validate every squad member's proposed straight co
 
 `tests/risk.test.cjs` covers visibility boundaries, ownership, attack compatibility, footprints, route crossings, escape, waiting, expiry, state limits, serialization, and treasure interruption. `tests/risk-probe.js` runs on `random/mainland` in an isolated 0 A.D. 0.28.0 profile. It uses two cavalry and an actual enemy defense tower, checks native detection, safe squad destinations or waiting, damage memory, expiry, and partial manual cancellation. Never ship probes.
 
+## Complementary route contracts
+
+`mod/simulation/components/zz_local_scout_coordination.js` builds transient per-domain route preferences from other owned squads' active frontier destinations and current positions. Healing, evading, regrouping, treasure, blocked, invalid, and foreign members must not hold live frontier claims. Exact-destination reservations are counted independently for land and water. Duplicate reservations must not be lost when one squad replans.
+
+The shared exploration timer samples actual scouting positions once per second into group-specific 48-meter cells. Player state contains at most 256 plain coverage records, deterministic expiry and eviction, and the next sample time. Preserve saved state; old settings without coordination fields use the documented defaults. Disabling coordination clears coverage and its sample deadline.
+
+The frontier planner applies coordination only after visibility, terrain, ownership, blocked-path, and risk checks. Live goal and route pressure is stronger than recent coverage pressure. Straight corridors are compared after trimming their first 32 meters. Preferences never make the only safe candidate ineligible. Escape routes bypass coordination. Recompute preferences only for new destinations, without introducing extra timers or overriding active movement.
+
+`tests/coordination.test.cjs` covers separation, crossing corridors, ownership, domain isolation, observed coverage, expiry, serialization, bounded state, paused claims, manual cancellation, limited alternatives, and disabled settings. `tests/coordination-probe.js` runs on `scenarios/treasure_islands` in an isolated 0 A.D. 0.28.0 profile. It starts two land and two naval squads, checks distinct group state, separated destination areas, exploration progress, coverage, and manual claim release. Never ship probes.
+
 <!-- documentation-tooling:start -->
 
 ## Documentation design

@@ -59,3 +59,9 @@ Jednotka obnovující zdraví nebo vyhýbající se nebezpečí nesbírá. Jiná
 Zkontrolujte, zda v okolí nejsou viditelné ozbrojené nepřátele nebo nedávné poškození průzkumníka. Jednotka zůstane během čekání aktivní a pokus zopakuje poté, co se hrozba přesune, skryje se nebo vyprší platnost zapamatované oblasti. Truhla může být dosažitelná, ale odmítnuta, protože její cesta překračuje nebezpečí. Nativní ruční příkazy vždy okamžitě převezmou kontrolu.
 
 Možnosti AutoExplorer nezávisle deaktivují paměť poškození a viditelné vyhýbání se nepříteli. Výchozí paměť je 120 sekund a 48 metrů; viditelní nepřátelé získají vzdálenost 24 metrů za dostřel zbraní a vyčištěnou stopu. V případě potřeby snižte tyto hodnoty pro úzké průchody. Zakázání paměti vymaže její záznamy. Obnova na léčitele má prioritu a není přesměrována těmito bezpečnostními opatřeními pro průzkum.
+
+## Jednotky stále sdílejí trasu nebo oblast
+
+Vytvořte samostatné aktivace průzkumu; jednotky aktivované společně patří ke stejnému týmu v oblasti pohybu. Pozemní a vodní čety se koordinují odděleně. Pokud chcete silnější oddělení oblastí, zvyšte požadované oddělení nebo paměť pokrytí v možnostech AutoExplorer.
+
+Funkce preferuje doplňkové destinace a koridory bez vyhrazení výhradního území. Úzké průchody, omezené bezpečné hranice, přirozené hledání cest a bezpečnostní úniky se mohou stále překrývat. Pohybující se četa přijme aktualizované preference při výběru dalšího cíle. Pozastavené čety zveřejňují aktuální nároky, zatímco již pozorované pozice zůstávají v paměti pokrytí až do vypršení platnosti. Zakázání doplňkových tras vymaže tuto paměť a obnoví předchozí předvolby směrování.

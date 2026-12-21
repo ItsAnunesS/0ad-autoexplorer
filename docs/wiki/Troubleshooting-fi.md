@@ -59,3 +59,9 @@ Terveyttä toipuva tai vaaraa välttävä yksikkö ei kerää. Toinen oma joukku
 Tarkista, onko lähellä näkyviä aseellisia vihollisia tai äskettäisiä tutkimusmatkailijoiden vaurioita. Ryhmä pysyy käytössä odottaessaan ja yrittää uudelleen, kun uhka liikkuu, piiloutuu tai muistettu alue vanhenee. Arkku voidaan saavuttaa, mutta se voidaan hylätä, koska sen reitti ylittää vaaran. Natiivit manuaaliset komennot ottavat aina hallinnan välittömästi.
 
 AutoExplorerin asetukset poistavat itsenäisesti vauriomuistin ja näkyvän vihollisen välttämisen käytöstä. Muistin oletusarvo on 120 sekuntia ja 48 metriä; näkyvät viholliset saavat 24 metrin marginaalin asealueen ulkopuolelle sekä jalanjäljen etäisyyden. Pienennä näitä arvoja kapeiden kanavien kohdalla, jos haluat. Muistin poistaminen käytöstä tyhjentää sen tietueet. Toipuminen parantajaksi on etusijalla, eikä sitä ohjata uudelleen näiden etsintävartioiden avulla.
+
+## Joukkueet jakavat edelleen reitin tai alueen
+
+Luo erilliset tutkimusaktivoinnit; yhdessä aktivoidut yksiköt kuuluvat samaan joukkueeseen liikealueittain. Maa- ja vesijoukot koordinoivat erikseen. Lisää haluttua erotus- tai peittomuistia AutoExplorerin asetuksissa, jos haluat vahvemman alueen erottelun.
+
+Ominaisuus suosii toisiaan täydentäviä kohteita ja käytäviä varaamatta yksinomaista aluetta. Kapeat käytävät, rajoitetut turvalliset rajat, alkuperäiset polut ja turvaväylät voivat silti mennä päällekkäin. Liikkuva joukkue ottaa käyttöön päivitetyt asetukset seuraavassa määränpäävalintassaan. Keskeytetyt ryhmät vapauttavat live-vaatimuksia, kun taas jo havaitut paikat säilyvät peittomuistissa vanhenemiseen asti. Täydentävien reittien poistaminen käytöstä tyhjentää muistin ja palauttaa aiemmat reititysasetukset.

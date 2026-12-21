@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Výchozí: 85 %. Musí překročit práh ústupu; neplatné kombinace používají výchozí hodnoty."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Výchozí: 90 sekund. Vyhněte se nedávno prozkoumaným oblastem navštíveným jinými jednotkami. Platnost záznamů vyprší automaticky a jsou vymazány, když je koordinace zakázána."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Výchozí: 96 metrů. Upřednostňujte cíle daleko od cílů a koridorů tras jiných jednotek; společné průchody zůstávají možné."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Různé čety preferují oddělené průzkumné oblasti. Pozemní a vodní čety se koordinují nezávisle; bezpečnostní a manuální příkazy mají přednost."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Zakázat automatický ústup léčitele"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Zakázat automatické sbírání pokladů"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Zakázat doplňkové cesty čety"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Vlastněné jednotky a vesničané se stahují ke kompatibilnímu léčiteli a poté obnoví své předchozí rozkazy. Ruční příkazy přepíší obnovu na deset sekund."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Paměť posledního pokrytí v sekundách"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Obnovení zdraví"
 
@@ -190,6 +210,10 @@ msgstr "Ústup na procento zdraví"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Ústup k léčiteli"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Oddělení průzkumu čety v metrech"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

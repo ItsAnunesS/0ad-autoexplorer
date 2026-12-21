@@ -84,6 +84,8 @@ Aktivním průzkumníkům je povoleno automatické sbírání pokladů. Člen je
 
 Paměť poškození a viditelné hodnocení nepřátelského rizika pomáhají průzkumníkům vyhnout se nebezpečným oblastem a objížďkám pokladů. Oba jsou konfigurovatelné v možnostech AutoExplorer. Pokud neexistuje žádný bezpečný známý cíl, tým místo ukončení průzkumu čeká a zkusí to znovu.
 
+Doplňkové trasy pomáhají samostatným četám pokrýt různé oblasti. Pozemní a vodní jednotky se koordinují nezávisle pomocí svých aktuálních cílů, koridorů tras a nedávno pozorovaného pohybu. Koordinace je ve výchozím nastavení povolena s konfigurovatelnou pamětí separace a pokrytí; úzké průchody a omezené bezpečné hranice lze stále sdílet.
+
 ## Dokumentace
 
 | Dokumentace | Účel |

@@ -43,6 +43,8 @@ Bộ sưu tập kho báu tự động được kích hoạt cho những người
 
 Bộ nhớ thiệt hại và đánh giá rủi ro rõ ràng của kẻ thù giúp các nhà thám hiểm tránh được các khu vực nguy hiểm và đường vòng kho báu. Cả hai đều có thể cấu hình trong tùy chọn AutoExplorer. Nếu không có điểm đến an toàn nào được biết đến, nhóm sẽ đợi và thử lại thay vì kết thúc quá trình khám phá.
 
+Các tuyến đường bổ sung giúp các đội riêng biệt bao phủ các khu vực khác nhau. Các đội trên bộ và dưới nước phối hợp độc lập bằng cách sử dụng các điểm đến hiện tại, hành lang tuyến đường và hoạt động di chuyển được quan sát gần đây. Phối hợp được bật theo mặc định, với bộ nhớ phân tách và vùng phủ sóng có thể định cấu hình; những lối đi hẹp và biên giới an toàn hạn chế vẫn có thể được chia sẻ.
+
 ## Ngôn ngữ tài liệu
 
 Tiếng Anh là tài liệu mặc định và chuẩn. Bộ chọn ngôn ngữ cung cấp bảy chủ đề tài liệu giống nhau bằng tiếng Anh Mỹ và tất cả 27 ngôn ngữ dịch được bản mod hỗ trợ, bao gồm cả tiếng Anh Anh. Các phiên bản Wiki sử dụng danh sách ngôn ngữ trong `docs/wiki-locales.json`, được kiểm tra dựa trên danh mục mod thực tế. Các trang không tự động chuyển đổi dựa trên GitHub hoặc ngôn ngữ trò chơi của bạn.

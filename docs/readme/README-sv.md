@@ -84,6 +84,8 @@ Automatisk skattinsamling är aktiverad för aktiva utforskare. En gruppmedlem s
 
 Skademinne och synlig fienderiskbedömning hjälper upptäcktsresande att undvika farliga områden och skattomvägar. Båda är konfigurerbara i AutoExplorer-alternativ. Om ingen säker känd destination finns, väntar truppen och försöker igen istället för att avsluta utforskningen.
 
+Kompletterande rutter hjälper separata grupper att täcka olika områden. Land- och vattengrupper koordinerar oberoende med hjälp av sina nuvarande destinationer, ruttkorridorer och nyligen observerade rörelser. Koordinering är aktiverat som standard, med konfigurerbart separations- och täckningsminne; smala passager och begränsade säkra gränser kan fortfarande delas.
+
 ## Dokumentation
 
 | Dokumentation | Syfte |

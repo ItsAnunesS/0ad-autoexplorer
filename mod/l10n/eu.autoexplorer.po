@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Lehenetsia: %85. Erretiroaren atalasea gainditu behar du; konbinazio baliogabeek lehenetsiak erabiltzen dituzte."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Lehenetsia: 90 segundo. Saihestu berriki arakatu diren beste taldeek bisitatutako eremuak. Erregistroak automatikoki iraungitzen dira eta koordinazioa desgaitzen denean garbitzen dira."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Lehenetsia: 96 metro. Beste taldeen helburuetatik eta ibilbide-korridoreetatik urrun dauden helmugak hobestea; partekatutako pasabideak posible izaten jarraitzen dute."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Talde ezberdinek esplorazio eremu bereiziak nahiago dituzte. Lehorreko eta uretako eskuadroiak modu independentean koordinatzen dira; segurtasunak eta eskuzko aginduek lehentasuna dute."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Desgaitu sendatzaileen erretiro automatikoa"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Desgaitu altxor bilketa automatikoa"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Desgaitu talde-ibilbide osagarriak"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Jabeko tropak eta herrikoak sendatzaile bateragarri batera erretiratzen dira, eta gero lehengo aginduei ekin diezaiekete. Eskuzko aginduek hamar segundoz gainditzen dute berreskurapena."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Azken estaldura memoria segundotan"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Osasuna berreskuratzea"
 
@@ -190,6 +210,10 @@ msgstr "Erretiroa osasun ehunekoan"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Sendatzaile batengana erretiratzen"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Taldearen esplorazio-banaketa metrotan"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

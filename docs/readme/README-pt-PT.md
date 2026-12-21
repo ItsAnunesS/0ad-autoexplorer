@@ -80,6 +80,8 @@ Exploradores ativos podem recolher baús, cargas e naufrágios que possam ser re
 
 A memória de danos e a avaliação de risco do inimigo visível ajudam os exploradores a evitar áreas perigosas e desvios de tesouros. Ambos são configuráveis ​​nas opções do AutoExplorer. Se não existir nenhum destino seguro conhecido, o esquadrão espera e tenta novamente em vez de terminar a exploração.
 
+As rotas complementares ajudam esquadrões separados a cobrir áreas diferentes. Os esquadrões terrestres e aquáticos coordenam-se de forma independente utilizando os seus destinos atuais, corredores de rotas e movimentos observados recentemente. A coordenação está ativada por defeito, com separação configurável e memória de cobertura; passagens estreitas e fronteiras seguras limitadas podem ainda ser partilhadas.
+
 ## Documentação
 
 | Documentação | Objetivo |

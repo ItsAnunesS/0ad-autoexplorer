@@ -80,6 +80,16 @@ Stav pokladu a omezené termíny opakování jsou obyčejná serializovatelná s
 
 `tests/risk.test.cjs` pokrývá hranice viditelnosti, vlastnictví, kompatibilitu s útoky, stopy, překročení trasy, útěk, čekání, vypršení platnosti, omezení stavu, serializaci a přerušení pokladu. `tests/risk-probe.js` běží na `random/mainland` v izolovaném profilu 0 AD 0.28.0. Využívá dvě kavalérie a skutečnou nepřátelskou obrannou věž, kontroluje nativní detekci, bezpečné cíle čety nebo čekání, paměť poškození, expiraci a částečné manuální zrušení. Nikdy neposílejte sondy.
 
+## Doplňkové smlouvy o trase
+
+`mod/simulation/components/zz_local_scout_coordination.js` vytváří přechodné preference pro jednotlivé domény z aktivních hraničních destinací a aktuálních pozic jiných vlastněných jednotek. Léčení, vyhýbání se, přeskupování, poklad, zablokovaní, invalidní a cizí členové nesmí mít živé hraniční nároky. Rezervace přesného cíle se počítají nezávisle pro zemi a vodu. Při přeplánování jednoho týmu se nesmí ztratit duplicitní rezervace.
+
+Sdílený časovač průzkumu vzorkuje aktuální pozice průzkumu jednou za sekundu do skupinově specifických 48metrových buněk. Stav hráče obsahuje nanejvýš 256 záznamů o prostém pokrytí, deterministické vypršení platnosti a vystěhování a čas dalšího vzorku. Zachovat uložený stav; stará nastavení bez koordinačních polí používají zdokumentované výchozí hodnoty. Deaktivace koordinace vymaže pokrytí a jeho vzorový termín.
+
+Hraniční plánovač aplikuje koordinaci pouze po kontrole viditelnosti, terénu, vlastnictví, zablokované cesty a rizik. Aktuální tlak na cíl a trasu je silnější než nedávný tlak na pokrytí. Rovné chodby se porovnávají po oříznutí jejich prvních 32 metrů. Preference nikdy nezpůsobí nezpůsobilost jediného bezpečného kandidáta. Koordinace obcházení únikových cest. Přepočítávejte předvolby pouze pro nové destinace, aniž byste zaváděli další časovače nebo přepisovali aktivní pohyb.
+
+`tests/coordination.test.cjs` pokrývá oddělení, křížení koridorů, vlastnictví, izolaci domény, sledované pokrytí, vypršení platnosti, serializaci, omezený stav, pozastavené nároky, ruční zrušení, omezené alternativy a zakázaná nastavení. `tests/coordination-probe.js` běží na `scenarios/treasure_islands` v izolovaném profilu 0 AD 0.28.0. Začíná to se dvěma pozemními a dvěma námořními četami, kontroluje odlišný stav skupiny, oddělené cílové oblasti, postup průzkumu, pokrytí a ruční uvolnění nároků. Nikdy neposílejte sondy.
+
 <!-- documentation-tooling:start -->
 
 ## Návrh dokumentace

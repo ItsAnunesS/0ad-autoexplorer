@@ -80,6 +80,16 @@ Rena cirkel- och segmenttester validerar varje lagmedlems föreslagna raka korri
 
 `tests/risk.test.cjs` täcker synbarhetsgränser, ägande, attackkompatibilitet, fotspår, ruttkorsningar, flykt, väntan, utgång, tillståndsgränser, serialisering och skattavbrott. `tests/risk-probe.js` körs på `random/mainland` i en isolerad 0 A.D. 0.28.0-profil. Den använder två kavalleri och ett verkligt fiendeförsvarstorn, kontrollerar inhemsk upptäckt, säkra truppdestinationer eller väntan, skadar minnet, utgångsdatum och partiell manuell avbokning. Skicka aldrig sonder.
 
+## Kompletterande ruttkontrakt
+
+`mod/simulation/components/zz_local_scout_coordination.js` bygger övergående ruttpreferenser per domän från andra ägda truppers aktiva gränsdestinationer och nuvarande positioner. Helande, undandragande, omgruppering, skatter, blockerade, ogiltiga och utländska medlemmar får inte ha levande gränsanspråk. Reservationer för exakta destinationer räknas oberoende för land och vatten. Dubblettreservationer får inte gå förlorade när en grupp planerar om.
+
+Den delade utforskningstimern samplar faktiska scoutingpositioner en gång per sekund till gruppspecifika 48-metersceller. Spelarstatus innehåller högst 256 vanliga täckningsposter, deterministiskt förfallodatum och vräkning, och nästa provtid. Bevara sparat tillstånd; gamla inställningar utan koordinationsfält använder de dokumenterade standardinställningarna. Om du inaktiverar koordinering rensas täckningen och dess exempeldeadline.
+
+Gränsplaneraren tillämpar samordning endast efter kontroll av sikt, terräng, ägande, blockerad väg och riskkontroll. Mål- och rutttrycket är starkare än det senaste täckningstrycket. Raka korridorer jämförs efter trimning av sina första 32 meter. Preferenser gör aldrig den enda säkra kandidaten olämplig. Utrymningsvägar går förbi samordning. Beräkna om inställningarna endast för nya destinationer, utan att införa extra timers eller åsidosätta aktiv rörelse.
+
+`tests/coordination.test.cjs` täcker separation, korridorer, äganderätt, domänisolering, observerad täckning, utgång, serialisering, begränsat tillstånd, pausade anspråk, manuell annullering, begränsade alternativ och inaktiverade inställningar. `tests/coordination-probe.js` körs på `scenarios/treasure_islands` i en isolerad 0 A.D. 0.28.0-profil. Den startar två land- och två sjöpatrupper, kontrollerar distinkt grupptillstånd, separerade destinationsområden, prospekteringsframsteg, täckning och manuell frigivning av anspråk. Skicka aldrig sonder.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

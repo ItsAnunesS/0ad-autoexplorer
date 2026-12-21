@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "默认：85%。必须超过撤退门槛；无效组合使用默认值。"
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "默认值：90 秒。避开其他小队最近探索过的区域。禁用协调时，记录会自动过期并被清除。"
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "默认值：96 米。喜欢远离其他球队的球门和路线走廊的目的地；共享的段落仍然是可能的。"
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "不同的小队更喜欢单独的探索区域。水陆两队独立协调；安全和手动订单优先。"
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "禁用治疗者自动撤退"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "禁用自动宝藏收集"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "禁用补充小队路线"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "所属部队和村民撤退到兼容的治疗者处，然后恢复之前的命令。手动命令会覆盖恢复十秒。"
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "最近的报道记忆（以秒为单位）"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "恢复健康"
 
@@ -190,6 +210,10 @@ msgstr "按健康百分比撤退"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "撤退到治疗师那里"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "小队探索间隔（米）"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

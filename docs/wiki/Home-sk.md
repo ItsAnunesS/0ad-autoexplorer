@@ -43,6 +43,8 @@ Pre aktívnych prieskumníkov je povolené automatické zbieranie pokladov. Čle
 
 Pamäť poškodenia a viditeľné hodnotenie rizika nepriateľa pomáhajú prieskumníkom vyhnúť sa nebezpečným oblastiam a obchádzkam pokladov. Obe sú konfigurovateľné v možnostiach AutoExplorer. Ak neexistuje žiadny bezpečný známy cieľ, jednotka počká a zopakuje pokus namiesto ukončenia prieskumu.
 
+Doplnkové trasy pomáhajú samostatným čatám pokryť rôzne oblasti. Pozemné a vodné jednotky sa koordinujú nezávisle pomocou svojich aktuálnych cieľov, koridorov trás a nedávneho pozorovaného pohybu. Koordinácia je predvolene povolená, s konfigurovateľnou pamäťou separácie a pokrytia; úzke priechody a obmedzené bezpečné hranice možno stále zdieľať.
+
 ## Jazyky dokumentácie
 
 Angličtina je predvolená a kanonická dokumentácia. Selektor jazyka poskytuje rovnakých sedem tém dokumentácie v americkej angličtine a všetkých 27 prekladových jazykov podporovaných modom, vrátane britskej angličtiny. Edície Wiki používajú zoznam miestnych nastavení v `docs/wiki-locales.json`, porovnaný so skutočnými katalógmi modov. Stránky sa neprepínajú automaticky na základe vášho GitHubu alebo jazyka hry.

@@ -80,6 +80,16 @@ Testy czystego okręgu i segmentu weryfikują prosty korytarz zaproponowany prze
 
 `tests/risk.test.cjs` obejmuje granice widoczności, własność, zgodność ataków, ślady, przekroczenia tras, ucieczkę, oczekiwanie, wygaśnięcie, limity stanu, serializację i zakłócanie skarbów. `tests/risk-probe.js` działa na `random/mainland` w izolowanym profilu 0 A.D. 0.28.0. Wykorzystuje dwie kawalerie i rzeczywistą wieżę obronną wroga, sprawdza natywne wykrywanie, bezpieczne miejsca docelowe drużyny lub oczekiwanie, pamięć obrażeń, wygaśnięcie i częściowe ręczne anulowanie. Nigdy nie wysyłaj sond.
 
+## Uzupełniające umowy dotyczące tras
+
+`mod/simulation/components/zz_local_scout_coordination.js` tworzy przejściowe preferencje tras dla poszczególnych domen na podstawie aktywnych granicznych miejsc docelowych i bieżących pozycji innych posiadanych drużyn. Uzdrawianie, unikanie, przegrupowywanie, skarbowanie, blokowanie, inwalidztwo i zagraniczni członkowie nie mogą posiadać żywych roszczeń granicznych. Rezerwacje dokładnego miejsca docelowego liczone są niezależnie dla lądu i wody. Zduplikowane rezerwacje nie mogą zostać utracone w przypadku zmiany planu jednego składu.
+
+Wspólny licznik czasu eksploracji próbkuje rzeczywiste pozycje zwiadu raz na sekundę w 48-metrowych komórkach specyficznych dla grupy. Stan gracza zawiera maksymalnie 256 rekordów zwykłego zasięgu, deterministyczne wygaśnięcie i eksmisję oraz czas następnej próbki. Zachowaj zapisany stan; stare ustawienia bez pól koordynacyjnych korzystają z udokumentowanych ustawień domyślnych. Wyłączenie koordynacji kasuje zakres i jego przykładowy termin.
+
+Planista graniczny stosuje koordynację dopiero po sprawdzeniu widoczności, terenu, własności, zablokowanych ścieżek i ryzyka. Presja na cel i trasę na żywo jest silniejsza niż niedawna presja na zasięg. Porównano proste korytarze po przycięciu pierwszych 32 metrów. Preferencje nigdy nie powodują, że jedyny bezpieczny kandydat nie kwalifikuje się. Drogi ewakuacyjne omijają koordynację. Oblicz ponownie preferencje tylko dla nowych miejsc docelowych, bez wprowadzania dodatkowych liczników czasu lub zastępowania aktywnego ruchu.
+
+`tests/coordination.test.cjs` obejmuje separację, przekraczanie korytarzy, własność, izolację domeny, obserwowany zasięg, wygaśnięcie, serializację, stan ograniczony, wstrzymane roszczenia, ręczne anulowanie, ograniczone alternatywy i wyłączone ustawienia. `tests/coordination-probe.js` działa na `scenarios/treasure_islands` w izolowanym profilu 0 A.D. 0.28.0. Uruchamia dwie drużyny lądowe i dwie morskie, sprawdza odrębny stan grupy, oddzielne obszary docelowe, postęp eksploracji, zasięg i ręczne zwalnianie roszczeń. Nigdy nie wysyłaj sond.
+
 <!-- documentation-tooling:start -->
 
 ## Projekt dokumentacji

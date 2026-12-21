@@ -80,6 +80,16 @@ Tes lingkaran dan segmen murni memvalidasi koridor lurus yang diusulkan setiap a
 
 `tests/risk.test.cjs` mencakup batas visibilitas, kepemilikan, kompatibilitas serangan, jejak kaki, penyeberangan rute, pelarian, menunggu, kedaluwarsa, batas negara, serialisasi, dan gangguan harta karun. `tests/risk-probe.js` berjalan pada `random/mainland` dalam profil 0 A.D. 0.28.0 yang terisolasi. Ia menggunakan dua kavaleri dan menara pertahanan musuh yang sebenarnya, memeriksa deteksi asli, tujuan pasukan yang aman atau menunggu, merusak memori, kedaluwarsa, dan pembatalan manual sebagian. Jangan pernah mengirimkan probe.
 
+## Kontrak rute pelengkap
+
+`mod/simulation/components/zz_local_scout_coordination.js` membangun preferensi rute sementara per domain dari tujuan perbatasan aktif regu milik lain dan posisi saat ini. Menyembuhkan, menghindari, mengelompokkan kembali, harta karun, diblokir, tidak valid, dan anggota asing tidak boleh memegang klaim perbatasan langsung. Reservasi tujuan pasti dihitung secara terpisah untuk tanah dan air. Reservasi duplikat tidak boleh hilang ketika satu regu melakukan replan.
+
+Pengatur waktu eksplorasi bersama mengambil sampel posisi pengintaian aktual satu kali per detik ke dalam sel 48 meter khusus grup. Status pemain berisi paling banyak 256 catatan cakupan biasa, masa berlaku dan penggusuran deterministik, dan waktu sampel berikutnya. Pertahankan status tersimpan; pengaturan lama tanpa bidang koordinasi menggunakan default yang terdokumentasi. Menonaktifkan koordinasi akan menghapus cakupan dan tenggat waktu sampelnya.
+
+Perencana perbatasan menerapkan koordinasi hanya setelah visibilitas, medan, kepemilikan, jalur yang diblokir, dan pemeriksaan risiko. Tekanan sasaran dan rute langsung lebih kuat dibandingkan tekanan cakupan baru-baru ini. Koridor lurus dibandingkan setelah pemangkasan 32 meter pertama. Preferensi tidak pernah membuat satu-satunya kandidat yang aman tidak memenuhi syarat. Rute pelarian melewati koordinasi. Hitung ulang preferensi hanya untuk tujuan baru, tanpa memasukkan pengatur waktu tambahan atau mengesampingkan pergerakan aktif.
+
+`tests/coordination.test.cjs` mencakup pemisahan, penyeberangan koridor, kepemilikan, isolasi domain, cakupan yang diamati, kedaluwarsa, serialisasi, status terikat, klaim yang dijeda, pembatalan manual, alternatif terbatas, dan pengaturan yang dinonaktifkan. `tests/coordination-probe.js` berjalan pada `scenarios/treasure_islands` dalam profil 0 A.D. 0.28.0 yang terisolasi. Ini memulai dua regu darat dan dua regu angkatan laut, memeriksa negara kelompok yang berbeda, wilayah tujuan yang terpisah, kemajuan eksplorasi, cakupan, dan pelepasan klaim manual. Jangan pernah mengirimkan probe.
+
 <!-- documentation-tooling:start -->
 
 ## Desain dokumentasi

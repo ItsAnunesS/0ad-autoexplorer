@@ -80,6 +80,16 @@ Zdieľaný časovač prieskumu obnovuje viditeľné snímky hrozieb raz za sekun
 
 `tests/risk.test.cjs` pokrýva hranice viditeľnosti, vlastníctvo, kompatibilitu s útokmi, stopy, prekročenie trasy, únik, čakanie, expiráciu, štátne limity, serializáciu a prerušenie pokladu. `tests/risk-probe.js` beží na `random/mainland` v izolovanom profile 0 AD 0.28.0. Používa dve kavalérie a skutočnú nepriateľskú obrannú vežu, kontroluje natívnu detekciu, bezpečné destinácie jednotiek alebo čakanie, pamäť poškodenia, expiráciu a čiastočné manuálne zrušenie. Nikdy neposielajte sondy.
 
+## Doplnkové zmluvy o trase
+
+`mod/simulation/components/zz_local_scout_coordination.js` vytvára prechodné preferencie pre jednotlivé domény z aktívnych pohraničných destinácií a aktuálnych pozícií iných vlastnených jednotiek. Liečenie, vyhýbanie sa, preskupovanie, poklad, blokovaní, invalidní a zahraniční členovia nesmú mať živé hraničné nároky. Rezervácie presného cieľa sa počítajú nezávisle pre pôdu a vodu. Duplicitné rezervácie sa nesmú stratiť, keď jeden tím preplánuje.
+
+Zdieľaný časovač prieskumu vzorkuje aktuálne pozície prieskumu raz za sekundu do 48-metrových buniek špecifických pre skupinu. Stav hráča obsahuje najviac 256 jednoduchých záznamov pokrytia, deterministické ukončenie platnosti a vysťahovanie a čas nasledujúcej vzorky. Zachovať uložený stav; staré nastavenia bez koordinačných polí používajú zdokumentované predvolené hodnoty. Vypnutím koordinácie sa vymaže pokrytie a jeho vzorový termín.
+
+Hraničný plánovač uplatňuje koordináciu až po kontrole viditeľnosti, terénu, vlastníctva, zablokovanej cesty a rizík. Aktuálny tlak na cieľ a trasu je silnejší ako nedávny tlak na pokrytie. Rovné chodby sa porovnávajú po orezaní ich prvých 32 metrov. Preferencie nikdy nespôsobia nespôsobilosť jediného bezpečného kandidáta. Únikové cesty obchádzajú koordináciu. Prepočítajte predvoľby len pre nové destinácie bez zavádzania ďalších časovačov alebo prepisovania aktívneho pohybu.
+
+`tests/coordination.test.cjs` pokrýva oddelenie, križovanie koridorov, vlastníctvo, izoláciu domény, pozorované pokrytie, expiráciu, serializáciu, ohraničený stav, pozastavené nároky, manuálne zrušenie, obmedzené alternatívy a deaktivované nastavenia. `tests/coordination-probe.js` beží na `scenarios/treasure_islands` v izolovanom profile 0 AD 0.28.0. Začína dve pozemné a dve námorné jednotky, kontroluje odlišný stav skupiny, oddelené cieľové oblasti, postup prieskumu, pokrytie a manuálne uvoľnenie nárokov. Nikdy neposielajte sondy.
+
 <!-- documentation-tooling:start -->
 
 ## Návrh dokumentácie

@@ -43,6 +43,8 @@ Az automatikus kincsgyűjtés engedélyezve van az aktív felfedezők számára.
 
 A sérülésmemória és a látható ellenséges kockázat felmérése segít a felfedezőknek elkerülni a veszélyes területeket és a kincses kitérőket. Mindkettő konfigurálható az AutoExplorer beállításaiban. Ha nincs ismert biztonságos úti cél, az osztag vár, és újra próbálkozik, ahelyett, hogy befejezné a felfedezést.
 
+A kiegészítő útvonalak segítenek a külön osztagoknak különböző területeket lefedni. A szárazföldi és vízi osztagok egymástól függetlenül koordinálják jelenlegi úti céljaikat, útvonali folyosóikat és a közelmúltban megfigyelt mozgásokat. A koordináció alapértelmezés szerint engedélyezve van, konfigurálható elválasztási és lefedettségi memóriával; a szűk átjárók és a korlátozott biztonságos határok továbbra is megoszthatók.
+
 ## Dokumentációs nyelvek
 
 Az angol az alapértelmezett és kanonikus dokumentáció. A nyelvválasztó ugyanazt a hét dokumentációs témát kínálja az amerikai angol nyelven, és a mod által támogatott mind a 27 fordítási területet, beleértve a brit angolt is. A Wiki-kiadások a `docs/wiki-locales.json` nyelvterület-listát használják, összevetve a tényleges modkatalógusokkal. Az oldalak nem váltanak automatikusan a GitHub vagy a játék nyelve alapján.

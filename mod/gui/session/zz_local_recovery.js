@@ -22,7 +22,9 @@ registerSimulationUpdateHandler(() => {
 		"mode": ["balanced", "nearby", "distant"].includes(mode) ? mode : "balanced",
 		"dangerMemory": get("disableDangerMemory") !== "true", "riskAvoidance": get("disableRiskAvoidance") !== "true",
 		"dangerSeconds": bounded("dangerSeconds", 120, 15, 600), "dangerRadius": bounded("dangerRadius", 48, 16, 128),
-		"riskMargin": bounded("riskMargin", 24, 8, 64) };
+		"riskMargin": bounded("riskMargin", 24, 8, 64), "coordination": get("disableCoordination") !== "true",
+		"squadSeparation": bounded("squadSeparation", 96, 48, 240),
+		"coverageSeconds": bounded("coverageSeconds", 90, 15, 300) };
 	const serialized = JSON.stringify({ "player": Engine.GetPlayerID(), "settings": settings });
 	if (serialized !== g_LocalExplorerSettings)
 	{

@@ -84,6 +84,8 @@ Automatyczne zbieranie skarbów jest włączone dla aktywnych odkrywców. Człon
 
 Pamięć o zniszczeniach i widoczna ocena ryzyka wroga pomagają odkrywcom unikać niebezpiecznych obszarów i objazdów ze skarbami. Obydwa można konfigurować w opcjach AutoExplorera. Jeśli nie istnieje żadne bezpieczne miejsce docelowe, drużyna czeka i podejmuje ponowną próbę, zamiast kończyć eksplorację.
 
+Uzupełniające się trasy pomagają oddzielnym oddziałom pokrywać różne obszary. Oddziały lądowe i wodne koordynują działania niezależnie, korzystając z bieżących miejsc docelowych, korytarzy tras i ostatnio zaobserwowanego ruchu. Koordynacja jest domyślnie włączona, z konfigurowalną pamięcią separacji i pokrycia; nadal można dzielić wąskie przejścia i ograniczone bezpieczne granice.
+
 ## Dokumentacja
 
 | Dokumentacja | Przeznaczenie |

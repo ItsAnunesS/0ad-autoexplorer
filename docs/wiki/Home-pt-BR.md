@@ -43,6 +43,8 @@ Exploradores ativos podem coletar baús, cargas e naufrágios coletáveis que es
 
 A memória de danos e a avaliação de risco do inimigo visível ajudam os exploradores a evitar áreas perigosas e desvios de tesouros. Ambos são configuráveis ​​nas opções do AutoExplorer. Se não existir nenhum destino seguro conhecido, o esquadrão espera e tenta novamente em vez de encerrar a exploração.
 
+Rotas complementares ajudam esquadrões separados a cobrir áreas diferentes. Os esquadrões terrestres e aquáticos coordenam-se de forma independente usando seus destinos atuais, corredores de rotas e movimentos observados recentemente. A coordenação é habilitada por padrão, com separação configurável e memória de cobertura; passagens estreitas e fronteiras seguras limitadas ainda podem ser partilhadas.
+
 ## Idiomas de documentação
 
 O inglês é a documentação padrão e canônica. O seletor de idioma fornece os mesmos sete tópicos de documentação em inglês dos EUA e todos os 27 locais de tradução suportados pelo mod, incluindo inglês britânico. As edições Wiki usam a lista de localidades em `docs/wiki-locales.json`, verificada em relação aos catálogos de mod reais. As páginas não mudam automaticamente com base no GitHub ou no idioma do jogo.

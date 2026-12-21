@@ -84,6 +84,8 @@ La raccolta automatica del tesoro è abilitata per gli esploratori attivi. Un me
 
 La memoria dei danni e la valutazione del rischio nemico visibile aiutano gli esploratori a evitare aree pericolose e deviazioni di tesori. Entrambi sono configurabili nelle opzioni di AutoExplorer. Se non esiste una destinazione sicura conosciuta, la squadra attende e riprova invece di terminare l'esplorazione.
 
+Percorsi complementari aiutano squadre separate a coprire aree diverse. Le squadre di terra e d'acqua si coordinano in modo indipendente utilizzando le loro destinazioni attuali, i corridoi del percorso e i recenti movimenti osservati. Il coordinamento è abilitato per impostazione predefinita, con memoria di separazione e copertura configurabile; passaggi stretti e limitate frontiere sicure possono ancora essere condivisi.
+
 ## Documentazione
 
 | Documentazione | Scopo |

@@ -80,6 +80,16 @@ Las pruebas puras de círculos y segmentos validan el corredor recto propuesto p
 
 `tests/risk.test.cjs` cubre límites de visibilidad, propiedad, compatibilidad de ataques, huellas, cruces de rutas, escape, espera, vencimiento, límites de estado, serialización e interrupción del tesoro. `tests/risk-probe.js` se ejecuta en `random/mainland` en un perfil aislado 0 A.D. 0.28.0. Utiliza dos caballería y una torre de defensa enemiga real, verifica la detección nativa, los destinos seguros del escuadrón o la espera, la memoria de daños, la caducidad y la cancelación manual parcial. Nunca envíe sondas.
 
+## Contratos de ruta complementaria
+
+`mod/simulation/components/zz_local_scout_coordination.js` crea preferencias de ruta transitorias por dominio a partir de los destinos fronterizos activos y las posiciones actuales de otros escuadrones de propiedad. Los miembros que se curan, evaden, reagrupan, atesoran, bloquean, inválidos y extranjeros no deben tener reclamos fronterizos vivos. Las reservas de destino exacto se cuentan de forma independiente para tierra y agua. Las reservas duplicadas no se deben perder cuando un escuadrón vuelve a planificar.
+
+El cronómetro de exploración compartido toma muestras de las posiciones de exploración reales una vez por segundo en celdas de 48 metros específicas del grupo. El estado del jugador contiene como máximo 256 registros de cobertura simple, vencimiento y desalojo deterministas y el siguiente tiempo de muestra. Preservar el estado guardado; Las configuraciones antiguas sin campos de coordinación utilizan los valores predeterminados documentados. Al desactivar la coordinación se borra la cobertura y su fecha límite de muestra.
+
+El planificador de fronteras aplica la coordinación sólo después de verificar la visibilidad, el terreno, la propiedad, el camino bloqueado y los riesgos. La presión de gol y ruta en vivo es más fuerte que la presión de cobertura reciente. Se comparan pasillos rectos tras recortar sus primeros 32 metros. Las preferencias nunca hacen que el único candidato seguro no sea elegible. Las rutas de escape evitan la coordinación. Vuelva a calcular las preferencias solo para nuevos destinos, sin introducir temporizadores adicionales ni anular el movimiento activo.
+
+`tests/coordination.test.cjs` cubre separación, cruce de corredores, propiedad, aislamiento de dominio, cobertura observada, vencimiento, serialización, estado delimitado, reclamos en pausa, cancelación manual, alternativas limitadas y configuraciones deshabilitadas. `tests/coordination-probe.js` se ejecuta en `scenarios/treasure_islands` en un perfil aislado 0 A.D. 0.28.0. Inicia dos escuadrones terrestres y dos navales, verifica el estado del grupo distinto, las áreas de destino separadas, el progreso de la exploración, la cobertura y la liberación manual de reclamos. Nunca envíe sondas.
+
 <!-- documentation-tooling:start -->
 
 ## Diseño de documentación

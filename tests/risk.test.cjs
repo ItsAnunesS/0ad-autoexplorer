@@ -178,3 +178,14 @@ test('previously visible threats are dropped without following their new hidden 
 	w.world.LocalScoutRisk.scan(w.world.player, 1000);
 	assert.equal(w.context([1]).zones.length, 0);
 });
+
+test('safety escape bypasses another squads complementary route preference', () => {
+	const w = riskWorld(); w.addUnit(1); const other = w.addUnit(2); other.position = { x: 12, y: 120 };
+	w.toggle([1]); w.toggle([2]); w.enemy(9, 60, 60, { range: 10 });
+	const group = w.group(2); group.target = { x: 12, z: 60, key: '12:60' };
+	vm.runInContext(fs.readFileSync(path.join(__dirname, '../mod/simulation/components/zz_local_scout_coordination.js'), 'utf8'), w.world);
+	w.world.player.LocalAutoScoutTick();
+	assert.equal(w.group(1).status, 'evading');
+	assert.ok(w.world.LocalScoutRisk.routeSafe(w.context([1]), w.group(1).target.x, w.group(1).target.z));
+	assert.equal(w.group(1).target.key, '12:60');
+});

@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Alapértelmezett: 85%. Túl kell lépnie a visszavonulási küszöböt; az érvénytelen kombinációk az alapértelmezett értékeket használják."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Alapértelmezett: 90 másodperc. Kerülje el a közelmúltban felfedezett területeket, amelyeket más osztagok látogattak meg. A rekordok automatikusan lejárnak, és törlődnek, ha a koordináció le van tiltva."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Alapértelmezett: 96 méter. Előnyben részesítse a más osztagok céljaitól és útvonalfolyosóitól távol eső úti célokat; a megosztott átjárók továbbra is lehetségesek."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "A különböző osztagok a külön felfedező területeket részesítik előnyben. A szárazföldi és vízi osztagok egymástól függetlenül koordinálják egymást; a biztonsági és kézi megrendelések élveznek elsőbbséget."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Az automatikus gyógyító visszavonulás letiltása"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Az automatikus kincsgyűjtés letiltása"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Kiegészítő osztagútvonalak letiltása"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Saját csapatok és falusiak visszavonulnak egy kompatibilis gyógyítóhoz, majd folytatják korábbi parancsaikat. A kézi parancsok tíz másodpercig felülírják a helyreállítást."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Legutóbbi lefedettség memória másodpercekben"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Az egészség helyreállítása"
 
@@ -190,6 +210,10 @@ msgstr "Visszavonulás egészségügyi százalékon"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Gyógyítóhoz visszavonulás"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Az osztag felfedezési távolsága méterben"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

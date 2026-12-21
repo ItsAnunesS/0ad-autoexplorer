@@ -89,3 +89,22 @@ Les explorateurs rejettent les destinations et les segments de waypoints droits 
 Les commandes manuelles et la récupération du guérisseur conservent la priorité et leur comportement de mouvement natif. Les garanties s'appliquent à l'exploration, et non aux ordres que vous donnez manuellement ou à l'itinéraire de retraite du guérisseur. Modifiez les seuils ou désactivez l'une ou l'autre des protections si un passage étroit reste bloqué. La modification de la durée de la mémoire affecte les nouveaux enregistrements de dommages ; le rayon s'applique également aux enregistrements existants.
 
 Les contrôles de risque utilisent les ennemis actuellement visibles dans un rayon de 192 mètres des explorateurs actifs, jusqu'à 64 zones de menace par domaine de mouvement et au maximum 64 zones de dégâts mémorisées par joueur. Les emplacements des dégâts sont fusionnés dans des cellules de 32 mètres. Les vérifications sont des heuristiques conservatrices pour la sélection des points de cheminement. L'orientation native gère toujours le terrain et les obstacles et peut modifier un itinéraire ; ces contrôles ne garantissent pas la survie ni ne prédisent des renforts invisibles.
+
+## Itinéraires d'escouades complémentaires
+
+Commencez l'exploration séparément pour chaque équipe que vous souhaitez coordonner. Les unités activées ensemble restent une escouade par domaine de mouvement. Différentes escouades terrestres préfèrent différentes zones ; les escouades navales se coordonnent indépendamment avec d’autres escouades navales. La fonctionnalité est activée par défaut dans les options d'AutoExplorer.
+
+| Paramètre | Par défaut | Valeurs autorisées |
+| --- | --- | --- |
+| Séparation d'exploration souhaitée | 96 mètres | 48 à 240 mètres |
+| Mémoire de couverture récente | 90 secondes | 15 à 300 secondes |
+
+Les nouvelles destinations préfèrent les zones éloignées des objectifs des autres équipes et les couloirs droits. Les positions récentes visitées par d'autres escouades reçoivent une préférence d'évitement plus faible. Une escouade ne pénalise pas son propre parcours. Les 32 premiers mètres de chaque couloir prévu sont exclus de la comparaison des couloirs, permettant ainsi aux groupes de quitter la même base. Les objectifs y influencent toujours la sélection des zones.
+
+Il s’agit de préférences plutôt que de territoires exclusifs. Si une seule frontière sûre ou un passage étroit est disponible, les escouades peuvent la partager au lieu de s'arrêter. Les modes de routage existants s'appliquent toujours. La coordination ne divise pas une escouade, ne fusionne pas les escouades, ne révèle pas de terrain caché et ne garantit pas de chevauchement nul. L'orientation native peut contourner les obstacles et utiliser des passages partagés.
+
+Les contrôles de danger, l'évasion native, la récupération du guérisseur et les commandes manuelles conservent la priorité. Les escouades exposées ignorent la coordination lorsqu'elles s'échappent. Les escouades qui s'arrêtent pour guérir, se regrouper, se mettre en danger ou collecter des trésors libèrent leurs revendications frontalières en direct ; la couverture récemment observée demeure jusqu’à l’expiration. La propriété des trésors et les réservations de collections conservent leur comportement actuel.
+
+Désactivez les itinéraires complémentaires pour supprimer les préférences de zone et de couloir et effacer la mémoire de couverture. L’ancien évitement de destination exacte demeure. Les changements s'appliquent lorsque la prochaine destination est planifiée, sans interrompre constamment les équipes en mouvement. Les changements de durée de couverture affectent les échantillons nouveaux ou actualisés. Les changements de séparation affectent le prochain choix de destination.
+
+La couverture échantillonne les positions réelles des explorateurs une fois par seconde de simulation dans des cellules de 48 mètres, avec au plus 256 enregistrements par joueur et une identité de groupe distincte dans chaque enregistrement. Les enregistrements expirés disparaissent automatiquement. La mémoire de couverture enregistre les positions observées, et non les destinations non visitées. La coordination ne lit jamais les métadonnées ennemies ou le terrain caché.

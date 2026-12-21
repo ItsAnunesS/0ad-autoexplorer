@@ -84,6 +84,8 @@ Für aktive Entdecker ist die automatische Schatzsammlung aktiviert. Ein Truppmi
 
 Schadensspeicher und sichtbare Risikobewertung des Feindes helfen Entdeckern, gefährliche Gebiete und Schatzumwege zu vermeiden. Beide sind in den AutoExplorer-Optionen konfigurierbar. Wenn kein sicheres bekanntes Ziel vorhanden ist, wartet die Truppe und versucht es erneut, anstatt die Erkundung zu beenden.
 
+Komplementäre Routen helfen einzelnen Trupps dabei, verschiedene Gebiete abzudecken. Land- und Wassertrupps koordinieren sich unabhängig voneinander anhand ihrer aktuellen Ziele, Routenkorridore und kürzlich beobachteten Bewegungen. Die Koordination ist standardmäßig aktiviert, mit konfigurierbarem Trennungs- und Abdeckungsspeicher; Enge Passagen und begrenzte sichere Grenzen können weiterhin geteilt werden.
+
 ## Dokumentation
 
 | Dokumentation | Zweck |

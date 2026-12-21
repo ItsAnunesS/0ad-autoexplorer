@@ -28,7 +28,7 @@ function createWorld()
 			{ IsEnemy: owner => owner !== player } : world.player
 	};
 	for (const name of ['Ownership', 'Identity', 'Position', 'UnitAI', 'Timer', 'RangeManager',
-		'Terrain', 'WaterManager', 'TerritoryManager', 'Diplomacy', 'Player', 'UnitMotion', 'Pathfinder'])
+		'Terrain', 'WaterManager', 'TerritoryManager', 'Diplomacy', 'Player', 'UnitMotion', 'Pathfinder', 'Health'])
 		world['IID_' + name] = name;
 	world.GuiInterface.prototype.exposedFunctions = {};
 	world.player = new world.Player();

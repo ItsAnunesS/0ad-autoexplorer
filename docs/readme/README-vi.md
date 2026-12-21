@@ -84,6 +84,8 @@ Bộ sưu tập kho báu tự động được kích hoạt cho những người
 
 Bộ nhớ thiệt hại và đánh giá rủi ro rõ ràng của kẻ thù giúp các nhà thám hiểm tránh được các khu vực nguy hiểm và đường vòng kho báu. Cả hai đều có thể cấu hình trong tùy chọn AutoExplorer. Nếu không có điểm đến an toàn nào được biết đến, nhóm sẽ đợi và thử lại thay vì kết thúc quá trình khám phá.
 
+Các tuyến đường bổ sung giúp các đội riêng biệt bao phủ các khu vực khác nhau. Các đội trên bộ và dưới nước phối hợp độc lập bằng cách sử dụng các điểm đến hiện tại, hành lang tuyến đường và hoạt động di chuyển được quan sát gần đây. Phối hợp được bật theo mặc định, với bộ nhớ phân tách và vùng phủ sóng có thể định cấu hình; những lối đi hẹp và biên giới an toàn hạn chế vẫn có thể được chia sẻ.
+
 ## Tài liệu
 
 | Tài liệu | Mục đích của |

@@ -84,6 +84,8 @@ La recolección automática de tesoros está habilitada para exploradores activo
 
 La memoria de daños y la evaluación visible del riesgo del enemigo ayudan a los exploradores a evitar áreas peligrosas y desvíos del tesoro. Ambos son configurables en las opciones de AutoExplorer. Si no existe un destino seguro conocido, el escuadrón espera y vuelve a intentarlo en lugar de finalizar la exploración.
 
+Las rutas complementarias ayudan a que escuadrones separados cubran diferentes áreas. Los escuadrones terrestres y acuáticos se coordinan de forma independiente utilizando sus destinos actuales, corredores de ruta y movimientos observados recientemente. La coordinación está habilitada por defecto, con memoria de separación y cobertura configurable; Todavía se pueden compartir pasajes estrechos y fronteras seguras limitadas.
+
 ## Documentación
 
 | Documentación | Propósito |

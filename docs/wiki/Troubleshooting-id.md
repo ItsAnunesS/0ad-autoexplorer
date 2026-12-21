@@ -59,3 +59,9 @@ Unit yang memulihkan kesehatan atau menghindari bahaya tidak akan dikumpulkan. S
 Periksa musuh bersenjata di sekitar yang terlihat atau kerusakan terkini pada penjelajah. Pasukan tetap aktif sambil menunggu dan mencoba lagi setelah ancaman bergerak, disembunyikan, atau area yang diingat telah habis masa berlakunya. Sebuah peti dapat dijangkau tetapi ditolak karena rutenya melintasi bahaya. Perintah manual asli selalu mengambil kendali dengan segera.
 
 Opsi AutoExplorer secara mandiri menonaktifkan memori kerusakan dan penghindaran musuh yang terlihat. Memori defaultnya adalah 120 detik dan 48 meter; musuh yang terlihat mendapat jarak 24 meter di luar jangkauan senjata ditambah jarak tapak kaki. Turunkan nilai ini untuk jalur sempit jika diinginkan. Menonaktifkan memori akan menghapus catatannya. Pemulihan menjadi penyembuh tetap menjadi prioritas dan tidak dialihkan oleh upaya perlindungan eksplorasi ini.
+
+## Pasukan masih berbagi rute atau area
+
+Buat aktivasi eksplorasi terpisah; unit yang diaktifkan bersama-sama termasuk dalam regu yang sama per domain pergerakan. Pasukan darat dan air berkoordinasi secara terpisah. Tingkatkan pemisahan atau cakupan memori yang diinginkan dalam opsi AutoExplorer jika Anda menginginkan pemisahan area yang lebih kuat.
+
+Fitur ini lebih memilih tujuan dan koridor yang saling melengkapi tanpa mencadangkan wilayah eksklusif. Jalan yang sempit, batas aman yang terbatas, pencarian jalan asli, dan jalan keluar yang aman masih bisa tumpang tindih. Pasukan yang bergerak mengadopsi preferensi terbaru pada pilihan tujuan berikutnya. Pasukan yang dijeda melepaskan klaim langsung, sementara posisi yang sudah diamati tetap berada dalam memori cakupan hingga habis masa berlakunya. Menonaktifkan rute pelengkap akan menghapus memori tersebut dan memulihkan preferensi perutean sebelumnya.

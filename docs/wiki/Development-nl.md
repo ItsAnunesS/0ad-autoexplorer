@@ -80,6 +80,16 @@ Pure cirkel- en segmenttests valideren de voorgestelde rechte gang van elk teaml
 
 `tests/risk.test.cjs` omvat zichtbaarheidsgrenzen, eigendom, aanvalscompatibiliteit, voetafdrukken, routeoverschrijdingen, ontsnapping, wachten, vervaldatum, staatslimieten, serialisatie en onderbreking van schatten. `tests/risk-probe.js` draait op `random/mainland` in een geïsoleerd 0 A.D. 0.28.0-profiel. Het maakt gebruik van twee cavalerie en een daadwerkelijke vijandelijke verdedigingstoren, controleert inheemse detectie, veilige squadronbestemmingen of wachten, beschadiging van het geheugen, vervaldatum en gedeeltelijke handmatige annulering. Verzend nooit sondes.
 
+## Aanvullende routecontracten
+
+`mod/simulation/components/zz_local_scout_coordination.js` bouwt tijdelijke routevoorkeuren per domein op van de actieve grensbestemmingen en huidige posities van andere squadrons. Genezende, ontwijkende, hergroeperende, waardevolle, geblokkeerde, ongeldige en buitenlandse leden mogen geen levende grensclaims hebben. Reserveringen voor exacte bestemmingen worden onafhankelijk geteld voor land en water. Dubbele reserveringen mogen niet verloren gaan als een team opnieuw plant.
+
+De gedeelde verkenningstimer bemonstert eenmaal per seconde werkelijke verkenningsposities in groepsspecifieke cellen van 48 meter. De spelerstatus bevat maximaal 256 gewone dekkingsrecords, deterministische vervaldatum en uitzetting, en de volgende bemonsteringstijd. Bewaar de opgeslagen status; oude instellingen zonder coördinatievelden gebruiken de gedocumenteerde standaardwaarden. Als u de coördinatie uitschakelt, wordt de dekking en de monsterdeadline gewist.
+
+De grensplanner past coördinatie alleen toe na controles op zicht, terrein, eigendom, geblokkeerd pad en risico. De live doel- en routedruk is sterker dan de recente berichtgevingsdruk. Rechte gangen worden vergeleken na het trimmen van de eerste 32 meter. Voorkeuren zorgen er nooit voor dat de enige veilige kandidaat niet in aanmerking komt. Vluchtroutes omzeilen de coördinatie. Bereken voorkeuren alleen opnieuw voor nieuwe bestemmingen, zonder extra timers te introduceren of actieve bewegingen te overschrijven.
+
+`tests/coordination.test.cjs` omvat scheiding, kruisende corridors, eigendom, domeinisolatie, waargenomen dekking, vervaldatum, serialisatie, begrensde status, onderbroken claims, handmatige annulering, beperkte alternatieven en uitgeschakelde instellingen. `tests/coordination-probe.js` draait op `scenarios/treasure_islands` in een geïsoleerd 0 A.D. 0.28.0-profiel. Het start twee land- en twee marine-squadrons, controleert de afzonderlijke groepsstatus, gescheiden bestemmingsgebieden, verkenningsvoortgang, dekking en handmatige vrijgave van claims. Verzend nooit sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Documentatieontwerp

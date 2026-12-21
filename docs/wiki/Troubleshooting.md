@@ -59,3 +59,9 @@ A unit recovering health or evading danger does not collect. Another own squad m
 Check for nearby visible armed enemies or recent explorer damage. The squad stays enabled while waiting and retries after a threat moves, becomes hidden, or a remembered area expires. A chest can be reachable but rejected because its route crosses danger. Native manual commands always take control immediately.
 
 AutoExplorer options independently disable damage memory and visible enemy avoidance. Memory defaults to 120 seconds and 48 meters; visible enemies get a 24-meter margin beyond weapon range plus footprint clearance. Lower these values for narrow passages if desired. Disabling memory clears its records. Recovery to a healer keeps priority and is not rerouted by these exploration safeguards.
+
+## Squads still share a route or area
+
+Create separate exploration activations; units activated together belong to the same squad per movement domain. Land and water squads coordinate separately. Increase the desired separation or coverage memory in AutoExplorer options if you want stronger area separation.
+
+The feature prefers complementary destinations and corridors without reserving exclusive territory. Narrow passages, limited safe frontiers, native pathfinding, and safety escapes can still overlap. A moving squad adopts updated preferences at its next destination choice. Paused squads release live claims, while positions already observed remain in coverage memory until expiry. Disabling complementary routes clears that memory and restores the previous routing preferences.

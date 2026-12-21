@@ -43,6 +43,8 @@ Altxor bilketa automatikoa gaituta dago esploratzaile aktiboentzat. Taldekide ba
 
 Kalteen memoriak eta ikusgai dagoen etsaien arriskuen ebaluazioak esploratzaileei eremu arriskutsuak eta altxorraren saihesbideak saihesten laguntzen die. Biak konfigura daitezke AutoExplorer aukeretan. Ez bada helmuga segururik ezagutzen, taldea itxaron eta berriro saiatuko da esplorazioa amaitu beharrean.
 
+Ibilbide osagarriek talde ezberdinek eremu desberdinak estaltzen laguntzen dute. Lur- eta ur-taldeak modu independentean koordinatzen dira egungo helmugak, ibilbide-korridoreak eta azken ikusitako mugimenduak erabiliz. Koordinazioa lehenespenez gaituta dago, bereizketa eta estaldura memoria konfiguragarriarekin; pasabide estuak eta muga seguru mugatuak partekatu daitezke oraindik.
+
 ## Dokumentazio hizkuntzak
 
 Ingelesa dokumentazio lehenetsia eta kanonikoa da. Hizkuntza-hautatzaileak zazpi dokumentazio-gai berberak eskaintzen ditu AEBetako ingelesez eta modak onartzen dituen 27 itzulpen lokaletan, ingeles britainiarra barne. Wiki edizioek `docs/wiki-locales.json`-n tokiko zerrenda erabiltzen dute, benetako mod katalogoekin egiaztatuta. Orriak ez dira automatikoki aldatzen zure GitHub-en edo joko-hizkuntzaren arabera.

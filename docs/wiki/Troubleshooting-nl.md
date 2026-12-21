@@ -59,3 +59,9 @@ Een eenheid die gezondheid herstelt of gevaar ontwijkt, verzamelt niet. Een ande
 Controleer op zichtbare gewapende vijanden in de buurt of recente schade door ontdekkingsreizigers. Het team blijft ingeschakeld tijdens het wachten en probeert het opnieuw nadat een dreiging is verplaatst, verborgen is geraakt of een herinnerd gebied is verlopen. Een kist kan bereikbaar zijn, maar afgewezen omdat de route gevaar doorkruist. Native handmatige opdrachten nemen altijd onmiddellijk de controle over.
 
 AutoExplorer-opties schakelen onafhankelijk het schadegeheugen en het zichtbaar vermijden van vijanden uit. Het geheugen is standaard ingesteld op 120 seconden en 48 meter; zichtbare vijanden krijgen een marge van 24 meter buiten het wapenbereik plus voetafdrukruimte. Verlaag indien gewenst deze waarden voor smalle doorgangen. Als u het geheugen uitschakelt, worden de records gewist. Herstel naar een genezer behoudt voorrang en wordt niet omgeleid door deze verkenningsbeveiligingen.
+
+## Squads delen nog steeds een route of gebied
+
+Maak afzonderlijke verkenningsactivaties; samen geactiveerde eenheden behoren tot hetzelfde squadron per bewegingsdomein. Land- en watersquadrons coördineren afzonderlijk. Verhoog de gewenste scheidings- of dekkingsgeheugen in de AutoExplorer-opties als u een sterkere gebiedsscheiding wilt.
+
+Het kenmerk geeft de voorkeur aan complementaire bestemmingen en corridors zonder exclusief grondgebied te reserveren. Smalle doorgangen, beperkte veilige grenzen, eigen padvinden en veilige ontsnappingen kunnen elkaar nog steeds overlappen. Een bewegende ploeg neemt bijgewerkte voorkeuren over bij de volgende bestemmingskeuze. Gepauzeerde squadrons geven live claims vrij, terwijl reeds geobserveerde posities tot de vervaldatum in het dekkingsgeheugen blijven. Als u complementaire routes uitschakelt, wordt dat geheugen gewist en worden de eerdere routeringsvoorkeuren hersteld.

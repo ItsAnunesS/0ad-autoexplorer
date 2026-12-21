@@ -89,3 +89,22 @@ Ontdekkingsreizigers wijzen bestemmingen en rechte routepuntsegmenten af ​​d
 Handmatige commando's en herstel van de genezer behouden de prioriteit en hun oorspronkelijke bewegingsgedrag. De waarborgen zijn van toepassing op verkenning, niet op opdrachten die u handmatig geeft of op de terugtrekkingsroute van de genezer. Wijzig de drempels of schakel een van beide beveiligingen uit als een smalle doorgang geblokkeerd blijft. Het wijzigen van de geheugenduur heeft invloed op nieuwe schaderecords; de straal geldt ook voor bestaande records.
 
 Bij risicocontroles wordt gebruik gemaakt van momenteel zichtbare vijanden binnen een straal van 192 meter van actieve verkenners, tot 64 dreigingsgebieden per bewegingsdomein en maximaal 64 herinnerde schadegebieden per speler. Schadelocaties worden samengevoegd in cellen van 32 meter. De controles zijn conservatieve heuristieken voor de selectie van waypoints. Native pathfinding houdt nog steeds rekening met terrein en obstakels en kan een route ombuigen; deze controles garanderen geen overleving en voorspellen geen onzichtbare versterkingen.
+
+## Aanvullende squadroutes
+
+Start de verkenning afzonderlijk voor elk team dat je wilt coördineren. Samen geactiveerde eenheden blijven één squad per bewegingsdomein. Verschillende landsquadrons geven de voorkeur aan verschillende gebieden; marine-squadrons coördineren onafhankelijk met andere marine-squadrons. De functie is standaard ingeschakeld in de AutoExplorer-opties.
+
+| Instelling | Standaard | Toegestane waarden |
+| --- | --- | --- |
+| Gewenste exploratiescheiding | 96 meter | 48 tot 240 meter |
+| Recente berichtgevingsgeheugen | 90 seconden | 15 tot 300 seconden |
+
+Nieuwe bestemmingen geven de voorkeur aan gebieden weg van de doelen van andere squadrons en aan rechte routecorridors. Recente posities die door andere squadrons zijn bezocht, krijgen een kleinere vermijdingsvoorkeur. Een ploeg bestraft zijn eigen parcours niet. De eerste 32 meter van elke geplande corridor zijn uitgesloten van de corridorvergelijking, waardoor groepen dezelfde basis kunnen verlaten. Doelen hebben daar nog steeds invloed op de gebiedsselectie.
+
+Dit zijn voorkeuren in plaats van exclusieve territoria. Als er slechts één veilige grens of smalle doorgang beschikbaar is, kunnen squads deze delen in plaats van te stoppen. Bestaande routeringsmodi zijn nog steeds van toepassing. Coördinatie splitst een squadron niet op, voegt geen squadrons samen, onthult geen verborgen terrein of garandeert geen overlap. Native pathfinding kan zich om obstakels heen buigen en gedeelde passages gebruiken.
+
+Gevaarcontroles, inheemse ontwijking, herstel van genezers en handmatige opdrachten behouden prioriteit. Blootgestelde squadrons negeren de coördinatie terwijl ze ontsnappen. Squads die pauzeren voor genezing, hergroepering, gevaar of het verzamelen van schatten geven hun live grensclaims vrij; de onlangs waargenomen dekking blijft tot de vervaldatum bestaan. Schatbezit en collectiereserveringen behouden hun bestaande gedrag.
+
+Schakel complementaire routes uit om gebieds- en corridorvoorkeuren te verwijderen en het dekkingsgeheugen te wissen. Het oudere vermijden van exacte bestemmingen blijft bestaan. Wijzigingen zijn van toepassing wanneer de volgende bestemming is gepland, zonder bewegende squadrons voortdurend te onderbreken. Wijzigingen in de dekkingsduur zijn van invloed op nieuwe of vernieuwde monsters. Scheidingswijzigingen hebben invloed op de volgende bestemmingskeuze.
+
+De dekking bemonstert de daadwerkelijke posities van verkenners één keer per simulatieseconde in cellen van 48 meter, met maximaal 256 records per speler en een afzonderlijke groepsidentiteit in elk record. Verlopen records verdwijnen automatisch. Het dekkingsgeheugen registreert waargenomen posities, niet onbezochte bestemmingen. Coördinatie leest nooit vijandelijke metadata of verborgen terrein.

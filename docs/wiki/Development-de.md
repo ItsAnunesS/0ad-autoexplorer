@@ -80,6 +80,16 @@ Reine Kreis- und Segmenttests validieren den von jedem Squad-Mitglied vorgeschla
 
 `tests/risk.test.cjs` deckt Sichtbarkeitsgrenzen, Besitz, Angriffskompatibilität, Footprints, Routenkreuzungen, Flucht, Warten, Ablauf, Zustandsgrenzen, Serialisierung und Schatzunterbrechung ab. `tests/risk-probe.js` läuft auf `random/mainland` in einem isolierten 0 A.D. 0.28.0-Profil. Es verwendet zwei Kavalleristen und einen tatsächlichen feindlichen Verteidigungsturm, prüft die einheimische Erkennung, sichere Truppziele oder das Warten, den Schadensspeicher, den Ablauf und die teilweise manuelle Aufhebung. Versenden Sie niemals Sonden.
 
+## Ergänzende Streckenverträge
+
+`mod/simulation/components/zz_local_scout_coordination.js` erstellt vorübergehende Routenpräferenzen pro Domäne aus den aktiven Grenzzielen und aktuellen Positionen anderer Trupps. Heilungs-, Ausweich-, Umgruppierungs-, Schatz-, blockierte, ungültige und ausländische Mitglieder dürfen keine Live-Grenzansprüche geltend machen. Zielgenaue Reservierungen werden unabhängig voneinander für Land und Wasser gezählt. Doppelte Reservierungen dürfen nicht verloren gehen, wenn eine Mannschaft umplant.
+
+Der gemeinsame Erkundungstimer erfasst einmal pro Sekunde die tatsächlichen Erkundungspositionen in gruppenspezifischen 48-Meter-Zellen. Der Spielerstatus enthält höchstens 256 einfache Abdeckungsdatensätze, deterministisches Ablaufdatum und Räumung sowie die nächste Beispielzeit. Gespeicherten Zustand beibehalten; Alte Einstellungen ohne Koordinationsfelder verwenden die dokumentierten Standardeinstellungen. Durch die Deaktivierung der Koordination werden der Versicherungsschutz und die Musterfrist gelöscht.
+
+Der Grenzplaner übernimmt die Koordinierung erst nach Sichtbarkeits-, Gelände-, Eigentums-, Wegsperrungs- und Risikoprüfungen. Der Live-Ziel- und Routendruck ist stärker als der aktuelle Berichterstattungsdruck. Gerade Korridore werden nach dem Beschneiden der ersten 32 Meter verglichen. Präferenzen führen niemals dazu, dass der einzig sichere Kandidat nicht zugelassen wird. Fluchtwege umgehen die Koordination. Berechnen Sie Präferenzen nur für neue Ziele neu, ohne zusätzliche Timer einzuführen oder aktive Bewegungen zu überschreiben.
+
+`tests/coordination.test.cjs` deckt Trennung, Überschreitung von Korridoren, Eigentum, Domänenisolation, beobachtete Abdeckung, Ablauf, Serialisierung, begrenzten Zustand, pausierte Ansprüche, manuelle Stornierung, eingeschränkte Alternativen und deaktivierte Einstellungen ab. `tests/coordination-probe.js` läuft auf `scenarios/treasure_islands` in einem isolierten 0 A.D. 0.28.0-Profil. Es startet zwei Land- und zwei Marinetrupps, prüft den jeweiligen Gruppenstatus, getrennte Zielgebiete, den Explorationsfortschritt, die Abdeckung und die manuelle Anspruchsfreigabe. Versenden Sie niemals Sonden.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

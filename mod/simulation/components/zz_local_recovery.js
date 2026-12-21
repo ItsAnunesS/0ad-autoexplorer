@@ -213,9 +213,10 @@ for (const type of Object.keys(g_Commands))
 g_Commands["local-auto-scout-settings"] = function(player, command, data)
 {
 	const settings = command.settings;
-	if (!settings || ["treasures", "dangerMemory", "riskAvoidance"].some(key =>
+	if (!settings || ["treasures", "dangerMemory", "riskAvoidance", "coordination"].some(key =>
 		settings[key] !== undefined && typeof settings[key] !== "boolean") ||
-		[["dangerSeconds", 15, 600], ["dangerRadius", 16, 128], ["riskMargin", 8, 64]].some(([key, min, max]) =>
+		[["dangerSeconds", 15, 600], ["dangerRadius", 16, 128], ["riskMargin", 8, 64],
+			["squadSeparation", 48, 240], ["coverageSeconds", 15, 300]].some(([key, min, max]) =>
 			settings[key] !== undefined && (!Number.isInteger(settings[key]) || settings[key] < min || settings[key] > max)) ||
 		typeof settings.recovery !== "boolean" || typeof settings.discovery !== "boolean" ||
 		!Number.isInteger(settings.trigger) || !Number.isInteger(settings.resume) ||
@@ -229,8 +230,14 @@ g_Commands["local-auto-scout-settings"] = function(player, command, data)
 		"trigger": settings.trigger, "resume": settings.resume, "mode": settings.mode,
 		"dangerMemory": settings.dangerMemory !== false, "riskAvoidance": settings.riskAvoidance !== false,
 		"dangerSeconds": settings.dangerSeconds ?? 120, "dangerRadius": settings.dangerRadius ?? 48,
-		"riskMargin": settings.riskMargin ?? 24
+		"riskMargin": settings.riskMargin ?? 24, "coordination": settings.coordination !== false,
+		"squadSeparation": settings.squadSeparation ?? 96, "coverageSeconds": settings.coverageSeconds ?? 90
 	};
+	if (!component.localExplorerSettings.coordination)
+	{
+		delete component.localScoutCoverage;
+		delete component.localScoutCoverageNextSample;
+	}
 	if (!component.localExplorerSettings.dangerMemory)
 		delete component.localScoutDangerMemory;
 	if (!component.localExplorerSettings.riskAvoidance)

@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Varsayılan: %85. Geri çekilme eşiğini aşmalıdır; geçersiz kombinasyonlar varsayılanları kullanır."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Varsayılan: 90 saniye. Diğer ekiplerin ziyaret ettiği, yakın zamanda keşfedilen alanlardan kaçının. Kayıtların süresi otomatik olarak dolar ve koordinasyon devre dışı bırakıldığında silinir."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Varsayılan: 96 metre. Diğer takımların hedeflerinden ve rota koridorlarından uzaktaki varış noktalarını tercih edin; ortak geçişler mümkün olmaya devam ediyor."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Farklı ekipler ayrı keşif alanlarını tercih ediyor. Kara ve su ekipleri bağımsız olarak koordine olur; güvenlik ve manuel siparişler önceliklidir."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Otomatik şifacı geri çekilmesini devre dışı bırak"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Otomatik hazine toplamayı devre dışı bırak"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Tamamlayıcı ekip rotalarını devre dışı bırakın"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Sahip olunan birlikler ve köylüler uyumlu bir şifacıya çekilir ve ardından önceki emirlerine devam ederler. Manuel siparişler, on saniye boyunca kurtarma işlemini geçersiz kılar."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Saniye cinsinden en son kapsama belleği"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Sağlığın iyileşmesi"
 
@@ -190,6 +210,10 @@ msgstr "Sağlık yüzdesinde geri çekilme"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Bir şifacıya çekilmek"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Metre cinsinden ekip keşif ayrımı"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

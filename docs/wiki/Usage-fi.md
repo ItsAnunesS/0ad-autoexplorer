@@ -89,3 +89,22 @@ Tutkijat hylkäävät määränpäät ja suorat reittipistesegmentit, jotka ylit
 Manuaaliset komennot ja parantajan palautus säilyttävät prioriteetin ja alkuperäisen liikekäyttäytymisensä. Suojatoimenpiteet koskevat tutkimusta, eivät manuaalisia käskyjä tai parantajan vetäytymisreittiä. Muuta kynnysarvoja tai poista jompikumpi suojauksesta, jos kapea käytävä jää tukkoon. Muistin keston muuttaminen vaikuttaa uusiin vauriotietueisiin; säde koskee myös olemassa olevia tietueita.
 
 Riskitarkistukset käyttävät tällä hetkellä näkyviä vihollisia 192 metrin säteellä aktiivisista tutkijoista, jopa 64 uhka-aluetta liikealuetta kohden ja enintään 64 muistettua vahinkoaluetta pelaajaa kohden. Vahinkopaikat on yhdistetty 32 metrin soluihin. Tarkistukset ovat konservatiivisia heuristiikkaa reittipisteiden valinnassa. Alkuperäinen polun etsintä käsittelee edelleen maastoa ja esteitä ja voi taivuttaa reittiä; nämä tarkastukset eivät takaa selviytymistä tai ennakoi näkymättömiä vahvistuksia.
+
+## Täydentävät joukkueen reitit
+
+Aloita tutkiminen erikseen jokaiselle ryhmälle, jota haluat koordinoida. Yhdessä aktivoidut yksiköt pysyvät yhtenä ryhmänä liikealuetta kohti. Eri maajoukot suosivat eri alueita; laivastoryhmät koordinoivat muiden laivastoryhmien kanssa itsenäisesti. Ominaisuus on oletuksena käytössä AutoExplorerin asetuksissa.
+
+| Asetus | Oletus | Sallitut arvot |
+| --- | --- | --- |
+| Haluttu etsintäerottelu | 96 metriä | 48-240 metriä |
+| Viimeaikainen peittomuisti | 90 sekuntia | 15-300 sekuntia |
+
+Uudet kohteet suosivat alueita, jotka ovat kaukana muiden ryhmien tavoitteista ja suorista reittikäytävistä. Viimeaikaiset paikat, joissa muut joukkueet ovat vierailleet, saavat pienemmän välttämispreferenssin. Joukkue ei rankaise omaa jälkiään. Kunkin suunnitellun käytävän ensimmäiset 32 ​​metriä jätetään käytävän vertailun ulkopuolelle, jolloin ryhmät voivat poistua samasta tukikohdasta. Maalit vaikuttavat edelleen alueen valintaan.
+
+Nämä ovat mieluummin kuin yksinomaisia ​​alueita. Jos käytettävissä on vain yksi turvallinen raja tai kapea käytävä, joukot voivat jakaa sen pysähtymisen sijaan. Nykyiset reititystilat ovat edelleen voimassa. Koordinointi ei jaa joukkuetta, yhdistä ryhmiä, paljasta piilotettua maastoa tai takaa nollaa päällekkäisyyttä. Alkuperäinen polunetsintä voi kiertyä esteiden ympäri ja käyttää jaettuja kulkuväyliä.
+
+Vaaratarkistukset, natiivi väistö, parantajan palautus ja manuaaliset komennot ovat etusijalla. Paljastuneet ryhmät jättävät huomioimatta koordinaatiota pakeneessaan. Ryhmät, jotka pysähtyvät parantamaan, ryhmittelemään, vaaraan tai keräämään aarteita, vapauttavat live-rajavaatimuksensa; äskettäin havaittu kattavuus säilyy voimassaolon päättymiseen asti. Aarteen omistus- ja keräysvaraukset säilyttävät nykyisen käyttäytymisensä.
+
+Poista käytöstä täydentävät reitit poistaaksesi alue- ja käytäväasetukset ja tyhjentääksesi peittomuistin. Vanhempi tarkan määränpään välttäminen säilyy. Muutokset tulevat voimaan, kun seuraavaa määränpäätä suunnitellaan keskeyttämättä jatkuvasti liikkuvia ryhmiä. Kattavuuden keston muutokset vaikuttavat uusiin tai päivitettyihin näytteisiin. Erottamisen muutokset vaikuttavat seuraavaan kohteen valintaan.
+
+Kattavuus ottaa näytteitä todellisista tutkijoista kerran simulaatiosekunnissa 48 metrin soluissa, enintään 256 tietuetta pelaajaa kohti ja jokaisessa tietueessa erillinen ryhmäidentiteetti. Vanhentuneet tietueet katoavat automaattisesti. Peittomuisti tallentaa havaitut sijainnit, ei vierailemattomia kohteita. Koordinointi ei koskaan lue vihollisen metatietoja tai piilotettua maastoa.

@@ -43,6 +43,8 @@ Automatisk skattinsamling är aktiverad för aktiva utforskare. En gruppmedlem s
 
 Skademinne och synlig fienderiskbedömning hjälper upptäcktsresande att undvika farliga områden och skattomvägar. Båda är konfigurerbara i AutoExplorer-alternativ. Om ingen säker känd destination finns, väntar truppen och försöker igen istället för att avsluta utforskningen.
 
+Kompletterande rutter hjälper separata grupper att täcka olika områden. Land- och vattengrupper koordinerar oberoende med hjälp av sina nuvarande destinationer, ruttkorridorer och nyligen observerade rörelser. Koordinering är aktiverat som standard, med konfigurerbart separations- och täckningsminne; smala passager och begränsade säkra gränser kan fortfarande delas.
+
 ## Dokumentationsspråk
 
 Engelska är standarddokumentationen och kanonisk dokumentation. Språkväljaren tillhandahåller samma sju dokumentationsämnen på amerikansk engelska och alla 27 översättningsspråk som stöds av modden, inklusive brittisk engelska. Wiki-utgåvor använder lokallistan i `docs/wiki-locales.json`, kontrollerad mot de faktiska modkatalogerna. Sidor växlar inte automatiskt baserat på ditt GitHub- eller spelspråk.

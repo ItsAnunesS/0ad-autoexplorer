@@ -80,6 +80,16 @@ A tiszta kör- és szakasztesztek minden osztagtag által javasolt egyenes folyo
 
 A `tests/risk.test.cjs` lefedi a láthatósági határokat, a tulajdonjogot, a támadásokkal való kompatibilitást, a lábnyomokat, az útvonalkeresztezéseket, a menekülést, a várakozást, a lejáratot, az állapotkorlátokat, a sorozatosítást és a kincsek megszakítását. A `tests/risk-probe.js` a `random/mainland`-n fut, elszigetelt 0 A.D. 0.28.0 profilban. Két lovasságot és egy tényleges ellenséges védelmi tornyot használ, ellenőrzi a natív észlelést, a biztonságos osztag célpontjait vagy a várakozást, a memória sérülését, a lejáratot és a részleges kézi törlést. Soha ne szállítson szondákat.
 
+## Kiegészítő útvonalszerződések
+
+A `mod/simulation/components/zz_local_scout_coordination.js` átmeneti tartományonkénti útvonalbeállításokat épít fel más tulajdonban lévő osztagok aktív határ menti úticéljaiból és jelenlegi pozícióiból. A gyógyító, kitérő, átcsoportosító, kincses, blokkolt, érvénytelen és külföldi tagok nem tarthatnak igényt élő határra. A pontos rendeltetési hely foglalásait a rendszer egymástól függetlenül számítja a szárazföldre és a vízre. A duplikált foglalásokat nem szabad elveszíteni, amikor egy osztag újratervez.
+
+A megosztott feltárási időzítő másodpercenként egyszer mintát vesz a tényleges felderítési pozíciókból csoportspecifikus 48 méteres cellákba. A játékos állapota legfeljebb 256 sima lefedettségi rekordot, determinisztikus lejáratot és kilakoltatást, valamint a következő mintaidőt tartalmaz. Mentett állapot megőrzése; a koordinációs mezők nélküli régi beállítások a dokumentált alapértékeket használják. A koordináció letiltása törli a lefedettséget és a mintahatáridőt.
+
+A határtervező csak a láthatóság, a terep, a tulajdonjog, az útlezárás és a kockázati ellenőrzések után alkalmazza a koordinációt. Az élő cél- és útvonalnyomás erősebb, mint a legutóbbi lefedettség nyomása. Az egyenes folyosókat az első 32 méter levágása után hasonlítják össze. A preferenciák soha nem teszik alkalmatlanná az egyetlen biztonságos jelöltet. A menekülési útvonalak elkerülik a koordinációt. Csak az új úti célokhoz számolja újra a beállításokat, extra időzítők bevezetése vagy az aktív mozgás felülbírálása nélkül.
+
+A `tests/coordination.test.cjs` lefedi az elválasztást, a keresztező folyosókat, a tulajdonjogot, a domain elkülönítését, a megfigyelt lefedettséget, a lejáratot, a sorozatosítást, a korlátozott állapotot, a szüneteltetett követeléseket, a kézi törlést, a korlátozott alternatívákat és a letiltott beállításokat. A `tests/coordination-probe.js` a `scenarios/treasure_islands`-n fut, elszigetelt 0 A.D. 0.28.0 profilban. Két szárazföldi és két haditengerészeti osztagot indít, ellenőrzi a különböző csoportok állapotát, az elkülönített célterületeket, a feltárás előrehaladását, a lefedettséget és a kézi követelés-felszabadítást. Soha ne szállítson szondákat.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentációs tervezés

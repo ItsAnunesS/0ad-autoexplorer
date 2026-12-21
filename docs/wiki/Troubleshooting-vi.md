@@ -59,3 +59,9 @@ Bật tính năng thu thập kho báu tự động trong tùy chọn AutoExplore
 Kiểm tra kẻ thù có vũ trang có thể nhìn thấy gần đó hoặc thiệt hại của nhà thám hiểm gần đây. Đội vẫn được kích hoạt trong khi chờ đợi và thử lại sau khi mối đe dọa di chuyển, bị ẩn hoặc khu vực được ghi nhớ hết hạn. Một chiếc rương có thể tiếp cận được nhưng bị từ chối vì lộ trình của nó vượt qua nguy hiểm. Các lệnh thủ công gốc luôn nắm quyền kiểm soát ngay lập tức.
 
 Các tùy chọn của AutoExplorer sẽ vô hiệu hóa bộ nhớ sát thương và khả năng tránh kẻ thù một cách độc lập. Bộ nhớ mặc định là 120 giây và 48 mét; kẻ thù có thể nhìn thấy được có khoảng cách 24 mét ngoài phạm vi vũ khí cộng với khoảng trống dấu chân. Hạ thấp các giá trị này cho các lối đi hẹp nếu muốn. Vô hiệu hóa bộ nhớ sẽ xóa hồ sơ của nó. Việc phục hồi cho người chữa bệnh được ưu tiên và không bị định tuyến lại bởi các biện pháp bảo vệ thăm dò này.
+
+## Các đội vẫn chung một tuyến đường hoặc khu vực
+
+Tạo các kích hoạt khám phá riêng biệt; các đơn vị được kích hoạt cùng nhau thuộc cùng một đội trên mỗi miền chuyển động. Các đội đất và nước phối hợp riêng biệt. Tăng bộ nhớ phân tách hoặc vùng phủ mong muốn trong các tùy chọn AutoExplorer nếu bạn muốn phân tách vùng mạnh hơn.
+
+Đối tượng này ưu tiên các điểm đến và hành lang bổ sung mà không dành riêng lãnh thổ. Những lối đi hẹp, biên giới an toàn hạn chế, khả năng tìm đường bản địa và lối thoát an toàn vẫn có thể chồng chéo lên nhau. Một đội di chuyển áp dụng các tùy chọn cập nhật ở lựa chọn điểm đến tiếp theo. Các đội bị tạm dừng đưa ra các xác nhận quyền sở hữu trực tiếp, trong khi các vị trí đã được quan sát vẫn còn trong bộ nhớ phủ sóng cho đến khi hết hạn. Việc tắt các tuyến bổ sung sẽ xóa bộ nhớ đó và khôi phục các tùy chọn định tuyến trước đó.

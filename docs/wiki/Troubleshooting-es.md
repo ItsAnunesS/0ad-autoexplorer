@@ -59,3 +59,9 @@ Una unidad que recupera salud o evade un peligro no recolecta. Es posible que ot
 Comprueba si hay enemigos armados visibles cercanos o daños recientes del explorador. El escuadrón permanece habilitado mientras espera y vuelve a intentarlo después de que una amenaza se mueve, se oculta o un área recordada expira. Se puede acceder a un cofre pero rechazarlo porque su ruta cruza peligro. Los comandos manuales nativos siempre toman el control de inmediato.
 
 Las opciones de AutoExplorer desactivan de forma independiente la memoria de daños y la evitación visible de enemigos. La memoria tiene por defecto 120 segundos y 48 metros; Los enemigos visibles obtienen un margen de 24 metros más allá del alcance del arma más el espacio libre para pisar. Si lo desea, reduzca estos valores para pasajes estrechos. Al desactivar la memoria se borran sus registros. La recuperación a un sanador mantiene la prioridad y estas salvaguardas de exploración no la desvían.
+
+## Los escuadrones aún comparten una ruta o área
+
+Crear activaciones de exploración independientes; Las unidades activadas juntas pertenecen al mismo escuadrón por dominio de movimiento. Los escuadrones terrestres y acuáticos se coordinan por separado. Aumente la memoria de separación o cobertura deseada en las opciones de AutoExplorer si desea una separación de áreas más fuerte.
+
+La característica prefiere destinos y corredores complementarios sin reservar territorio exclusivo. Los pasajes estrechos, las fronteras seguras limitadas, la búsqueda de caminos nativos y las salidas seguras aún pueden superponerse. Un escuadrón en movimiento adopta preferencias actualizadas en su próxima elección de destino. Los equipos detenidos liberan siniestros en vivo, mientras que las posiciones ya observadas permanecen en la memoria de cobertura hasta su vencimiento. La desactivación de rutas complementarias borra esa memoria y restaura las preferencias de ruta anteriores.

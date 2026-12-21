@@ -122,3 +122,7 @@ Run `tests/treasure-probe.js` on `scenarios/treasure_islands` in an isolated 0 A
 ## Risk assessment verification
 
 Run `tests/risk-probe.js` on `random/mainland` in an isolated 0 A.D. 0.28.0 profile. Verify an actual enemy tower is detected, two cavalry use safe known destinations or wait, damage creates expiring memory, and manual commands cancel only their recipients. Unit tests must cover hidden and fogged entity privacy, ownership, damaging attack compatibility, footprint clearance, route crossings, outward escape, bounded state, expiry, serialization, treasure interruption, and synchronized settings. Native pathfinding remains responsible for actual movement around obstacles. Never ship probes.
+
+## Complementary route verification
+
+Run `tests/coordination-probe.js` on `scenarios/treasure_islands` in an isolated 0 A.D. 0.28.0 profile. It creates two cavalry and two naval squads, verifies distinct state and separated destination areas, checks exploration progress and coverage, and cancels one squad without affecting another. Unit tests must cover domain isolation, route crossings, observed coverage, expiry, serialization, state bounds, paused and invalid members, shared-frontier fallback, safety priority, and synchronized settings. Keep probes out of installed mods and release archives.

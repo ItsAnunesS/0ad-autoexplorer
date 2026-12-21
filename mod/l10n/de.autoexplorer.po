@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Standard: 85 %. Muss die Rückzugsschwelle überschreiten; Bei ungültigen Kombinationen werden die Standardwerte verwendet."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Standard: 90 Sekunden. Vermeiden Sie kürzlich erkundete Gebiete, die von anderen Trupps besucht wurden. Datensätze verfallen automatisch und werden gelöscht, wenn die Koordination deaktiviert wird."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Standard: 96 Meter. Bevorzugen Sie Ziele abseits der Ziele und Routenkorridore anderer Mannschaften. gemeinsame Passagen bleiben weiterhin möglich."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Verschiedene Trupps bevorzugen separate Erkundungsgebiete. Land- und Wassertrupps koordinieren unabhängig voneinander; Sicherheit und manuelle Anweisungen haben Vorrang."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Deaktivieren Sie den automatischen Heiler-Rückzug"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Deaktivieren Sie die automatische Schatzsammlung"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Komplementäre Squad-Routen deaktivieren"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Eigene Truppen und Dorfbewohner ziehen sich zu einem kompatiblen Heiler zurück und nehmen dann ihre vorherigen Befehle wieder auf. Manuelle Befehle setzen die Wiederherstellung zehn Sekunden lang außer Kraft."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Aktueller Abdeckungsspeicher in Sekunden"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Gesundheit wiederherstellen"
 
@@ -190,6 +210,10 @@ msgstr "Rückzug bei Gesundheitsprozentsatz"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Rückzug zu einem Heiler"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Trupp-Erkundungsabstand in Metern"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

@@ -89,3 +89,22 @@ Esploratzaileek arrisku-zirkuluak zeharkatzen dituzten helmugak eta bide-puntuen
 Eskuzko komandoek eta sendatzaileen berreskuratzeak lehentasuna mantentzen dute eta beren jatorrizko mugimenduaren jokabidea. Bermeak esplorazioari aplikatzen zaizkio, ez eskuz ematen dituzun aginduei edo sendagileen erretiro-ibilbideari. Aldatu atalaseak edo desgaitu edozein babesteko pasabide estu bat blokeatuta geratzen bada. Memoriaren iraupena aldatzeak kalte-erregistro berriei eragiten die; erradioa lehendik dauden erregistroei ere aplikatzen zaie.
 
 Arrisku-egiaztapenek esploratzaile aktiboetatik 192 metrora dauden unean ikusgai dauden etsaiak erabiltzen dituzte, mugimendu-domeinu bakoitzeko 64 mehatxu-eremuraino eta jokalari bakoitzeko gogoratutako 64 kalte-eremu gehienez. Kalteen kokapenak 32 metroko gelaxketan batzen dira. Egiaztapenak bide-puntuak aukeratzeko heuristika kontserbadoreak dira. Native pathfinding-ek oraindik lurra eta oztopoak maneiatzen ditu eta ibilbide bat okertu dezake; egiaztapen horiek ez dute biziraupena bermatzen edo ikusten ez diren errefortzurik aurreikusten.
+
+## Taldekako ibilbide osagarriak
+
+Hasi esplorazioa banan-banan koordinatu nahi duzun talde bakoitzeko. Elkarrekin aktibatutako unitateek talde bat izaten jarraitzen dute mugimendu-domeinu bakoitzeko. Lehorreko eskuadroek eremu desberdinak nahiago dituzte; itsas kuadrillak beste itsas kuadrilla batzuekin modu independentean koordinatzen dituzte. Eginbidea lehenespenez gaituta dago AutoExplorer aukeretan.
+
+| Ezarpena | Lehenetsia | Baimendutako balioak |
+| --- | --- | --- |
+| Nahi den esplorazio bereizketa | 96 metro | 48tik 240 metrora |
+| Azken estaldura memoria | 90 segundo | 15 eta 300 segundo artean |
+
+Helmuga berriek beste taldeen helburuetatik urrun dauden eremuak eta ibilbide zuzeneko korridoreak nahiago dituzte. Beste taldeek bisitatutako azken postuek saihesteko hobespen txikiagoa jasotzen dute. Talde batek ez du bere arrastoa zigortzen. Aurreikusitako korridore bakoitzaren lehen 32 metroak korridoreen konparaketatik kanpo geratzen dira, taldeek oinarri bera utzi ahal izateko. Golek oraindik ere eragina dute eremuaren aukeraketan.
+
+Lurralde esklusiboak baino lehentasunak dira. Muga seguru edo pasabide estu bakarra eskuragarri badago, taldeek partekatu egin dezakete gelditu beharrean. Lehendik dauden bideratze-moduak aplikatzen dira oraindik. Koordinazioak ez du talde bat zatitzen, ez kuadrillak batzen, ezkutuko lur-eremua agerian uzten edo zero gainjartzea bermatzen. Bertako bide-bilaketak oztopoen inguruan bihur daiteke eta partekatutako pasabideak erabil ditzake.
+
+Arriskuen egiaztapenek, jatorrizko ihesak, sendatzaileen berreskurapena eta eskuzko komandoek lehentasuna dute. Agerian dauden taldeek koordinazioa alde batera uzten dute ihes egiten duten bitartean. Sendatzeko, birbiltzeko, arriskurako edo altxorrak biltzeko pausatzen duten kuadrillek beren zuzeneko mugako aldarrikapenak kaleratzen dituzte; duela gutxi ikusitako estaldura iraungi arte geratzen da. Altxorraren jabetzak eta bilketa erreserbak lehendik dagoen portaera mantentzen du.
+
+Desgaitu ibilbide osagarriak eremu eta korridoreen hobespenak kentzeko eta estaldura memoria garbitzeko. Helmuga zehatzen saihespen zaharragoa geratzen da. Aldaketak hurrengo helmuga planifikatzen denean aplikatzen dira, mugitzen diren taldeak etengabe eten gabe. Estalduraren iraupen aldaketek lagin berriei edo freskatuei eragiten diete. Bereizketa aldaketek hurrengo helmuga aukeran eragina dute.
+
+Estaldurak 48 metroko gelaxketan benetako jabetzako esploratzaileen posizioak erakusten ditu behin simulazio-segundo bakoitzeko, jokalari bakoitzeko gehienez 256 erregistro eta talde-identitate bereizi bat erregistro bakoitzean. Iraungitako erregistroak automatikoki desagertzen dira. Estaldura-memoriak ikusitako posizioak erregistratzen ditu, ez bisitatu gabeko helmugak. Koordinazioak ez ditu inoiz irakurtzen etsaien metadatuak edo ezkutuko lursailak.

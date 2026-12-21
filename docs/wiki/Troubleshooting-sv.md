@@ -59,3 +59,9 @@ En enhet som återställer hälsa eller undviker fara samlar inte in. En annan e
 Kontrollera om det finns synliga beväpnade fiender i närheten eller nya upptäcktsskador. Truppen förblir aktiverad medan den väntar och försöker igen efter att ett hot har flyttats, blivit dolt eller ett minnesvärt område upphör. En kista kan nås men avvisas eftersom dess väg korsar fara. Inbyggda manuella kommandon tar alltid kontroll omedelbart.
 
 AutoExplorer-alternativ inaktiverar självständigt skademinne och synligt fiendeundvikande. Minnet är som standard 120 sekunder och 48 meter; synliga fiender får en marginal på 24 meter bortom vapenräckvidden plus fotavtryck. Sänk dessa värden för smala passager om så önskas. Om du inaktiverar minnet rensas dess poster. Återhämtning till en healer behåller prioritet och omdirigeras inte av dessa utforskningsskydd.
+
+## Squads delar fortfarande en rutt eller område
+
+Skapa separata utforskningsaktiveringar; enheter som aktiveras tillsammans tillhör samma trupp per rörelsedomän. Land- och vattenpatruller koordinerar separat. Öka önskad separation eller täckningsminne i AutoExplorer-alternativen om du vill ha starkare områdesseparation.
+
+Funktionen föredrar kompletterande destinationer och korridorer utan att reservera exklusivt territorium. Smala passager, begränsade säkra gränser, inhemsk vägsökning och säkerhetsutrymningar kan fortfarande överlappa varandra. En rörlig trupp antar uppdaterade preferenser vid nästa destinationsval. Pausade squads släpper live anspråk, medan positioner som redan observerats finns kvar i täckningsminnet tills det löper ut. Om du inaktiverar kompletterande rutter rensas minnet och de tidigare ruttinställningarna återställs.

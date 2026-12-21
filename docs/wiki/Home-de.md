@@ -43,6 +43,8 @@ Für aktive Entdecker ist die automatische Schatzsammlung aktiviert. Ein Truppmi
 
 Schadensspeicher und sichtbare Risikobewertung des Feindes helfen Entdeckern, gefährliche Gebiete und Schatzumwege zu vermeiden. Beide sind in den AutoExplorer-Optionen konfigurierbar. Wenn kein sicheres bekanntes Ziel vorhanden ist, wartet die Truppe und versucht es erneut, anstatt die Erkundung zu beenden.
 
+Komplementäre Routen helfen einzelnen Trupps dabei, verschiedene Gebiete abzudecken. Land- und Wassertrupps koordinieren sich unabhängig voneinander anhand ihrer aktuellen Ziele, Routenkorridore und kürzlich beobachteten Bewegungen. Die Koordination ist standardmäßig aktiviert, mit konfigurierbarem Trennungs- und Abdeckungsspeicher; Enge Passagen und begrenzte sichere Grenzen können weiterhin geteilt werden.
+
 ## Dokumentationssprachen
 
 Englisch ist die Standard- und kanonische Dokumentation. Die Sprachauswahl bietet dieselben sieben Dokumentationsthemen in US-Englisch und alle 27 von der Mod unterstützten Übersetzungsgebietsschemas, einschließlich britischem Englisch. Wiki-Editionen verwenden die Gebietsschemaliste in `docs/wiki-locales.json`, die mit den tatsächlichen Mod-Katalogen verglichen wird. Die Seiten wechseln nicht automatisch basierend auf Ihrem GitHub oder Ihrer Spielsprache.

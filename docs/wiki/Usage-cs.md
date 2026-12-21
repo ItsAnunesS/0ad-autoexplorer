@@ -89,3 +89,22 @@ Průzkumníci odmítají cíle a přímé úseky navigačních bodů, které př
 Manuální příkazy a zotavení léčitele si zachovávají prioritu a své přirozené pohybové chování. Ochrany se vztahují na průzkum, nikoli na příkazy, které dáváte ručně, nebo na cestu k ústupu léčitelů. Změňte prahové hodnoty nebo deaktivujte kteroukoli ochranu, pokud úzký průchod zůstane zablokován. Změna doby trvání paměti ovlivní nové záznamy o poškození; poloměr platí i pro existující záznamy.
 
 Kontroly rizika využívají aktuálně viditelné nepřátele do 192 metrů od aktivních průzkumníků, až 64 oblastí ohrožení na doménu pohybu a maximálně 64 zapamatovaných oblastí poškození na hráče. Místa poškození jsou sloučena do 32metrových cel. Kontroly jsou konzervativní heuristiky pro výběr navigačních bodů. Nativní hledání cest stále zvládá terén a překážky a může ohýbat trasu; tyto kontroly nezaručují přežití ani nepředpovídají neviditelné posily.
+
+## Doplňkové cesty čety
+
+Začněte průzkum samostatně pro každý tým, který chcete koordinovat. Jednotky aktivované společně zůstávají jednou četou na doménu pohybu. Různé pozemní jednotky preferují různé oblasti; námořní čety se koordinují s ostatními námořními četami nezávisle. Tato funkce je ve výchozím nastavení povolena v možnostech AutoExplorer.
+
+| Nastavení | Výchozí | Povolené hodnoty |
+| --- | --- | --- |
+| Požadované oddělení průzkumu | 96 metrů | 48 až 240 metrů |
+| Paměť nedávného pokrytí | 90 sekund | 15 až 300 sekund |
+
+Nové destinace preferují oblasti daleko od cílů jiných jednotek a koridorů s přímými trasami. Nedávné pozice navštívené jinými četami dostávají menší preferenci vyhýbání se. Tým nepenalizuje svou vlastní stopu. Prvních 32 metrů každého plánovaného koridoru je vyloučeno z porovnání koridorů, což umožňuje skupinám opustit stejnou základnu. Cíle tam stále ovlivňují výběr oblasti.
+
+Jde spíše o preference než o exkluzivní území. Pokud je k dispozici pouze jedna bezpečná hranice nebo úzký průchod, mohou se o ni jednotky místo zastavení podělit. Stávající režimy směrování stále platí. Koordinace nerozděluje četu, neslučuje čety, neodhaluje skrytý terén ani nezaručuje nulové překrývání. Nativní hledání cest může zatočit kolem překážek a používat sdílené průchody.
+
+Kontroly nebezpečí, nativní úniky, zotavení léčitele a ruční příkazy si zachovávají prioritu. Odkryté jednotky při útěku ignorují koordinaci. Jednotky, které se zastaví kvůli léčení, přeskupování, nebezpečí nebo sbírání pokladů, uvolňují své nároky na živé hranice; nedávno pozorované pokrytí zůstává až do vypršení platnosti. Vlastnictví pokladu a rezervace sbírky si zachovávají své stávající chování.
+
+Deaktivujte doplňkové trasy, abyste odstranili preference oblasti a koridoru a vyčistili paměť pokrytí. Starší přesné vyhýbání se cíli zůstává. Změny se projeví, když je plánován další cíl, bez neustálého přerušování pohybujících se jednotek. Změny trvání pokrytí ovlivňují nové nebo obnovené vzorky. Změny separace ovlivní volbu dalšího cíle.
+
+Pokrytí vzorkuje skutečné pozice průzkumníka jednou za sekundu simulace ve 48metrových buňkách, s maximálně 256 záznamy na hráče a samostatnou skupinovou identitou v každém záznamu. Záznamy s prošlou platností automaticky zmizí. Paměť pokrytí zaznamenává pozorované pozice, nikoli nenavštívené cíle. Koordinace nikdy nečte nepřátelská metadata nebo skrytý terén.

@@ -59,3 +59,9 @@ Sağlığına kavuşan veya tehlikeden kaçan bir birim toplama yapmaz. Başka b
 Yakınlarda görülebilen silahlı düşmanları veya son kaşif hasarını kontrol edin. Ekip beklerken etkin durumda kalır ve bir tehdit hareket ettiğinde, gizlendiğinde veya hatırlanan alanın süresi dolduktan sonra yeniden dener. Bir sandığa ulaşılabilir ama yolu tehlikeyle kesiştiği için reddedilebilir. Yerel manuel komutlar her zaman kontrolü anında ele alır.
 
 AutoExplorer seçenekleri hasar hafızasını ve görünür düşmandan kaçınmayı bağımsız olarak devre dışı bırakır. Bellek varsayılan olarak 120 saniye ve 48 metredir; görünür düşmanlar, silah menzilinin ötesinde 24 metrelik bir marj artı ayak izi temizliğine sahip olur. İstenirse dar geçişler için bu değerleri düşürün. Belleğin devre dışı bırakılması kayıtları temizler. Bir şifacıya iyileşme önceliklidir ve bu keşif önlemleri tarafından yönlendirilmez.
+
+## Ekipler hâlâ bir rotayı veya bölgeyi paylaşıyor
+
+Ayrı keşif aktivasyonları oluşturun; Birlikte etkinleştirilen birimler, hareket alanı başına aynı mangaya aittir. Kara ve su ekipleri ayrı ayrı koordine oluyor. Daha güçlü alan ayrımı istiyorsanız AutoExplorer seçeneklerinde istenen ayırma veya kapsama belleğini artırın.
+
+Bu özellik, özel bölge ayırmadan tamamlayıcı varış noktalarını ve koridorları tercih eder. Dar geçitler, sınırlı güvenli sınırlar, yerel yol bulma ve güvenli kaçışlar yine de örtüşebilir. Hareket halindeki bir ekip, bir sonraki varış yeri seçiminde güncellenmiş tercihleri ​​benimser. Duraklatılan takımlar canlı iddiaları yayınlarken, halihazırda gözlemlenen pozisyonlar sona erene kadar kapsama belleğinde kalır. Tamamlayıcı rotaların devre dışı bırakılması, bu belleği temizler ve önceki yönlendirme tercihlerini geri yükler.

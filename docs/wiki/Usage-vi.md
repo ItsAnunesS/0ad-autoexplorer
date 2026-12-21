@@ -89,3 +89,22 @@ Các nhà thám hiểm từ chối các điểm đến và các đoạn đườn
 Các lệnh thủ công và phục hồi người chữa lành vẫn giữ nguyên mức độ ưu tiên và hành vi di chuyển vốn có của chúng. Các biện pháp bảo vệ áp dụng cho việc khám phá, không áp dụng cho các mệnh lệnh bạn đưa ra theo cách thủ công hoặc cho lộ trình rút lui của người chữa bệnh. Thay đổi ngưỡng hoặc vô hiệu hóa biện pháp bảo vệ nếu lối đi hẹp vẫn bị chặn. Việc thay đổi thời lượng bộ nhớ sẽ ảnh hưởng đến các bản ghi thiệt hại mới; bán kính cũng áp dụng cho các bản ghi hiện có.
 
 Kiểm tra rủi ro sử dụng kẻ thù hiện có thể nhìn thấy trong phạm vi 192 mét tính từ những người khám phá đang hoạt động, tối đa 64 khu vực đe dọa trên mỗi miền di chuyển và tối đa 64 khu vực thiệt hại được ghi nhớ cho mỗi người chơi. Các vị trí thiệt hại được hợp nhất trong các ô 32 mét. Việc kiểm tra là các phương pháp phỏng đoán thận trọng để lựa chọn điểm tham chiếu. Tính năng tìm đường bản địa vẫn xử lý được địa hình, chướng ngại vật và có thể bẻ cong tuyến đường; những cuộc kiểm tra này không đảm bảo khả năng sống sót hoặc dự đoán quân tiếp viện vô hình.
+
+## Lộ trình đội hình bổ sung
+
+Bắt đầu khám phá riêng biệt cho từng đội hình bạn muốn phối hợp. Các đơn vị được kích hoạt cùng nhau vẫn là một đội trên mỗi miền di chuyển. Các đội đất khác nhau thích các khu vực khác nhau; các đội hải quân phối hợp độc lập với các đội hải quân khác. Tính năng này được bật theo mặc định trong các tùy chọn của AutoExplorer.
+
+| Cài đặt | Mặc định | Giá trị được phép |
+| --- | --- | --- |
+| Tách thăm dò mong muốn | 96 meters | 48 to 240 meters |
+| Recent coverage memory | 90 seconds | 15 to 300 seconds |
+
+Các điểm đến mới thích các khu vực cách xa mục tiêu của các đội khác và các hành lang tuyến đường thẳng. Các vị trí gần đây được các đội khác ghé thăm sẽ nhận được mức độ ưu tiên tránh nhỏ hơn. Một đội không phạt đường đi của chính mình. 32 mét đầu tiên của mỗi hành lang được quy hoạch không được so sánh với hành lang, cho phép các nhóm rời khỏi cùng một căn cứ. Mục tiêu vẫn ảnh hưởng đến việc lựa chọn khu vực đó.
+
+Đây là những ưu tiên chứ không phải là lãnh thổ độc quyền. Nếu chỉ có một biên giới an toàn hoặc lối đi hẹp, các đội có thể chia sẻ nó thay vì dừng lại. Các chế độ định tuyến hiện tại vẫn được áp dụng. Sự phối hợp không chia tách đội, hợp nhất các đội, tiết lộ địa hình ẩn hoặc đảm bảo không có sự chồng chéo. Tính năng tìm đường bản địa có thể vòng quanh các chướng ngại vật và sử dụng các lối đi chung.
+
+Kiểm tra nguy hiểm, trốn tránh tự nhiên, phục hồi người chữa lành và các lệnh thủ công vẫn được ưu tiên. Các đội tiếp xúc bỏ qua sự phối hợp trong khi trốn thoát. Các đội tạm dừng để chữa bệnh, tập hợp lại, nguy hiểm hoặc thu thập kho báu sẽ giải phóng các yêu cầu về biên giới trực tiếp của họ; phạm vi bảo hiểm được quan sát gần đây vẫn còn cho đến khi hết hạn. Quyền sở hữu kho báu và đặt trước bộ sưu tập vẫn giữ nguyên hành vi hiện có của chúng.
+
+Vô hiệu hóa các tuyến bổ sung để xóa tùy chọn khu vực và hành lang cũng như xóa bộ nhớ vùng phủ sóng. Việc tránh đích đến chính xác cũ hơn vẫn còn. Các thay đổi được áp dụng khi điểm đến tiếp theo được lên kế hoạch mà không liên tục làm gián đoạn việc di chuyển của các đội. Thay đổi thời lượng bảo hiểm ảnh hưởng đến các mẫu mới hoặc được làm mới. Những thay đổi về sự phân tách ảnh hưởng đến sự lựa chọn điểm đến tiếp theo.
+
+Phạm vi lấy mẫu các vị trí của nhà thám hiểm thuộc sở hữu thực tế một lần trên mỗi giây mô phỏng trong các ô 48 mét, với tối đa 256 bản ghi cho mỗi người chơi và một danh tính nhóm riêng biệt trong mỗi bản ghi. Hồ sơ hết hạn sẽ tự động biến mất. Bộ nhớ phủ sóng ghi lại các vị trí đã quan sát, chứ không phải các điểm đến chưa được ghé thăm. Phối hợp không bao giờ đọc siêu dữ liệu của kẻ thù hoặc địa hình ẩn.

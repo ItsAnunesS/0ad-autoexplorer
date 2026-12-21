@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Par défaut : 85 %. Doit dépasser le seuil de retraite ; les combinaisons invalides utilisent les valeurs par défaut."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Par défaut : 90 secondes. Évitez les zones récemment explorées et visitées par d’autres escouades. Les enregistrements expirent automatiquement et sont effacés lorsque la coordination est désactivée."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Par défaut : 96 mètres. Préférer les destinations éloignées des objectifs et des couloirs de route des autres équipes ; les passages partagés restent possibles."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Différentes escouades préfèrent des zones d'exploration distinctes. Les escouades terrestres et aquatiques se coordonnent de manière indépendante ; les ordres de sécurité et manuels sont prioritaires."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Désactiver le retrait automatique des guérisseurs"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Désactiver la collecte automatique de trésors"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Désactiver les itinéraires d'escouade complémentaires"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Les troupes possédées et les villageois se retirent chez un guérisseur compatible, puis reprennent leurs ordres précédents. Les commandes manuelles annulent la récupération pendant dix secondes."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Mémoire de couverture récente en secondes"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Retrouver la santé"
 
@@ -190,6 +210,10 @@ msgstr "Retraite au pourcentage de santé"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Se retirer chez un guérisseur"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Séparation d'exploration des escouades en mètres"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

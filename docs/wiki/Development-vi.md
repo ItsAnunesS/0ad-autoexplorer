@@ -80,6 +80,16 @@ Các bài kiểm tra vòng tròn và đoạn thuần túy xác nhận hành lang
 
 `tests/risk.test.cjs` bao gồm các ranh giới hiển thị, quyền sở hữu, khả năng tương thích tấn công, dấu chân, giao cắt tuyến đường, thoát, chờ đợi, hết hạn, giới hạn trạng thái, tuần tự hóa và gián đoạn kho báu. `tests/risk-probe.js` chạy trên `random/mainland` ở cấu hình 0 A.D. 0,28.0 bị cô lập. Nó sử dụng hai kỵ binh và một tháp phòng thủ thực sự của kẻ thù, kiểm tra khả năng phát hiện bản địa, điểm đến hoặc chờ đợi của đội an toàn, làm hỏng bộ nhớ, hết hạn và hủy một phần thủ công. Không bao giờ gửi đầu dò.
 
+## Hợp đồng lộ trình bổ sung
+
+`mod/simulation/components/zz_local_scout_coordination.js` xây dựng các tùy chọn tuyến đường tạm thời trên mỗi miền từ các điểm đến và vị trí hiện tại ở biên giới hoạt động của các đội thuộc sở hữu khác. Chữa bệnh, trốn tránh, tập hợp lại, kho báu, bị chặn, không hợp lệ và các thành viên nước ngoài không được giữ yêu cầu biên giới trực tiếp. Việc đặt trước điểm đến chính xác được tính độc lập đối với đất và nước. Các đặt chỗ trùng lặp không được bị mất khi một đội thay đổi kế hoạch.
+
+Bộ hẹn giờ khám phá được chia sẻ lấy mẫu các vị trí trinh sát thực tế mỗi giây một lần vào các ô 48 mét dành riêng cho nhóm. Trạng thái người chơi chứa tối đa 256 bản ghi chính sách đơn giản, thời hạn sử dụng và trục xuất xác định cũng như thời gian lấy mẫu tiếp theo. Giữ nguyên trạng thái đã lưu; cài đặt cũ không có trường phối hợp sử dụng các giá trị mặc định được ghi lại. Việc vô hiệu hóa sự phối hợp sẽ xóa phạm vi bảo hiểm và thời hạn lấy mẫu của nó.
+
+Người lập kế hoạch biên giới chỉ áp dụng sự phối hợp sau khi kiểm tra được tầm nhìn, địa hình, quyền sở hữu, đường đi bị chặn và kiểm tra rủi ro. Áp lực mục tiêu trực tiếp và lộ trình mạnh hơn áp lực đưa tin gần đây. Các hành lang thẳng được so sánh sau khi cắt bớt 32 mét đầu tiên. Các ưu tiên không bao giờ khiến ứng cử viên an toàn duy nhất không đủ điều kiện. Phối hợp thoát hiểm bằng đường vòng. Chỉ tính toán lại các tùy chọn cho các điểm đến mới mà không cần thêm bộ tính giờ hoặc ghi đè chuyển động đang hoạt động.
+
+`tests/coordination.test.cjs` bao gồm việc phân tách, vượt qua hành lang, quyền sở hữu, cách ly miền, phạm vi được quan sát, hết hạn, tuần tự hóa, trạng thái giới hạn, xác nhận quyền sở hữu bị tạm dừng, hủy thủ công, các lựa chọn thay thế hạn chế và cài đặt bị tắt. `tests/coordination-probe.js` chạy trên `scenarios/treasure_islands` ở cấu hình 0 A.D. 0,28.0 bị cô lập. Nó bắt đầu hai đội quân trên bộ và hai đội hải quân, kiểm tra trạng thái nhóm riêng biệt, các khu vực đích riêng biệt, tiến trình thăm dò, phạm vi bảo hiểm và giải quyết yêu cầu thủ công. Không bao giờ gửi đầu dò.
+
 <!-- documentation-tooling:start -->
 
 ## Tài liệu thiết kế

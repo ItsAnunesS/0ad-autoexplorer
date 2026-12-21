@@ -89,3 +89,22 @@ Els exploradors rebutgen les destinacions i els segments de waypoint rectes que 
 Les ordres manuals i la recuperació del curandero conserven la prioritat i el seu comportament de moviment natiu. Les garanties s'apliquen a l'exploració, no a les ordres que doneu manualment o a la ruta de retirada del curandero. Canvieu els llindars o desactiveu qualsevol salvaguarda si un pas estret roman bloquejat. Canviar la durada de la memòria afecta nous registres de danys; el radi també s'aplica als registres existents.
 
 Les comprovacions de risc utilitzen enemics visibles actualment a 192 metres dels exploradors actius, fins a 64 àrees d'amenaça per domini de moviment i com a màxim 64 àrees de dany recordades per jugador. Les ubicacions dels danys es fusionen en cel·les de 32 metres. Les comprovacions són heurístiques conservadores per a la selecció de waypoints. La recerca nativa encara gestiona el terreny i els obstacles i pot doblegar una ruta; aquests controls no garanteixen la supervivència ni prediuen reforços invisibles.
+
+## Rutes complementàries de la plantilla
+
+Comença l'exploració per separat per a cada equip que vulguis coordinar. Les unitats activades juntes continuen sent un equip per domini de moviment. Diferents esquadres de terra prefereixen diferents zones; els esquadrons navals es coordinen amb altres esquadres navals de manera independent. La funció està activada de manera predeterminada a les opcions d'Explorer automàtic.
+
+| Configuració | Per defecte | Valors permesos |
+| --- | --- | --- |
+| Separació d'exploració desitjada | 96 metres | 48 a 240 metres |
+| Memòria de cobertura recent | 90 segons | 15 a 300 segons |
+
+Les noves destinacions prefereixen zones allunyades dels gols d'altres equips i passadissos de ruta recta. Les posicions recents visitades per altres equips reben una preferència d'evitació menor. Un equip no penalitza el seu propi rastre. Els primers 32 metres de cada corredor previst queden exclosos de la comparació de corredors, la qual cosa permet als grups sortir de la mateixa base. Els objectius encara influeixen en la selecció de l'àrea allà.
+
+Es tracta de preferències més que de territoris exclusius. Si només hi ha una frontera segura o un pas estret disponible, els equips poden compartir-lo en lloc d'aturar-se. Els modes d'encaminament existents encara s'apliquen. La coordinació no divideix un equip, fusiona equips, revela un terreny ocult ni garanteix una superposició zero. La recerca nativa de camins pot girar al voltant d'obstacles i utilitzar passatges compartits.
+
+Les comprovacions de perill, l'evasió nativa, la recuperació del sanador i les ordres manuals mantenen la prioritat. Els equips exposats ignoren la coordinació mentre escapen. Els equips que s'aturen per a la curació, el reagrupament, el perill o la recollida de tresors alliberen les seves reivindicacions frontereres en directe; la cobertura observada recentment roman fins al seu venciment. La propietat del tresor i les reserves de recollida mantenen el seu comportament actual.
+
+Desactiveu les rutes complementàries per eliminar les preferències d'àrea i corredor i esborrar la memòria de cobertura. Es manté l'antiga evitació de la destinació exacta. Els canvis s'apliquen quan es planifica la propera destinació, sense interrompre constantment els equips en moviment. Els canvis de durada de la cobertura afecten les mostres noves o actualitzades. Els canvis de separació afecten la següent elecció de destinació.
+
+La cobertura mostra les posicions reals de l'explorador de propietat una vegada per segon de simulació en cel·les de 48 metres, amb un màxim de 256 registres per jugador i una identitat de grup independent a cada registre. Els registres caducats desapareixen automàticament. La memòria de cobertura registra les posicions observades, no les destinacions no visitades. La coordinació no llegeix mai les metadades de l'enemic ni el terreny ocult.

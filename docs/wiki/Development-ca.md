@@ -80,6 +80,16 @@ Les proves de cercle i segment purs validen el passadís recte proposat per cada
 
 `tests/risk.test.cjs` cobreix els límits de visibilitat, la propietat, la compatibilitat d'atac, les petjades, els encreuaments de rutes, l'escapada, l'espera, la caducitat, els límits d'estat, la serialització i la interrupció del tresor. `tests/risk-probe.js` s'executa amb `random/mainland` en un perfil aïllat 0 A.D. 0.28.0. Utilitza dues cavalleries i una torre de defensa enemiga real, comprova la detecció nativa, les destinacions segures de l'esquadra o l'espera, danya la memòria, la caducitat i la cancel·lació manual parcial. No envieu mai sondes.
 
+## Contractes complementaris de ruta
+
+`mod/simulation/components/zz_local_scout_coordination.js` crea preferències de rutes transitories per domini des de les destinacions frontereres actives i les posicions actuals d'altres equips de propietat. Els membres de curació, evasió, reagrupament, tresor, bloquejats, invàlids i estrangers no poden tenir reclamacions de frontera en directe. Les reserves de destinació exacta es compten de manera independent per a terra i aigua. Les reserves duplicades no s'han de perdre quan un equip es replanifica.
+
+El temporitzador d'exploració compartit mostra les posicions reals d'exploració una vegada per segon en cel·les específiques de 48 metres per a grups. L'estat del jugador conté com a màxim 256 registres de cobertura senzilla, caducitat i desallotjament deterministes i el següent temps de mostra. Preservar l'estat desat; la configuració antiga sense camps de coordinació utilitzen els valors predeterminats documentats. La desactivació de la coordinació elimina la cobertura i la data límit de mostra.
+
+El planificador de fronteres aplica la coordinació només després de les comprovacions de visibilitat, terreny, propietat, camí bloquejat i riscos. La pressió de la porteria i de la ruta en directe és més forta que la pressió de cobertura recent. Els passadissos rectes es comparen després de retallar els seus primers 32 metres. Les preferències mai fan que l'únic candidat segur no sigui elegible. Coordinació de les vies d'escapament. Recalculeu les preferències només per a destinacions noves, sense introduir temporitzadors addicionals ni anul·lar el moviment actiu.
+
+`tests/coordination.test.cjs` cobreix la separació, els passadissos d'encreuament, la propietat, l'aïllament del domini, la cobertura observada, la caducitat, la serialització, l'estat limitat, les reclamacions en pausa, la cancel·lació manual, les alternatives limitades i la configuració desactivada. `tests/coordination-probe.js` s'executa amb `scenarios/treasure_islands` en un perfil aïllat 0 A.D. 0.28.0. Comença dos esquadrons terrestres i dos navals, comprova l'estat del grup diferent, les àrees de destinació separades, el progrés de l'exploració, la cobertura i l'alliberament manual de reclamacions. No envieu mai sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Disseny de documentació

@@ -59,3 +59,9 @@ Uma unidade a recuperar saúde ou a fugir do perigo não recolhe. Outro pelotão
 Verifique se existem inimigos armados visíveis nas proximidades ou danos recentes no explorador. O esquadrão permanece ativado enquanto espera e tenta novamente após uma ameaça se mover, ficar oculta ou uma área recordada expirar. Um baú pode ser acessível, mas rejeitado porque a sua rota atravessa o perigo. Os comandos manuais nativos assumem sempre o controlo imediatamente.
 
 As opções do AutoExplorer desativam independentemente a memória de danos e a prevenção visível do inimigo. A memória padrão é de 120 segundos e 48 metros; os inimigos visíveis obtêm uma margem de 24 metros para além do alcance da arma, bem como espaço para pegada. Reduza estes valores para passagens estreitas, se desejar. Desativar a memória limpa os seus registos. A recuperação para um curador mantém prioridade e não é redirecionada por estas salvaguardas de exploração.
+
+## Os esquadrões ainda partilham uma rota ou área
+
+Crie ativações de exploração separadas; as unidades ativadas juntas pertencem ao mesmo esquadrão por domínio de movimento. Os esquadrões terrestres e aquáticos coordenam-se separadamente. Aumente a separação ou a memória de cobertura desejada nas opções do AutoExplorer se pretender uma separação de áreas mais forte.
+
+O recurso prefere destinos e corredores complementares sem reservar território exclusivo. Passagens estreitas, fronteiras seguras limitadas, descoberta de caminhos nativos e fugas de segurança podem ainda sobrepor-se. Um esquadrão em movimento adota preferências atualizadas na próxima escolha de destino. Os esquadrões pausados ​​libertam as reivindicações ao vivo, enquanto as posições já observadas permanecem na memória de cobertura até à maturidade. A desativação de rotas complementares limpa essa memória e restaura as preferências de encaminhamento anteriores.

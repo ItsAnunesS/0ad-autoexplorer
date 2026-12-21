@@ -89,3 +89,22 @@ Entdecker lehnen Ziele und gerade Wegpunktsegmente ab, die Gefahrenkreise kreuze
 Manuelle Befehle und die Wiederherstellung des Heilers behalten Priorität und ihr natives Bewegungsverhalten. Die Schutzmaßnahmen gelten für die Erkundung, nicht für Befehle, die Sie manuell erteilen, oder für die Rückzugsroute des Heilers. Ändern Sie die Schwellenwerte oder deaktivieren Sie eine der Sicherheitsmaßnahmen, wenn ein schmaler Durchgang weiterhin blockiert ist. Die Änderung der Speicherdauer wirkt sich auf neue Schadensaufzeichnungen aus; Der Radius gilt auch für bestehende Datensätze.
 
 Risikoprüfungen nutzen aktuell sichtbare Feinde im Umkreis von 192 Metern um aktive Entdecker, bis zu 64 Bedrohungsbereiche pro Bewegungsbereich und höchstens 64 gespeicherte Schadensbereiche pro Spieler. Schadensorte werden in 32-Meter-Zellen zusammengefasst. Bei den Prüfungen handelt es sich um konservative Heuristiken zur Wegpunktauswahl. Die native Wegfindung bewältigt immer noch Gelände und Hindernisse und kann eine Route verbiegen. Diese Kontrollen garantieren weder das Überleben noch sagen sie unsichtbare Verstärkungen voraus.
+
+## Komplementäre Squad-Routen
+
+Beginnen Sie die Erkundung separat für jeden Trupp, den Sie koordinieren möchten. Zusammen aktivierte Einheiten bleiben ein Trupp pro Bewegungsdomäne. Verschiedene Landtrupps bevorzugen unterschiedliche Gebiete; Marinetrupps koordinieren sich unabhängig voneinander mit anderen Marinetrupps. Die Funktion ist in den AutoExplorer-Optionen standardmäßig aktiviert.
+
+| Einstellung | Standard | Zulässige Werte |
+| --- | --- | --- |
+| Gewünschte Explorationstrennung | 96 Meter | 48 bis 240 Meter |
+| Aktueller Berichterstattungsspeicher | 90 Sekunden | 15 bis 300 Sekunden |
+
+Neue Ziele bevorzugen Gebiete abseits der Ziele anderer Mannschaften und direkte Routenkorridore. Kürzlich von anderen Trupps besuchte Positionen erhalten eine geringere Vermeidungspräferenz. Ein Squad bestraft seinen eigenen Trail nicht. Die ersten 32 Meter jedes geplanten Korridors werden vom Korridorvergleich ausgeschlossen, sodass Gruppen dieselbe Basis verlassen können. Dort beeinflussen noch immer Ziele die Bereichsauswahl.
+
+Dabei handelt es sich eher um Präferenzen als um exklusive Gebiete. Wenn nur eine sichere Grenze oder ein schmaler Durchgang verfügbar ist, können sich die Trupps diese teilen, anstatt anzuhalten. Bestehende Routing-Modi gelten weiterhin. Durch die Koordination wird ein Trupp nicht geteilt, Trupps werden nicht zusammengelegt, verborgenes Terrain wird nicht aufgedeckt und es wird auch keine Überlappung garantiert. Native Pathfinding kann Hindernisse umgehen und gemeinsame Passagen nutzen.
+
+Gefahrenprüfungen, natives Ausweichen, Heilerwiederherstellung und manuelle Befehle behalten Vorrang. Ungeschützte Trupps ignorieren bei der Flucht die Koordination. Trupps, die zur Heilung, Neugruppierung, Gefahr oder Schatzsammlung eine Pause einlegen, geben ihre Live-Grenzansprüche frei; Der zuletzt erfolgte Versicherungsschutz bleibt bis zum Ablauf bestehen. Schatzbesitz- und Sammelreservierungen behalten ihr bestehendes Verhalten bei.
+
+Deaktivieren Sie ergänzende Routen, um Gebiets- und Korridorpräferenzen zu entfernen und den Abdeckungsspeicher zu löschen. Die ältere Zielumgehung bleibt bestehen. Änderungen gelten, wenn das nächste Ziel geplant wird, ohne dass die Umzugsgruppen ständig unterbrochen werden. Änderungen der Abdeckungsdauer wirken sich auf neue oder aktualisierte Proben aus. Trennungsänderungen wirken sich auf die Wahl des nächsten Ziels aus.
+
+Die Abdeckung erfasst einmal pro Simulationssekunde tatsächliche Explorer-Positionen in 48-Meter-Zellen, mit höchstens 256 Datensätzen pro Spieler und einer separaten Gruppenidentität in jedem Datensatz. Abgelaufene Datensätze verschwinden automatisch. Der Abdeckungsspeicher zeichnet beobachtete Positionen auf, nicht jedoch nicht besuchte Ziele. Die Koordination liest niemals feindliche Metadaten oder verborgenes Gelände.

@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Standaard: 85%. Moet de terugtrekkingsdrempel overschrijden; ongeldige combinaties gebruiken de standaardwaarden."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Standaard: 90 seconden. Vermijd recentelijk verkend gebied dat door andere squads is bezocht. Records verlopen automatisch en worden gewist wanneer de coördinatie wordt uitgeschakeld."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Standaard: 96 meter. Geef de voorkeur aan bestemmingen buiten de doelen en routecorridors van andere squadrons; gedeelde passages blijven mogelijk."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Verschillende squadrons geven de voorkeur aan afzonderlijke verkenningsgebieden. Land- en watersquadrons coördineren onafhankelijk; veiligheid en handmatige bestellingen hebben prioriteit."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Schakel het automatisch terugtrekken van genezers uit"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Schakel het automatisch verzamelen van schatten uit"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Schakel complementaire squadroutes uit"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Troepen en dorpelingen in eigendom trekken zich terug naar een compatibele genezer en hervatten vervolgens hun eerdere orders. Handmatige bestellingen negeren het herstel gedurende tien seconden."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Recente dekkingsgeheugen in seconden"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Het herstellen van de gezondheid"
 
@@ -190,6 +210,10 @@ msgstr "Retraite op gezondheidspercentage"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Terugtrekken bij een genezer"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Scheiding van de teamverkenning in meters"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

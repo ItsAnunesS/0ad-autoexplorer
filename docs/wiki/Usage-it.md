@@ -89,3 +89,22 @@ Gli esploratori rifiutano destinazioni e segmenti di waypoint diritti che attrav
 I comandi manuali e il recupero del guaritore mantengono la priorità e il loro comportamento di movimento nativo. Le tutele si applicano all'esplorazione, non agli ordini impartiti manualmente o al percorso di ritirata del guaritore. Modificare le soglie o disattivare una delle protezioni se un passaggio stretto rimane bloccato. La modifica della durata della memoria influisce sui nuovi record di danni; il raggio si applica anche ai record esistenti.
 
 I controlli del rischio utilizzano i nemici attualmente visibili entro 192 metri dagli esploratori attivi, fino a 64 aree di minaccia per dominio di movimento e al massimo 64 aree di danno ricordate per giocatore. Le posizioni dei danni vengono unite in celle di 32 metri. I controlli sono euristici conservativi per la selezione del waypoint. Il pathfinding nativo gestisce ancora il terreno e gli ostacoli e può piegare un percorso; questi controlli non garantiscono la sopravvivenza né prevedono rinforzi invisibili.
+
+## Percorsi di squadra complementari
+
+Inizia l'esplorazione separatamente per ogni squadra che desideri coordinare. Le unità attivate insieme rimangono una squadra per dominio di movimento. Diverse squadre di terra preferiscono aree diverse; le squadre navali si coordinano con le altre squadre navali in modo indipendente. La funzionalità è abilitata per impostazione predefinita nelle opzioni di AutoExplorer.
+
+| Impostazione | Predefinito | Valori consentiti |
+| --- | --- | --- |
+| Separazione esplorativa desiderata | 96 metri | da 48 a 240 metri |
+| Memoria di copertura recente | 90 secondi | Da 15 a 300 secondi |
+
+Le nuove destinazioni preferiscono aree lontane dagli obiettivi delle altre squadre e corridoi con percorsi rettilinei. Le posizioni recenti visitate da altre squadre ricevono una preferenza di evitamento minore. Una squadra non penalizza la propria scia. I primi 32 metri di ciascun corridoio previsto sono esclusi dal confronto dei corridoi, consentendo ai gruppi di lasciare la stessa base. Gli obiettivi influenzano ancora la selezione dell'area lì.
+
+Si tratta di preferenze piuttosto che di territori esclusivi. Se è disponibile solo una frontiera sicura o un passaggio stretto, le squadre possono condividerlo invece di fermarsi. Si applicano ancora le modalità di routing esistenti. La coordinazione non divide una squadra, non unisce squadre, non rivela terreni nascosti o garantisce zero sovrapposizioni. Il pathfinding nativo può aggirare gli ostacoli e utilizzare passaggi condivisi.
+
+Le prove di pericolo, l'evasione nativa, il recupero del guaritore e i comandi manuali mantengono la priorità. Le squadre esposte ignorano la coordinazione durante la fuga. Le squadre che si fermano per guarire, raggrupparsi, mettere in pericolo o raccogliere tesori rilasciano le loro rivendicazioni di frontiera in tempo reale; la copertura recentemente osservata rimane fino alla scadenza. La proprietà del tesoro e le prenotazioni della raccolta mantengono il comportamento esistente.
+
+Disabilitare i percorsi complementari per rimuovere le preferenze di aree e corridoi e cancellare la memoria di copertura. Rimane la vecchia modalità di evitamento della destinazione esatta. Le modifiche si applicano quando viene pianificata la destinazione successiva, senza interrompere costantemente le squadre in movimento. Le modifiche alla durata della copertura influiscono sui campioni nuovi o aggiornati. Le modifiche alla separazione influiscono sulla scelta della destinazione successiva.
+
+La copertura campiona le posizioni effettive degli esploratori posseduti una volta al secondo della simulazione in celle da 48 metri, con un massimo di 256 record per giocatore e un'identità di gruppo separata in ciascun record. I record scaduti scompaiono automaticamente. La memoria di copertura registra le posizioni osservate, non le destinazioni non visitate. La coordinazione non legge mai i metadati nemici o il terreno nascosto.

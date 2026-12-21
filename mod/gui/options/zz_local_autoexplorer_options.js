@@ -2,7 +2,7 @@
 function localExplorerOptions()
 {
 	for (const [key, value] of [["trigger", "30"], ["resume", "85"], ["mode", "balanced"],
-		["dangerSeconds", "120"], ["dangerRadius", "48"], ["riskMargin", "24"]])
+		["dangerSeconds", "120"], ["dangerRadius", "48"], ["riskMargin", "24"], ["squadSeparation", "96"], ["coverageSeconds", "90"]])
 		Engine.ConfigDB_CreateValue("default", "autoexplorer." + key, value);
 	return {
 		"label": "AutoExplorer",
@@ -45,7 +45,16 @@ function localExplorerOptions()
 				"tooltip": translateWithContext("Auto Explorer", "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked.") },
 			{ "type": "number", "config": "autoexplorer.riskMargin", "min": 8, "max": 64,
 				"label": translateWithContext("Auto Explorer", "Enemy attack range safety margin in meters"),
-				"tooltip": translateWithContext("Auto Explorer", "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries.") }
+				"tooltip": translateWithContext("Auto Explorer", "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries.") },
+			{ "type": "boolean", "config": "autoexplorer.disableCoordination",
+				"label": translateWithContext("Auto Explorer", "Disable complementary squad routes"),
+				"tooltip": translateWithContext("Auto Explorer", "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority.") },
+			{ "type": "number", "config": "autoexplorer.squadSeparation", "min": 48, "max": 240,
+				"label": translateWithContext("Auto Explorer", "Squad exploration separation in meters"),
+				"tooltip": translateWithContext("Auto Explorer", "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible.") },
+			{ "type": "number", "config": "autoexplorer.coverageSeconds", "min": 15, "max": 300,
+				"label": translateWithContext("Auto Explorer", "Recent coverage memory in seconds"),
+				"tooltip": translateWithContext("Auto Explorer", "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled.") }
 		]
 	};
 }

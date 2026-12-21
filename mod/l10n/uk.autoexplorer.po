@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "За замовчуванням: 85%. Має перевищувати поріг відступу; недійсні комбінації використовують значення за замовчуванням."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "За замовчуванням: 90 секунд. Уникайте нещодавно досліджених територій, які відвідували інші загони. Термін дії записів закінчується автоматично та очищується, коли координацію вимикається."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "За замовчуванням: 96 метрів. Віддавайте перевагу пунктам призначення подалі від цілей інших загонів і коридорів маршрутів; можливі спільні проходи."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Різні загони віддають перевагу окремим районам дослідження. Сухопутні та водні загони координують свою роботу незалежно; безпека та ручні замовлення мають пріоритет."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Вимкнути автоматичний відступ цілителя"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Вимкнути автоматичний збір скарбів"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Вимкнути додаткові маршрути загону"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Належні війська та жителі села відступають до сумісного цілителя, а потім відновлюють свої попередні накази. Накази вручну перекривають відновлення на десять секунд."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Пам'ять останнього покриття за секунди"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Відновлення здоров'я"
 
@@ -190,6 +210,10 @@ msgstr "Відступ на відсоток здоров'я"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Звернення до цілителя"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Розвідка загону в метрах"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

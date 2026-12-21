@@ -59,3 +59,9 @@ Jednostka odzyskująca zdrowie lub unikająca niebezpieczeństwa nie zbiera. Inn
 Sprawdź, czy w pobliżu nie ma widocznych uzbrojonych wrogów lub niedawne obrażenia odkrywców. Oddział pozostaje włączony podczas oczekiwania i próbuje ponownie, gdy zagrożenie się przesunie, ukryje się lub wygaśnie zapamiętany obszar. Można dotrzeć do skrzyni, ale można ją odrzucić, ponieważ jej trasa przekracza niebezpieczeństwo. Natywne polecenia ręczne zawsze natychmiast przejmują kontrolę.
 
 Opcje AutoExplorera niezależnie wyłączają pamięć obrażeń i widoczne unikanie wroga. Pamięć domyślnie wynosi 120 sekund i 48 metrów; widoczni wrogowie mają 24-metrowy margines poza zasięgiem broni plus prześwit. W razie potrzeby obniż te wartości dla wąskich przejść. Wyłączenie pamięci kasuje jej zapisy. Powrót do uzdrowiciela ma priorytet i nie jest przekierowywany przez te zabezpieczenia eksploracji.
+
+## Oddziały nadal dzielą wspólną trasę lub obszar
+
+Twórz osobne aktywacje eksploracji; Jednostki aktywowane razem należą do tego samego oddziału w danej domenie ruchu. Oddziały lądowe i wodne koordynują swoje działania oddzielnie. Zwiększ żądaną separację lub pamięć pokrycia w opcjach AutoExplorera, jeśli chcesz silniejszej separacji obszarów.
+
+Ta funkcja preferuje uzupełniające się cele i korytarze bez rezerwacji wyłącznego terytorium. Wąskie przejścia, ograniczone bezpieczne granice, rodzime odnajdywanie ścieżek i bezpieczne ucieczki mogą nadal się nakładać. Poruszający się oddział przyjmuje zaktualizowane preferencje przy następnym wyborze miejsca docelowego. Wstrzymane drużyny zwalniają aktualne roszczenia, podczas gdy już zaobserwowane pozycje pozostają w pamięci zasięgu aż do wygaśnięcia. Wyłączenie tras uzupełniających czyści tę pamięć i przywraca poprzednie preferencje dotyczące tras.

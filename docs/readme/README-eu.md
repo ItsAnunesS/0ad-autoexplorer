@@ -84,6 +84,8 @@ Altxor bilketa automatikoa gaituta dago esploratzaile aktiboentzat. Taldekide ba
 
 Kalteen memoriak eta ikusgai dagoen etsaien arriskuen ebaluazioak esploratzaileei eremu arriskutsuak eta altxorraren saihesbideak saihesten laguntzen die. Biak konfigura daitezke AutoExplorer aukeretan. Ez bada helmuga segururik ezagutzen, taldea itxaron eta berriro saiatuko da esplorazioa amaitu beharrean.
 
+Ibilbide osagarriek talde ezberdinek eremu desberdinak estaltzen laguntzen dute. Lur- eta ur-taldeak modu independentean koordinatzen dira egungo helmugak, ibilbide-korridoreak eta azken ikusitako mugimenduak erabiliz. Koordinazioa lehenespenez gaituta dago, bereizketa eta estaldura memoria konfiguragarriarekin; pasabide estuak eta muga seguru mugatuak partekatu daitezke oraindik.
+
 ## Dokumentazioa
 
 | Dokumentazioa | Xedea |

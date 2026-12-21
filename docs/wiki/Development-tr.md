@@ -80,6 +80,16 @@ Saf daire ve segment testleri, her ekip üyesinin önerdiği düz koridoru doğr
 
 `tests/risk.test.cjs` görünürlük sınırlarını, mülkiyeti, saldırı uyumluluğunu, ayak izlerini, rota geçişlerini, kaçışı, beklemeyi, sona ermeyi, durum sınırlarını, serileştirmeyi ve hazine kesintisini kapsar. `tests/risk-probe.js`, yalıtılmış bir MS 0 0.28.0 profilinde `random/mainland` üzerinde çalışır. İki süvari ve gerçek bir düşman savunma kulesi kullanır, yerel tespit, güvenli ekip hedefleri veya bekleme, hasar hafızası, süre sonu ve kısmi manuel iptali kontrol eder. Probları asla göndermeyin.
 
+## Tamamlayıcı rota sözleşmeleri
+
+`mod/simulation/components/zz_local_scout_coordination.js`, sahip olunan diğer ekiplerin aktif sınır varış noktalarından ve mevcut konumlarından etki alanı başına geçici rota tercihleri ​​oluşturur. İyileştirme, kaçınma, yeniden gruplama, hazine, bloke edilmiş, geçersiz ve yabancı üyeler canlı sınır iddialarına sahip olmamalıdır. Kesin varış yeri rezervasyonları kara ve su için bağımsız olarak sayılır. Bir takım yeniden planlama yaptığında mükerrer rezervasyonlar kaybedilmemelidir.
+
+Paylaşılan keşif zamanlayıcısı, gerçek keşif konumlarını saniyede bir kez gruba özel 48 metrelik hücrelere örnekler. Oyuncu durumu en fazla 256 düz kapsam kaydını, deterministik süre sonu ve tahliyeyi ve bir sonraki örnek zamanı içerir. Kaydedilmiş durumu koru; koordinasyon alanları olmayan eski ayarlar, belgelenen varsayılanları kullanır. Koordinasyonun devre dışı bırakılması, kapsamı ve örnek son tarihini temizler.
+
+Sınır planlayıcısı koordinasyonu ancak görünürlük, arazi, mülkiyet, kapalı yol ve risk kontrollerinden sonra uygular. Canlı hedef ve rota baskısı, son zamanlardaki kapsama baskısından daha güçlü. Düz koridorlar ilk 32 metreyi kestikten sonra karşılaştırılır. Tercihler asla tek güvenli adayı uygunsuz kılmaz. Kaçış yolları koordinasyonu atlıyor. Ekstra zamanlayıcılar eklemeden veya aktif hareketi geçersiz kılmadan, yalnızca yeni varış noktaları için tercihleri ​​yeniden hesaplayın.
+
+`tests/coordination.test.cjs`, ayırma, koridorları geçme, sahiplik, etki alanı izolasyonu, gözlemlenen kapsam, süre sonu, serileştirme, sınırlı durum, duraklatılmış talepler, manuel iptal, sınırlı alternatifler ve devre dışı bırakılan ayarları kapsar. `tests/coordination-probe.js`, yalıtılmış bir MS 0 0.28.0 profilinde `scenarios/treasure_islands` üzerinde çalışır. İki kara ve iki deniz ekibini başlatır, farklı grup durumlarını, ayrılmış varış alanlarını, keşif ilerlemesini, kapsama alanını ve talebin manuel olarak serbest bırakılmasını kontrol eder. Probları asla göndermeyin.
+
 <!-- documentation-tooling:start -->
 
 ## Dokümantasyon tasarımı

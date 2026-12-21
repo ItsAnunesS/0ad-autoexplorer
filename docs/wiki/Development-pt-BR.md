@@ -80,6 +80,16 @@ Testes de círculo puro e segmento validam o corredor reto proposto por cada mem
 
 `tests/risk.test.cjs` cobre limites de visibilidade, propriedade, compatibilidade de ataque, pegadas, cruzamentos de rotas, fuga, espera, expiração, limites de estado, serialização e interrupção de tesouro. `tests/risk-probe.js` é executado em `random/mainland` em um perfil isolado 0 A.D. 0.28.0. Ele usa duas cavalarias e uma torre de defesa inimiga real, verifica a detecção nativa, destinos seguros ou espera de esquadrões, memória de danos, expiração e cancelamento manual parcial. Nunca envie sondas.
 
+## Contratos de rotas complementares
+
+`mod/simulation/components/zz_local_scout_coordination.js` cria preferências de rota transitórias por domínio a partir de destinos de fronteira ativa de outros esquadrões de propriedade e posições atuais. Membros curados, evasivos, reagrupados, tesouros, bloqueados, inválidos e estrangeiros não devem ter reivindicações de fronteira ativas. As reservas de destino exato são contadas de forma independente para terra e água. Reservas duplicadas não devem ser perdidas quando um esquadrão for replanejado.
+
+O cronômetro de exploração compartilhado coleta amostras de posições reais de reconhecimento uma vez por segundo em células de 48 metros específicas do grupo. O estado do jogador contém no máximo 256 registros de cobertura simples, expiração e despejo determinísticos e o próximo horário de amostra. Preservar o estado salvo; configurações antigas sem campos de coordenação usam os padrões documentados. Desativar a coordenação limpa a cobertura e seu prazo de amostra.
+
+O planejador de fronteira aplica a coordenação somente após verificações de visibilidade, terreno, propriedade, caminho bloqueado e risco. A pressão do gol e da rota ao vivo é mais forte do que a pressão de cobertura recente. Corredores retos são comparados após o corte dos primeiros 32 metros. As preferências nunca tornam o único candidato seguro inelegível. As rotas de fuga contornam a coordenação. Recalcule as preferências apenas para novos destinos, sem introduzir temporizadores extras ou substituir o movimento ativo.
+
+`tests/coordination.test.cjs` cobre separação, cruzamento de corredores, propriedade, isolamento de domínio, cobertura observada, expiração, serialização, estado limitado, reivindicações pausadas, cancelamento manual, alternativas limitadas e configurações desabilitadas. `tests/coordination-probe.js` é executado em `scenarios/treasure_islands` em um perfil isolado 0 A.D. 0.28.0. Ele inicia dois esquadrões terrestres e dois navais, verifica o estado de grupos distintos, áreas de destino separadas, progresso de exploração, cobertura e liberação manual de reivindicações. Nunca envie sondas.
+
 <!-- documentation-tooling:start -->
 
 ## Design da documentação

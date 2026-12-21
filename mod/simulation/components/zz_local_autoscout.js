@@ -40,7 +40,7 @@ var LocalAutoScout = {
 				return false;
 		return true;
 	},
-	"chooseTarget": function(origin, size, circular, visibility, isSuitable, blocked, reserved, minimumDistance = 10, frontierMargin = 0, mode = "balanced", frontierRequired = true)
+	"chooseTarget": function(origin, size, circular, visibility, isSuitable, blocked, reserved, minimumDistance = 10, frontierMargin = 0, mode = "balanced", frontierRequired = true, preference)
 	{
 		const step = this.gridStep;
 		const inside = (x, z) => x >= 12 && z >= 12 && x <= size - 12 && z <= size - 12 &&
@@ -67,7 +67,7 @@ var LocalAutoScout = {
 					continue;
 				const travel = mode === "distant" ? 2 * size * size - distance : distance;
 				const score = travel / (1 + unknown * (mode === "nearby" ? 0 : 0.12)) +
-					(reserved[key] ? size * size * 2 : 0);
+					(reserved[key] ? size * size * 2 : 0) + (preference ? preference(x, z) * size * size * 4 : 0);
 				if (score < bestScore)
 				{
 					best = { "x": x, "z": z, "key": key };
@@ -75,6 +75,11 @@ var LocalAutoScout = {
 				}
 			}
 		return best;
+	},
+	"claimsFrontier": function(group)
+	{
+		return !!group.target && !group.target.key?.startsWith("rally:") && !group.riskEscape && !group.treasure &&
+			(!group.status || group.status === "exploring");
 	},
 	"createGroup": function(component, state = {})
 	{
@@ -180,10 +185,30 @@ Player.prototype.LocalAutoScoutTick = function()
 	}
 	if (typeof LocalScoutRisk !== "undefined")
 		LocalScoutRisk.scan(this, now);
-	const reserved = {};
-	for (const group of Object.values(this.localAutoScoutGroups || {}))
-		if (group.target)
-			reserved[group.target.key] = true;
+	if (typeof LocalScoutCoordination !== "undefined")
+		LocalScoutCoordination.updateCoverage(this, now);
+	const reserved = { "land": {}, "water": {} };
+	const reservations = {};
+	const releaseReservation = groupKey => {
+		const claim = reservations[groupKey];
+		if (!claim)
+			return;
+		if (reserved[claim.domain][claim.key] > 1)
+			--reserved[claim.domain][claim.key];
+		else
+			delete reserved[claim.domain][claim.key];
+		delete reservations[groupKey];
+	};
+	for (const [key, group] of Object.entries(this.localAutoScoutGroups || {}))
+	{
+		const member = LocalAutoScout.members(this, +key)[0];
+		const domain = member === undefined ? undefined : LocalAutoScout.domain(member, player);
+		if (domain && LocalAutoScout.claimsFrontier(group))
+		{
+			reserved[domain][group.target.key] = (reserved[domain][group.target.key] || 0) + 1;
+			reservations[key] = { "domain": domain, "key": group.target.key };
+		}
+	}
 
 	for (const groupKey of Object.keys(this.localAutoScoutGroups || {}))
 	{
@@ -197,6 +222,7 @@ Player.prototype.LocalAutoScoutTick = function()
 			const pathfinder = Engine.QueryInterface(SYSTEM_ENTITY, IID_Pathfinder);
 			return pathfinder.GetClearance(pathfinder.GetPassabilityClass(motion.GetPassabilityClassName()));
 		})) : 0;
+		const destinations = reserved[naval ? "water" : "land"];
 		const positions = entities.map(entity => Engine.QueryInterface(entity, IID_Position).GetPosition2D());
 		const position = {
 			"x": positions.reduce((sum, point) => sum + point.x, 0) / positions.length,
@@ -210,6 +236,7 @@ Player.prototype.LocalAutoScoutTick = function()
 			if (typeof LocalTreasures !== "undefined")
 				LocalTreasures.cancel(this, group, now);
 			group.status = "evading";
+			releaseReservation(groupKey);
 			continue;
 		}
 		if (group.riskRetryAt > now)
@@ -230,7 +257,10 @@ Player.prototype.LocalAutoScoutTick = function()
 			group.needsRefresh = false;
 		}
 		if (!exposed && typeof LocalTreasures !== "undefined" && LocalTreasures.update(this, group, entities, now))
+		{
+			releaseReservation(groupKey);
 			continue;
+		}
 		group.status = group.riskEscape ? "evading" : group.target?.key.startsWith("rally:") ? "regrouping" : "exploring";
 		if (group.lastPosition &&
 			(position.x - group.lastPosition.x) ** 2 + (position.y - group.lastPosition.y) ** 2 > 4)
@@ -260,8 +290,8 @@ Player.prototype.LocalAutoScoutTick = function()
 		if (group.target)
 		{
 			group.blocked[group.target.key] = now + 60000;
-			delete reserved[group.target.key];
 		}
+		releaseReservation(groupKey);
 		for (const key of Object.keys(group.blocked))
 			if (group.blocked[key] <= now)
 				delete group.blocked[key];
@@ -278,13 +308,15 @@ Player.prototype.LocalAutoScoutTick = function()
 			continue;
 		}
 		const visibility = (x, z) => range.GetLosVisibilityPosition(x, z, player);
+		const preference = !exposed && typeof LocalScoutCoordination !== "undefined" ?
+			LocalScoutCoordination.preference(this, +groupKey, entities, now) : undefined;
 		const target = LocalAutoScout.chooseTarget(position, terrain.GetMapSize(), range.GetLosCircular(),
 			visibility, (x, z) =>
 				(naval ? LocalAutoScout.safeWater(x, z, clearance, visibility, terrain, water) :
 					terrain.GetGroundLevel(x, z) > water.GetWaterLevel(x, z)) &&
 				(territory.GetOwner(x, z) === 0 || !diplomacy.IsEnemy(territory.GetOwner(x, z))) &&
 				(!risk || LocalScoutRisk.routeSafe(risk, x, z)),
-			group.blocked, reserved, naval ? radius + 4 : 10, clearance, exposed ? "nearby" : group.mode || "balanced", !exposed);
+			group.blocked, exposed ? {} : destinations, naval ? radius + 4 : 10, clearance, exposed ? "nearby" : group.mode || "balanced", !exposed, preference);
 		if (!target)
 		{
 			// Danger may expire or move. Retain automation while no safe route is known.
@@ -310,7 +342,11 @@ Player.prototype.LocalAutoScoutTick = function()
 		group.target = target;
 		group.lastPosition = position;
 		group.lastProgress = now;
-		reserved[target.key] = true;
+		if (!exposed)
+		{
+			destinations[target.key] = (destinations[target.key] || 0) + 1;
+			reservations[groupKey] = { "domain": naval ? "water" : "land", "key": target.key };
+		}
 		LocalAutoScout.moveGroup(this, entities, target);
 	}
 };

@@ -59,3 +59,9 @@ Osasuna berreskuratzen edo arriskua saihesten duen unitate batek ez du biltzen. 
 Begiratu gertuko etsai armatuak ikusgai dauden edo azken esploratzaileen kalteak. Taldea gaituta egongo da zain dagoen bitartean eta berriro saiatzen da mehatxu bat mugitzen denean, ezkutatu egin denean edo gogoratutako eremu bat iraungi ondoren. Kutxa bat eskura daiteke baina baztertu egin daiteke bere ibilbideak arriskua zeharkatzen duelako. Eskuzko komando natiboek beti hartzen dute kontrola berehala.
 
 AutoExplorer aukerak modu independentean desgaitzen ditu kalteen memoria eta etsaien saihestea ikusgai. Memoria lehenetsia 120 segundo eta 48 metrokoa da; ikusgai dauden etsaiek 24 metroko marjina lortzen dute arma-eremutik haratago, baita aztarnaren sakea ere. Jaitsi balio hauek pasabide estuetarako, nahi izanez gero. Memoria desgaitzeak bere erregistroak garbitzen ditu. Sendatzaile batengana berreskuratzeak lehentasuna izaten du eta esplorazio-berme hauek ez dute desbideratzen.
+
+## Taldeek ibilbide edo eremu bat partekatzen dute oraindik
+
+Sortu esplorazio-aktibazio bereiziak; elkarrekin aktibatzen diren unitateak mugimendu-domeinu bakoitzeko talde berekoak dira. Lehorreko eta uretako eskuadroiak banan-banan koordinatzen dira. Handitu nahi duzun bereizketa edo estaldura memoria AutoExplorer aukeretan eremu bereizketa sendoagoa nahi baduzu.
+
+Ezaugarriak helmuga eta korridore osagarriak nahiago ditu lurralde esklusiboa erreserbatu gabe. Pasabide estuak, muga seguru mugatuak, bertako bide-bilaketak eta segurtasun-ihesak gainjar daitezke oraindik. Mugitzen ari den talde batek hobespen eguneratuak hartzen ditu hurrengo helmuga aukeratzerakoan. Pausatutako taldeek zuzeneko erreklamazioak kaleratzen dituzte, eta dagoeneko ikusitako posizioak estaldura memorian geratzen dira iraungi arte. Ibilbide osagarriak desgaitzeak memoria hori garbitzen du eta aurreko bideratze-hobespenak berrezartzen ditu.

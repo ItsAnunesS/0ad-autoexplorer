@@ -89,3 +89,22 @@ Explorers reject destinations and straight waypoint segments that cross danger c
 Manual commands and healer recovery retain priority and their native movement behavior. The safeguards apply to exploration, not to orders you give manually or to the healer retreat route. Change the thresholds or disable either safeguard if a narrow passage remains blocked. Changing the memory duration affects new damage records; the radius applies to existing records too.
 
 Risk checks use currently visible enemies within 192 meters of active explorers, up to 64 threat areas per movement domain, and at most 64 remembered damage areas per player. Damage locations are merged in 32-meter cells. The checks are conservative heuristics for waypoint selection. Native pathfinding still handles terrain and obstacles and may bend a route; these checks do not guarantee survival or predict unseen reinforcements.
+
+## Complementary squad routes
+
+Start exploration separately for each squad you want to coordinate. Units activated together remain one squad per movement domain. Different land squads prefer different areas; naval squads coordinate with other naval squads independently. The feature is enabled by default in AutoExplorer options.
+
+| Setting | Default | Allowed values |
+| --- | --- | --- |
+| Desired exploration separation | 96 meters | 48 to 240 meters |
+| Recent coverage memory | 90 seconds | 15 to 300 seconds |
+
+New destinations prefer areas away from other squads' goals and straight route corridors. Recent positions visited by other squads receive a smaller avoidance preference. A squad does not penalize its own trail. The first 32 meters of each planned corridor are excluded from corridor comparison, allowing groups to leave the same base. Goals still influence area selection there.
+
+These are preferences rather than exclusive territories. If only one safe frontier or narrow passage is available, squads may share it instead of stopping. Existing routing modes still apply. Coordination does not split a squad, merge squads, reveal hidden terrain, or guarantee zero overlap. Native pathfinding can curve around obstacles and use shared passages.
+
+Danger checks, native evasion, healer recovery, and manual commands retain priority. Exposed squads ignore coordination while escaping. Squads that pause for healing, regrouping, danger, or treasure collection release their live frontier claims; recently observed coverage remains until expiry. Treasure ownership and collection reservations keep their existing behavior.
+
+Disable complementary routes to remove area and corridor preferences and clear coverage memory. The older exact-destination avoidance remains. Changes apply when the next destination is planned, without constantly interrupting moving squads. Coverage duration changes affect new or refreshed samples. Separation changes affect the next destination choice.
+
+Coverage samples actual owned explorer positions once per simulation second in 48-meter cells, with at most 256 records per player and a separate group identity in each record. Expired records disappear automatically. Coverage memory records observed positions, not unvisited destinations. Coordination never reads enemy metadata or hidden terrain.

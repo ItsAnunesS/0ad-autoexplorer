@@ -59,3 +59,9 @@ Una unitat que recuperi la salut o que evadi el perill no recull. Un altre equip
 Comproveu si hi ha enemics armats visibles a prop o danys recents a l'explorador. L'equip es manté activat mentre espera i torna a intentar-ho després que una amenaça es mogui, s'amagui o caduqui una àrea recordada. Es pot accedir a un cofre però rebutjat perquè el seu recorregut creua perill. Les ordres manuals natives sempre prenen el control immediatament.
 
 Les opcions d'Explorer automàtic desactiven de manera independent la memòria de danys i l'evitació visible de l'enemic. La memòria per defecte és de 120 segons i 48 metres; els enemics visibles aconsegueixen un marge de 24 metres més enllà de l'abast de l'arma més l'espai lliure de la petjada. Baixeu aquests valors per a passatges estrets si voleu. La desactivació de la memòria esborra els seus registres. La recuperació a un curandero té prioritat i no es redirigeix ​​per aquestes garanties d'exploració.
+
+## Els equips encara comparteixen una ruta o una àrea
+
+Crea activacions d'exploració separades; les unitats activades juntes pertanyen al mateix equip per domini de moviment. Els equips de terra i d'aigua es coordinen per separat. Augmenteu la separació o la memòria de cobertura desitjada a les opcions de l'Explorer automàtic si voleu una separació d'àrea més forta.
+
+La funció prefereix destinacions i corredors complementaris sense reservar un territori exclusiu. Els passatges estrets, les fronteres segures limitades, la recerca de camins autòctons i les fuites de seguretat encara poden superposar-se. Un equip en moviment adopta preferències actualitzades a la seva propera opció de destinació. Els equips en pausa alliberen reclamacions en directe, mentre que les posicions ja observades romanen a la memòria de cobertura fins al seu venciment. La desactivació de les rutes complementàries esborra aquesta memòria i es restaura les preferències d'encaminament anteriors.

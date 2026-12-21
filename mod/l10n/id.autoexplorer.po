@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "Bawaan: 85%. Harus melebihi ambang batas mundur; kombinasi yang tidak valid menggunakan default."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "Default: 90 detik. Hindari area yang baru dijelajahi yang dikunjungi oleh regu lain. Catatan kedaluwarsa secara otomatis dan dihapus ketika koordinasi dinonaktifkan."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "Standar: 96 meter. Lebih memilih tujuan yang jauh dari tujuan regu lain dan koridor rute; jalur bersama tetap mungkin dilakukan."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "Pasukan yang berbeda lebih memilih area eksplorasi yang terpisah. Pasukan darat dan air berkoordinasi secara independen; keselamatan dan perintah manual menjadi prioritas."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "Nonaktifkan retret penyembuh otomatis"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "Nonaktifkan pengumpulan harta karun otomatis"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "Nonaktifkan rute pasukan pelengkap"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "Pasukan milik dan penduduk desa mundur ke penyembuh yang kompatibel, lalu melanjutkan perintah mereka sebelumnya. Perintah manual mengesampingkan pemulihan selama sepuluh detik."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "Memori cakupan terkini dalam hitungan detik"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "Memulihkan kesehatan"
 
@@ -190,6 +210,10 @@ msgstr "Mundur pada persentase kesehatan"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "Mundur ke tabib"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "Pemisahan eksplorasi regu dalam meter"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

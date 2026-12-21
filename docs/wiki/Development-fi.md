@@ -80,6 +80,16 @@ Puhtaat ympyrä- ja segmenttitestit vahvistavat jokaisen ryhmän jäsenen ehdott
 
 `tests/risk.test.cjs` kattaa näkyvyysrajat, omistajuuden, hyökkäysyhteensopivuuden, jalanjäljet, reitin ylitykset, pakenemisen, odottamisen, vanhenemisen, tilarajat, sarjoituksen ja aarteen keskeytyksen. `tests/risk-probe.js` toimii `random/mainland`:llä eristetyssä 0 A.D. 0.28.0 -profiilissa. Se käyttää kahta ratsuväkeä ja todellista vihollisen puolustustornia, tarkistaa alkuperäisen havaitsemisen, turvalliset ryhmän kohteet tai odottamisen, vahingoittaa muistia, vanhenemista ja osittaisen manuaalisen peruutuksen. Älä koskaan lähetä antureita.
 
+## Täydentävät reittisopimukset
+
+`mod/simulation/components/zz_local_scout_coordination.js` rakentaa ohimeneviä verkkotunnuskohtaisia ​​reittiasetuksia muiden omistamien ryhmien aktiivisista rajakohteista ja nykyisistä paikoista. Parantuminen, kiertäminen, uudelleenryhmittäminen, aarre, estetty, virheellinen ja ulkomaalainen jäsen ei saa esittää eläviä rajavaatimuksia. Tarkan määränpään varaukset lasketaan erikseen maalle ja vedelle. Päällekkäisiä varauksia ei saa menettää, kun yksi joukkue suunnittelee uudelleen.
+
+Jaettu etsintäajastin ottaa näytteitä todellisista tutkimuspaikoista kerran sekunnissa ryhmäkohtaisiin 48 metrin soluihin. Pelaajan tila sisältää enintään 256 tavallista peittotietuetta, deterministisen vanhenemisen ja häädön sekä seuraavan näyteajan. Säilytä tallennettu tila; vanhat asetukset ilman koordinointikenttiä käyttävät dokumentoituja oletusasetuksia. Koordinoinnin poistaminen käytöstä tyhjentää kattavuuden ja sen näytemääräajan.
+
+Rajasuunnittelija soveltaa koordinointia vasta näkyvyyden, maaston, omistajuuden, esteen ja riskien tarkistusten jälkeen. Reaaliaikainen tavoite- ja reittipaine on vahvempi kuin viimeaikainen peittopaine. Suoria käytäviä verrataan niiden ensimmäisten 32 metrin trimmauksen jälkeen. Asetukset eivät koskaan tee ainoasta turvallisesta ehdokkaasta kelpaamattomia. Pakoreitit ohittavat koordinoinnin. Laske asetukset uudelleen vain uusille kohteille ottamatta käyttöön ylimääräisiä ajastimia tai ohittamatta aktiivista liikettä.
+
+`tests/coordination.test.cjs` kattaa erottamisen, risteyskäytävien, omistajuuden, verkkotunnuksen eristämisen, havaitun kattavuuden, vanhenemisen, serialisoinnin, rajoitetun tilan, keskeytetyt vaatimukset, manuaalisen peruutuksen, rajoitetut vaihtoehdot ja käytöstä poistetut asetukset. `tests/coordination-probe.js` toimii `scenarios/treasure_islands`:llä eristetyssä 0 A.D. 0.28.0 -profiilissa. Se käynnistää kaksi maa- ja kaksi laivastoryhmää, tarkistaa erillisen ryhmän tilan, erilliset kohdealueet, etsintäprosessin, kattavuuden ja manuaalisen vaatimuksen vapauttamisen. Älä koskaan lähetä antureita.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentaatiosuunnittelu

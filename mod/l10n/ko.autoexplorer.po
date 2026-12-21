@@ -64,12 +64,28 @@ msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use
 msgstr "기본값: 85%. 후퇴 임계값을 초과해야 합니다. 잘못된 조합에는 기본값이 사용됩니다."
 
 msgctxt "Auto Explorer"
+msgid "Default: 90 seconds. Avoid recently explored areas visited by other squads. Records expire automatically and are cleared when coordination is disabled."
+msgstr "기본값: 90초. 다른 분대가 최근에 탐험한 지역을 피하세요. 기록은 자동으로 만료되며 조정이 비활성화되면 지워집니다."
+
+msgctxt "Auto Explorer"
+msgid "Default: 96 meters. Prefer destinations away from other squads' goals and route corridors; shared passages remain possible."
+msgstr "기본값: 96미터. 다른 분대의 목표와 경로 통로에서 떨어진 목적지를 선호합니다. 공유 통로는 여전히 가능합니다."
+
+msgctxt "Auto Explorer"
+msgid "Different squads prefer separate exploration areas. Land and water squads coordinate independently; safety and manual orders take priority."
+msgstr "각기 다른 분대는 별도의 탐험 지역을 선호합니다. 육상 및 해상 분대는 독립적으로 협력합니다. 안전과 수동 주문이 우선입니다."
+
+msgctxt "Auto Explorer"
 msgid "Disable automatic healer retreat"
 msgstr "자동 힐러 퇴각 비활성화"
 
 msgctxt "Auto Explorer"
 msgid "Disable automatic treasure collection"
 msgstr "자동 보물 수집 비활성화"
+
+msgctxt "Auto Explorer"
+msgid "Disable complementary squad routes"
+msgstr "보완적인 분대 경로 비활성화"
 
 msgctxt "Auto Explorer"
 msgid "Disable danger memory"
@@ -160,6 +176,10 @@ msgid "Owned troops and villagers retreat to a compatible healer, then resume th
 msgstr "소유한 병력과 주민은 호환되는 힐러에게 후퇴한 후 이전 명령을 재개합니다. 수동 주문은 10초 동안 복구보다 우선 적용됩니다."
 
 msgctxt "Auto Explorer"
+msgid "Recent coverage memory in seconds"
+msgstr "최근 적용 범위 메모리(초)"
+
+msgctxt "Auto Explorer"
 msgid "Recovering health"
 msgstr "건강 회복"
 
@@ -190,6 +210,10 @@ msgstr "체력 비율로 후퇴"
 msgctxt "Auto Explorer"
 msgid "Retreating to a healer"
 msgstr "치료사에게 후퇴"
+
+msgctxt "Auto Explorer"
+msgid "Squad exploration separation in meters"
+msgstr "미터 단위의 분대 탐사 분리"
 
 msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"

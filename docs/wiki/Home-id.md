@@ -43,6 +43,8 @@ Pengumpulan harta karun otomatis diaktifkan untuk penjelajah aktif. Seorang angg
 
 Memori kerusakan dan penilaian risiko musuh yang terlihat membantu penjelajah menghindari area berbahaya dan jalan memutar harta karun. Keduanya dapat dikonfigurasi dalam opsi AutoExplorer. Jika tidak ada tujuan aman yang diketahui, regu menunggu dan mencoba lagi alih-alih mengakhiri eksplorasi.
 
+Rute pelengkap membantu regu terpisah mencakup area yang berbeda. Pasukan darat dan air berkoordinasi secara independen menggunakan tujuan mereka saat ini, koridor rute, dan pergerakan yang baru-baru ini diamati. Koordinasi diaktifkan secara default, dengan pemisahan dan cakupan memori yang dapat dikonfigurasi; jalur sempit dan batas aman yang terbatas masih dapat dibagi.
+
 ## Bahasa dokumentasi
 
 Bahasa Inggris adalah dokumentasi default dan kanonik. Pemilih bahasa menyediakan tujuh topik dokumentasi yang sama dalam bahasa Inggris AS dan 27 terjemahan lokal yang didukung oleh mod, termasuk bahasa Inggris British. Edisi Wiki menggunakan daftar lokal di `docs/wiki-locales.json`, diperiksa berdasarkan katalog mod sebenarnya. Halaman tidak otomatis berpindah berdasarkan GitHub atau bahasa game Anda.

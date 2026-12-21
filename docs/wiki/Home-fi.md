@@ -43,6 +43,8 @@ Automaattinen aarteenkeruu on käytössä aktiivisille tutkimusmatkailijoille. R
 
 Vahinkomuisti ja näkyvä vihollisen riskinarviointi auttavat tutkijoita välttämään vaarallisia alueita ja aarrekiertoteitä. Molemmat ovat määritettävissä AutoExplorerin asetuksissa. Jos turvallista tunnettua määränpäätä ei ole, ryhmä odottaa ja yrittää uudelleen sen sijaan, että lopettaisi tutkimisen.
 
+Täydentävät reitit auttavat erillisiä ryhmiä kattamaan eri alueita. Maa- ja vesijoukot koordinoivat itsenäisesti nykyisiä määränpäitään, reittikäytäviä ja viimeaikaista havaittua liikettä. Koordinointi on oletusarvoisesti käytössä konfiguroitavalla erotus- ja peittomuistilla; kapeita käytäviä ja rajoitettuja turvarajoja voidaan edelleen jakaa.
+
 ## Dokumentaatiokielet
 
 Englanti on oletus- ja kanoninen dokumentaatio. Kielenvalitsin tarjoaa samat seitsemän dokumentaatioaihetta Yhdysvaltain englanniksi ja kaikki modin tukemat 27 käännösaluetta, mukaan lukien brittienglanti. Wikiversiot käyttävät `docs/wiki-locales.json`:n alueluetteloa, joka on verrattu todellisiin mod-luetteloihin. Sivut eivät vaihdu automaattisesti GitHubin tai pelin kielen perusteella.

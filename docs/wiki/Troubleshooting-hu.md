@@ -59,3 +59,9 @@ Az egészségét helyreállító vagy a veszélyt elkerülő egység nem gyűjt.
 Ellenőrizze a közelben látható fegyveres ellenségeket vagy a közelmúltbeli felfedezői sérüléseket. Az osztag engedélyezve marad várakozás közben, és újra próbálkozik, ha egy fenyegetés elmozdul, elrejtőzik vagy egy emlékezett terület lejár. Egy ládát lehet elérni, de el lehet utasítani, mert az útvonala veszélyt jelent. A natív kézi parancsok mindig azonnal átveszik az irányítást.
 
 Az AutoExplorer opciói egymástól függetlenül letiltják a sérülésmemóriát és a látható ellenséges elkerülést. A memória alapértelmezés szerint 120 másodperc és 48 méter; A látható ellenségek 24 méteres mozgásteret kapnak a fegyverek hatótávolságán túl, plusz lábnyomot. Csökkentse ezeket az értékeket szűk járatoknál, ha szükséges. A memória letiltása törli a rekordokat. A gyógyító felépülés elsőbbséget élvez, és ezek a feltárási biztosítékok nem irányítják át.
+
+## Az osztagok továbbra is osztoznak egy útvonalon vagy területen
+
+Hozzon létre külön feltárási aktiválásokat; az együtt aktivált egységek mozgástartományonként ugyanahhoz az osztaghoz tartoznak. A szárazföldi és vízi osztagok külön koordinálnak. Növelje a kívánt elválasztási vagy lefedettségi memóriát az AutoExplorer beállításaiban, ha erősebb területleválasztást szeretne.
+
+A funkció a kiegészítő úti célokat és folyosókat részesíti előnyben exkluzív terület lefoglalása nélkül. A szűk átjárók, a korlátozott biztonságos határok, a natív útkeresés és a biztonsági menekülési útvonalak továbbra is átfedhetik egymást. A mozgó osztag frissített beállításokat alkalmaz a következő úti célnál. A szüneteltetett osztagok élő követeléseket engednek el, míg a már megfigyelt pozíciók a lefedettség memóriájában maradnak a lejáratig. A kiegészítő útvonalak letiltása törli a memóriát, és visszaállítja a korábbi útválasztási beállításokat.

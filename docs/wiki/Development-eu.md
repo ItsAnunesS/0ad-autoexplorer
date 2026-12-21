@@ -80,6 +80,16 @@ Zirkulu eta segmentu proba hutsak taldekide bakoitzak proposatutako korridore zu
 
 `tests/risk.test.cjs`-k ikusgarritasun-mugak, jabetza, erasoen bateragarritasuna, aztarnak, bide-gurutzeak, ihesa, itxarotea, iraungitzea, egoera-mugak, serializazioa eta altxorraren etenaldia biltzen ditu. `tests/risk-probe.js` `random/mainland` 0 A.D. 0.28.0 profil isolatu batean exekutatzen da. Bi zalditeria eta benetako etsaien defentsa-dorre bat erabiltzen ditu, bertako detekzioa, talde-helmuga seguruak edo itxarotea egiaztatzen ditu, memoria kaltetu, iraungipena eta eskuzko baliogabetze partziala. Inoiz ez bidali zundak.
 
+## Ibilbide-kontratu osagarriak
+
+`mod/simulation/components/zz_local_scout_coordination.js` domeinu bakoitzeko ibilbide-hobespen iragankorrak eraikitzen ditu jabetzako beste taldeen muga-helmuga aktiboetatik eta uneko posizioetatik. Sendatzea, saihestea, birtaldekatzea, altxorra, blokeatuta, baliogabea eta atzerriko kideek ez dute zuzeneko muga-erreklamaziorik izan behar. Helmuga zehatzeko erreserbak lur eta uretarako independenteki zenbatzen dira. Erreserba bikoiztuak ez dira galdu behar talde batek berriro planifikatzen duenean.
+
+Partekatutako esplorazio-tenporizadoreak benetako esplorazio-posizioak lagintzen ditu segundoan behin talderako 48 metroko zeluletan. Jokalari-egoerak gehienez 256 estaldura-erregistro arrunt ditu, iraungitze deterministikoa eta desalojoa eta hurrengo lagin-denbora. Gorde egoera gorde; koordinazio-eremurik gabeko ezarpen zaharrek dokumentatutako lehenetsiak erabiltzen dituzte. Koordinazioa desgaituz gero, estaldura eta bere lagin-epea garbitzen dira.
+
+Muga-planifikatzaileak koordinazioa aplikatzen du ikusgarritasuna, lursaila, jabetza, blokeatutako bideak eta arrisku-kontrolak egin ondoren. Zuzeneko helburuen eta ibilbideen presioa indartsuagoa da azken estalduraren presioa baino. Korridore zuzenak lehen 32 metro moztu ondoren konparatzen dira. Hobespenek ez dute inoiz hautagai seguru bakarra hautagarri bihurtzen. Ihes-bideak saihestu egiten dira koordinazioa. Kalkulatu hobespenak helmuga berrietarako soilik, tenporizadore gehigarririk sartu gabe edo mugimendu aktiboa gainditu gabe.
+
+`tests/coordination.test.cjs`-k bereizketa, korridoreak zeharkatzea, jabetza, domeinuaren isolamendua, behatutako estaldura, iraungitzea, serializazioa, mugatutako egoera, pausatutako erreklamazioak, eskuzko ezeztapena, alternatiba mugatuak eta desgaitutako ezarpenak biltzen ditu. `tests/coordination-probe.js` `scenarios/treasure_islands` 0 A.D. 0.28.0 profil isolatu batean exekutatzen da. Lehorreko bi eta bi itsas kuadrilla abiarazten ditu, talde-egoera desberdinak, helmuga-eremu bereiziak, esplorazioaren aurrerapena, estaldura eta eskuzko erreklamazio-oharra egiaztatzen ditu. Inoiz ez bidali zundak.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentazio diseinua

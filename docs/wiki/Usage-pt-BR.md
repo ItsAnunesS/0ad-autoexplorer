@@ -91,3 +91,22 @@ Os exploradores rejeitam destinos e trajetos diretos até os pontos de passagem 
 Os comandos manuais e o recuo para cura mantêm a prioridade e seu comportamento de movimento nativo. As salvaguardas se aplicam à exploração, não às ordens que você dá manualmente ou ao caminho até o curandeiro. Altere os limites ou desative qualquer uma das salvaguardas se uma passagem estreita permanecer bloqueada. Alterar a duração da memória afeta novos registros de danos; o raio também se aplica aos registros existentes.
 
 As verificações de risco usam inimigos atualmente visíveis a até 192 metros de exploradores ativos, até 64 áreas de ameaça por tipo de exploração e no máximo 64 áreas de dano lembradas por jogador. Os locais dos danos são mesclados em células de 32 metros. As verificações são heurísticas conservadoras para escolha dos pontos de passagem. O pathfinding nativo ainda lida com terrenos e obstáculos e pode curvar o percurso; essas verificações não garantem a sobrevivência nem prevêem reforços invisíveis.
+
+## Rotas complementares entre esquadrões
+
+Ative a exploração separadamente para cada esquadrão que deseja coordenar. Unidades ativadas juntas continuam no mesmo grupo por tipo de movimentação. Esquadrões terrestres dividem áreas entre si; os navais fazem o mesmo de forma independente. O recurso vem ativado nas opções do AutoExplorer.
+
+| Configuração | Padrão | Valores permitidos |
+| --- | --- | --- |
+| Separação desejada entre áreas | 96 metros | 48 a 240 metros |
+| Memória das áreas percorridas | 90 segundos | 15 a 300 segundos |
+
+Os novos destinos levam em conta os objetivos e os corredores de rota dos outros esquadrões. Áreas percorridas recentemente por outros grupos também recebem uma preferência menor. O próprio rastro não prejudica o esquadrão. Os primeiros 32 metros de cada corredor são ignorados nessa comparação para permitir a saída de uma base compartilhada; os destinos continuam influenciando a divisão das áreas.
+
+A divisão é uma preferência, sem territórios exclusivos. Em passagens estreitas ou quando existe apenas uma fronteira segura, os esquadrões podem compartilhar o caminho e continuar explorando. Os modos de exploração continuam válidos. A coordenação mantém os grupos existentes e usa informações próprias; ela não garante ausência total de sobreposição. O cálculo de caminhos do jogo pode contornar obstáculos e usar passagens compartilhadas.
+
+Perigo, fuga, recuo para cura e ordens manuais têm prioridade. Esquadrões em fuga ignoram a coordenação. Grupos pausados para cura, reagrupamento, perigo ou coleta liberam suas reservas temporárias de fronteira. As posições já observadas continuam na memória até expirar. As reservas e a coleta de tesouros mantêm o comportamento existente.
+
+Desativar rotas complementares remove as preferências por áreas e corredores e limpa a memória de cobertura. A prevenção anterior de destinos exatamente iguais permanece. As alterações entram na próxima escolha de destino, sem interromper constantemente unidades em movimento. A duração da memória passa a valer para registros novos ou renovados; a separação vale na próxima escolha de destino.
+
+Uma vez por segundo de simulação, o mod registra as posições reais dos exploradores próprios em células de 48 metros, com até 256 registros por jogador. Cada registro identifica o grupo e expira automaticamente. A memória considera posições observadas, não destinos ainda não visitados. A coordenação não consulta dados de inimigos nem terrenos ocultos.
