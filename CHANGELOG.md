@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.3.0...v0.4.0) (2026-12-21)
+
+### Features
+
+* add Scout Ship exploration with separate naval squads ([66c393d](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/66c393dc4c40c8a113dbc6146653759ae1de7a25))
+
 ## [0.3.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.2.0...v0.3.0) (2026-12-21)
 
 ### Features
