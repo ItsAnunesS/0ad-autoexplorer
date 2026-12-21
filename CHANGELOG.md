@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.5.0...v0.6.0) (2026-12-21)
+
+### Features
+
+* collect visible treasures during exploration ([54de39f](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/54de39f25d9a17c408f73b4706445a807c8cad97))
+
 ## [0.5.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.4.0...v0.5.0) (2026-12-21)
 
 ### Features

@@ -1,6 +1,6 @@
 {
   "name": "local-autoscout",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "label": "Auto Explorer",
   "description": "Automatic scouting for owned cavalry and Scout Ships, individually or in separate land and naval squads. Manual commands take priority.",
   "dependencies": [
