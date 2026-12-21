@@ -1,0 +1,26 @@
+[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR)
+
+# Wiki do Auto Explorer
+
+O Auto Explorer adiciona exploração automática para a cavalaria do jogador no **0 A.D. 0.28.0**. Envie uma unidade para explorar ou várias juntas em grupo. Este é um mod independente da comunidade, com licença MIT.
+
+## Comece aqui
+
+- [Instalação](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pt-BR): instale o mod e ative suas dependências.
+- [Como usar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR): explore sozinho, forme grupos e retome o controle manual.
+- [Atualizações automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pt-BR): integração opcional com o launcher do Flatpak no Linux.
+- [Solução de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-BR): botão ausente, incompatibilidade e exploração interrompida.
+- [Tradução](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pt-BR): idiomas do jogo e páginas traduzidas da Wiki.
+- [Desenvolvimento](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR): arquitetura, testes, contribuições e releases.
+
+## Comportamento esperado
+
+Somente a cavalaria do jogador pode explorar. Comerciantes montados ficam de fora. Em seleções mistas, apenas a cavalaria sai; as outras unidades mantêm suas ordens. Unidades ativadas juntas se deslocam em grupo e se reúnem quando necessário. Uma ordem manual cancela a exploração somente das unidades que a recebem.
+
+A exploração segue os limites do terreno já explorado, sem revelar informações ocultas. Água, terreno inacessível e inimigos podem impedir a exploração completa. O multijogador ainda não foi validado; os participantes precisariam usar o mesmo mod de simulação.
+
+## Idiomas da documentação
+
+O inglês é o idioma padrão e a referência da documentação. Os links no topo de cada página permitem alternar para português brasileiro. Os idiomas da Wiki são independentes dos 27 catálogos de tradução do jogo. As páginas não mudam automaticamente conforme o idioma do GitHub ou do jogo.
+
+[Releases](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) | [Código-fonte](https://github.com/ItsAnunesS/0ad-autoexplorer) | [Relatar um problema](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)

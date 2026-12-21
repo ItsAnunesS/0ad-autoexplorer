@@ -7,4 +7,11 @@ Describe the problem and the resulting behavior.
 - [ ] `npm run build`
 - [ ] Tested relevant behavior in 0 A.D. 0.28.0, or explained why this was not possible.
 
-Include relevant game logs and document any changes to saved-state compatibility.
+## Tests and documentation
+
+- [ ] Every code change adds meaningful automated tests, including regression coverage for fixes.
+- [ ] Updated affected existing documentation.
+- [ ] Updated relevant English Wiki sources in `docs/wiki/` and all their existing translations.
+- [ ] Arranged Wiki publication after merge to `master`; live pages must be verified before reporting publication complete.
+
+For documentation-only changes, mark runtime-specific items as not applicable and explain why. Include relevant game logs and document any changes to saved-state compatibility.

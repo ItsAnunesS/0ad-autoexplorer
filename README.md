@@ -5,6 +5,10 @@
 
 Automatic exploration for owned cavalry in **0 A.D. 0.28.0**. Send one horse to scout, or select several cavalry units to explore together as a squad.
 
+## Wiki
+
+The [GitHub Wiki](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki) provides installation, usage, updater, troubleshooting, development, and translation guides. English is the default, with [Brazilian Portuguese](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR) available through language links. The [versioned Wiki sources](docs/wiki/Home.md) are reviewed alongside code; see [CONTRIBUTING.md](CONTRIBUTING.md#wiki-sources-and-publication) for publication and translation maintenance. GitHub hosts the language editions as separate pages.
+
 ## Features
 
 - Cavalry-only activation, enforced in both the interface and simulation.
@@ -49,7 +53,7 @@ The exploration button and its help follow the game's selected language through 
 
 Catalogs cover all 27 translation locales distributed with the supported 0 A.D. 0.28.0 build: Catalan, Czech, German, Greek, British English, Spanish, Basque, Finnish, French, Galician, Hungarian, Indonesian, Italian, Japanese, Korean, Dutch, Polish, Brazilian Portuguese, European Portuguese, Russian, Slovak, Swedish, Turkish, Ukrainian, Vietnamese, Simplified Chinese, and Traditional Chinese. US English is the source language. This coverage refers to the supported release, not every partial translation available upstream.
 
-Initial translations need review by fluent speakers; automated checks verify coverage and integration, not linguistic quality. To contribute, edit `mod/l10n/<locale>.autoexplorer.po` and run the checks described in [CONTRIBUTING.md](CONTRIBUTING.md). Source message changes also require `npm run translations:extract` and updates to every catalog. The proper name Auto Explorer and the mod-selector metadata remain in English; 0 A.D. displays mod metadata verbatim. External updater commands and project documentation are also English.
+Initial translations need review by fluent speakers; automated checks verify coverage and integration, not linguistic quality. To contribute, edit `mod/l10n/<locale>.autoexplorer.po` and run the checks described in [CONTRIBUTING.md](CONTRIBUTING.md). Source message changes also require `npm run translations:extract` and updates to every catalog. The proper name Auto Explorer and the mod-selector metadata remain in English; 0 A.D. displays mod metadata verbatim. External updater commands and canonical project documentation are also English; translated Wiki pages are available separately.
 
 ## Compatibility and limitations
 
@@ -140,7 +144,7 @@ The initial feature release starts at `0.1.0`. The workflow updates `mod.json`, 
 
 ## Contributing and support
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md). Use the repository issue templates for bugs and feature requests.
+Every code change must add meaningful tests and update affected existing documentation plus the relevant Wiki pages and their translations. See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md). Use the repository issue templates for bugs and feature requests.
 
 ## License and attribution
 

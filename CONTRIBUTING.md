@@ -1,11 +1,11 @@
 # Contributing
 
-Use English for code, comments, documentation, commit messages, and source interface text. Translated gettext catalogs use their target languages.
+Use English for code, comments, documentation, commit messages, and source interface text. Translated gettext catalogs and Wiki pages use their target languages.
 
 ## Workflow
 
 1. Branch from `dev` using `feat/<topic>`, `fix/<topic>`, or `docs/<topic>`.
-2. Keep changes focused and preserve the behavior of normal game commands.
+2. Keep changes focused and preserve the behavior of normal game commands. Every code change must add meaningful automated tests and update both the affected existing documentation and the relevant Wiki pages, including their translations.
 3. Run `npm run check`, `npm test`, and `npm run build`.
 4. For simulation changes, test a real 0 A.D. 0.28.0 match. Include the map, selected units, and relevant logs in the pull request.
 5. Open a pull request against `dev`. Stable releases use a separate pull request from `dev` into `master`.
@@ -43,3 +43,32 @@ Use the native `translateWithContext("Auto Explorer", "Complete English message"
 `mod/l10n/` contains one UTF-8 PO catalog for each of the 27 translation locales shipped with 0 A.D. 0.28.0. English (United States) is the source language. After changing messages, run `npm run translations:extract`, update every PO file, and run all checks. `npm run check` rejects stale templates and missing, empty, fuzzy, duplicate, or obsolete messages. The native extraction configuration is `mod/l10n/messages.json`. `scripts/translations.py` records the release-specific locale baseline; verify it against the game when upgrading compatibility. GNU gettext `msgfmt --check` can provide an additional syntax check.
 
 Initial translations need review by fluent speakers. Preserve meaning, use natural game terminology, and keep the icon badge short. Code, documentation, updater CLI output, and the proper name Auto Explorer stay in English. The game's mod selector displays metadata descriptions verbatim; this is an upstream limitation, not a runtime tooltip.
+
+## Wiki sources and publication
+
+The GitHub Wiki uses English as its default and canonical language. `docs/wiki/` stores the reviewed page sources; `Home.md` is the English entry point. Brazilian Portuguese pages use the `-pt-BR` suffix. Every content page includes language links; `_Sidebar.md` and `_Footer.md` are shared. Use absolute Wiki URLs so links work both in source previews and on the published Wiki. Documentation translations are separate from in-game gettext catalogs.
+
+For every code change, add meaningful tests, update affected existing documentation, and edit the relevant English Wiki pages plus all their existing translations in the same pull request. Describe internal contracts or verification changes when no player-facing behavior changes. Review translated meaning rather than copying English into target-language pages. `tests/test_wiki.py` checks page coverage, language navigation, internal destinations, and documented game compatibility. These checks do not prove that prose is accurate or well translated.
+
+### Publish reviewed pages
+
+GitHub stores Wiki pages in a separate Git repository. The main repository's CI validates the page sources; it does not automatically publish them. Publication requires a maintainer with push access. Follow [GitHub's Wiki instructions](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages): enable the Wiki and create its first `Home` page in the authenticated web interface before cloning. A missing initial page can produce `Repository not found` even when the main repository exists.
+
+After the documentation change is merged into `master`, run the following from the main repository root. Choose a new temporary directory for the Wiki checkout, keep the current main-repository branch, and do not force-push either repository:
+
+```sh
+git clone git@github.com:ItsAnunesS/0ad-autoexplorer.wiki.git /tmp/autoexplorer-wiki
+cp docs/wiki/*.md /tmp/autoexplorer-wiki/
+git -C /tmp/autoexplorer-wiki diff --check
+git -C /tmp/autoexplorer-wiki diff
+```
+
+Review changes before publishing. Preserve unrelated Wiki edits; reconcile any differences with the versioned sources first. Copying does not remove renamed or retired pages, so review such removals explicitly. Then publish the reviewed files:
+
+```sh
+git -C /tmp/autoexplorer-wiki add -- '*.md'
+git -C /tmp/autoexplorer-wiki commit -m "docs: synchronize reviewed wiki pages"
+git -C /tmp/autoexplorer-wiki push origin HEAD
+```
+
+If no files changed, no commit is needed. Verify the live English Home page, its Portuguese counterpart, the sidebar, and navigation to changed pages. Report any authentication or initialization blocker rather than claiming source-only edits were published. Keep Wiki content under the project's MIT License. Direct Wiki edits must be brought back into `docs/wiki/` before the next publication so a later copy does not overwrite them.

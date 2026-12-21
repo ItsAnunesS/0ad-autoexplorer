@@ -2,7 +2,7 @@
 
 ## Scope and language
 
-These instructions apply only to this repository. Target-language gettext catalogs are the exception to the English language rule. Use English for all code, comments, commands, source UI messages, documentation, commits, issues, and pull requests.
+These instructions apply only to this repository. Target-language gettext catalogs and translated Wiki pages are the exceptions to the English language rule. Use English for all code, comments, commands, source UI messages, documentation, commits, issues, and pull requests.
 
 ## Architecture
 
@@ -12,6 +12,7 @@ These instructions apply only to this repository. Target-language gettext catalo
 - `tests/`: Node unit tests, archive tests, and a real-engine probe that must never ship.
 - `scripts/`: validation, reproducible packaging, and release metadata preparation.
 - `updater/`: optional Linux Flatpak launcher integration; never include host updater code in the game mod archive.
+- `docs/wiki/`: canonical, reviewed Wiki sources; English is the default, with locale-suffixed translations.
 
 The `zz_` prefix is intentional: extensions load after the game components and session commands they extend. Reuse the game's native movement and formation APIs. Do not copy or replace large upstream components.
 
@@ -55,3 +56,11 @@ After CI creates a release commit, fetch it and synchronize `dev` with `master` 
 ## Localization
 
 Use native contextual translation for every runtime UI message. Keep source messages in English and translations in target-language PO catalogs. Do not concatenate grammatical fragments or add localization to deterministic simulation code. Follow the localization workflow and release-specific locale baseline documented in [CONTRIBUTING.md](CONTRIBUTING.md). New or changed messages must update the template and all catalogs, and pass the coverage checks. Never ship localization test probes.
+
+## Required tests and documentation for every code change
+
+Every code change must include new meaningful automated tests for the changed behavior or contract. Bug fixes must add regression coverage. Extend existing suites when appropriate; do not add tests that merely repeat implementation details, weaken assertions, or mark required tests as skipped to pass CI.
+
+Every code change must also update the affected existing documentation and the relevant Wiki pages in `docs/wiki/` in the same change. For internal changes, document relevant contracts, constraints, or verification procedures. Update all existing translated counterparts alongside the canonical English pages. Keep the README, contribution guidelines, Wiki, and actual behavior consistent. Include notable changes in the changelog through the established automatic release workflow.
+
+After stable changes reach `master`, publish the reviewed Wiki sources to the separate GitHub Wiki repository and verify the live pages using the procedure in CONTRIBUTING.md. Do not report the Wiki as updated when only its source files were changed. If authentication or Wiki initialization blocks publication, complete and commit the reviewable sources, then report the precise blocker. Documentation-only changes do not need artificial runtime tests; run the Wiki checks and required repository verification.
