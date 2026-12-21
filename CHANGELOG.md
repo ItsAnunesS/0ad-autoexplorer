@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.1.1...v0.2.0) (2026-12-21)
+
+### Features
+
+* add safe automatic updates to Flatpak launcher ([58b9585](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/58b958500ef866ad97c0dd33818030427f362318))
+
 ## [0.1.1](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.1.0...v0.1.1) (2026-12-21)
 
 ### Bug Fixes
