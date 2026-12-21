@@ -35,3 +35,29 @@ The mod never reveals hidden terrain or reads hidden water depths or enemy owner
 Native pathfinding handles coastlines, obstacles, and connected routes. Unreachable destinations are temporarily blocked and another target is tried. The mod does not embark, unload, fish, or trade automatically, guarantee complete coverage, or guarantee a scout's survival. A Scout Ship may already carry passengers; exploration does not change them.
 
 If a scout stops unexpectedly, see [Troubleshooting](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-en-GB).
+
+## Automatic recovery
+
+Open the native game options and select the AutoExplorer category. Recovery is enabled by default for owned healable troops and villagers, including units that are not exploring. At or below 30% health, a unit runs toward the nearest compatible own healer and waits within healing range. The healer keeps its normal behavior; the mod never steals an allied healer or replaces a healer's manual orders.
+
+At 85% health, the unit resumes its saved order queue, such as gathering, building, movement, or combat. An explorer rejoins its original squad instead. Change both percentages or disable recovery in the options. The resume limit must exceed the retreat limit; invalid combinations use 30% and 85%.
+
+Without a healer when damage occurs, the unit keeps its current orders. If its healer disappears after retreat begins, it seeks another; if none remains, it waits until one becomes available or you give a manual order. A manual command cancels recovery and takes priority for ten seconds. Recovery reacts to damage events and enabling the feature; it does not continually scan idle armies. Native pathfinding still determines whether a healer is reachable. Recovery cannot guarantee survival.
+
+## Exploration modes and status
+
+The mode button cycles the entire selected active squad through these modes. Selecting one squad member changes that squad; separate land and naval squads remain separate. The options category sets the default for new squads.
+
+| Mode | Routing preference |
+| --- | --- |
+| Balanced | nearby frontiers weighted by surrounding unexplored space. |
+| Nearby | closest known frontier to cover the surrounding area first. |
+| Long distance | farther known frontiers to expand scouting sooner. |
+
+Modes change destination preference, not movement speed, visibility, or terrain eligibility. Cavalry still stays on land and Scout Ships on water. The AUTO tooltip reports exploring, regrouping, evading danger, waiting for another route, or no reachable frontier. A healing icon reports retreating, recovering health, or waiting for a healer for selected recovering units.
+
+## Discovery notices
+
+Active explorers can report food, fish, wood, stone, metal, and visible enemy civic centers in local chat, with map coordinates. Disable these notices in AutoExplorer options. Only entities currently visible within an explorer's vision qualify; fogged and hidden entities are not inspected. Notices are local to the player, not messages sent to opponents.
+
+The first scan establishes a baseline. Subsequent scans run every two simulation seconds, merge resources of the same kind within 128-meter grid cells, prioritize enemy centers, and emit at most one notice every fifteen seconds. Discoveries during the cooldown are merged without a delayed flood. The record is capped at 1,024 areas per player. Notices mean first observation by active explorers, not necessarily a resource the player has never seen before.

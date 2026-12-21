@@ -39,3 +39,11 @@ Mod honek ez du pantailaren eskalatzea, leiho modua, kontrolatzaileak edo GPU au
 ## Erregistroak eta laguntza
 
 Linux Flatpak profil estandarrean, erregistroak normalean `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/` azpian daude. Ibilbide pertsonalizatuak desberdinak izan daitezke. Berrikusi erregistroak partekatu aurretik eta kendu datu pertsonalak. Erabili [arazo txantiloiak](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) txosten erreproduzigarriak egiteko.
+
+## Zauritutako unitate batek ez du atzera egiten edo ez da berriro egiten
+
+Egiaztatu AutoExplorer aukerak, osasun atalaseak eta sendatzaile batek unitate hori senda dezakeen. Eskuzko komandoek erretiroa kentzen dute hamar segundoz. Berreskuratzea ez da sendatzaile bateragarririk gabe hasten. Bertako korrika eta bide-bilaketak erabiltzen ditu, beraz, sendatzaile heldu ezinik edo lanpetuta batek sendatzea atzeratu dezake. Errekuperazioan sendatzaile guztiak desagertzen badira, unitateak itxaron egiten du; berehala kontrola hartzeko agindua eman. Gordetako lana konfiguratutako berreskuratze-atalasea igaro ondoren bakarrik hasiko da. Berreskuratzea desgaituz gero, gordetako zereginak hasiko dira.
+
+## Jakinarazpen gehiegi edo ustekabeko esplorazio-bide
+
+Desgaitu aurkikuntza-oharrak edo aukeratu beste modu lehenetsi bat AutoExplorer aukeretan. Modu komandoak talde aktibo bat elkarrekin aldatzen du; bere tresna-informazioa uneko hobespenak erakusten ditu. Distantzia luzeko bideratzeak urrunago dauden mugak hobesten ditu eta ezin du debekatutako lurrik zeharkatu edo ezkutuko informazioa agerian utzi.

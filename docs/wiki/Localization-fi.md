@@ -42,3 +42,7 @@ Jokaisella sisältösivulla on linkki sen englanninkieliseen painokseen ja aihee
 Kun lisäät mod-kieltä, päivitä Wikin kieliasetusluettelo, käännä kaikki seitsemän dokumentaation aihetta ja päivitä sivun navigointi, kielen valitsin ja sivupalkki. Wiki-testeissä verrataan kattavuutta todellisiin mod-luetteloihin, vahvistetaan kohteet ja tekniset esimerkit sekä hylätään puuttuvat kieliversiot. Kun vaihdat sivua, päivitä jokainen olemassa oleva käännös ennen julkaisua. Alkuperäiset automaattiset käännökset tarvitsevat sujuvan puhujan tarkastelun. automaattiset tarkastukset varmistavat rakenteen ja kattavuuden, eivät merkityksen tai terminologian.
 
 Lähde- ja julkaisuohjeet: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Palautus, tilat ja löydöt
+
+Alkuperäisten asetusten luokka, tutkimisen tila, tilatunnisteet, palautuksen tila ja etsintäilmoitukset käyttävät samoja kontekstuaalisia luetteloita kuin tutkimuskomento. Säilytä nimetyt koordinaattipaikkamerkit tarkasti, kun käännät ilmoituksia. Konfigurointiavaimet, verkkokomentotunnisteet ja simuloinnin tilakoodit pysyvät englanninkielisinä; ne eivät ole käyttäjälle suunnattuja tarroja.

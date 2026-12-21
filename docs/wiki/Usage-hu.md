@@ -35,3 +35,29 @@ A mod soha nem tár fel rejtett terepet, és nem olvassa be a rejtett vízmélys
 A natív útkeresés kezeli a partvonalakat, az akadályokat és a kapcsolódó útvonalakat. Az elérhetetlen célállomásokat ideiglenesen blokkolja, és másik célpontot próbál ki. A mod nem száll be, nem rak ki, nem horgászik vagy kereskedik automatikusan, nem garantálja a teljes lefedettséget, és nem garantálja a felderítő túlélését. Egy cserkészhajó már szállíthat utasokat; a feltárás nem változtat rajtuk.
 
 Ha a felderítő váratlanul leáll, lásd a [Hibaelhárítás](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-hu) részt.
+
+## Automatikus helyreállítás
+
+Nyissa meg a natív játékbeállításokat, és válassza az AutoExplorer kategóriát. A helyreállítás alapértelmezés szerint engedélyezve van a tulajdonban lévő gyógyítható csapatok és falusiak számára, beleértve a nem felfedező egységeket is. 30%-os vagy az alatti állapotnál az egység a legközelebbi kompatibilis saját gyógyító felé fut, és a gyógyulási tartományon belül vár. A gyógyító megtartja szokásos viselkedését; a mod soha nem lop el egy szövetséges gyógyítót, és nem helyettesíti a healer kézi parancsait.
+
+85%-os életerőnél az egység folytatja a mentett parancssort, például gyülekezés, építés, mozgás vagy harc. Ehelyett egy felfedező újra csatlakozik az eredeti osztaghoz. Módosítsa mindkét százalékot, vagy tiltsa le a helyreállítást a lehetőségek között. A folytatási határnak meg kell haladnia a visszavonulási határt; az érvénytelen kombinációk 30%-ot és 85%-ot használnak.
+
+Károsodás esetén gyógyító nélkül az egység megtartja aktuális parancsait. Ha gyógyítója a visszavonulás megkezdése után eltűnik, mást keres; Ha egyik sem marad, akkor megvárja, amíg elérhető lesz, vagy kézi parancsot ad. A kézi parancs megszakítja a helyreállítást, és tíz másodpercig elsőbbséget élvez. A helyreállítás a káreseményekre és a funkció engedélyezésére reagál; nem vizsgálja folyamatosan a tétlen hadseregeket. A natív útkeresés továbbra is meghatározza, hogy a gyógyító elérhető-e. A felépülés nem garantálja a túlélést.
+
+## Felfedezési módok és állapot
+
+A mód gomb a teljes kiválasztott aktív osztagot végigpörgeti ezeken a módokon. Egy osztagtag kiválasztása megváltoztatja az osztagot; külön szárazföldi és tengeri osztagok külön maradnak. Az opciós kategória az új osztagok alapértelmezett értékét adja meg.
+
+| mód | Útválasztási preferencia |
+| --- | --- |
+| Kiegyensúlyozott | közeli határok, amelyeket a környező feltáratlan tér súlyoz. |
+| A közelben | a legközelebbi ismert határ, hogy először lefedje a környező területet. |
+| Távolsági | távolabbi ismert határok, hogy hamarabb kiterjesszék a cserkészetet. |
+
+A módok megváltoztatják az úti cél preferenciáját, nem pedig a mozgási sebességet, a láthatóságot vagy a domborzati alkalmasságot. A lovasság továbbra is a szárazföldön marad, a cserkészhajók pedig a vízen. A AUTO eszköztipp a feltárásról, az átcsoportosításról, a veszély elkerüléséről, a másik útvonalra való várakozásról vagy az elérhető határ hiányáról számol be. A gyógyító ikon a visszavonulásról, az egészség helyreállításáról vagy a gyógyítóra várásról számol be a kiválasztott gyógyuló egységeknél.
+
+## Felfedezési megjegyzések
+
+Az aktív felfedezők bejelenthetik ételt, halat, fát, követ, fémet és látható ellenséges civil központokat a helyi csevegésben, térképkoordinátákkal. Tiltsa le ezeket a figyelmeztetéseket az AutoExplorer beállításainál. Csak a felfedező víziójában jelenleg látható entitások jogosultak; a ködös és rejtett entitásokat nem vizsgálják. Az értesítések a játékosra vonatkoznak, nem az ellenfélnek küldött üzenetek.
+
+Az első vizsgálat meghatározza az alapvonalat. A további szkennelések két szimulációs másodpercenként futnak, 128 méteres rácscellákon belül egyesítik az azonos típusú erőforrásokat, rangsorolják az ellenséges központokat, és tizenöt másodpercenként legfeljebb egy értesítést adnak ki. A lehűlés alatti felfedezéseket késleltetett árvíz nélkül egyesítik. A rekord korlátja játékosonként 1024 terület. A megjegyzések az aktív felfedezők első megfigyelését jelentik, nem feltétlenül olyan erőforrást, amelyet a játékos még soha nem látott.

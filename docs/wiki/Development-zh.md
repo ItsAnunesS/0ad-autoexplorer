@@ -54,6 +54,14 @@ npm run build
 
 请参阅[存储库说明](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 和[贡献指南](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)。
 
+## 恢复和发现合约
+
+`mod/simulation/components/zz_local_recovery.js` 包装本机运行状况通知并验证同步设置命令。 AI 玩家在他们自己的设置命令启用恢复之前不会受到影响。当存在未决或正在恢复的单位时，恢复使用单独的共享 500 毫秒玩家计时器，每回合最多有 32 个新候选者。兼容的自身治疗师按实体 ID 排序，以确定距离关系。保存的本机订单队列是深拷贝；所有权、死亡、驻守、手动取消和编队离开必须保持控制边界。完全治愈的单位仍然有资格完成恢复，即使本地健康状况报告它们无法治愈。
+
+`mod/gui/options/zz_local_autoexplorer_options.js` 在本机选项被冻结之前附加一个类别。 `mod/gui/session/zz_local_recovery.js` 通过网络命令同步首选项，添加模式和恢复状态 UI，并翻译完整消息。模拟代码绝不能直接读取本地首选项。重放回放不会发布首选项命令。
+
+`mod/simulation/components/zz_local_scout_notifications.js` 查询附近的身份，但在检查实体元数据之前检查实际可见性。资源单元和通知限制是可序列化的玩家状态。发现是提供信息的，不能驱动隐藏状态路由。 `tests/recovery.test.cjs` 涵盖恢复、恢复、手动优先级、验证、序列化、模式和发现隐私。 `tests/recovery-probe.js` 在隔离的配置文件中检查 `random/mainland` 上的真实治疗者撤退、本地治疗和自动订单恢复。让探针远离发布档案。
+
 <!-- documentation-tooling:start -->
 
 ## 文档设计

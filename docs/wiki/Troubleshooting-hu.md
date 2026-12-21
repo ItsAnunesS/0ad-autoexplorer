@@ -39,3 +39,11 @@ Ez a mod nem konfigurálja a kijelző méretezését, az ablakmódot, az illeszt
 ## Naplók és támogatás
 
 A szabványos Linux Flatpak profilon a naplók általában a `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/` alatt találhatók. Az egyéni útvonalak eltérőek lehetnek. Megosztás előtt tekintse át a naplókat, és távolítsa el a személyes adatokat. A reprodukálható jelentésekhez használja a [probléma sablonokat](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose).
+
+## A sebesült egység nem vonul vissza, és nem folytatja tevékenységét
+
+Ellenőrizze az AutoExplorer beállításait, az egészségügyi küszöbértékeket, és azt, hogy egy saját gyógyító meg tudja-e gyógyítani az egységet. A kézi parancsok tíz másodpercre elnyomják a visszavonulást. A felépülés nem kezdődik el kompatibilis gyógyító nélkül. Natív futást és útkeresést használ, így egy elérhetetlen vagy elfoglalt gyógyító késleltetheti a gyógyulást. Ha a gyógyulás során minden gyógyító eltűnik, az egység vár; adjon ki parancsot az irányítás azonnali átvételére. A mentett munka csak a konfigurált helyreállítási küszöb után folytatódik. A helyreállítás letiltása folytatja a mentett feladatokat.
+
+## Túl sok észrevétel vagy váratlan felfedezési útvonal
+
+Tiltsa le a felderítési értesítéseket, vagy válasszon másik alapértelmezett módot az AutoExplorer beállításainál. A mód parancs együtt váltja az aktív osztagot; elemleírása mutatja az aktuális beállításokat. A távolsági útvonalak a távolabbi ismert határokat részesítik előnyben, és nem léphetnek át tiltott terepen, és nem tárhatnak fel rejtett információkat.

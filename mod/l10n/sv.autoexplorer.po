@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "AUTO"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "Gäller nyaktiverade trupper. Ändra en aktiv trupp med dess lägesknapp."
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "Balanserad"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "Kavalleriet utforskar på land; Scoutskepp utforskar vatten i separata grupper. Manuella kommandon har prioritet."
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "Ändra utforskningsläge för hela truppen"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "Konfigurera utforskning och automatisk healerretreat."
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "Standardutforskningsläge"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "Standard: 30 %. Utan en kompatibel healer behåller enheten sina nuvarande order."
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "Standard: 85 %. Måste överskrida reträtttröskeln; ogiltiga kombinationer använder standardinställningarna."
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "Inaktivera automatisk healerretreat"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "Inaktivera upptäcktsmeddelanden"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "Undvika fara"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "Utforska automatiskt som grupp"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "Utforskare hittade fisk nära (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "Utforskare hittade mat nära (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "Utforskare hittade metall nära (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "Utforskare hittade sten nära (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "Utforskare hittade trä nära (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "Utforskare upptäckte ett fientligt medborgarcentrum nära (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "Utforska"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "Inaktiv"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "Långt avstånd"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "LÄGE"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "Närliggande"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "Ingen nåbar outforskad gräns"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "Endast utvalda kavalleri- och scoutfartyg utforskar; andra enheter håller sina order."
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "Ägda trupper och bybor drar sig tillbaka till en kompatibel healer och återupptar sedan sina tidigare order. Manuella beställningar åsidosätter återställning i tio sekunder."
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "Återhämta hälsa"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "Omgruppering"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "Rapportera synliga resursområden och fientliga medborgarcentra som upptäckts av aktiva upptäcktsresande. Meddelanden är grupperade för att begränsa chattbrus."
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "Återuppta till hälsoprocent"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "Retreat på hälsoprocent"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "Att retirera till en healer"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Avsluta automatisk utforskning"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "Väntar på en kompatibel healer"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "Väntar på en annan väg"

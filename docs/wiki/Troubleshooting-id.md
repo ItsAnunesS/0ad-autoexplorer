@@ -39,3 +39,11 @@ Mod ini tidak mengonfigurasi penskalaan tampilan, mode jendela, driver, atau pem
 ## Log dan dukungan
 
 Pada profil Linux Flatpak standar, log biasanya berada di bawah `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Jalur khusus dapat berbeda. Tinjau log sebelum membagikannya dan hapus data pribadi. Gunakan [template terbitan](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) untuk laporan yang dapat direproduksi.
+
+## Unit yang terluka tidak mundur atau melanjutkan
+
+Periksa opsi AutoExplorer, ambang batas kesehatan, dan apakah penyembuh sendiri dapat menyembuhkan unit tersebut. Perintah manual menekan mundur selama sepuluh detik. Pemulihan tidak dimulai tanpa penyembuh yang kompatibel. Ini menggunakan lari asli dan pencarian jalan, sehingga penyembuh yang tidak dapat dijangkau atau sibuk dapat menunda penyembuhan. Jika semua penyembuh hilang selama pemulihan, unit menunggu; mengeluarkan perintah untuk segera mengambil kendali. Pekerjaan yang disimpan dilanjutkan hanya setelah ambang batas pemulihan yang dikonfigurasi. Menonaktifkan pemulihan akan melanjutkan tugas yang disimpan.
+
+## Terlalu banyak pemberitahuan atau rute eksplorasi yang tidak terduga
+
+Nonaktifkan pemberitahuan penemuan atau pilih mode default lain di opsi AutoExplorer. Perintah mode mengubah skuad aktif bersama-sama; tooltipnya menunjukkan preferensi saat ini. Perutean jarak jauh lebih mengutamakan batas yang diketahui lebih jauh dan tidak dapat melintasi medan terlarang atau mengungkapkan informasi tersembunyi.

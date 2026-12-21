@@ -54,6 +54,14 @@ Hlavní úložiště uchovává zdroje Wiki pro kontrolu. Poté, co stabilní zm
 
 Viz [pokyny k úložišti](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) a [pokyny pro příspěvky](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Smlouvy o obnově a zjišťování
+
+`mod/simulation/components/zz_local_recovery.js` obaluje nativní oznámení o stavu a ověřuje příkazy synchronizovaných nastavení. Hráči AI nejsou ovlivněni, dokud jejich vlastní příkaz nastavení neumožní obnovu. Obnova používá samostatný sdílený 500 milisekundový časovač hráče, zatímco existují čekající nebo obnovující se jednotky, s maximálně 32 novými kandidáty na kolo. Kompatibilní vlastní léčitelé jsou seřazeny podle ID entity pro deterministické vzdálenosti. Uložené fronty nativních objednávek jsou hluboké kopie; vlastnictví, smrt, obsazení posádkou, ruční zrušení a odchod formace musí zachovat hranice kontroly. Plně vyléčené jednotky zůstávají způsobilé k dokončení obnovy, i když je přirozené zdraví hlásí jako neléčitelné.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` přidá jednu kategorii před zmrazením nativních voleb. `mod/gui/session/zz_local_recovery.js` synchronizuje předvolby prostřednictvím síťových příkazů, přidává uživatelské rozhraní pro režim a stav obnovení a překládá kompletní zprávy. Simulační kód nesmí nikdy přímo číst místní preference. Opakované přehrávání neodesílá příkazy předvoleb.
+
+`mod/simulation/components/zz_local_scout_notifications.js` se dotazuje na blízké identity, ale před kontrolou metadat entity zkontroluje skutečnou viditelnost. Buňky zdrojů a limity oznámení jsou serializovatelný stav přehrávače. Zjišťování je informační a nemůže řídit směrování ve skrytém stavu. `tests/recovery.test.cjs` pokrývá obnovu, obnovení, manuální prioritu, ověřování, serializaci, režimy a soukromí zjišťování. `tests/recovery-probe.js` kontroluje skutečný ústup léčitele, nativní léčení a automatické obnovení objednávky na `random/mainland` v izolovaném profilu. Udržujte sondy mimo archivy vydání.
+
 <!-- documentation-tooling:start -->
 
 ## Návrh dokumentace

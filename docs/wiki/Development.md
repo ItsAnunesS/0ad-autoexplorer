@@ -54,6 +54,14 @@ The main repository stores Wiki sources for review. After stable changes reach `
 
 See [repository instructions](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) and [contribution guidelines](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Recovery and discovery contracts
+
+`mod/simulation/components/zz_local_recovery.js` wraps native health notifications and validates synchronized settings commands. AI players are unaffected until their own settings command enables recovery. Recovery uses a separate shared 500-millisecond player timer while pending or recovering units exist, with at most 32 new candidates per turn. Compatible own healers are sorted by entity ID for deterministic distance ties. Saved native order queues are deep copies; ownership, death, garrisoning, manual cancellation, and formation departure must preserve control boundaries. Fully healed units remain eligible to finish recovery even though native health reports them as unhealable.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` appends one category before native options are frozen. `mod/gui/session/zz_local_recovery.js` synchronizes preferences through network commands, adds mode and recovery status UI, and translates complete messages. Simulation code must never read local preferences directly. Replay playback does not post preference commands.
+
+`mod/simulation/components/zz_local_scout_notifications.js` queries nearby identities but checks actual visibility before inspecting entity metadata. Resource cells and notification limits are serializable player state. Discovery is informational and cannot drive hidden-state routing. `tests/recovery.test.cjs` covers recovery, resumption, manual priority, validation, serialization, modes, and discovery privacy. `tests/recovery-probe.js` checks real healer retreat, native healing, and automatic order resumption on `random/mainland` in an isolated profile. Keep probes out of release archives.
+
 <!-- documentation-tooling:start -->
 
 ## Documentation design

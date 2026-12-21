@@ -39,3 +39,11 @@ Bản mod này không định cấu hình tỷ lệ hiển thị, chế độ c�
 ## Nhật ký và hỗ trợ
 
 Trên cấu hình Linux Flatpak tiêu chuẩn, nhật ký thường nằm dưới `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Đường dẫn tùy chỉnh có thể khác nhau. Xem lại nhật ký trước khi chia sẻ và xóa dữ liệu cá nhân. Sử dụng [mẫu vấn đề](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) để có các báo cáo có thể tái tạo.
+
+## Đơn vị bị thương không rút lui hoặc tiếp tục
+
+Kiểm tra các tùy chọn của AutoExplorer, ngưỡng sức khỏe và liệu người chữa bệnh của chính mình có thể chữa lành vết thương cho đơn vị đó hay không. Lệnh thủ công ngăn chặn việc rút lui trong mười giây. Quá trình phục hồi không bắt đầu nếu không có người chữa lành tương thích. Nó sử dụng tính năng chạy và tìm đường tự nhiên, vì vậy một người chữa bệnh không thể liên lạc được hoặc bận rộn có thể trì hoãn việc chữa lành. Nếu tất cả những người chữa lành biến mất trong quá trình phục hồi, đơn vị sẽ đợi; ra lệnh kiểm soát ngay lập tức. Công việc đã lưu chỉ tiếp tục sau ngưỡng khôi phục đã định cấu hình. Vô hiệu hóa khôi phục sẽ tiếp tục các tác vụ đã lưu.
+
+## Quá nhiều thông báo hoặc lộ trình khám phá bất ngờ
+
+Tắt thông báo khám phá hoặc chọn chế độ mặc định khác trong tùy chọn AutoExplorer. Lệnh chế độ thay đổi một đội đang hoạt động cùng nhau; chú giải công cụ của nó hiển thị các tùy chọn hiện tại. Định tuyến đường dài ưu tiên các biên giới được biết đến xa hơn và không thể vượt qua các địa hình bị cấm hoặc tiết lộ thông tin ẩn.

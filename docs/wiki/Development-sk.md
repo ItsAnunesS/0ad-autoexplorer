@@ -54,6 +54,14 @@ Hlavné úložisko ukladá zdroje Wiki na kontrolu. Keď stabilné zmeny dosiahn
 
 Pozrite si [pokyny k úložisku](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) a [pokyny pre príspevky](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Zmluvy o obnove a objavení
+
+`mod/simulation/components/zz_local_recovery.js` zabalí natívne zdravotné upozornenia a overí príkazy synchronizovaných nastavení. AI hráčov to neovplyvní, kým ich vlastný príkaz nastavení neumožní obnovenie. Obnova používa samostatný zdieľaný 500-milisekundový časovač hráča, kým existujú čakajúce alebo obnovujúce sa jednotky, s maximálne 32 novými kandidátmi na kolo. Kompatibilní vlastní liečitelia sú zoradení podľa ID entity pre deterministické vzdialenosti. Uložené natívne fronty objednávok sú hlboké kópie; vlastníctvo, smrť, posádka, manuálne zrušenie a odchod formácie musia zachovať hranice kontroly. Úplne vyliečené jednotky zostávajú spôsobilé na dokončenie obnovy, aj keď ich prirodzené zdravie hlási ako nevyliečiteľné.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` pridá jednu kategóriu pred zmrazením natívnych možností. `mod/gui/session/zz_local_recovery.js` synchronizuje preferencie prostredníctvom sieťových príkazov, pridáva používateľské rozhranie režimu a stavu obnovy a prekladá kompletné správy. Simulačný kód nikdy nesmie priamo čítať miestne preferencie. Opakované prehrávanie nezverejňuje príkazy preferencií.
+
+`mod/simulation/components/zz_local_scout_notifications.js` sa dotazuje na blízke identity, ale pred kontrolou metadát entity skontroluje skutočnú viditeľnosť. Bunky zdrojov a limity upozornení sú serializovateľné stavy prehrávača. Zisťovanie je informatívne a nemôže riadiť smerovanie v skrytom stave. `tests/recovery.test.cjs` pokrýva obnovu, obnovenie, manuálnu prioritu, overenie, serializáciu, režimy a súkromie zisťovania. `tests/recovery-probe.js` kontroluje skutočný ústup liečiteľa, natívne liečenie a automatické obnovenie objednávky na `random/mainland` v izolovanom profile. Udržujte sondy mimo archívov vydaní.
+
 <!-- documentation-tooling:start -->
 
 ## Návrh dokumentácie

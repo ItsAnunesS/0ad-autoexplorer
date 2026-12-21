@@ -42,3 +42,7 @@ Jede Inhaltsseite enthält einen Link zu ihrer englischen Ausgabe und zur Sprach
 Wenn Sie ein Mod-Gebietsschema hinzufügen, aktualisieren Sie das Wiki-Gebietsschema-Manifest, übersetzen Sie alle sieben Dokumentationsthemen und aktualisieren Sie die Seitennavigation, die Sprachauswahl und die Seitenleiste. Die Wiki-Tests vergleichen die Abdeckung mit den tatsächlichen Mod-Katalogen, validieren Ziele und technische Beispiele und lehnen fehlende Locale-Editionen ab. Wenn Sie eine Seite ändern, aktualisieren Sie vor der Veröffentlichung jede vorhandene Übersetzung. Erste automatisierte Übersetzungen müssen von Sprechern überprüft werden, die fließend sprechen; Automatisierte Prüfungen überprüfen Struktur und Abdeckung, nicht Bedeutung oder Terminologie.
 
 Quelle und Veröffentlichungshinweise: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Wiederherstellung, Modi und Entdeckungen
+
+Die Kategorie der nativen Optionen, der Erkundungsstatus, die Modusbezeichnungen, der Wiederherstellungsstatus und die Erkennungshinweise verwenden dieselben kontextbezogenen Kataloge wie der Erkundungsbefehl. Behalten Sie beim Übersetzen von Hinweisen benannte Koordinatenplatzhalter genau bei. Konfigurationsschlüssel, Netzwerkbefehlskennungen und Simulationsstatuscodes bleiben auf Englisch; Es handelt sich nicht um benutzerorientierte Etiketten.

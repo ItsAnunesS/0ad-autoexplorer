@@ -54,6 +54,14 @@ Repositori utama menyimpan sumber Wiki untuk ditinjau. Setelah perubahan stabil 
 
 Lihat [petunjuk repositori](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) dan [pedoman kontribusi](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Kontrak pemulihan dan penemuan
+
+`mod/simulation/components/zz_local_recovery.js` menggabungkan pemberitahuan kesehatan asli dan memvalidasi perintah pengaturan yang disinkronkan. Pemain AI tidak terpengaruh sampai perintah pengaturannya memungkinkan pemulihan. Pemulihan menggunakan pengatur waktu pemain 500 milidetik bersama yang terpisah saat ada unit yang menunggu atau memulihkan, dengan maksimal 32 kandidat baru per giliran. Penyembuh yang kompatibel diurutkan berdasarkan ID entitas untuk hubungan jarak deterministik. Antrean pesanan asli yang disimpan adalah salinan dalam; kepemilikan, kematian, penempatan pasukan, pembatalan manual, dan pemberangkatan formasi harus menjaga batas kendali. Unit yang telah sembuh total tetap memenuhi syarat untuk menyelesaikan pemulihan meskipun petugas kesehatan setempat melaporkan bahwa unit tersebut tidak dapat disembuhkan.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` menambahkan satu kategori sebelum opsi asli dibekukan. `mod/gui/session/zz_local_recovery.js` menyinkronkan preferensi melalui perintah jaringan, menambahkan UI mode dan status pemulihan, dan menerjemahkan pesan lengkap. Kode simulasi tidak boleh membaca preferensi lokal secara langsung. Pemutaran ulang tidak mengirimkan perintah preferensi.
+
+`mod/simulation/components/zz_local_scout_notifications.js` menanyakan identitas terdekat tetapi memeriksa visibilitas aktual sebelum memeriksa metadata entitas. Sel sumber daya dan batas notifikasi adalah status pemain yang dapat diserialkan. Penemuan bersifat informatif dan tidak dapat mengarahkan perutean keadaan tersembunyi. `tests/recovery.test.cjs` mencakup pemulihan, dimulainya kembali, prioritas manual, validasi, serialisasi, mode, dan privasi penemuan. `tests/recovery-probe.js` memeriksa retret penyembuh nyata, penyembuhan asli, dan dimulainya kembali pesanan otomatis di `random/mainland` dalam profil terisolasi. Jauhkan probe dari arsip rilis.
+
 <!-- documentation-tooling:start -->
 
 ## Desain dokumentasi

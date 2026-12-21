@@ -54,6 +54,14 @@ Ana depo, Wiki kaynaklarını incelenmek üzere saklar. Kararlı değişiklikler
 
 Bkz. [depo talimatları](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) ve [katkı yönergeleri](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Kurtarma ve keşif sözleşmeleri
+
+`mod/simulation/components/zz_local_recovery.js`, yerel sağlık bildirimlerini sarar ve senkronize edilmiş ayar komutlarını doğrular. AI oyuncuları, kendi ayar komutları kurtarmayı etkinleştirene kadar etkilenmez. Kurtarma, beklemede veya kurtarılan birimler mevcutken, tur başına en fazla 32 yeni adayla, ayrı bir paylaşılan 500 milisaniyelik oyuncu zamanlayıcısını kullanır. Uyumlu kendi şifacıları, deterministik mesafe bağları için varlık kimliğine göre sıralanır. Kaydedilen yerel sipariş kuyrukları derin kopyalardır; mülkiyet, ölüm, garnizon, manuel iptal ve oluşumun ayrılması kontrol sınırlarını korumalıdır. Tamamen iyileşmiş birimler, yerel sağlık onları iyileştirilemez olarak bildirse bile iyileşmeyi tamamlamaya hak kazanır.
+
+`mod/gui/options/zz_local_autoexplorer_options.js`, yerel seçenekler dondurulmadan önce bir kategori ekler. `mod/gui/session/zz_local_recovery.js`, ağ komutları aracılığıyla tercihleri ​​senkronize eder, mod ve kurtarma durumu kullanıcı arayüzünü ekler ve mesajların tamamını çevirir. Simülasyon kodu hiçbir zaman yerel tercihleri ​​doğrudan okumamalıdır. Tekrar oynatma tercih komutlarını göndermez.
+
+`mod/simulation/components/zz_local_scout_notifications.js` yakındaki kimlikleri sorgular ancak varlık meta verilerini incelemeden önce gerçek görünürlüğü kontrol eder. Kaynak hücreleri ve bildirim sınırları serileştirilebilir oynatıcı durumudur. Bulma bilgi amaçlıdır ve gizli durum yönlendirmesini yönlendiremez. `tests/recovery.test.cjs`, kurtarma, devam ettirme, manuel öncelik, doğrulama, serileştirme, modlar ve keşif gizliliğini kapsar. `tests/recovery-probe.js`, izole bir profilde `random/mainland`'de gerçek şifacı inzivasını, yerel iyileştirmeyi ve otomatik sipariş yeniden başlatılmasını kontrol eder. Probları sürüm arşivlerinin dışında tutun.
+
 <!-- documentation-tooling:start -->
 
 ## Dokümantasyon tasarımı

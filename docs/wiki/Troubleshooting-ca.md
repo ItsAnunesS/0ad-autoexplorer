@@ -39,3 +39,11 @@ Aquest mod no configura l'escala de la pantalla, el mode de finestra, els contro
 ## Registres i suport
 
 Al perfil estàndard de Linux Flatpak, els registres solen estar sota `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Els camins personalitzats poden variar. Revisa els registres abans de compartir-los i elimina les dades personals. Utilitzeu les [plantilles de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) per obtenir informes reproduïbles.
+
+## Una unitat ferida no es retira ni es reprèn
+
+Comproveu les opcions de l'Explorer automàtic, els llindars de salut i si un curador propi pot curar aquesta unitat. Les ordres manuals suprimeixen la retirada durant deu segons. La recuperació no comença sense un sanador compatible. Utilitza l'execució nativa i la recerca de camins, de manera que un sanador inabastable o ocupat pot retardar la curació. Si tots els curanderos desapareixen durant la recuperació, la unitat espera; emetre una ordre per prendre el control immediatament. El treball desat només es reprèn després del llindar de recuperació configurat. La desactivació de la recuperació reprendrà les tasques desades.
+
+## Massa avisos o rutes d'exploració inesperades
+
+Desactiveu els avisos de descobriment o trieu un mode predeterminat diferent a les opcions d'Explorer automàtic. L'ordre mode canvia un equip actiu junts; la seva descripció eina mostra les preferències actuals. Les rutes de llarga distància afavoreixen les fronteres conegudes més llunyanes i no poden travessar terrenys prohibits ni revelar informació oculta.

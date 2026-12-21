@@ -35,3 +35,29 @@ Mod nikdy neodhaľuje skrytý terén ani nečíta skryté hĺbky vody alebo nepr
 Natívne vyhľadávanie ciest zvláda pobrežia, prekážky a prepojené trasy. Nedosiahnuteľné destinácie sú dočasne zablokované a skúša sa iný cieľ. Mod sa nenaloďuje, nevykladá, neloví ani neobchoduje automaticky, nezaručuje úplné pokrytie ani nezaručuje prežitie skauta. Skautská loď už môže prepravovať cestujúcich; prieskum ich nezmení.
 
 Ak sa prieskumník neočakávane zastaví, pozrite si časť [Riešenie problémov](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-sk).
+
+## Automatické obnovenie
+
+Otvorte natívne možnosti hry a vyberte kategóriu AutoExplorer. Obnova je štandardne povolená pre vlastnené vyliečiteľné jednotky a dedinčanov, vrátane jednotiek, ktoré neskúmajú. Pri alebo pod 30 % zdravia jednotka beží k najbližšiemu kompatibilnému vlastnému liečiteľovi a čaká v dosahu liečenia. Liečiteľ si zachováva svoje normálne správanie; mod nikdy neukradne spojeneckého liečiteľa ani nenahradí manuálne príkazy liečiteľa.
+
+So zdravím 85% jednotka pokračuje vo svojom uloženom rade príkazov, ako je zhromažďovanie, budovanie, pohyb alebo boj. Prieskumník sa namiesto toho pripojí k pôvodnému tímu. Zmeňte obe percentá alebo zakážte obnovenie v možnostiach. Limit obnovenia musí prekročiť limit ústupu; neplatné kombinácie používajú 30 % a 85 %.
+
+Bez liečiteľa, keď dôjde k poškodeniu, jednotka zachováva svoje aktuálne rozkazy. Ak po začatí ústupu jeho liečiteľ zmizne, hľadá iného; ak žiadny nezostane, počká, kým nebude k dispozícii, alebo zadáte manuálny príkaz. Manuálny príkaz zruší obnovenie a má prioritu na desať sekúnd. Obnova reaguje na udalosti poškodenia a zapnutie funkcie; neustále nekontroluje nečinné armády. Natívne hľadanie cesty stále určuje, či je liečiteľ dosiahnuteľný. Zotavenie nemôže zaručiť prežitie.
+
+## Režimy a stav prieskumu
+
+Tlačidlo režimu cyklicky prechádza celým vybraným aktívnym tímom cez tieto režimy. Výber jedného člena družstva zmení toto družstvo; samostatné pozemné a námorné jednotky zostávajú oddelené. Kategória možností nastavuje predvolenú hodnotu pre nové jednotky.
+
+| Režim | Preferencia smerovania |
+| --- | --- |
+| Vyvážený | blízke hranice zaťažené okolitým neprebádaným priestorom. |
+| V blízkosti | najbližšia známa hranica, aby najprv pokryla okolitú oblasť. |
+| Veľká vzdialenosť | vzdialenejšie známe hranice, aby sa skauting rozšíril skôr. |
+
+Režimy menia preferenciu cieľa, nie rýchlosť pohybu, viditeľnosť alebo vhodnosť terénu. Kavaléria stále zostáva na súši a skautské lode na vode. Popis nástroja AUTO hlási skúmanie, preskupovanie, vyhýbanie sa nebezpečenstvu, čakanie na inú trasu alebo žiadnu dosiahnuteľnú hranicu. Ikona liečenia informuje o ústupe, obnove zdravia alebo čakaní na liečiteľa pre vybrané zotavujúce sa jednotky.
+
+## Oznámenia o objavení
+
+Aktívni prieskumníci môžu hlásiť jedlo, ryby, drevo, kameň, kov a viditeľné nepriateľské občianske centrá v miestnom chate so súradnicami mapy. Zakážte tieto upozornenia v možnostiach AutoExplorer. Kvalifikujú sa iba entity aktuálne viditeľné vo vízii prieskumníka; zahmlené a skryté entity sa nekontrolujú. Oznámenia sú miestne pre hráča, nie správy odoslané súperom.
+
+Prvý sken vytvorí základnú líniu. Následné skenovanie prebieha každé dve simulačné sekundy, spája zdroje rovnakého druhu v rámci 128-metrových mriežkových buniek, uprednostňuje nepriateľské centrá a vydáva maximálne jedno upozornenie každých pätnásť sekúnd. Objavy počas cooldownu sa zlúčia bez oneskorenej záplavy. Rekord je obmedzený na 1 024 oblastí na hráča. Oznámenia znamenajú prvé pozorovanie aktívnymi prieskumníkmi, nie nevyhnutne zdroj, ktorý hráč nikdy predtým nevidel.

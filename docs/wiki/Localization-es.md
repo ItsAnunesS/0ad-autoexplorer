@@ -42,3 +42,7 @@ Cada página de contenido enlaza con su edición en inglés y el selector de idi
 Al agregar una configuración regional mod, actualice el manifiesto de configuración regional Wiki, traduzca los siete temas de la documentación y actualice la navegación de la página, el selector de idioma y la barra lateral. Las pruebas Wiki comparan la cobertura con los catálogos de mods reales, validan destinos y ejemplos técnicos y rechazan las ediciones locales que faltan. Al cambiar una página, actualice todas las traducciones existentes antes de publicarlas. Las traducciones automáticas iniciales necesitan revisión por parte de hablantes fluidos; Los controles automatizados verifican la estructura y la cobertura, no el significado ni la terminología.
 
 Fuente e instrucciones de publicación: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Recuperación, modos y descubrimientos
+
+La categoría de opciones nativas, el estado de exploración, las etiquetas de modo, el estado de recuperación y los avisos de descubrimiento utilizan los mismos catálogos contextuales que el comando de exploración. Conserve los marcadores de posición de coordenadas con nombre exactamente al traducir avisos. Las claves de configuración, los identificadores de comandos de red y los códigos de estado de simulación permanecen en inglés; no son etiquetas orientadas al usuario.

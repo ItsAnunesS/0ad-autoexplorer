@@ -42,3 +42,7 @@ Každá stránka s obsahem odkazuje na své anglické vydání a na výběr jazy
 Při přidávání národního prostředí modu aktualizujte manifest národního prostředí Wiki, přeložte všech sedm témat dokumentace a aktualizujte navigaci na stránce, selektor jazyka a postranní panel. Wiki testy porovnávají pokrytí se skutečnými katalogy modů, ověřují cíle a technické příklady a odmítají chybějící edice národního prostředí. Při změně stránky aktualizujte před publikováním každý existující překlad. Počáteční automatizované překlady vyžadují kontrolu plynulými mluvčími; automatické kontroly ověřují strukturu a pokrytí, nikoli význam nebo terminologii.
 
 Zdroj a pokyny k publikaci: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Obnova, režimy a objevy
+
+Kategorie nativních voleb, stav prozkoumání, popisky režimů, stav obnovy a oznámení o zjišťování používají stejné kontextové katalogy jako příkaz prozkoumání. Zachovejte pojmenované zástupné symboly souřadnic přesně při překladu oznámení. Konfigurační klíče, identifikátory síťových příkazů a stavové kódy simulace zůstávají v angličtině; nejsou to štítky orientované na uživatele.

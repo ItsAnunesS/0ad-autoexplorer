@@ -54,6 +54,14 @@ In de hoofdopslagplaats worden Wiki-bronnen opgeslagen ter beoordeling. Nadat st
 
 Zie [repository-instructies](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) en [bijdragerichtlijnen](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Herstel- en ontdekkingscontracten
+
+`mod/simulation/components/zz_local_recovery.js` verwerkt systeemeigen gezondheidsmeldingen en valideert opdrachten voor gesynchroniseerde instellingen. AI-spelers worden niet beïnvloed totdat hun eigen instellingencommando herstel mogelijk maakt. Recovery maakt gebruik van een aparte gedeelde spelertimer van 500 milliseconden terwijl er eenheden in behandeling of herstellende zijn, met maximaal 32 nieuwe kandidaten per beurt. Compatibele eigen genezers worden gesorteerd op entiteits-ID voor deterministische afstandsbanden. Opgeslagen native orderwachtrijen zijn diepe kopieën; eigendom, dood, garnizoen, handmatige annulering en vertrek van de formatie moeten de controlegrenzen behouden. Volledig genezen eenheden blijven in aanmerking voor herstel, ook al meldt de plaatselijke gezondheidszorg dat ze niet te genezen zijn.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` voegt één categorie toe voordat de oorspronkelijke opties worden bevroren. `mod/gui/session/zz_local_recovery.js` synchroniseert voorkeuren via netwerkopdrachten, voegt een gebruikersinterface voor modus en herstelstatus toe en vertaalt volledige berichten. Simulatiecode mag lokale voorkeuren nooit rechtstreeks lezen. Bij herhaald afspelen worden geen voorkeursopdrachten geplaatst.
+
+`mod/simulation/components/zz_local_scout_notifications.js` voert zoekopdrachten uit naar nabijgelegen identiteiten, maar controleert de werkelijke zichtbaarheid voordat de metagegevens van de entiteit worden geïnspecteerd. Broncellen en meldingslimieten zijn serialiseerbare spelersstatussen. Discovery is informatief en kan geen routing met verborgen status aansturen. `tests/recovery.test.cjs` omvat herstel, hervatting, handmatige prioriteit, validatie, serialisatie, modi en ontdekkingsprivacy. `tests/recovery-probe.js` controleert retraite voor echte genezers, inheemse genezing en automatische hervatting van bestellingen op `random/mainland` in een geïsoleerd profiel. Houd sondes uit de release-archieven.
+
 <!-- documentation-tooling:start -->
 
 ## Documentatieontwerp

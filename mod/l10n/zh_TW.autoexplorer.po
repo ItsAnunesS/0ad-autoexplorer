@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "自動"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "適用於新啟動的小隊。使用模式按鈕更改活躍小隊。"
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "均衡"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "騎兵在陸地上探險；偵察船分成不同的組別探索水域。手動命令優先。"
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "改變整個小隊的探索模式"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "配置探索和自動治療撤退。"
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "預設探索模式"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "預設：30%。如果沒有相容的治療者，該單位將保持當前的命令。"
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "預設：85%。必須超過撤退門檻；無效組合使用預設值。"
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "禁用治療者自動撤退"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "禁用發現通知"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "躲避危險"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "編隊自動探索"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "探險家在 (%(x)s，%(z)s) 附近發現了魚。"
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "探險家在 (%(x)s，%(z)s) 附近發現了食物。"
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "探險家在 (%(x)s，%(z)s) 附近發現了金屬。"
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "探險家在 (%(x)s，%(z)s) 附近發現了石頭。"
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "探險家在 (%(x)s，%(z)s) 附近發現了木材。"
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "探險家在（%(x)s，%(z)s）附近發現了一個敵人的市政中心。"
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "探索"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "不活躍"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "長途"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "模式"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "附近"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "沒有可到達的未探索的邊界"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "只有選定的騎兵和偵察船才能探索；其他單位遵守命令。"
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "所屬部隊和村民撤退到相容的治療者處，然後恢復先前的命令。手動指令會覆蓋恢復十秒鐘。"
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "恢復健康"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "重組"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "報告活躍探險者發現的可見資源區域和敵方市政中心。通知被分組以限制聊天噪音。"
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "以健康百分比恢復"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "按健康百分比撤退"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "撤退到治療師那裡"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "停止自動探索"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "等待合適的治療師"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "等待另一條路線"

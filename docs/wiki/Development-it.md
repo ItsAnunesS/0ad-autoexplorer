@@ -54,6 +54,14 @@ Il repository principale memorizza le fonti Wiki per la revisione. Dopo che le m
 
 Vedi [istruzioni sul repository](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e [linee guida per il contributo](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Contratti di recupero e discovery
+
+`mod/simulation/components/zz_local_recovery.js` racchiude le notifiche di integrità native e convalida i comandi delle impostazioni sincronizzate. I giocatori IA non sono interessati finché il comando delle loro impostazioni non consente il ripristino. Il recupero utilizza un timer giocatore condiviso separato da 500 millisecondi mentre esistono unità in sospeso o in recupero, con un massimo di 32 nuovi candidati per turno. I propri guaritori compatibili sono ordinati per ID entità per legami di distanza deterministici. Le code degli ordini nativi salvati sono copie profonde; la proprietà, la morte, il presidio, la cancellazione manuale e la partenza della formazione devono preservare i confini del controllo. Le unità completamente guarite rimangono idonee a completare il recupero anche se la salute nativa le segnala come inguaribili.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` aggiunge una categoria prima che le opzioni native vengano congelate. `mod/gui/session/zz_local_recovery.js` sincronizza le preferenze tramite comandi di rete, aggiunge l'interfaccia utente della modalità e dello stato di ripristino e traduce i messaggi completi. Il codice di simulazione non deve mai leggere direttamente le preferenze locali. La riproduzione ripetuta non pubblica comandi di preferenza.
+
+`mod/simulation/components/zz_local_scout_notifications.js` interroga le identità vicine ma controlla la visibilità effettiva prima di ispezionare i metadati dell'entità. Le celle delle risorse e i limiti di notifica sono stati del giocatore serializzabili. L'individuazione è informativa e non può guidare il routing a stato nascosto. `tests/recovery.test.cjs` copre ripristino, ripresa, priorità manuale, convalida, serializzazione, modalità e privacy di rilevamento. `tests/recovery-probe.js` controlla la ritirata del guaritore reale, la guarigione nativa e la ripresa automatica degli ordini su `random/mainland` in un profilo isolato. Mantenere le sonde fuori dagli archivi delle versioni.
+
 <!-- documentation-tooling:start -->
 
 ## Progettazione della documentazione

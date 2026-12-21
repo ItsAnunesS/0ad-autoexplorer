@@ -54,6 +54,14 @@ Biltegi nagusiak Wiki iturriak gordetzen ditu berrikusteko. Aldaketa egonkorrak 
 
 Ikusi [biltegiaren argibideak](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) eta [ekarpen jarraibideak](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Berreskuratze eta aurkikuntza kontratuak
+
+`mod/simulation/components/zz_local_recovery.js` jatorrizko osasun jakinarazpenak biltzen ditu eta sinkronizatutako ezarpenen komandoak balioztatzen ditu. AI jokalariek ez dute eraginik beren ezarpenen komandoak berreskuratzea ahalbidetzen duen arte. Berreskuratzeak 500 milisegundoko jokalarien tenporizadore partekatu bat erabiltzen du zain dauden edo berreskuratzen diren unitateak dauden bitartean, gehienez 32 hautagai berrirekin txanda bakoitzeko. Berezko sendatzaile bateragarriak entitate IDaren arabera ordenatzen dira distantzia-lotura deterministikoetarako. Gordetako jatorrizko eskaera ilarak kopia sakonak dira; jabetzak, heriotzak, goarnizioak, eskuzko baliogabetzeak eta formazio-irteerak kontrol-mugak gorde behar ditu. Erabat sendatutako unitateek errekuperazioa amaitzeko eskubidea izaten jarraitzen dute, nahiz eta bertako osasunak sendaezinak direla jakinarazi.
+
+`mod/gui/options/zz_local_autoexplorer_options.js`k kategoria bat eransten du jatorrizko aukerak izoztu aurretik. `mod/gui/session/zz_local_recovery.js`-k sareko komandoen bidez hobespenak sinkronizatzen ditu, modua eta berreskuratze-egoera UI gehitzen ditu eta mezu osoak itzultzen ditu. Simulazio-kodeak ez ditu inoiz tokiko hobespenak zuzenean irakurri behar. Erreprodukzio-erreprodukzioak ez ditu hobespen komandoak argitaratzen.
+
+`mod/simulation/components/zz_local_scout_notifications.js`-k inguruko identitateak galdetzen ditu, baina benetako ikusgarritasuna egiaztatzen du entitatearen metadatuak ikuskatu aurretik. Baliabide-gelaxkak eta jakinarazpen-mugak jokalari serializagarriak dira. Aurkikuntza informatiboa da eta ezin du ezkutuko egoera-bideraketa gidatu. `tests/recovery.test.cjs`-k berreskuratzea, berrerabiltzea, eskuzko lehentasuna, baliozkotzea, serializazioa, moduak eta aurkikuntzaren pribatutasuna hartzen ditu. `tests/recovery-probe.js`-k egiaztatzen ditu sendatzaileen benetako erretiroa, jatorrizko sendaketa eta eskaera automatikoa berrezartzea `random/mainland`-n profil isolatu batean. Mantendu zundak kaleratze artxiboetatik kanpo.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentazio diseinua

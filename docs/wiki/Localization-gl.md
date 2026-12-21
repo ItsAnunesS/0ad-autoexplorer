@@ -42,3 +42,7 @@ Cada páxina de contido enlaza á súa edición en inglés e ao selector de idio
 Ao engadir unha configuración rexional modificada, actualiza o manifesto da configuración rexional Wiki, traduce os sete temas de documentación e actualiza a navegación da páxina, o selector de idioma e a barra lateral. As probas Wiki comparan a cobertura cos catálogos reais de modificacións, validan destinos e exemplos técnicos e rexeitan as edicións locais que faltan. Cando cambies unha páxina, actualiza todas as traducións existentes antes de publicalas. As traducións automáticas iniciais precisan a revisión por parte de falantes fluídos; comprobacións automatizadas verifican a estrutura e a cobertura, non o significado ou a terminoloxía.
 
 Orixe e instrucións de publicación: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Recuperación, modos e descubrimentos
+
+A categoría de opcións nativas, o estado de exploración, as etiquetas de modo, o estado de recuperación e os avisos de descubrimento usan os mesmos catálogos contextuais que o comando de exploración. Conserva os marcadores de posición de coordenadas nomeadas exactamente ao traducir avisos. As claves de configuración, os identificadores de comandos de rede e os códigos de estado da simulación permanecen en inglés; non son etiquetas orientadas ao usuario.

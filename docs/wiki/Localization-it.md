@@ -42,3 +42,7 @@ Ogni pagina di contenuto è collegata alla relativa edizione inglese e al selett
 Quando aggiungi una mod locale, aggiorna il manifest della locale Wiki, traduci tutti e sette gli argomenti della documentazione e aggiorna la navigazione della pagina, il selettore della lingua e la barra laterale. I test Wiki confrontano la copertura con i cataloghi mod effettivi, convalidano destinazioni ed esempi tecnici e rifiutano le edizioni locali mancanti. Quando cambi una pagina, aggiorna ogni traduzione esistente prima della pubblicazione. Le traduzioni automatizzate iniziali necessitano di revisione da parte di parlanti fluenti; i controlli automatizzati verificano la struttura e la copertura, non il significato o la terminologia.
 
 Fonte e istruzioni per la pubblicazione: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Recupero, modalità e scoperte
+
+La categoria delle opzioni native, lo stato di esplorazione, le etichette di modalità, lo stato di ripristino e gli avvisi di rilevamento utilizzano gli stessi cataloghi contestuali del comando di esplorazione. Conserva esattamente i segnaposto delle coordinate con nome durante la traduzione degli avvisi. Le chiavi di configurazione, gli identificatori dei comandi di rete e i codici di stato della simulazione rimangono in inglese; non sono etichette rivolte all'utente.

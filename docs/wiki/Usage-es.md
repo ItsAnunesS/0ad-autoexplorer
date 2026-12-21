@@ -35,3 +35,29 @@ El mod nunca revela terreno oculto ni lee profundidades de agua ocultas o propie
 La búsqueda de caminos nativa maneja costas, obstáculos y rutas conectadas. Los destinos inalcanzables se bloquean temporalmente y se intenta con otro objetivo. El mod no embarca, descarga, pesca ni comercia automáticamente, no garantiza una cobertura completa ni garantiza la supervivencia de un explorador. Un barco explorador ya puede transportar pasajeros; la exploración no los cambia.
 
 Si una exploración se detiene inesperadamente, consulte [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-es).
+
+## Recuperación automática
+
+Abra las opciones del juego nativo y seleccione la categoría AutoExplorer. La recuperación está habilitada de forma predeterminada para las tropas y los aldeanos curables de propiedad, incluidas las unidades que no están explorando. Con un 30 % de salud o menos, una unidad corre hacia el sanador compatible más cercano y espera dentro del rango de curación. El sanador mantiene su comportamiento normal; el mod nunca roba un sanador aliado ni reemplaza las órdenes manuales de un sanador.
+
+Con un 85% de salud, la unidad reanuda su cola de órdenes guardadas, como reunión, construcción, movimiento o combate. En su lugar, un explorador se reincorpora a su escuadrón original. Cambia ambos porcentajes o desactiva la recuperación en las opciones. El límite de currículum debe exceder el límite de retiro; las combinaciones no válidas utilizan 30% y 85%.
+
+Sin un sanador cuando ocurre daño, la unidad mantiene sus órdenes actuales. Si su sanador desaparece después de que comienza la retirada, busca otro; si no queda ninguno, espera hasta que haya uno disponible o usted dé una orden manual. Un comando manual cancela la recuperación y tiene prioridad durante diez segundos. La recuperación reacciona ante eventos de daño y habilita la función; no escanea continuamente a los ejércitos inactivos. La búsqueda de caminos nativos todavía determina si se puede localizar a un sanador. La recuperación no puede garantizar la supervivencia.
+
+## Modos y estado de exploración
+
+El botón de modo recorre todo el escuadrón activo seleccionado a través de estos modos. Seleccionar un miembro del escuadrón cambia ese escuadrón; Los escuadrones terrestres y navales separados permanecen separados. La categoría de opciones establece el valor predeterminado para los nuevos equipos.
+
+| Modo | Preferencia de ruta |
+| --- | --- |
+| Equilibrado | fronteras cercanas ponderadas por el espacio circundante inexplorado. |
+| Cercano | frontera conocida más cercana para cubrir primero el área circundante. |
+| Larga distancia | fronteras más lejanas y conocidas para expandir el escultismo más pronto. |
+
+Los modos cambian la preferencia de destino, no la velocidad de movimiento, la visibilidad o la elegibilidad del terreno. La caballería todavía permanece en tierra y los barcos de exploración en el agua. La información sobre herramientas AUTO informa sobre exploración, reagrupación, evasión de peligro, espera de otra ruta o ninguna frontera accesible. Un ícono de curación informa que las unidades seleccionadas en recuperación se están retirando, recuperando salud o esperando a un sanador.
+
+## Avisos de descubrimiento
+
+Los exploradores activos pueden informar sobre alimentos, peces, madera, piedras, metales y centros cívicos enemigos visibles en el chat local, con coordenadas del mapa. Deshabilite estos avisos en las opciones de AutoExplorer. Sólo califican las entidades actualmente visibles dentro de la visión de un explorador; Las entidades empañadas y ocultas no se inspeccionan. Los avisos son locales para el jugador, no mensajes enviados a los oponentes.
+
+La primera exploración establece una línea de base. Los escaneos posteriores se ejecutan cada dos segundos de simulación, fusionan recursos del mismo tipo dentro de celdas de cuadrícula de 128 metros, priorizan los centros enemigos y emiten como máximo un aviso cada quince segundos. Los descubrimientos durante el tiempo de reutilización se fusionan sin una inundación retrasada. El récord tiene un límite de 1.024 áreas por jugador. Los avisos significan la primera observación por parte de exploradores activos, no necesariamente un recurso que el jugador nunca haya visto antes.

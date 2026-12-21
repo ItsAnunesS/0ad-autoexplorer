@@ -35,3 +35,29 @@ O mod nunca revela terreno oculto ou lê profundidades de água ocultas ou propr
 O pathfinding nativo lida com costas, obstáculos e rotas conectadas. Os destinos inacessíveis são bloqueados temporariamente e outro alvo é tentado. O mod não embarca, descarrega, pesca ou negocia automaticamente, nem garante a exploração completa ou a sobrevivência do explorador. Um navio de reconhecimento já pode transportar passageiros; a exploração não os altera.
 
 Se um batedor parar inesperadamente, consulte [Solução de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-BR).
+
+## Recuperação automática
+
+Abra as opções nativas do jogo e selecione a categoria AutoExplorer. A recuperação é habilitada por padrão para tropas e aldeões curáveis, incluindo unidades que não estão explorando. Com 30% de vida ou menos, uma unidade corre em direção ao curandeiro compatível mais próximo e espera dentro do alcance de cura. O curandeiro mantém o seu comportamento normal; o mod nunca rouba um curandeiro aliado ou substitui as ordens manuais de um curandeiro.
+
+Com 85% da saúde, a unidade retoma a fila de ordens salvas, como coleta, construção, movimentação ou combate. Em vez disso, um explorador retorna ao seu esquadrão original. Altere ambas as porcentagens ou desative a recuperação nas opções. O limite de retomada deve ultrapassar o limite de retirada; combinações inválidas usam 30% e 85%.
+
+Sem um curandeiro quando ocorre dano, a unidade mantém suas ordens atuais. Se o seu curandeiro desaparecer após o início da retirada, ele procura outro; se não sobrar nenhum, ele espera até que um fique disponível ou você dê uma ordem manual. Um comando manual cancela a recuperação e tem prioridade por dez segundos. A recuperação reage aos danos recebidos e à ativação do recurso; não verifica continuamente exércitos ociosos. A descoberta de caminhos nativos ainda determina se um curandeiro é alcançável. A recuperação não pode garantir a sobrevivência.
+
+## Modos e status de exploração
+
+O botão de modo permite que todo o esquadrão ativo selecionado passe por esses modos. Selecionar um membro do esquadrão altera esse esquadrão; esquadrões terrestres e navais separados permanecem separados. A categoria de opções define o padrão para novos esquadrões.
+
+| Modo | Preferência de roteamento |
+| --- | --- |
+| Equilibrado | fronteiras próximas ponderadas pelo espaço circundante inexplorado. |
+| Arredores | fronteira conhecida mais próxima para cobrir primeiro a área circundante. |
+| Longa distância | fronteiras conhecidas mais distantes para ampliar o reconhecimento. |
+
+Os modos alteram a preferência de destino, não a velocidade de movimento, a visibilidade ou a elegibilidade do terreno. A cavalaria ainda permanece em terra e os navios de reconhecimento na água. A dica de ferramenta AUTO relata exploração, reagrupamento, fuga de perigo, espera por outra rota ou nenhuma fronteira acessível. Um ícone de cura informa sobre retirada, recuperação de saúde ou espera por um curandeiro para unidades selecionadas em recuperação.
+
+## Avisos de descoberta
+
+Exploradores ativos podem relatar alimentos, peixes, madeira, pedra, metal e centros cívicos inimigos visíveis no bate-papo local, com coordenadas do mapa. Desative esses avisos nas opções do AutoExplorer. Somente entidades atualmente visíveis na visão de um explorador se qualificam; entidades na névoa de guerra ou ocultas não são inspecionadas. Os avisos são locais para o jogador, não mensagens enviadas aos oponentes.
+
+A primeira varredura estabelece uma linha de base. As varreduras subsequentes são executadas a cada dois segundos de simulação, mesclam recursos do mesmo tipo em células de grade de 128 metros, priorizam centros inimigos e emitem no máximo um aviso a cada quinze segundos. Descobertas durante o intervalo são agrupadas sem acumular uma fila de avisos. O registro é limitado a 1.024 áreas por jogador. Avisos significam a primeira observação feita por exploradores ativos, não necessariamente um recurso que o jogador nunca viu antes.

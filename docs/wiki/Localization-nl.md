@@ -42,3 +42,7 @@ Elke inhoudspagina linkt naar de Engelse editie en de taalkiezer van het onderwe
 Wanneer u een mod-landinstelling toevoegt, werkt u het Wiki-landinstellingsmanifest bij, vertaalt u alle zeven documentatieonderwerpen en werkt u de paginanavigatie, de taalkiezer en de zijbalk bij. De Wiki-tests vergelijken de dekking met de daadwerkelijke mod-catalogi, valideren bestemmingen en technische voorbeelden en wijzen ontbrekende landedities af. Wanneer u een pagina wijzigt, update dan elke bestaande vertaling voordat u deze publiceert. Initiële geautomatiseerde vertalingen moeten door vloeiende sprekers worden beoordeeld; geautomatiseerde controles verifiëren de structuur en dekking, niet de betekenis of terminologie.
 
 Bron- en publicatie-instructies: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Herstel, modi en ontdekkingen
+
+De categorie eigen opties, de verkenningsstatus, de moduslabels, de herstelstatus en ontdekkingsmeldingen gebruiken dezelfde contextuele catalogi als de verkenningsopdracht. Behoud de tijdelijke aanduidingen voor benoemde coördinaten exact bij het vertalen van mededelingen. Configuratiesleutels, netwerkopdracht-ID's en simulatiestatuscodes blijven in het Engels; het zijn geen naar de gebruiker gerichte labels.

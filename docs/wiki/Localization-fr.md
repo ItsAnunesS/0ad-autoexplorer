@@ -42,3 +42,7 @@ Chaque page de contenu renvoie à son édition anglaise et au sélecteur de lang
 Lors de l'ajout d'un paramètre régional de mod, mettez à jour le manifeste des paramètres régionaux Wiki, traduisez les sept sujets de documentation et mettez à jour la navigation dans les pages, le sélecteur de langue et la barre latérale. Les tests Wiki comparent la couverture avec les catalogues de mods réels, valident les destinations et les exemples techniques et rejettent les éditions locales manquantes. Lorsque vous modifiez une page, mettez à jour chaque traduction existante avant de la publier. Les traductions automatiques initiales doivent être révisées par des locuteurs parlant couramment ; les contrôles automatisés vérifient la structure et la couverture, et non la signification ou la terminologie.
 
 Source et instructions de publication : [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Récupération, modes et découvertes
+
+La catégorie d'options natives, l'état d'exploration, les étiquettes de mode, l'état de récupération et les avis de découverte utilisent les mêmes catalogues contextuels que la commande d'exploration. Conservez exactement les espaces réservés aux coordonnées nommées lors de la traduction des avis. Les clés de configuration, les identifiants de commande réseau et les codes d'état de simulation restent en anglais ; ce ne sont pas des étiquettes destinées aux utilisateurs.

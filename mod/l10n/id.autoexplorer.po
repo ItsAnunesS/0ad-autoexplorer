@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "AUTO"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "Berlaku untuk regu yang baru diaktifkan. Ubah skuad aktif dengan tombol modenya."
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "Seimbang"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "Kavaleri menjelajah di darat; Kapal Pramuka menjelajahi perairan dalam kelompok terpisah. Perintah manual menjadi prioritas."
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "Ubah mode eksplorasi untuk seluruh pasukan"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "Konfigurasikan eksplorasi dan retret penyembuh otomatis."
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "Mode eksplorasi default"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "Bawaan: 30%. Tanpa penyembuh yang kompatibel, unit akan mempertahankan perintahnya saat ini."
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "Bawaan: 85%. Harus melebihi ambang batas mundur; kombinasi yang tidak valid menggunakan default."
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "Nonaktifkan retret penyembuh otomatis"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "Nonaktifkan pemberitahuan penemuan"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "Menghindari bahaya"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "Jelajahi secara otomatis sebagai regu"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "Penjelajah menemukan ikan di dekat (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "Penjelajah menemukan makanan di dekat (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "Penjelajah menemukan logam di dekat (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "Penjelajah menemukan batu di dekat (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "Penjelajah menemukan kayu di dekat (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "Penjelajah melihat pusat sipil musuh di dekat (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "Menjelajahi"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "Tidak aktif"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "Interlokal"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "MODE"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "Di dekat sini"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "Tidak ada batas yang belum dijelajahi yang dapat dijangkau"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "Hanya kavaleri dan Kapal Pramuka terpilih yang menjelajah; unit lain menjaga pesanan mereka."
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "Pasukan milik dan penduduk desa mundur ke penyembuh yang kompatibel, lalu melanjutkan perintah mereka sebelumnya. Perintah manual mengesampingkan pemulihan selama sepuluh detik."
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "Memulihkan kesehatan"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "Pengelompokan kembali"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "Laporkan area sumber daya yang terlihat dan pusat sipil musuh yang ditemukan oleh penjelajah aktif. Pemberitahuan dikelompokkan untuk membatasi kebisingan obrolan."
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "Lanjutkan dengan persentase kesehatan"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "Mundur pada persentase kesehatan"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "Mundur ke tabib"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Hentikan penjelajahan otomatis"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "Menunggu penyembuh yang kompatibel"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "Menunggu rute lain"

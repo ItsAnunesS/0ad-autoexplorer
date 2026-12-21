@@ -54,6 +54,14 @@ Le référentiel principal stocke les sources Wiki pour examen. Une fois que les
 
 Voir [instructions du référentiel](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) et [directives de contribution](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Contrats de récupération et de découverte
+
+`mod/simulation/components/zz_local_recovery.js` encapsule les notifications d’intégrité natives et valide les commandes de paramètres synchronisés. Les joueurs IA ne sont pas affectés jusqu'à ce que leur propre commande de paramètres active la récupération. La récupération utilise un minuteur de joueur partagé distinct de 500 millisecondes pendant que des unités en attente ou en récupération existent, avec un maximum de 32 nouveaux candidats par tour. Les propres guérisseurs compatibles sont triés par ID d'entité pour les liens de distance déterministes. Les files d’attente de commandes natives enregistrées sont des copies complètes ; la propriété, la mort, la mise en garnison, l'annulation manuelle et le départ de la formation doivent préserver les limites de contrôle. Les unités entièrement guéries restent éligibles pour terminer leur récupération même si la santé native les signale comme inguérissables.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` ajoute une catégorie avant que les options natives ne soient gelées. `mod/gui/session/zz_local_recovery.js` synchronise les préférences via les commandes réseau, ajoute une interface utilisateur de mode et d'état de récupération et traduit les messages complets. Le code de simulation ne doit jamais lire directement les préférences locales. La lecture en relecture ne publie pas de commandes de préférence.
+
+`mod/simulation/components/zz_local_scout_notifications.js` interroge les identités à proximité mais vérifie la visibilité réelle avant d'inspecter les métadonnées de l'entité. Les cellules de ressources et les limites de notification sont l'état du joueur sérialisable. La découverte est informative et ne peut pas piloter le routage à état caché. `tests/recovery.test.cjs` couvre la récupération, la reprise, la priorité manuelle, la validation, la sérialisation, les modes et la confidentialité de la découverte. `tests/recovery-probe.js` vérifie le retrait réel des guérisseurs, la guérison native et la reprise automatique des ordres sur `random/mainland` dans un profil isolé. Gardez les sondes hors des archives de versions.
+
 <!-- documentation-tooling:start -->
 
 ## Conception de la documentation

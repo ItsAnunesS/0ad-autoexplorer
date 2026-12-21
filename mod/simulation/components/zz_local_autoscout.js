@@ -40,7 +40,7 @@ var LocalAutoScout = {
 				return false;
 		return true;
 	},
-	"chooseTarget": function(origin, size, circular, visibility, isSuitable, blocked, reserved, minimumDistance = 10, frontierMargin = 0)
+	"chooseTarget": function(origin, size, circular, visibility, isSuitable, blocked, reserved, minimumDistance = 10, frontierMargin = 0, mode = "balanced")
 	{
 		const step = this.gridStep;
 		const inside = (x, z) => x >= 12 && z >= 12 && x <= size - 12 && z <= size - 12 &&
@@ -65,7 +65,9 @@ var LocalAutoScout = {
 						++unknown;
 				if (!unknown || !isSuitable(x, z))
 					continue;
-				const score = distance / (1 + unknown * 0.12) + (reserved[key] ? size * size : 0);
+				const travel = mode === "distant" ? 2 * size * size - distance : distance;
+				const score = travel / (1 + unknown * (mode === "nearby" ? 0 : 0.12)) +
+					(reserved[key] ? size * size * 2 : 0);
 				if (score < bestScore)
 				{
 					best = { "x": x, "z": z, "key": key };
@@ -82,10 +84,11 @@ var LocalAutoScout = {
 		component.localAutoScoutGroups[id] = Object.assign({ "blocked": {}, "lastProgress": 0 }, state);
 		return id;
 	},
-	"members": function(component, groupId)
+	"members": function(component, groupId, includeRecovering = false)
 	{
 		return Object.keys(component.localAutoScouts || {}).map(Number).filter(entity =>
-			component.localAutoScouts[entity].groupId === groupId);
+			component.localAutoScouts[entity].groupId === groupId &&
+			(includeRecovering || !component.localAutoScouts[entity].recovering));
 	},
 	"moveGroup": function(component, entities, target)
 	{
@@ -105,6 +108,8 @@ var LocalAutoScout = {
 	},
 	"stop": function(playerComponent, entity, stopMovement)
 	{
+		if (playerComponent.localAutoScoutCompleted)
+			delete playerComponent.localAutoScoutCompleted[entity];
 		const scout = playerComponent.localAutoScouts?.[entity];
 		if (!scout)
 			return;
@@ -123,7 +128,7 @@ var LocalAutoScout = {
 		const group = playerComponent.localAutoScoutGroups?.[scout.groupId];
 		if (group)
 		{
-			if (!this.members(playerComponent, scout.groupId).length)
+			if (!this.members(playerComponent, scout.groupId, true).length)
 				delete playerComponent.localAutoScoutGroups[scout.groupId];
 			else
 				group.needsRefresh = true;
@@ -200,8 +205,10 @@ Player.prototype.LocalAutoScoutTick = function()
 		if (unitAIs.some(unitAI => /FLEE|COMBAT/.test(unitAI.GetCurrentState())))
 		{
 			group.lastProgress = now;
+			group.status = "evading";
 			continue;
 		}
+		group.status = group.target?.key.startsWith("rally:") ? "regrouping" : "exploring";
 		if (group.lastPosition &&
 			(position.x - group.lastPosition.x) ** 2 + (position.y - group.lastPosition.y) ** 2 > 4)
 		{
@@ -239,6 +246,7 @@ Player.prototype.LocalAutoScoutTick = function()
 		const anchor = positions[0];
 		if (positions.some(point => (point.x - anchor.x) ** 2 + (point.y - anchor.y) ** 2 > 45 ** 2))
 		{
+			group.status = "regrouping";
 			group.target = { "x": anchor.x, "z": anchor.y, "key": "rally:" + groupKey };
 			group.lastProgress = now;
 			group.lastPosition = position;
@@ -251,13 +259,18 @@ Player.prototype.LocalAutoScoutTick = function()
 				(naval ? LocalAutoScout.safeWater(x, z, clearance, visibility, terrain, water) :
 					terrain.GetGroundLevel(x, z) > water.GetWaterLevel(x, z)) &&
 				(territory.GetOwner(x, z) === 0 || !diplomacy.IsEnemy(territory.GetOwner(x, z))),
-			group.blocked, reserved, naval ? radius + 4 : 10, clearance);
+			group.blocked, reserved, naval ? radius + 4 : 10, clearance, group.mode || "balanced");
 		if (!target)
 		{
 			// A failed path is temporary. Retry after blocked destinations expire.
 			if (!Object.keys(group.blocked).length)
 				for (const entity of entities)
-					LocalAutoScout.stop(this, entity, true);
+					{
+						LocalAutoScout.stop(this, entity, true);
+						this.localAutoScoutCompleted ||= {};
+						this.localAutoScoutCompleted[entity] = true;
+					}
+			group.status = "blocked";
 			group.target = undefined;
 			continue;
 		}
@@ -286,7 +299,11 @@ g_Commands["local-auto-scout"] = function(player, command, data)
 		if (!disable)
 		{
 			const domain = LocalAutoScout.domain(entity, player);
-			const groupId = groups[domain] ||= LocalAutoScout.createGroup(component);
+			const groupId = groups[domain] ||= LocalAutoScout.createGroup(component, {
+				"mode": component.localExplorerSettings?.mode || "balanced", "status": "exploring"
+			});
+			if (component.localAutoScoutCompleted)
+				delete component.localAutoScoutCompleted[entity];
 			const unitAI = Engine.QueryInterface(entity, IID_UnitAI);
 			component.localAutoScouts[entity] = {
 				"previousStance": unitAI.GetStanceName(),

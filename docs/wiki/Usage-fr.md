@@ -35,3 +35,29 @@ Le mod ne révèle jamais de terrain caché ni ne lit les profondeurs d'eau cach
 La recherche de chemin native gère les côtes, les obstacles et les itinéraires connectés. Les destinations inaccessibles sont temporairement bloquées et une autre cible est tentée. Le mod n'embarque pas, ne décharge pas, ne pêche pas ou n'échange pas automatiquement, ne garantit pas une couverture complète ou ne garantit pas la survie d'un éclaireur. Un navire éclaireur peut déjà transporter des passagers ; l’exploration ne les change pas.
 
 Si un éclaireur s'arrête de manière inattendue, voir [Dépannage](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-fr).
+
+## Récupération automatique
+
+Ouvrez les options de jeu natives et sélectionnez la catégorie AutoExplorer. La récupération est activée par défaut pour les troupes guérissables et les villageois possédés, y compris les unités qui n'explorent pas. À 30 % de santé ou moins, une unité court vers le guérisseur compatible le plus proche et attend à portée de guérison. Le guérisseur garde son comportement normal ; le mod ne vole jamais un guérisseur allié ni ne remplace les ordres manuels d'un guérisseur.
+
+À 85 % de santé, l'unité reprend sa file d'attente d'ordres sauvegardés, comme le rassemblement, la construction, le mouvement ou le combat. À la place, un explorateur rejoint son équipe d'origine. Modifiez les deux pourcentages ou désactivez la récupération dans les options. La limite de reprise doit dépasser la limite de retraite ; les combinaisons invalides utilisent 30 % et 85 %.
+
+Sans soigneur lorsque des dégâts surviennent, l'unité conserve ses ordres en cours. Si son guérisseur disparaît après le début de la retraite, il en cherche un autre ; s'il n'en reste pas, il attend qu'il en soit un disponible ou que vous passiez une commande manuelle. Une commande manuelle annule la récupération et est prioritaire pendant dix secondes. La récupération réagit aux événements de dommages et active la fonctionnalité ; il n’analyse pas continuellement les armées inactives. L'orientation native détermine toujours si un guérisseur est joignable. Le rétablissement ne peut pas garantir la survie.
+
+## Modes et statut d'exploration
+
+Le bouton de mode fait défiler l’ensemble de l’équipe active sélectionnée à travers ces modes. La sélection d'un membre de l'escouade modifie cette escouade ; les escouades terrestres et navales distinctes restent séparées. La catégorie des options définit la valeur par défaut pour les nouvelles équipes.
+
+| Mode | Préférence de routage |
+| --- | --- |
+| Équilibré | frontières proches alourdies par l’espace inexploré environnant. |
+| À proximité | frontière connue la plus proche pour couvrir en premier la zone environnante. |
+| Longue distance | des frontières plus connues pour étendre le scoutisme plus tôt. |
+
+Les modes modifient les préférences de destination, pas la vitesse de déplacement, la visibilité ou l'éligibilité du terrain. La cavalerie reste toujours sur terre et les navires de reconnaissance sur l'eau. L'info-bulle AUTO rapporte l'exploration, le regroupement, l'évasion du danger, l'attente d'un autre itinéraire ou l'absence de frontière accessible. Une icône de guérison indique la retraite, la récupération de la santé ou l'attente d'un guérisseur pour les unités en récupération sélectionnées.
+
+## Avis de découverte
+
+Les explorateurs actifs peuvent signaler de la nourriture, du poisson, du bois, de la pierre, du métal et des centres civiques ennemis visibles dans le chat local, avec les coordonnées cartographiques. Désactivez ces notifications dans les options de l'AutoExplorer. Seules les entités actuellement visibles dans la vision d'un explorateur sont éligibles ; les entités embrumées et cachées ne sont pas inspectées. Les notifications sont adressées localement au joueur et non aux messages envoyés aux adversaires.
+
+La première analyse établit une ligne de base. Les analyses suivantes s'exécutent toutes les deux secondes de simulation, fusionnent les ressources du même type dans des cellules de grille de 128 mètres, donnent la priorité aux centres ennemis et émettent au maximum une notification toutes les quinze secondes. Les découvertes pendant le temps de recharge sont fusionnées sans inondation retardée. Le record est plafonné à 1 024 zones par joueur. Les avis signifient la première observation par des explorateurs actifs, pas nécessairement une ressource que le joueur n'a jamais vue auparavant.

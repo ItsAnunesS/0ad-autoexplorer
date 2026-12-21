@@ -90,6 +90,10 @@ def validate():
             raise ValueError(f"Missing, obsolete, or empty translations: {locale}")
         if any("\n" in value or "[" in value or "]" in value for value in entries.values()):
             raise ValueError(f"Unexpected GUI markup or line break: {locale}")
+        for (_, message), translation in entries.items():
+            placeholders = lambda text: sorted(re.findall(r"%\([a-zA-Z_]\w*\)s", text))
+            if placeholders(message) != placeholders(translation):
+                raise ValueError(f"Changed named placeholders: {locale}: {message}")
     if (folder / "autoexplorer.pot").read_text(encoding="utf-8") != template():
         raise ValueError("Translation template is stale; run npm run translations:extract")
     print(f"Validated {len(expected)} messages in {len(SUPPORTED_LOCALES)} native catalogs.")

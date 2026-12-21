@@ -39,3 +39,11 @@ Deze mod configureert geen weergaveschaling, venstermodus, stuurprogramma's of G
 ## Logboeken en ondersteuning
 
 Op het standaard Linux Flatpak-profiel staan logboeken meestal onder `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Aangepaste paden kunnen verschillen. Controleer logboeken voordat u ze deelt en verwijder persoonlijke gegevens. Gebruik de [uitgiftesjablonen](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) voor reproduceerbare rapporten.
+
+## Een gewonde eenheid trekt zich niet terug en hervat niet
+
+Controleer de AutoExplorer-opties, de gezondheidsdrempels en of een eigen genezer die eenheid kan genezen. Handmatige commando's onderdrukken de terugtrekking gedurende tien seconden. Herstel begint niet zonder een compatibele genezer. Het maakt gebruik van native running en pathfinding, zodat een onbereikbare of drukke genezer de genezing kan vertragen. Als alle genezers tijdens het herstel verdwijnen, wacht de eenheid; een bevel uitvaardigen om onmiddellijk de controle over te nemen. Opgeslagen werk wordt pas hervat na de geconfigureerde hersteldrempel. Als u herstel uitschakelt, worden opgeslagen taken hervat.
+
+## Te veel mededelingen of onverwachte verkenningsroutes
+
+Schakel ontdekkingsmeldingen uit of kies een andere standaardmodus in de AutoExplorer-opties. Het moduscommando verandert een actief team samen; de tooltip toont de huidige voorkeuren. Langeafstandsroutes bevoordelen verder bekende grenzen en kunnen geen verboden terrein overschrijden of verborgen informatie onthullen.

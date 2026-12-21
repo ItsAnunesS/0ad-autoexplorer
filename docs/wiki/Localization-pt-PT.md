@@ -40,3 +40,7 @@ Cada página de conteúdo aponta para sua edição em inglês e para o seletor d
 Ao adicionar um idioma ao mod, atualize o manifesto da Wiki, traduza todos os sete temas e atualize a navegação, o seletor e a barra lateral. Os testes comparam a cobertura com os catálogos reais do mod, validam destinos e exemplos técnicos e rejeitam edições ausentes. Ao alterar uma página, atualize todas as traduções existentes antes de publicar. Traduções automáticas iniciais precisam de revisão por falantes fluentes; as verificações automatizadas conferem estrutura e cobertura, não significado ou terminologia.
 
 Fontes e procedimento de publicação: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Recuperação, modos e descobertas
+
+A categoria de opções nativas, o estado de exploração, as etiquetas de modo, o estado de recuperação e os avisos de descoberta utilizam os mesmos catálogos contextuais do comando de exploração. Preserve os espaços reservados de coordenadas nomeadas exatamente ao traduzir avisos. As chaves de configuração, os identificadores de comando de rede e os códigos de estado de simulação permanecem em inglês; não são rótulos orientados para o utilizador.

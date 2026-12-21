@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "자동"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "새로 활성화된 분대에 적용됩니다. 모드 버튼으로 활성 분대를 변경하세요."
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "균형 잡힌"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "기병대는 육지를 탐험합니다. 정찰선은 별도의 그룹으로 물을 탐색합니다. 수동 명령이 우선 적용됩니다."
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "전체 분대에 대한 탐색 모드 변경"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "탐색 및 자동 치료사 퇴각을 구성합니다."
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "기본 탐색 모드"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "기본값: 30%. 호환되는 힐러가 없으면 유닛은 현재 명령을 유지합니다."
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "기본값: 85%. 후퇴 임계값을 초과해야 합니다. 잘못된 조합에는 기본값이 사용됩니다."
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "자동 힐러 퇴각 비활성화"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "검색 알림 비활성화"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "위험 회피"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "부대로 함께 자동 탐험"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "탐험가들이 (%(x)s, %(z)s) 근처에서 물고기를 발견했습니다."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "탐험가들이 (%(x)s, %(z)s) 근처에서 음식을 발견했습니다."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "탐험가들이 (%(x)s, %(z)s) 근처에서 금속을 발견했습니다."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "탐험가들이 (%(x)s, %(z)s) 근처에서 돌을 발견했습니다."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "탐험가들이 (%(x)s, %(z)s) 근처에서 나무를 발견했습니다."
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "탐험가들은 (%(x)s, %(z)s) 근처에서 적 시민 회관을 발견했습니다."
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "탐색"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "비활성"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "장거리"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "방법"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "가까운"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "도달할 수 없는 미개척지"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "선택된 기병대와 정찰선만 탐험합니다. 다른 유닛은 명령을 지킵니다."
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "소유한 병력과 주민은 호환되는 힐러에게 후퇴한 후 이전 명령을 재개합니다. 수동 주문은 10초 동안 복구보다 우선 적용됩니다."
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "건강 회복"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "재편성"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "활동적인 탐험가가 발견한 눈에 보이는 자원 지역과 적 시민 센터를 보고합니다. 채팅 소음을 제한하기 위해 알림이 그룹화됩니다."
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "상태 비율로 재개"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "체력 비율로 후퇴"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "치료사에게 후퇴"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "자동 탐험 중지"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "호환되는 힐러를 기다리고 있습니다"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "다른 경로를 기다리는 중"

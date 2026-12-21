@@ -35,3 +35,29 @@ El mod mai revela el terreny ocult ni llegeix les profunditats d'aigua ocultes n
 La cerca nativa gestiona les costes, els obstacles i les rutes connectades. Les destinacions inaccessibles es bloquegen temporalment i es prova un altre objectiu. El mod no s'embarca, descarrega, pesca o comercialitza automàticament, garanteix una cobertura completa ni garanteix la supervivència d'un explorador. Un vaixell escolta ja pot portar passatgers; l'exploració no els canvia.
 
 Si un explorador s'atura de manera inesperada, consulteu [Resolució de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ca).
+
+## Recuperació automàtica
+
+Obriu les opcions del joc nadiu i seleccioneu la categoria AutoExplorer. La recuperació està activada de manera predeterminada per a les tropes curables i els habitants del poble, incloses les unitats que no estan explorant. Amb un 30% de salut o per sota, una unitat corre cap al propi sanador compatible més proper i espera dins del rang de curació. El sanador manté el seu comportament normal; el mod mai roba un curandero aliat ni substitueix les ordres manuals d'un sanador.
+
+Amb un 85% de salut, la unitat reprèn la seva cua d'ordres desades, com ara reunir, construir, moure's o combatre. En canvi, un explorador es torna a unir al seu equip original. Canvieu els dos percentatges o desactiveu la recuperació a les opcions. El límit del currículum ha de superar el límit de retirada; les combinacions no vàlides utilitzen el 30% i el 85%.
+
+Sense un sanador quan es produeix un dany, la unitat manté les seves ordres actuals. Si el seu curador desapareix després de començar la retirada, en busca un altre; si no n'hi ha cap, s'espera fins que n'hi hagi un o que faci una comanda manual. Una ordre manual cancel·la la recuperació i té prioritat durant deu segons. La recuperació reacciona als esdeveniments de dany i activa la funció; no explora contínuament els exèrcits ociosos. La recerca nativa encara determina si es pot arribar a un sanador. La recuperació no pot garantir la supervivència.
+
+## Modes d'exploració i estat
+
+El botó de mode fa que tot l'equip actiu seleccionat recorre aquests modes. Seleccionar un membre de l'equip canvia aquest equip; els escamots terrestres i navals separats romanen separats. La categoria d'opcions estableix el valor predeterminat per als equips nous.
+
+| Mode | Preferència d'encaminament |
+| --- | --- |
+| Equilibrat | fronteres properes ponderades per l'espai inexplorat circumdant. |
+| A prop | frontera més propera coneguda per cobrir primer la zona circumdant. |
+| Llarga distància | fronteres més conegudes per ampliar més aviat l'escoltisme. |
+
+Els modes canvien la preferència de destinació, no la velocitat de moviment, la visibilitat o l'elegibilitat del terreny. La cavalleria encara es queda a terra i els vaixells escoltes a l'aigua. La informació sobre eines AUTO informa d'exploració, reagrupament, evasió del perill, esperant una altra ruta o cap frontera accessible. Una icona de curació informa de la retirada, la recuperació de la salut o l'espera d'un sanador per a les unitats de recuperació seleccionades.
+
+## Avisos de descoberta
+
+Els exploradors actius poden informar de menjar, peix, fusta, pedra, metall i centres cívics enemics visibles al xat local, amb les coordenades del mapa. Desactiveu aquests avisos a les opcions de l'Explorer automàtic. Només les entitats visibles actualment dins de la visió d'un explorador es qualifiquen; no s'inspeccionen les entitats enfosquides i ocultes. Els avisos són locals per al jugador, no missatges enviats als oponents.
+
+La primera exploració estableix una línia de base. Les exploracions posteriors s'executen cada dos segons de simulació, fusionen recursos del mateix tipus dins de cel·les de quadrícula de 128 metres, prioritzen els centres enemics i emeten com a màxim un avís cada quinze segons. Els descobriments durant el refredament es fusionen sense una inundació retardada. El rècord està limitat a 1.024 àrees per jugador. Els avisos signifiquen la primera observació per part dels exploradors actius, no necessàriament un recurs que el jugador no hagi vist mai abans.

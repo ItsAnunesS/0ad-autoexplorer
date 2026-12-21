@@ -35,3 +35,29 @@ Modak ez du inoiz ezkutuko lurrik erakusten edo ezkutuko ur-sakonera edo etsaien
 Native pathfinding-ek kostaldeak, oztopoak eta konektatutako ibilbideak kudeatzen ditu. Iritsi ezin diren helmugak aldi baterako blokeatzen dira eta beste helburu bat saiatzen da. Modak ez du ontziratu, deskargatzen, arrantzatzen edo merkataritzan automatikoki egiten, ez du estaldura osoa bermatzen edo scout baten biziraupena bermatzen. Scout-ontzi batek dagoeneko bidaiariak eraman ditzake; esplorazioak ez ditu aldatzen.
 
 Esploratzaile bat ustekabean gelditzen bada, ikusi [Arazoak konpontzea](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-eu).
+
+## Berreskuratze automatikoa
+
+Ireki jatorrizko jokoaren aukerak eta hautatu AutoExplorer kategoria. Berreskuratzea lehenespenez gaituta dago senda daitezkeen tropa eta herriko biztanleentzat, esploratzen ez diren unitateak barne. Osasunaren % 30ean edo azpian, unitate bat hurbilen dagoen sendatzaile bateragarri batera doa eta sendatzeko tartean itxaron. Sendatzaileak bere ohiko portaera mantentzen du; modak ez du inoiz aliatu sendatzaile bat lapurtzen edo sendatzaile baten eskuzko aginduak ordezkatzen ditu.
+
+Osasunaren %85ean, unitateak gordetako eskaera-ilara berreskuratzen du, hala nola biltzea, eraikitzea, mugimendua edo borrokatzea. Esploratzaile bat bere jatorrizko taldean sartuko da berriro. Aldatu bi ehunekoak edo desgaitu berreskuratzea aukeretan. Curriculumaren mugak erretiroaren muga gainditu behar du; baliogabeko konbinazioek % 30 eta % 85 erabiltzen dituzte.
+
+Kalteak gertatzen direnean sendatzailerik gabe, unitateak uneko aginduak mantentzen ditu. Erretiroa hasi ondoren bere sendatzailea desagertzen bada, beste bat bilatzen du; bat geratzen ez bada, bat erabilgarri egon arte edo eskuzko agindua eman arte itxarongo da. Eskuzko komando batek berreskurapena bertan behera uzten du eta lehentasuna du hamar segundoz. Berreskuratzeak kalte-gertaeren aurrean erreakzionatzen du eta funtzioa gaitzen du; ez ditu etengabe arakatzen alfer-armadak. Jatorrizko bide-bilaketak sendatzaile bat eskura daitekeen ala ez zehazten du. Berreskuratzeak ezin du biziraupena bermatu.
+
+## Esplorazio moduak eta egoera
+
+Modu-botoiak hautatutako talde aktibo osoa modu hauetatik igarotzen du. Taldekide bat hautatzeak talde hori aldatzen du; lurreko eta itsas eskuadroi bereiziak bereizita geratzen dira. Aukera-kategoriak lehenetsita ezartzen du talde berrientzat.
+
+| Modua | Bideratze-hobespena |
+| --- | --- |
+| Orekatua | inguruko mugak esploratu gabeko espazioak haztatuta. |
+| Gertuko | ezagutzen den muga hurbilena ingurua lehenik estaltzeko. |
+| Distantzia luzea | urrunago ezagutzen diren mugak scouting lehenago zabaltzeko. |
+
+Moduek helmugako hobespena aldatzen dute, ez mugimenduaren abiadura, ikusgarritasuna edo lurren hautagarritasuna. Zalditeria oraindik lehorrean geratzen da eta Scout ontziak uretan. AUTO argitalpenaren berri ematen du: arakatu, birtaldekatu, arriskua saihestu, beste bide baten zain egon edo mugarik ez dagoenean. Sendatzeko ikono batek erretiratu, osasuna berreskuratu edo sendatzaile baten zain dagoela adierazten du hautatutako suspertze-unitateetarako.
+
+## Aurkikuntzaren oharrak
+
+Esploratzaile aktiboek janaria, arraina, egurra, harria, metala eta ikusgai dauden etsaien zentro zibikoen berri eman dezakete tokiko txatean, mapen koordenatuekin. Desgaitu ohar hauek AutoExplorer aukeretan. Esploratzaile baten ikusmoldean une honetan ikusgai dauden entitateak baino ez dira betetzen; lainotutako eta ezkutuko entitateak ez dira ikuskatzen. Jakinarazpenak jokalariaren tokikoak dira, ez aurkariei bidalitako mezuak.
+
+Lehenengo eskaneatzeak oinarri-lerro bat ezartzen du. Ondorengo azterketak simulazio-segundotik behin egiten dira, mota bereko baliabideak 128 metroko sareko gelaxketan bateratzen dituzte, etsaien zentroak lehenesten dituzte eta gehienez hamabost segundoan ohar bat igortzen dute. Hoztean zehar aurkikuntzak uholde atzeratu gabe batzen dira. Errekorra jokalari bakoitzeko 1.024 eremutan dago mugatuta. Jakinarazpenek esploratzaile aktiboen lehen behaketa esan nahi dute, ez da zertan jokalariak inoiz ikusi ez duen baliabidea.

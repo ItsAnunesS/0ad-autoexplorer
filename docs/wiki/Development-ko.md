@@ -54,6 +54,14 @@ npm run build
 
 [저장소 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 및 [기여 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)을 참조하세요.
 
+## 복구 및 검색 계약
+
+`mod/simulation/components/zz_local_recovery.js`는 기본 상태 알림을 래핑하고 동기화된 설정 명령의 유효성을 검사합니다. AI 플레이어는 자신의 설정 명령으로 복구가 가능해질 때까지 영향을 받지 않습니다. 복구는 대기 중이거나 복구 중인 유닛이 존재하는 동안 별도의 공유 500밀리초 플레이어 타이머를 사용하며, 턴당 최대 32명의 새로운 후보가 있습니다. 호환 가능한 자체 힐러는 결정론적 거리 관계를 위해 개체 ID별로 정렬됩니다. 저장된 기본 주문 대기열은 전체 복사본입니다. 소유권, 사망, 수비, 수동 취소 및 대형 이탈은 통제 경계를 보존해야 합니다. 완전히 치료된 유닛은 기본 건강 상태에서 치료할 수 없는 것으로 보고되더라도 여전히 회복을 완료할 수 있습니다.
+
+`mod/gui/options/zz_local_autoexplorer_options.js`는 기본 옵션이 고정되기 전에 하나의 범주를 추가합니다. `mod/gui/session/zz_local_recovery.js`는 네트워크 명령을 통해 기본 설정을 동기화하고 모드 및 복구 상태 UI를 추가하며 전체 메시지를 변환합니다. 시뮬레이션 코드는 로컬 기본 설정을 직접 읽어서는 안 됩니다. 재생 재생은 기본 설정 명령을 게시하지 않습니다.
+
+`mod/simulation/components/zz_local_scout_notifications.js`는 근처의 ID를 쿼리하지만 엔터티 메타데이터를 검사하기 전에 실제 가시성을 확인합니다. 리소스 셀 및 알림 제한은 직렬화 가능한 플레이어 상태입니다. 검색은 정보 제공용이며 숨겨진 상태 라우팅을 구동할 수 없습니다. `tests/recovery.test.cjs`는 ​​복구, 재개, 수동 우선순위, 검증, 직렬화, 모드 및 검색 개인정보 보호를 다룹니다. `tests/recovery-probe.js`는 격리된 프로필에서 `random/mainland`에 대한 실제 힐러 퇴각, 기본 치유 및 자동 주문 재개를 확인합니다. 릴리스 아카이브에 프로브를 보관하지 마십시오.
+
 <!-- documentation-tooling:start -->
 
 ## 문서 디자인

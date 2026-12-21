@@ -39,3 +39,11 @@ This mod does not configure display scaling, window mode, drivers, or GPU select
 ## Logs and support
 
 On the standard Linux Flatpak profile, logs are usually under `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Custom paths can differ. Review logs before sharing them and remove personal data. Use the [issue templates](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) for reproducible reports.
+
+## A wounded unit does not retreat or resume
+
+Check AutoExplorer options, the health thresholds, and whether an own healer can heal that unit. Manual commands suppress retreat for ten seconds. Recovery does not begin without a compatible healer. It uses native running and pathfinding, so an unreachable or busy healer can delay healing. If all healers disappear during recovery, the unit waits; issue an order to take control immediately. Saved work resumes only after the configured recovery threshold. Disabling recovery resumes saved tasks.
+
+## Too many notices or unexpected exploration routes
+
+Disable discovery notices or choose a different default mode in AutoExplorer options. The mode command changes an active squad together; its tooltip shows current preferences. Long-distance routing favors farther known frontiers and cannot cross forbidden terrain or reveal hidden information.

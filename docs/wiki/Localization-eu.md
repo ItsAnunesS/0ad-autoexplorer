@@ -42,3 +42,7 @@ Eduki-orri bakoitzak bere ingelesezko edizioarekin eta gaiaren hizkuntza-hautatz
 Mod lokal bat gehitzean, eguneratu Wiki lokalaren manifestua, itzuli zazpi dokumentazio-gaiak eta eguneratu orrialdeko nabigazioa, hizkuntza-hautatzailea eta alboko barra. Wiki probek estaldura benetako mod katalogoekin alderatzen dute, helmugak eta adibide teknikoak balioztatzen dituzte eta falta diren tokiko edizioak baztertzen dituzte. Orrialde bat aldatzean, eguneratu lehendik dauden itzulpen guztiak argitaratu aurretik. Hasierako itzulpen automatikoek hiztun trebeek berrikusi behar dute; egiaztapen automatizatuek egitura eta estaldura egiaztatzen dute, ez esanahia edo terminologia.
 
 Iturria eta argitalpen argibideak: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Berreskuratzea, moduak eta aurkikuntzak
+
+Jatorrizko aukeren kategoria, esplorazio egoera, modu etiketak, berreskuratze egoera eta aurkikuntza oharrak esplorazio komandoaren testuinguru-katalogo berberak erabiltzen dituzte. Gorde koordenatuen leku-markak zehatz-mehatz oharrak itzultzean. Konfigurazio-gakoak, sareko komando-identifikatzaileak eta simulazio-egoera kodeak ingelesez geratzen dira; ez dira erabiltzaileari begira dauden etiketak.

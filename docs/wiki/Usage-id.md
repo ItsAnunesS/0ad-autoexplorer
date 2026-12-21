@@ -35,3 +35,29 @@ Mod tidak pernah mengungkapkan medan tersembunyi atau membaca kedalaman air ters
 Pencarian jalur asli menangani garis pantai, rintangan, dan rute yang terhubung. Tujuan yang tidak dapat dijangkau untuk sementara diblokir dan target lain dicoba. Mod tidak memulai, menurunkan, memancing, atau berdagang secara otomatis, menjamin cakupan yang lengkap, atau menjamin kelangsungan hidup pramuka. Kapal Pramuka mungkin sudah mengangkut penumpang; eksplorasi tidak mengubahnya.
 
 Jika pengintai berhenti tiba-tiba, lihat [Pemecahan Masalah](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-id).
+
+## Pemulihan otomatis
+
+Buka opsi game asli dan pilih kategori AutoExplorer. Pemulihan diaktifkan secara default untuk pasukan dan penduduk desa yang dapat disembuhkan, termasuk unit yang tidak melakukan penjelajahan. Pada atau di bawah kesehatan 30%, unit berlari menuju penyembuh terdekat yang kompatibel dan menunggu dalam jangkauan penyembuhan. Penyembuh tetap berperilaku normal; mod tidak pernah mencuri penyembuh sekutu atau menggantikan perintah manual penyembuh.
+
+Pada kesehatan 85%, unit melanjutkan antrian pesanan yang disimpan, seperti pengumpulan, pembangunan, pergerakan, atau pertempuran. Seorang penjelajah bergabung kembali dengan pasukan aslinya. Ubah kedua persentase atau nonaktifkan pemulihan di opsi. Batas melanjutkan harus melebihi batas mundur; kombinasi yang tidak valid menggunakan 30% dan 85%.
+
+Tanpa penyembuh ketika kerusakan terjadi, unit akan mempertahankan perintahnya saat ini. Jika penyembuhnya menghilang setelah retret dimulai, ia mencari penyembuh lain; jika tidak ada yang tersisa, ia menunggu hingga tersedia atau Anda memberikan pesanan manual. Perintah manual membatalkan pemulihan dan mengambil prioritas selama sepuluh detik. Pemulihan bereaksi terhadap peristiwa kerusakan dan mengaktifkan fitur tersebut; ia tidak terus-menerus memindai pasukan yang menganggur. Pencarian jalan secara asli masih menentukan apakah seorang penyembuh dapat dijangkau. Pemulihan tidak dapat menjamin kelangsungan hidup.
+
+## Mode dan status eksplorasi
+
+Tombol mode memutar seluruh skuad aktif yang dipilih melalui mode ini. Memilih satu anggota regu akan mengubah regu itu; pasukan darat dan angkatan laut yang terpisah tetap terpisah. Kategori opsi menetapkan default untuk regu baru.
+
+| Modus | Preferensi perutean |
+| --- | --- |
+| Seimbang | perbatasan terdekat yang terbebani oleh ruang di sekitarnya yang belum dijelajahi. |
+| Terdekat | perbatasan terdekat yang diketahui untuk mencakup wilayah sekitarnya terlebih dahulu. |
+| Jarak jauh | batas-batas yang diketahui lebih jauh untuk memperluas kepanduan lebih cepat. |
+
+Mode mengubah preferensi tujuan, bukan kecepatan pergerakan, visibilitas, atau kelayakan medan. Kavaleri masih berada di darat dan Kapal Pengintai di air. Tooltip AUTO melaporkan penjelajahan, pengelompokan ulang, menghindari bahaya, menunggu rute lain, atau tidak ada batas yang dapat dijangkau. Ikon penyembuhan melaporkan kemunduran, pemulihan kesehatan, atau menunggu penyembuh untuk unit pemulihan yang dipilih.
+
+## Pemberitahuan penemuan
+
+Penjelajah aktif dapat melaporkan makanan, ikan, kayu, batu, logam, dan pusat sipil musuh yang terlihat di obrolan lokal, dengan koordinat peta. Nonaktifkan pemberitahuan ini di opsi AutoExplorer. Hanya entitas yang saat ini terlihat dalam visi penjelajah yang memenuhi syarat; entitas berkabut dan tersembunyi tidak diperiksa. Pemberitahuan bersifat lokal untuk pemain, bukan pesan yang dikirim ke lawan.
+
+Pemindaian pertama menetapkan garis dasar. Pemindaian selanjutnya dijalankan setiap dua detik simulasi, menggabungkan sumber daya dari jenis yang sama dalam sel jaringan 128 meter, memprioritaskan pusat musuh, dan mengeluarkan paling banyak satu pemberitahuan setiap lima belas detik. Penemuan selama cooldown digabungkan tanpa penundaan banjir. Rekor dibatasi pada 1.024 area per pemain. Pemberitahuan berarti observasi pertama oleh penjelajah aktif, belum tentu merupakan sumber daya yang belum pernah dilihat pemain sebelumnya.

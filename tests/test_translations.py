@@ -16,7 +16,7 @@ class TranslationTests(unittest.TestCase):
     def test_all_shipped_game_locales_have_every_runtime_message(self):
         TRANSLATIONS.validate()
         self.assertEqual(len(TRANSLATIONS.SUPPORTED_LOCALES), 27)
-        self.assertEqual(len(TRANSLATIONS.source_messages()), 6)
+        self.assertEqual(len(TRANSLATIONS.source_messages()), 37)
 
     def test_catalogs_keep_individual_squad_and_stop_actions_separate(self):
         for locale in TRANSLATIONS.SUPPORTED_LOCALES:
@@ -42,6 +42,17 @@ class TranslationTests(unittest.TestCase):
             with self.subTest(mutation=mutation), mock.patch.object(TRANSLATIONS, "read_catalog", altered):
                 with self.assertRaisesRegex(ValueError, "Missing, obsolete, or empty"):
                     TRANSLATIONS.validate()
+
+    def test_validator_rejects_missing_coordinate_placeholders(self):
+        original = TRANSLATIONS.read_catalog
+        def altered(path):
+            header, messages = original(path)
+            key = ("Auto Explorer", "Explorers found fish near (%(x)s, %(z)s).")
+            messages[key] = messages[key].replace("%(x)s", "0")
+            return header, messages
+        with mock.patch.object(TRANSLATIONS, "read_catalog", altered):
+            with self.assertRaisesRegex(ValueError, "Changed named placeholders"):
+                TRANSLATIONS.validate()
 
     def test_parser_rejects_fuzzy_and_duplicate_entries(self):
         source = (ROOT / 'mod/l10n/pt_BR.autoexplorer.po').read_text(encoding='utf-8')

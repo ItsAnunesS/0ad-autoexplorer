@@ -39,3 +39,11 @@ Tento mod nekonfiguruje měřítko zobrazení, režim okna, ovladače ani výbě
 ## Protokoly a podpora
 
 Na standardním profilu Linux Flatpak jsou protokoly obvykle pod `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Vlastní cesty se mohou lišit. Zkontrolujte protokoly před jejich sdílením a odstraňte osobní údaje. Pro reprodukovatelné zprávy použijte [šablony problému](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose).
+
+## Zraněná jednotka neustupuje ani se neobnovuje
+
+Zkontrolujte možnosti AutoExplorer, prahové hodnoty zdraví a zda vlastní léčitel může léčit tuto jednotku. Manuální příkazy potlačí ústup na deset sekund. Obnova nezačne bez kompatibilního léčitele. Využívá nativní běh a hledání cest, takže nedosažitelný nebo zaneprázdněný léčitel může oddálit léčení. Pokud během zotavování zmizí všichni léčitelé, jednotka čeká; vydat příkaz k okamžitému převzetí kontroly. Uložená práce se obnoví až po nastavené prahové hodnotě obnovy. Zakázání obnovení obnoví uložené úlohy.
+
+## Příliš mnoho upozornění nebo neočekávané průzkumné trasy
+
+V možnostech AutoExplorer zakažte oznámení o zjišťování nebo vyberte jiný výchozí režim. Příkaz mode mění aktivní četu dohromady; jeho popis zobrazuje aktuální preference. Dálkové směrování upřednostňuje vzdálenější známé hranice a nemůže překročit zakázaný terén nebo odhalit skryté informace.

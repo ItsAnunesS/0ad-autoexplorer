@@ -35,3 +35,29 @@ Bản mod không bao giờ tiết lộ địa hình ẩn hoặc đọc độ sâ
 Tính năng tìm đường tự nhiên xử lý các đường bờ biển, chướng ngại vật và các tuyến đường được kết nối. Các điểm đến không thể truy cập sẽ tạm thời bị chặn và một mục tiêu khác sẽ được thử. Bản mod không bắt tay, dỡ hàng, câu cá hoặc giao dịch tự động, đảm bảo phạm vi bao phủ hoàn toàn hoặc đảm bảo sự sống sót của trinh sát. Tàu Trinh sát có thể đã chở hành khách rồi; việc khám phá không làm thay đổi chúng.
 
 Nếu trinh sát dừng đột ngột, hãy xem [Xử lý sự cố](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-vi).
+
+## Tự động phục hồi
+
+Mở các tùy chọn trò chơi gốc và chọn danh mục AutoExplorer. Phục hồi được bật theo mặc định cho quân đội và dân làng có thể chữa lành, bao gồm cả các đơn vị không khám phá. Khi có hoặc dưới 30% máu, một đơn vị chạy về phía người chữa lành tương thích gần nhất và chờ trong phạm vi hồi máu. Người chữa lành giữ hành vi bình thường của mình; bản mod không bao giờ đánh cắp một người chữa lành đồng minh hoặc thay thế các mệnh lệnh thủ công của người chữa lành.
+
+Khi còn 85% máu, đơn vị sẽ tiếp tục hàng đợi đơn hàng đã lưu, chẳng hạn như thu thập, xây dựng, di chuyển hoặc chiến đấu. Thay vào đó, một nhà thám hiểm gia nhập lại đội ban đầu của nó. Thay đổi cả hai tỷ lệ phần trăm hoặc tắt khôi phục trong các tùy chọn. Giới hạn tiếp tục phải vượt quá giới hạn rút lui; kết hợp không hợp lệ sử dụng 30% và 85%.
+
+Không có người chữa lành khi thiệt hại xảy ra, đơn vị sẽ giữ nguyên mệnh lệnh hiện tại. Nếu người chữa lành nó biến mất sau khi cuộc rút lui bắt đầu, nó sẽ tìm kiếm người khác; nếu không còn gì, nó sẽ đợi cho đến khi có sẵn hoặc bạn đặt hàng thủ công. Lệnh thủ công sẽ hủy quá trình khôi phục và được ưu tiên trong mười giây. Phục hồi phản ứng với các sự kiện hư hỏng và kích hoạt tính năng này; nó không liên tục quét các đội quân nhàn rỗi. Việc tìm đường bản địa vẫn xác định liệu có thể tiếp cận được người chữa bệnh hay không. Phục hồi không thể đảm bảo sự sống còn.
+
+## Chế độ và trạng thái khám phá
+
+Nút chế độ sẽ xoay vòng toàn bộ đội hoạt động đã chọn thông qua các chế độ này. Việc chọn một thành viên trong đội sẽ thay đổi đội đó; các đội lục quân và hải quân riêng biệt vẫn tách biệt. Danh mục tùy chọn đặt mặc định cho các đội mới.
+
+| Chế độ | Ưu tiên định tuyến |
+| --- | --- |
+| Cân bằng | biên giới gần đó bị đè nặng bởi không gian chưa được khám phá xung quanh. |
+| Gần đó | biên giới được biết gần nhất để bao phủ khu vực xung quanh trước tiên. |
+| Đường dài | biên giới xa hơn được biết đến để mở rộng trinh sát sớm hơn. |
+
+Các chế độ thay đổi tùy chọn đích đến, không phải tốc độ di chuyển, tầm nhìn hoặc khả năng đủ điều kiện về địa hình. Kỵ binh vẫn ở trên đất liền và Tàu trinh sát trên mặt nước. Chú giải công cụ TỰ báo cáo việc khám phá, tập hợp lại, trốn tránh nguy hiểm, chờ tuyến đường khác hoặc không có biên giới nào có thể tiếp cận. Biểu tượng chữa lành báo cáo việc rút lui, hồi phục sức khỏe hoặc chờ người chữa lành cho các đơn vị phục hồi đã chọn.
+
+## Thông báo khám phá
+
+Những nhà thám hiểm tích cực có thể báo cáo về thực phẩm, cá, gỗ, đá, kim loại và các trung tâm dân sự của kẻ thù có thể nhìn thấy được trong cuộc trò chuyện địa phương, với tọa độ bản đồ. Vô hiệu hóa các thông báo này trong tùy chọn AutoExplorer. Chỉ những thực thể hiện có thể nhìn thấy trong tầm nhìn của nhà thám hiểm mới đủ điều kiện; các thực thể bị mờ và ẩn không được kiểm tra. Thông báo mang tính cục bộ đối với người chơi, không phải tin nhắn gửi cho đối thủ.
+
+Lần quét đầu tiên thiết lập đường cơ sở. Các lần quét tiếp theo chạy hai giây mô phỏng một lần, hợp nhất các tài nguyên cùng loại trong các ô lưới 128 mét, ưu tiên các trung tâm của kẻ thù và phát ra tối đa một thông báo cứ sau mười lăm giây. Những khám phá trong thời gian hồi chiêu sẽ được hợp nhất mà không bị trì hoãn. Kỷ lục được giới hạn ở 1.024 khu vực cho mỗi người chơi. Thông báo có nghĩa là sự quan sát đầu tiên của những người khám phá đang hoạt động, không nhất thiết là tài nguyên mà người chơi chưa từng thấy trước đây.

@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "ΑΥΤ"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "Ισχύει για ομάδες που ενεργοποιήθηκαν πρόσφατα. Αλλάξτε μια ενεργή ομάδα με το κουμπί λειτουργίας της."
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "Ισορροπημένο"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "Ιππικό εξερευνά στην ξηρά. Τα Προσκοπικά Πλοία εξερευνούν το νερό σε ξεχωριστές ομάδες. Οι χειροκίνητες εντολές έχουν προτεραιότητα."
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "Αλλάξτε τη λειτουργία εξερεύνησης για ολόκληρη την ομάδα"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "Διαμορφώστε την εξερεύνηση και την αυτόματη υποχώρηση του θεραπευτή."
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "Προεπιλεγμένη λειτουργία εξερεύνησης"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "Προεπιλογή: 30%. Χωρίς συμβατό θεραπευτή, η μονάδα τηρεί τις τρέχουσες παραγγελίες της."
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "Προεπιλογή: 85%. Πρέπει να υπερβαίνει το όριο υποχώρησης. Μη έγκυροι συνδυασμοί χρησιμοποιούν τις προεπιλογές."
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "Απενεργοποιήστε την αυτόματη υποχώρηση του θεραπευτή"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "Απενεργοποιήστε τις ειδοποιήσεις εύρεσης"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "Αποφυγή κινδύνου"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "Αυτόματη εξερεύνηση ως ομάδα"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "Οι εξερευνητές βρήκαν ψάρια κοντά (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "Οι εξερευνητές βρήκαν φαγητό κοντά (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "Οι εξερευνητές βρήκαν μέταλλο κοντά (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "Οι εξερευνητές βρήκαν πέτρα κοντά (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "Οι εξερευνητές βρήκαν ξύλο κοντά (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "Οι εξερευνητές εντόπισαν ένα εχθρικό αστικό κέντρο κοντά (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "Εξερεύνηση"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "Αδρανής"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "Μεγάλη απόσταση"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "ΤΡΟΠΟΣ"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "Πλησίον"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "Δεν υπάρχουν προσβάσιμα ανεξερεύνητα σύνορα"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "Μόνο επιλεγμένα ιππικά και προσκοπικά πλοία εξερευνούν. άλλες μονάδες κρατούν τις παραγγελίες τους."
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "Τα ιδιόκτητα στρατεύματα και οι χωρικοί αποσύρονται σε έναν συμβατό θεραπευτή και μετά συνεχίζουν τις προηγούμενες παραγγελίες τους. Οι μη αυτόματες παραγγελίες παρακάμπτουν την ανάκτηση για δέκα δευτερόλεπτα."
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "Ανάκτηση της υγείας"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "Ανασύνταξη"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "Αναφέρετε ορατές περιοχές πόρων και εχθρικά αστικά κέντρα που ανακαλύφθηκαν από ενεργούς εξερευνητές. Οι ειδοποιήσεις ομαδοποιούνται για τον περιορισμό του θορύβου συνομιλίας."
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "Resume σε ποσοστό υγείας"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "Υποχώρηση σε ποσοστό υγείας"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "Υποχώρηση σε έναν θεραπευτή"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Διακοπή αυτόματης εξερεύνησης"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "Αναμονή για έναν συμβατό θεραπευτή"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "Αναμονή για άλλη διαδρομή"

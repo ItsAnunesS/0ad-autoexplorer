@@ -35,3 +35,29 @@ O mod nunca revela terreno oculto ou lê profundidades de água ocultas ou propr
 O pathfinding nativo lida com costas, obstáculos e rotas ligadas. Os destinos inacessíveis são bloqueados temporariamente e tenta-se outro alvo. O mod não embarca, descarrega, pesca ou troca automaticamente, não garante a cobertura completa nem garante a sobrevivência de um batedor. Um navio escutista já pode transportar passageiros; a exploração não os altera.
 
 Se um batedor parar inesperadamente, consulte [Resolução de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-PT).
+
+## Recuperação automática
+
+Abra as opções nativas do jogo e selecione a categoria AutoExplorer. A recuperação é ativada por defeito para tropas e aldeões curáveis, incluindo unidades que não estão a explorar. Com 30% de vida ou menos, uma unidade corre em direção ao curandeiro compatível mais próximo e espera dentro do alcance de cura. O curandeiro mantém o seu comportamento normal; o mod nunca rouba um curandeiro aliado ou substitui as ordens manuais de um curandeiro.
+
+Com 85% da saúde, a unidade retoma a fila de ordens salvas, como recolha, construção, movimentação ou combate. Em vez disso, um explorador regressa ao seu esquadrão original. Altere ambas as percentagens ou desative a recuperação nas opções. O limite de retoma deve ultrapassar o limite de retirada; combinações inválidas utilizam 30% e 85%.
+
+Sem um curandeiro quando ocorre dano, a unidade mantém as suas ordens atuais. Se o seu curandeiro desaparecer após o início da retirada, procura outro; se não sobrar nenhum, espera até que um fique disponível ou que lhe dê uma ordem manual. Um comando manual cancela a recuperação e tem prioridade durante dez segundos. A recuperação reage a eventos de dano e ativa o recurso; não examina continuamente exércitos ociosos. A descoberta de caminhos nativos ainda determina se um curandeiro é alcançável. A recuperação não pode garantir a sobrevivência.
+
+## Modos e estado de exploração
+
+O botão de modo permite que todo o esquadrão ativo selecionado passe por estes modos. Selecionar um membro do esquadrão altera esse esquadrão; esquadrões terrestres e navais separados permanecem separados. A categoria de opções define o padrão para novos esquadrões.
+
+| Modo | Preferência de roteamento |
+| --- | --- |
+| Equilibrado | fronteiras próximas ponderadas pelo espaço envolvente inexplorado. |
+| Arredores | fronteira conhecida mais próxima para cobrir primeiro a área circundante. |
+| Longa distância | fronteiras conhecidas para expandir o escutismo mais cedo. |
+
+Os modos alteram a preferência do destino, e não a velocidade de movimento, a visibilidade ou a elegibilidade do terreno. A cavalaria ainda permanece em terra e os navios de reconhecimento na água. A dica de ferramenta AUTO reporta exploração, reagrupamento, fuga de perigo, espera por outra rota ou nenhuma fronteira acessível. Um ícone de cura informa sobre a retirada, recuperação de saúde ou espera por um curandeiro para unidades selecionadas em recuperação.
+
+## Avisos de descoberta
+
+Os exploradores ativos podem reportar alimentos, peixes, madeira, pedra, metal e centros cívicos inimigos visíveis no chat local, com coordenadas do mapa. Desative estes avisos nas opções do AutoExplorer. Apenas as entidades atualmente visíveis na visão de um explorador se qualificam; entidades na névoa de guerra ou ocultas não são inspecionadas. Os avisos são locais para o jogador, não mensagens enviadas aos adversários.
+
+A primeira varredura estabelece uma linha de base. As varreduras subsequentes são executadas a cada dois segundos de simulação, fundem características do mesmo tipo em células de grelha de 128 metros, priorizam os centros inimigos e emitem no máximo um aviso a cada quinze segundos. As descobertas durante o tempo de espera são fundidas sem atraso na inundação. O recorde está limitado a 1.024 áreas por jogador. Os avisos significam a primeira observação feita por exploradores ativos, não necessariamente uma funcionalidade que o jogador nunca tenha visto antes.

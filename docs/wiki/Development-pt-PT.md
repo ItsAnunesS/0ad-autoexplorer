@@ -54,6 +54,14 @@ O repositório principal armazena as fontes Wiki para revisão. Assim que as alt
 
 Consulte [instruções do repositório](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e [orientações de contribuição](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Contratos de recuperação e descoberta
+
+O `mod/simulation/components/zz_local_recovery.js` agrupa as notificações de integridade nativas e valida os comandos de definições sincronizadas. Os jogadores de IA não são afetados até que o seu próprio comando de definições permita a recuperação. A recuperação utiliza um temporizador de jogador partilhado separado de 500 milissegundos enquanto existirem unidades pendentes ou em recuperação, com um máximo de 32 novos candidatos por turno. Os próprios curadores compatíveis são classificados por ID de entidade para laços de distância determinísticos. As filas de pedidos nativos guardados são cópias profundas; propriedade, morte, guarnição, cancelamento manual e saída da formação devem preservar os limites de controlo. As unidades totalmente curadas continuam elegíveis para completar a recuperação, mesmo que a saúde nativa as reporte como incuráveis.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` anexa uma categoria antes de as opções nativas serem congeladas. `mod/gui/session/zz_local_recovery.js` sincroniza as preferências através de comandos de rede, adiciona UI de modo e estado de recuperação e traduz mensagens completas. O código de simulação nunca deve ler diretamente as preferências locais. A reprodução repetida não publica comandos de preferência.
+
+`mod/simulation/components/zz_local_scout_notifications.js` consulta identidades próximas, mas verifica a visibilidade real antes de inspecionar os metadados da entidade. As células de recursos e os limites de notificação são estados serializáveis ​​do leitor. A descoberta é informativa e não pode conduzir o encaminhamento de estado oculto. `tests/recovery.test.cjs` cobre a recuperação, retoma, prioridade manual, validação, serialização, modos e privacidade de descoberta. `tests/recovery-probe.js` verifica a retirada real do curador, a cura nativa e a retoma automática do pedido em `random/mainland` num perfil isolado. Mantenha as análises fora dos ficheiros de lançamento.
+
 <!-- documentation-tooling:start -->
 
 ## Design da documentação

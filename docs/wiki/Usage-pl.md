@@ -35,3 +35,29 @@ Mod nigdy nie ujawnia ukrytego terenu, nie odczytuje ukrytych głębokości wody
 Natywne wyszukiwanie ścieżek obsługuje linie brzegowe, przeszkody i połączone trasy. Nieosiągalne miejsca docelowe są tymczasowo blokowane i próbowany jest inny cel. Mod nie umożliwia automatycznego zaokrętowania, rozładunku, łowienia ryb ani handlu, nie gwarantuje całkowitego pokrycia ani przetrwania zwiadowcy. Statek Zwiadowczy może już przewozić pasażerów; eksploracja ich nie zmienia.
 
 Jeśli zwiadowca niespodziewanie się zatrzyma, zobacz [Rozwiązywanie problemów](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pl).
+
+## Automatyczne odzyskiwanie
+
+Otwórz natywne opcje gry i wybierz kategorię AutoExplorer. Regeneracja jest domyślnie włączona dla posiadanych, możliwych do wyleczenia oddziałów i mieszkańców wioski, włączając w to jednostki, które nie eksplorują. Jednostka mająca lub mniej niż 30% zdrowia, biegnie w stronę najbliższego zgodnego własnego uzdrowiciela i czeka w zasięgu leczenia. Uzdrowiciel zachowuje się normalnie; mod nigdy nie kradnie sojuszniczego uzdrowiciela ani nie zastępuje ręcznych rozkazów uzdrowiciela.
+
+Przy 85% zdrowia jednostka wznawia zapisaną kolejkę rozkazów, takich jak zbieranie, budowanie, ruch lub walka. Zamiast tego odkrywca ponownie dołącza do swojej pierwotnej drużyny. Zmień oba wartości procentowe lub wyłącz odzyskiwanie w opcjach. Limit wznowienia musi przekraczać limit wycofania; nieprawidłowe kombinacje używają 30% i 85%.
+
+Bez uzdrowiciela w przypadku wystąpienia obrażeń jednostka zachowuje swoje aktualne rozkazy. Jeśli jego uzdrowiciel zniknie po rozpoczęciu odwrotu, szuka innego; jeśli żaden nie pozostanie, czeka, aż stanie się dostępny lub złożysz zamówienie ręczne. Ręczne polecenie anuluje odzyskiwanie i ma priorytet przez dziesięć sekund. Odzyskiwanie reaguje na zdarzenia uszkodzenia i włącza tę funkcję; nie skanuje w sposób ciągły bezczynnych armii. Natywne wyszukiwanie ścieżki nadal określa, czy uzdrowiciel jest osiągalny. Powrót do zdrowia nie gwarantuje przeżycia.
+
+## Tryby i status eksploracji
+
+Przycisk trybu przełącza całą wybraną aktywną drużynę przez te tryby. Wybranie jednego członka drużyny powoduje zmianę tego oddziału; oddzielne oddziały lądowe i morskie pozostają oddzielne. Kategoria opcji ustawia wartość domyślną dla nowych drużyn.
+
+| Tryb | Preferencje routingu |
+| --- | --- |
+| Zrównoważony | pobliskie granice obciążone otaczającą niezbadaną przestrzenią. |
+| W pobliżu | najbliższą znaną granicę, aby najpierw objąć otaczający obszar. |
+| Długi dystans | dalej znane granice, aby szybciej rozszerzyć harcerstwo. |
+
+Tryby zmieniają preferencje miejsca docelowego, a nie prędkość ruchu, widoczność czy kwalifikowalność terenu. Kawaleria nadal pozostaje na lądzie, a statki zwiadowcze na wodzie. Etykietka AUTO informuje o eksploracji, przegrupowaniu, unikaniu niebezpieczeństwa, oczekiwaniu na inną trasę lub braku osiągalnej granicy. Ikona leczenia informuje o wycofaniu się, odzyskaniu zdrowia lub oczekiwaniu na uzdrowiciela dla wybranych leczących się jednostek.
+
+## Powiadomienia o odkryciach
+
+Aktywni odkrywcy mogą zgłaszać żywność, ryby, drewno, kamień, metal i widoczne centra obywatelskie wroga na czacie lokalnym, podając współrzędne mapy. Wyłącz te powiadomienia w opcjach AutoExplorera. Kwalifikują się tylko byty aktualnie widoczne w wizji odkrywcy; zamglone i ukryte podmioty nie są sprawdzane. Powiadomienia są dostępne lokalnie dla gracza, a nie wiadomości wysyłane do przeciwników.
+
+Pierwszy skan ustanawia linię bazową. Kolejne skanowanie odbywa się co dwie sekundy symulacji, łączy zasoby tego samego rodzaju w komórkach siatki o średnicy 128 metrów, nadaje priorytet centrom wroga i emituje maksymalnie jedno powiadomienie co piętnaście sekund. Odkrycia w czasie odnowienia są łączone bez opóźnionej powodzi. Rekord wynosi 1024 obszary na gracza. Powiadomienia oznaczają pierwszą obserwację przez aktywnych odkrywców i niekoniecznie są to zasoby, których gracz nigdy wcześniej nie widział.

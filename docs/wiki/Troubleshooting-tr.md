@@ -39,3 +39,11 @@ Bu mod, ekran ölçeklendirmeyi, pencere modunu, sürücüleri veya GPU seçimin
 ## Günlükler ve destek
 
 Standart Linux Flatpak profilinde günlükler genellikle `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/` altındadır. Özel yollar farklılık gösterebilir. Günlükleri paylaşmadan önce inceleyin ve kişisel verileri kaldırın. Tekrarlanabilir raporlar için [sorun şablonlarını](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) kullanın.
+
+## Yaralı bir birim geri çekilmiyor veya devam etmiyor
+
+AutoExplorer seçeneklerini, sağlık eşiklerini ve kendi şifacının bu birimi iyileştirip iyileştiremeyeceğini kontrol edin. Manuel komutlar geri çekilmeyi on saniye boyunca bastırır. Uyumlu bir şifacı olmadan iyileşme başlamaz. Yerel koşma ve yol bulmayı kullanır, böylece ulaşılamayan veya meşgul bir şifacı iyileşmeyi geciktirebilir. İyileşme sırasında tüm şifacılar kaybolursa birim bekler; Derhal kontrolü ele alma emrini verin. Kaydedilen çalışma yalnızca yapılandırılan kurtarma eşiğinden sonra devam eder. Kurtarmanın devre dışı bırakılması kayıtlı görevlerin devam etmesini sağlar.
+
+## Çok fazla bildirim veya beklenmeyen keşif rotaları
+
+AutoExplorer seçeneklerinde keşif bildirimlerini devre dışı bırakın veya farklı bir varsayılan mod seçin. Mod komutu aktif bir takımı birlikte değiştirir; araç ipucu mevcut tercihleri ​​gösterir. Uzun mesafeli yönlendirme, daha uzak bilinen sınırları tercih eder ve yasaklı araziyi geçemez veya gizli bilgileri açığa çıkaramaz.

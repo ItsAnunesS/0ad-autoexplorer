@@ -42,3 +42,7 @@ Varje innehållssida länkar till sin engelska utgåva och ämnets språkväljar
 När du lägger till en mod-lokal, uppdatera Wiki-språkmanifestet, översätt alla sju dokumentationsämnen och uppdatera sidnavigering, språkväljaren och sidofältet. Wiki-testerna jämför täckning med de faktiska modkatalogerna, validerar destinationer och tekniska exempel och avvisar saknade språkversioner. När du ändrar en sida, uppdatera alla befintliga översättningar innan du publicerar. Inledande automatiserade översättningar behöver granskas av flytande talare; automatiserade kontroller verifierar struktur och täckning, inte betydelse eller terminologi.
 
 Instruktioner för källa och publicering: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Återställning, lägen och upptäckter
+
+Den inbyggda alternativkategorin, utforskningsstatus, lägesetiketter, återställningsstatus och upptäcktsmeddelanden använder samma kontextuella kataloger som utforskningskommandot. Bevara namngivna koordinatplatshållare exakt när du översätter meddelanden. Konfigurationsnycklar, nätverkskommandoidentifierare och simuleringsstatuskoder förblir på engelska; de är inte användarvända etiketter.

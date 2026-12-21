@@ -54,6 +54,14 @@ Główne repozytorium przechowuje źródła Wiki do przeglądu. Gdy stabilne zmi
 
 Zobacz [instrukcje repozytorium](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) i [wytyczne dotyczące wkładu](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Umowy dotyczące odzyskiwania i odkrywania
+
+`mod/simulation/components/zz_local_recovery.js` otacza natywne powiadomienia o stanie i sprawdza zsynchronizowane polecenia ustawień. Nie ma to wpływu na graczy AI, dopóki ich własne polecenie ustawień nie umożliwi odzyskiwania. Odzyskiwanie wykorzystuje oddzielny, współdzielony licznik czasu gracza wynoszący 500 milisekund, podczas gdy istnieją jednostki oczekujące lub odzyskujące, z maksymalnie 32 nowymi kandydatami na turę. Kompatybilne własne uzdrowiciele są sortowane według identyfikatora jednostki dla deterministycznych powiązań odległości. Zapisane kolejki zamówień natywnych to głębokie kopie; własność, śmierć, obsadzenie w garnizonie, ręczne anulowanie i odejście formacji muszą zachować granice kontrolne. W pełni wyleczone jednostki nadal mogą zakończyć leczenie, nawet jeśli natywne zdrowie zgłasza je jako nieuleczalne.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` dołącza jedną kategorię przed zablokowaniem opcji natywnych. `mod/gui/session/zz_local_recovery.js` synchronizuje preferencje za pomocą poleceń sieciowych, dodaje interfejs użytkownika dotyczący trybu i stanu odzyskiwania oraz tłumaczy kompletne wiadomości. Kod symulacyjny nigdy nie może bezpośrednio odczytywać lokalnych preferencji. Odtwarzanie powtórkowe nie powoduje publikowania poleceń preferencji.
+
+`mod/simulation/components/zz_local_scout_notifications.js` odpytuje pobliskie tożsamości, ale sprawdza rzeczywistą widoczność przed sprawdzeniem metadanych jednostki. Komórki zasobów i limity powiadomień to stan odtwarzacza, który można serializować. Wykrywanie ma charakter informacyjny i nie może sterować routingiem w stanie ukrytym. `tests/recovery.test.cjs` obejmuje odzyskiwanie, wznawianie, ręczne ustalanie priorytetu, sprawdzanie poprawności, serializację, tryby i prywatność wykrywania. `tests/recovery-probe.js` sprawdza odwrót prawdziwego uzdrowiciela, leczenie natywne i automatyczne wznawianie rozkazów na `random/mainland` w izolowanym profilu. Trzymaj sondy z dala od archiwów wydań.
+
 <!-- documentation-tooling:start -->
 
 ## Projekt dokumentacji

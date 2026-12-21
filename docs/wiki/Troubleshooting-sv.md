@@ -39,3 +39,11 @@ Denna mod konfigurerar inte bildskärmsskalning, fönsterläge, drivrutiner elle
 ## Loggar och support
 
 På standard Linux Flatpak-profilen är loggar vanligtvis under `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Anpassade vägar kan skilja sig åt. Granska loggar innan du delar dem och ta bort personlig information. Använd [problemmallar](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) för reproducerbara rapporter.
+
+## En skadad enhet drar sig inte tillbaka eller återupptas inte
+
+Kontrollera alternativen för AutoExplorer, hälsotrösklarna och om en egen healer kan läka den enheten. Manuella kommandon undertrycker reträtt i tio sekunder. Återhämtningen börjar inte utan en kompatibel healer. Den använder native running och pathfinding, så en onåbar eller upptagen healer kan fördröja läkningen. Om alla healers försvinner under återhämtningen, väntar enheten; utfärda ett order om att ta kontroll omedelbart. Sparat arbete återupptas först efter den konfigurerade återställningströskeln. Om du inaktiverar återställningen återupptas sparade uppgifter.
+
+## För många meddelanden eller oväntade utforskningsvägar
+
+Inaktivera upptäcktsmeddelanden eller välj ett annat standardläge i AutoExplorer-alternativen. Modekommandot ändrar en aktiv trupp tillsammans; dess verktygstips visar aktuella inställningar. Långdistansrutt gynnar längre kända gränser och kan inte korsa förbjuden terräng eller avslöja dold information.

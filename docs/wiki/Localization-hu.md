@@ -42,3 +42,7 @@ Minden tartalmi oldal hivatkozik az angol nyelvű kiadására és a téma nyelvv
 Módos nyelvi beállítás hozzáadásakor frissítse a Wiki területi beállításjegyzékét, fordítsa le mind a hét dokumentációs témakört, és frissítse az oldalnavigációt, a nyelvválasztót és az oldalsávot. A Wiki tesztek összehasonlítják a lefedettséget a tényleges modkatalógusokkal, ellenőrzik a célokat és a műszaki példákat, és elutasítják a hiányzó nyelvi kiadásokat. Oldal módosításakor frissítsen minden létező fordítást a közzététel előtt. A kezdeti automatizált fordításokat folyékony beszélőknek kell ellenőrizniük; az automatizált ellenőrzések a szerkezetet és a lefedettséget ellenőrzik, nem a jelentést vagy a terminológiát.
 
 Forrás és közzétételi útmutató: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Helyreállítás, módok és felfedezések
+
+A natív beállítások kategória, a feltárási állapot, a módcímkék, a helyreállítási állapot és a felderítési megjegyzések ugyanazokat a kontextus szerinti katalógusokat használják, mint a feltárási parancs. A megnevezett koordináta-helyőrzőket pontosan őrizze meg az értesítések fordításakor. A konfigurációs kulcsok, a hálózati parancsazonosítók és a szimulációs állapotkódok angol nyelvűek maradnak; ezek nem a felhasználó felé néző címkék.

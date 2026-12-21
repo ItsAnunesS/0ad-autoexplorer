@@ -54,6 +54,14 @@ Huvudarkivet lagrar Wiki-källor för granskning. Efter att stabila förändring
 
 Se [förvarsinstruktioner](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) och [riktlinjer för bidrag](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Återställnings- och upptäcktskontrakt
+
+`mod/simulation/components/zz_local_recovery.js` lindar inbyggda hälsomeddelanden och validerar synkroniserade inställningskommandon. AI-spelare är opåverkade tills deras eget inställningskommando möjliggör återställning. Recovery använder en separat delad 500 millisekunders spelartimer medan väntande eller återhämtande enheter finns, med högst 32 nya kandidater per tur. Kompatibla egna healers sorteras efter enhets-ID för deterministiska distansband. Sparade inbyggda beställningsköer är djupa kopior; ägande, dödsfall, garnisonering, manuell annullering och formationsavgång måste bevara kontrollgränserna. Fullständigt läkta enheter förblir kvalificerade att slutföra återhämtningen även om infödda hälsa rapporterar dem som oläkbara.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` lägger till en kategori innan inbyggda alternativ fryses. `mod/gui/session/zz_local_recovery.js` synkroniserar inställningar genom nätverkskommandon, lägger till läge och återställningsstatus UI och översätter fullständiga meddelanden. Simuleringskod får aldrig läsa lokala inställningar direkt. Uppspelning på nytt lägger inte upp preferenskommandon.
+
+`mod/simulation/components/zz_local_scout_notifications.js` frågar efter närliggande identiteter men kontrollerar faktisk synlighet innan enhetens metadata inspekteras. Resursceller och meddelandegränser är serialiserbara spelartillstånd. Upptäckt är informativt och kan inte köra routing i dold tillstånd. `tests/recovery.test.cjs` täcker återställning, återupptagande, manuell prioritet, validering, serialisering, lägen och sekretess för upptäckt. `tests/recovery-probe.js` kontrollerar verklig healerretreat, infödd healing och automatiskt återupptagande av order på `random/mainland` i en isolerad profil. Håll undersökningar borta från utgivningsarkiv.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "АВТО"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "Застосовується до щойно активованих команд. Змініть активний склад за допомогою кнопки режиму."
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "Збалансований"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "Кавалерія досліджує на суші; Розвідувальні кораблі досліджують воду окремими групами. Ручні команди мають пріоритет."
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "Змініть режим дослідження для всього загону"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "Налаштуйте дослідження та автоматичний відступ цілителя."
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "Режим дослідження за умовчанням"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "За замовчуванням: 30%. Без сумісного цілителя підрозділ зберігає свої поточні накази."
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "За замовчуванням: 85%. Має перевищувати поріг відступу; недійсні комбінації використовують значення за замовчуванням."
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "Вимкнути автоматичний відступ цілителя"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "Вимкнути сповіщення про відкриття"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "Уникнення небезпеки"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "Автоматична розвідка загоном"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "Дослідники знайшли рибу поблизу (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "Дослідники знайшли їжу поблизу (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "Дослідники знайшли метал поблизу (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "Дослідники знайшли камінь поблизу (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "Дослідники знайшли ліс поблизу (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "Дослідники помітили ворожий громадський центр поблизу (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "Дослідження"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "Неактивний"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "Далека відстань"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "РЕЖИМ"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "Поруч"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "Немає доступної незвіданої межі"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "Досліджується лише вибрана кавалерія та розвідувальні кораблі; інші підрозділи дотримуються своїх наказів."
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "Належні війська та жителі села відступають до сумісного цілителя, а потім відновлюють свої попередні накази. Накази вручну перекривають відновлення на десять секунд."
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "Відновлення здоров'я"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "Перегрупування"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "Повідомляти про видимі ресурси та ворожі громадські центри, виявлені активними дослідниками. Повідомлення групуються, щоб зменшити шум у чаті."
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "Резюме на відсоток здоров'я"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "Відступ на відсоток здоров'я"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "Звернення до цілителя"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Зупинити автоматичну розвідку"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "Чекаю сумісного цілителя"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "Чекаю іншого маршруту"

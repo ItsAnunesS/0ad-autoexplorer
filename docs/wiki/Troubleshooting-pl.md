@@ -39,3 +39,11 @@ Ten mod nie konfiguruje skalowania wyświetlacza, trybu okna, sterowników ani w
 ## Dzienniki i wsparcie
 
 W standardowym profilu Linux Flatpak dzienniki znajdują się zwykle pod kodem `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Ścieżki niestandardowe mogą się różnić. Przejrzyj logi przed ich udostępnieniem i usuń dane osobowe. Aby uzyskać powtarzalne raporty, użyj [szablonów problemów](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose).
+
+## Ranna jednostka nie wycofuje się ani nie wznawia walki
+
+Sprawdź opcje AutoExplorera, progi zdrowia i czy własny uzdrowiciel może leczyć tę jednostkę. Polecenia ręczne powstrzymują odwrót na dziesięć sekund. Powrót do zdrowia nie rozpocznie się bez odpowiedniego uzdrowiciela. Wykorzystuje natywne bieganie i odnajdywanie ścieżki, więc nieosiągalny lub zajęty uzdrowiciel może opóźnić leczenie. Jeśli podczas regeneracji wszyscy uzdrowiciele znikną, jednostka czeka; wydać rozkaz natychmiastowego przejęcia kontroli. Zapisana praca zostanie wznowiona dopiero po osiągnięciu skonfigurowanego progu odzyskiwania. Wyłączenie odzyskiwania powoduje wznowienie zapisanych zadań.
+
+## Zbyt wiele powiadomień lub nieoczekiwanych tras eksploracji
+
+Wyłącz powiadomienia o wykryciu lub wybierz inny tryb domyślny w opcjach AutoExplorera. Komenda trybu zmienia razem aktywny oddział; jego podpowiedź pokazuje aktualne preferencje. Trasy długodystansowe faworyzują bardziej znane granice i nie mogą przekraczać zakazanego terenu ani ujawniać ukrytych informacji.

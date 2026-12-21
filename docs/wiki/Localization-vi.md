@@ -42,3 +42,7 @@ Mỗi trang nội dung liên kết đến phiên bản tiếng Anh và bộ ch�
 Khi thêm một ngôn ngữ mod, hãy cập nhật bảng kê khai ngôn ngữ Wiki, dịch tất cả bảy chủ đề tài liệu và cập nhật điều hướng trang, bộ chọn ngôn ngữ và thanh bên. Các bài kiểm tra Wiki so sánh mức độ phù hợp với danh mục mod thực tế, xác thực đích đến và ví dụ kỹ thuật, đồng thời từ chối các phiên bản ngôn ngữ bị thiếu. Khi thay đổi một trang, hãy cập nhật mọi bản dịch hiện có trước khi xuất bản. Bản dịch tự động ban đầu cần được người nói thông thạo xem xét; kiểm tra tự động xác minh cấu trúc và phạm vi, không phải ý nghĩa hoặc thuật ngữ.
 
 Hướng dẫn nguồn và xuất bản: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Phục hồi, chế độ và khám phá
+
+Danh mục tùy chọn gốc, trạng thái khám phá, nhãn chế độ, trạng thái khôi phục và thông báo khám phá sử dụng cùng danh mục theo ngữ cảnh như lệnh khám phá. Giữ nguyên phần giữ chỗ tọa độ được đặt tên một cách chính xác khi dịch thông báo. Các phím cấu hình, mã nhận dạng lệnh mạng và mã trạng thái mô phỏng vẫn bằng tiếng Anh; chúng không phải là nhãn hướng tới người dùng.

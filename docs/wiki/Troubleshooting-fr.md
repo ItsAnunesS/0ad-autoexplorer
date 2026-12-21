@@ -39,3 +39,11 @@ Ce mod ne configure pas la mise à l'échelle de l'affichage, le mode fenêtre, 
 ## Journaux et assistance
 
 Sur le profil Linux Flatpak standard, les journaux se trouvent généralement sous `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Les chemins personnalisés peuvent différer. Consultez les journaux avant de les partager et supprimez les données personnelles. Utilisez les [modèles de problèmes](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) pour des rapports reproductibles.
+
+## Une unité blessée ne retraite ni ne reprend
+
+Vérifiez les options de l'AutoExplorer, les seuils de santé et si un propre guérisseur peut soigner cette unité. Les commandes manuelles suppriment la retraite pendant dix secondes. La guérison ne commence pas sans un guérisseur compatible. Il utilise la course et la recherche de chemin natives, de sorte qu'un guérisseur inaccessible ou occupé peut retarder la guérison. Si tous les guérisseurs disparaissent pendant la récupération, l'unité attend ; donner l'ordre d'en prendre le contrôle immédiatement. Le travail enregistré reprend uniquement après le seuil de récupération configuré. La désactivation de la récupération reprend les tâches enregistrées.
+
+## Trop d'avis ou d'itinéraires d'exploration inattendus
+
+Désactivez les notifications de découverte ou choisissez un autre mode par défaut dans les options d'AutoExplorer. La commande mode modifie une escouade active ensemble ; son info-bulle affiche les préférences actuelles. Les itinéraires longue distance privilégient les frontières connues plus éloignées et ne peuvent pas traverser des terrains interdits ni révéler des informations cachées.

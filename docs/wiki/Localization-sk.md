@@ -42,3 +42,7 @@ Každá stránka s obsahom odkazuje na svoje anglické vydanie a na výber jazyk
 Pri pridávaní miestneho nastavenia režimu aktualizujte manifest miestneho nastavenia Wiki, preložte všetkých sedem tém dokumentácie a aktualizujte navigáciu na stránke, selektor jazyka a bočný panel. Wiki testy porovnávajú pokrytie so skutočnými katalógmi modov, overujú destinácie a technické príklady a odmietajú chýbajúce vydania miestnych nastavení. Pri zmene stránky aktualizujte pred publikovaním každý existujúci preklad. Počiatočné automatizované preklady si vyžadujú kontrolu odborníkmi, ktorí hovoria plynule; automatizované kontroly overujú štruktúru a pokrytie, nie význam alebo terminológiu.
 
 Zdroj a pokyny k publikácii: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Obnova, režimy a objavy
+
+Kategória natívnych volieb, stav prieskumu, označenia režimu, stav obnovy a oznámenia o objavení používajú rovnaké kontextové katalógy ako príkaz prieskumu. Pri preklade upozornení presne zachovajte pomenované súradnicové zástupné symboly. Konfiguračné kľúče, identifikátory sieťových príkazov a stavové kódy simulácie zostávajú v angličtine; nie sú to štítky orientované na používateľa.

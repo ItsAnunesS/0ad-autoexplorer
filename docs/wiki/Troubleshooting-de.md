@@ -39,3 +39,11 @@ Dieser Mod konfiguriert keine Anzeigeskalierung, Fenstermodus, Treiber oder GPU-
 ## Protokolle und Support
 
 Im Standard-Linux-Flatpak-Profil befinden sich Protokolle normalerweise unter `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Benutzerdefinierte Pfade können unterschiedlich sein. Überprüfen Sie Protokolle, bevor Sie sie weitergeben, und entfernen Sie personenbezogene Daten. Verwenden Sie die [Problemvorlagen](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) für reproduzierbare Berichte.
+
+## Eine verwundete Einheit zieht sich nicht zurück oder nimmt ihren Angriff wieder auf
+
+Überprüfen Sie die AutoExplorer-Optionen, die Gesundheitsschwellenwerte und ob ein eigener Heiler diese Einheit heilen kann. Manuelle Befehle unterdrücken den Rückzug für zehn Sekunden. Die Genesung beginnt nicht ohne einen kompatiblen Heiler. Es nutzt natives Laufen und Wegfinden, sodass ein unerreichbarer oder beschäftigter Heiler die Heilung verzögern kann. Wenn während der Wiederherstellung alle Heiler verschwinden, wartet die Einheit; einen Befehl zur sofortigen Übernahme der Kontrolle erteilen. Die gespeicherte Arbeit wird erst nach dem konfigurierten Wiederherstellungsschwellenwert fortgesetzt. Durch Deaktivieren der Wiederherstellung werden gespeicherte Aufgaben fortgesetzt.
+
+## Zu viele Hinweise oder unerwartete Erkundungsrouten
+
+Deaktivieren Sie Erkennungsbenachrichtigungen oder wählen Sie in den AutoExplorer-Optionen einen anderen Standardmodus. Der Modusbefehl ändert einen aktiven Trupp zusammen; Der Tooltip zeigt die aktuellen Einstellungen an. Die Fernroute bevorzugt weiter bekannte Grenzen und kann kein verbotenes Gelände durchqueren oder versteckte Informationen preisgeben.

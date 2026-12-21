@@ -35,3 +35,29 @@ La mod non rivela mai il terreno nascosto né legge le profondità dell'acqua na
 Il pathfinding nativo gestisce le coste, gli ostacoli e i percorsi collegati. Le destinazioni irraggiungibili vengono temporaneamente bloccate e viene tentata un'altra destinazione. La mod non imbarca, scarica, pesca o commercia automaticamente, né garantisce una copertura completa o la sopravvivenza di uno scout. Una Nave Esploratrice può già trasportare passeggeri; l'esplorazione non li cambia.
 
 Se uno scout si interrompe inaspettatamente, vedere [Risoluzione dei problemi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-it).
+
+## Ripristino automatico
+
+Apri le opzioni del gioco nativo e seleziona la categoria AutoExplorer. Il recupero è abilitato per impostazione predefinita per le truppe curabili e gli abitanti dei villaggi posseduti, comprese le unità che non stanno esplorando. Con una salute pari o inferiore al 30%, un'unità corre verso il proprio guaritore compatibile più vicino e attende entro il raggio di guarigione. Il guaritore mantiene il suo comportamento normale; la mod non ruba mai un guaritore alleato né sostituisce gli ordini manuali di un guaritore.
+
+All'85% di salute, l'unità riprende la coda degli ordini salvati, come raccolta, costruzione, movimento o combattimento. Un esploratore si unisce invece alla sua squadra originale. Modifica entrambe le percentuali o disabilita il ripristino nelle opzioni. Il limite di ripresa deve superare il limite di ritirata; le combinazioni non valide utilizzano 30% e 85%.
+
+Senza un guaritore quando si verifica un danno, l'unità mantiene i suoi ordini attuali. Se il suo guaritore scompare dopo l'inizio della ritirata, ne cerca un altro; se non ne rimane nessuno, attende finché non ne diventa disponibile uno o finché non si impartisce un ordine manuale. Un comando manuale annulla il ripristino e ha la priorità per dieci secondi. Il ripristino reagisce agli eventi di danno e abilita la funzionalità; non scansiona continuamente gli eserciti inattivi. Il pathfinding nativo determina comunque se un guaritore è raggiungibile. Il recupero non può garantire la sopravvivenza.
+
+## Modalità e stato di esplorazione
+
+Il pulsante modalità fa scorrere l'intera squadra attiva selezionata attraverso queste modalità. La selezione di un membro della squadra cambia quella squadra; le squadre terrestri e navali separate rimangono separate. La categoria delle opzioni imposta l'impostazione predefinita per le nuove squadre.
+
+| Modalità | Preferenza di percorso |
+| --- | --- |
+| Equilibrato | frontiere vicine appesantite dallo spazio circostante inesplorato. |
+| Nelle vicinanze | frontiera conosciuta più vicina per coprire prima l’area circostante. |
+| Lunga distanza | frontiere più lontane per espandere prima lo scouting. |
+
+Le modalità cambiano la preferenza della destinazione, non la velocità di movimento, la visibilità o l'idoneità del terreno. La cavalleria rimane ancora sulla terraferma e le navi da ricognizione sull'acqua. Il tooltip AUTO segnala l'esplorazione, il raggruppamento, la fuga dal pericolo, l'attesa di un altro percorso o l'assenza di una frontiera raggiungibile. Un'icona di guarigione segnala la ritirata, il recupero della salute o l'attesa di un guaritore per le unità in recupero selezionate.
+
+## Avvisi di ritrovamento
+
+Gli esploratori attivi possono segnalare cibo, pesce, legno, pietra, metallo e centri civici nemici visibili nella chat locale, con le coordinate della mappa. Disabilita questi avvisi nelle opzioni di AutoExplorer. Soltanto le entità attualmente visibili nella visione di un esploratore si qualificano; le entità offuscate e nascoste non vengono ispezionate. Gli avvisi sono locali per il giocatore, non i messaggi inviati agli avversari.
+
+La prima scansione stabilisce una linea di base. Le scansioni successive vengono eseguite ogni due secondi di simulazione, uniscono risorse dello stesso tipo all'interno di celle della griglia di 128 metri, danno priorità ai centri nemici ed emettono al massimo un avviso ogni quindici secondi. Le scoperte durante il tempo di recupero vengono unite senza un'ondata ritardata. Il record è limitato a 1.024 aree per giocatore. Gli avvisi indicano la prima osservazione da parte degli esploratori attivi, non necessariamente una risorsa che il giocatore non ha mai visto prima.

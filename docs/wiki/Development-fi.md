@@ -54,6 +54,14 @@ Päätietovarasto tallentaa Wiki-lähteet tarkastettavaksi. Kun vakaat muutokset
 
 Katso [arkiston ohjeet](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) ja [toimitusohjeet](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Palautus- ja löytösopimukset
+
+`mod/simulation/components/zz_local_recovery.js` käärii alkuperäiset terveysilmoitukset ja vahvistaa synkronoidut asetuskomennot. Tekoälypeleihin ei vaikuta, kunnes heidän oma asetuskomentonsa mahdollistaa palautuksen. Recovery käyttää erillistä jaettua 500 millisekunnin pelaajaajastinta, kun odottavia tai palautuvia yksiköitä on olemassa, enintään 32 uutta ehdokasta vuoroa kohden. Yhteensopivat omat parantajat lajitellaan entiteettitunnuksen mukaan determinististen etäisyyksien perusteella. Tallennetut alkuperäiset tilausjonot ovat syväkopioita; omistuksen, kuoleman, varuskunnan, manuaalisen peruutuksen ja muodostelman poistumisen on säilytettävä valvontarajat. Täysin parantuneet yksiköt ovat edelleen oikeutettuja toipumaan loppuun, vaikka natiivi terveys ilmoittaa ne parantumattomiksi.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` lisää yhden luokan ennen kuin alkuperäiset vaihtoehdot jäädytetään. `mod/gui/session/zz_local_recovery.js` synkronoi asetukset verkkokomentojen avulla, lisää tilan ja palautustilan käyttöliittymän ja kääntää täydelliset viestit. Simulaatiokoodi ei saa koskaan lukea paikallisia asetuksia suoraan. Toistotoisto ei lähetä asetuskomentoja.
+
+`mod/simulation/components/zz_local_scout_notifications.js` kyselee lähellä olevia identiteettejä, mutta tarkistaa todellisen näkyvyyden ennen entiteetin metatietojen tarkastelua. Resurssisolut ja ilmoitusrajat ovat sarjoitavissa soittimen tilassa. Discovery on informatiivinen, eikä se voi ohjata piilotilan reititystä. `tests/recovery.test.cjs` kattaa palautuksen, jatkamisen, manuaalisen tärkeysjärjestyksen, validoinnin, serialisoinnin, tilat ja etsinnän yksityisyyden. `tests/recovery-probe.js` tarkistaa todellisen parantajan vetäytymisen, alkuperäisen paranemisen ja automaattisen tilauksen jatkamisen `random/mainland`:ssä eristetyssä profiilissa. Pidä anturit poissa julkaisuarkistoista.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentaatiosuunnittelu

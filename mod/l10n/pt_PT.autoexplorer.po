@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "AUTO"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "Aplica-se a esquadrões recém-ativados. Mude um esquadrão ativo com o seu botão de modo."
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "Equilibrado"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "A cavalaria explora em terra; os navios de reconhecimento exploram a água em grupos separados. As ordens manuais têm prioridade."
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "Altere o modo de exploração para todo o esquadrão"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "Configure a exploração e o recuo automático até um curandeiro."
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "Modo de exploração padrão"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "Padrão: 30%. Sem um curandeiro compatível, a unidade mantém as suas ordens atuais."
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "Padrão: 85%. Deve exceder o limite de levantamento; combinações inválidas utilizam os padrões."
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "Desativar recuo automático até um curandeiro"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "Desativar as notificações de descoberta"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "Evitando o perigo"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "Explorar automaticamente em grupo"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "Os exploradores encontraram peixes perto de (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "Os exploradores encontraram alimento perto de (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "Os exploradores encontraram metal perto de (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "Os exploradores encontraram pedra perto de (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "Os exploradores encontraram madeira perto de (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "Os exploradores avistaram um centro cívico inimigo nas proximidades (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "Explorando"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "Inativo"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "Longa distância"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "MODO"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "Arredores"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "Nenhuma fronteira inexplorada acessível"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "Só a cavalaria e os navios de reconhecimento selecionados exploram; as outras unidades mantêm as suas ordens."
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "As tropas e os aldeões da sua propriedade recuam para um curandeiro compatível e depois retomam as suas ordens anteriores. Os pedidos manuais substituem a recuperação por dez segundos."
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "Recuperar a saúde"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "Reagrupamento"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "Reporte áreas de recursos visíveis e centros cívicos inimigos descobertos por exploradores ativos. Os avisos são agrupados para limitar o ruído do chat."
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "Percentagem de vida para retomar ordens"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "Percentagem de vida para recuar"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "Retirando-se para um curandeiro"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Parar a exploração automática"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "Esperando por um curandeiro compatível"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "Esperando por outra rota"

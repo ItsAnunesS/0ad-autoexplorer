@@ -39,3 +39,11 @@ Este mod no configura la escala de pantalla, el modo de ventana, los controlador
 ## Registros y soporte
 
 En el perfil estándar de Linux Flatpak, los registros suelen estar en `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Las rutas personalizadas pueden diferir. Revise los registros antes de compartirlos y elimine datos personales. Utilice las [plantillas de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) para obtener informes reproducibles.
+
+## Una unidad herida no se retira ni reanuda
+
+Verifica las opciones del AutoExplorer, los umbrales de salud y si un sanador propio puede curar esa unidad. Los comandos manuales suprimen la retirada durante diez segundos. La recuperación no comienza sin un sanador compatible. Utiliza carrera y búsqueda de caminos nativos, por lo que un sanador inalcanzable u ocupado puede retrasar la curación. Si todos los sanadores desaparecen durante la recuperación, la unidad espera; emitir una orden para tomar el control de inmediato. El trabajo guardado se reanuda solo después del umbral de recuperación configurado. Al desactivar la recuperación se reanudan las tareas guardadas.
+
+## Demasiados avisos o rutas de exploración inesperadas
+
+Deshabilite los avisos de descubrimiento o elija un modo predeterminado diferente en las opciones de AutoExplorer. El comando de modo cambia un escuadrón activo en conjunto; su información sobre herramientas muestra las preferencias actuales. Las rutas de larga distancia favorecen fronteras conocidas más lejanas y no pueden cruzar terrenos prohibidos ni revelar información oculta.

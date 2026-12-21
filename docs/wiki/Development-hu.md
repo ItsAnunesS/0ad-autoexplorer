@@ -54,6 +54,14 @@ A `master` stabil, a `dev` pedig integráció. Maradjon a jelenlegi fiókjában,
 
 Lásd a [tárhelyre vonatkozó utasításokat](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) és a [hozzájárulási irányelveket](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Helyreállítási és felfedezési szerződések
+
+A `mod/simulation/components/zz_local_recovery.js` becsomagolja a natív állapotértesítéseket, és ellenőrzi a szinkronizált beállítási parancsokat. A mesterséges intelligencia lejátszóit mindaddig nem érinti, amíg saját beállítási parancsuk nem teszi lehetővé a helyreállítást. A Recovery külön megosztott, 500 ezredmásodperces időzítőt használ, miközben léteznek függőben lévő vagy helyreállító egységek, körönként legfeljebb 32 új jelölttel. A kompatibilis saját gyógyítók entitásazonosító szerint vannak rendezve a determinisztikus távolsági kapcsolatokhoz. A mentett natív rendelési sorok mély másolatok; A tulajdonjognak, a halálnak, a helyőrségnek, a kézi törlésnek és az alakulat elhagyásának meg kell őriznie az ellenőrzési határokat. A teljesen gyógyult egységek továbbra is jogosultak a felépülés befejezésére, még akkor is, ha a natív állapot szerint nem gyógyíthatóak.
+
+A `mod/gui/options/zz_local_autoexplorer_options.js` hozzáfűz egy kategóriát, mielőtt a natív opciók lefagynak. A `mod/gui/session/zz_local_recovery.js` hálózati parancsokon keresztül szinkronizálja a beállításokat, hozzáadja a módot és a helyreállítási állapotú felhasználói felületet, és lefordítja a teljes üzeneteket. A szimulációs kód soha nem olvashatja közvetlenül a helyi beállításokat. A visszajátszás lejátszása nem tesz közzé preferenciális parancsokat.
+
+A `mod/simulation/components/zz_local_scout_notifications.js` lekérdezi a közeli identitásokat, de az entitás metaadatainak vizsgálata előtt ellenőrzi a tényleges láthatóságot. Az erőforráscellák és az értesítési korlátok sorosozható lejátszóállapotok. A felfedezés tájékoztató jellegű, és nem képes a rejtett állapotú útválasztást előidézni. A `tests/recovery.test.cjs` magában foglalja a helyreállítást, az újraindítást, a kézi prioritást, az érvényesítést, a sorosítást, a módokat és a felderítési adatvédelmet. A `tests/recovery-probe.js` ellenőrzi a valódi gyógyító visszavonulását, a natív gyógyulást és az automatikus rendelés-újraindítást a `random/mainland`-n egy elszigetelt profilban. Tartsa távol a szondákat a kiadási archívumoktól.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentációs tervezés

@@ -8,8 +8,48 @@ msgid "AUTO"
 msgstr "AUTO"
 
 msgctxt "Auto Explorer"
+msgid "Applies to newly activated squads. Change an active squad with its mode button."
+msgstr "Koskee äskettäin aktivoituja ryhmiä. Vaihda aktiivista ryhmää sen tilapainikkeella."
+
+msgctxt "Auto Explorer"
+msgid "Balanced"
+msgstr "Tasapainoinen"
+
+msgctxt "Auto Explorer"
 msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr "Ratsuväki tutkii maalla; Partiolaivat tutkivat vettä erillisissä ryhmissä. Manuaaliset komennot ovat etusijalla."
+
+msgctxt "Auto Explorer"
+msgid "Change exploration mode for the entire squad"
+msgstr "Muuta koko joukkueen tutkimustilaa"
+
+msgctxt "Auto Explorer"
+msgid "Configure exploration and automatic healer retreat."
+msgstr "Määritä etsintä ja automaattinen parantajan perääntyminen."
+
+msgctxt "Auto Explorer"
+msgid "Default exploration mode"
+msgstr "Oletustutkimustila"
+
+msgctxt "Auto Explorer"
+msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr "Oletus: 30 %. Ilman yhteensopivaa parantajaa yksikkö säilyttää nykyiset tilauksensa."
+
+msgctxt "Auto Explorer"
+msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
+msgstr "Oletus: 85 %. On ylitettävä vetäytymiskynnys; virheelliset yhdistelmät käyttävät oletusasetuksia."
+
+msgctxt "Auto Explorer"
+msgid "Disable automatic healer retreat"
+msgstr "Poista automaattinen parantajan perääntyminen käytöstä"
+
+msgctxt "Auto Explorer"
+msgid "Disable discovery notifications"
+msgstr "Poista löytöilmoitukset käytöstä"
+
+msgctxt "Auto Explorer"
+msgid "Evading danger"
+msgstr "Vaaran välttäminen"
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically"
@@ -20,9 +60,93 @@ msgid "Explore automatically as a squad"
 msgstr "Tutki automaattisesti ryhmänä"
 
 msgctxt "Auto Explorer"
+msgid "Explorers found fish near (%(x)s, %(z)s)."
+msgstr "Tutkijat löysivät kaloja läheltä (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found food near (%(x)s, %(z)s)."
+msgstr "Tutkijat löysivät ruokaa läheltä (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found metal near (%(x)s, %(z)s)."
+msgstr "Tutkijat löysivät metallia läheltä (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found stone near (%(x)s, %(z)s)."
+msgstr "Tutkijat löysivät kiven läheltä (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers found wood near (%(x)s, %(z)s)."
+msgstr "Tutkijat löysivät puuta läheltä (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Explorers spotted an enemy civic center near (%(x)s, %(z)s)."
+msgstr "Tutkijat havaitsivat vihollisen kansalaiskeskuksen lähellä (%(x)s, %(z)s)."
+
+msgctxt "Auto Explorer"
+msgid "Exploring"
+msgstr "Tutkiminen"
+
+msgctxt "Auto Explorer"
+msgid "Inactive"
+msgstr "Ei-aktiivinen"
+
+msgctxt "Auto Explorer"
+msgid "Long distance"
+msgstr "Pitkä matka"
+
+msgctxt "Auto Explorer"
+msgid "MODE"
+msgstr "MODE"
+
+msgctxt "Auto Explorer"
+msgid "Nearby"
+msgstr "Lähistöllä"
+
+msgctxt "Auto Explorer"
+msgid "No reachable unexplored frontier"
+msgstr "Ei saavutettavissa olevaa tutkimatonta rajaa"
+
+msgctxt "Auto Explorer"
 msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr "Vain valitut ratsuväki ja partiolaivat tutkivat; muut yksiköt pitävät käskynsä."
 
 msgctxt "Auto Explorer"
+msgid "Owned troops and villagers retreat to a compatible healer, then resume their previous orders. Manual orders override recovery for ten seconds."
+msgstr "Omistamat joukot ja kyläläiset vetäytyvät yhteensopivan parantajan luo ja jatkavat sitten aiempia käskyjään. Manuaaliset tilaukset ohittavat palautuksen kymmenen sekunnin ajan."
+
+msgctxt "Auto Explorer"
+msgid "Recovering health"
+msgstr "Terveyden palauttaminen"
+
+msgctxt "Auto Explorer"
+msgid "Regrouping"
+msgstr "Uudelleenryhmittely"
+
+msgctxt "Auto Explorer"
+msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
+msgstr "Ilmoita aktiivisten tutkimusmatkailijoiden löytämistä näkyvistä luonnonvara-alueista ja vihollisen kansalaiskeskuksista. Ilmoitukset on ryhmitelty chat-melun rajoittamiseksi."
+
+msgctxt "Auto Explorer"
+msgid "Resume at health percentage"
+msgstr "Jatka terveysprosentilla"
+
+msgctxt "Auto Explorer"
+msgid "Retreat at health percentage"
+msgstr "Perääntykää terveysprosenttilla"
+
+msgctxt "Auto Explorer"
+msgid "Retreating to a healer"
+msgstr "Vetäytyminen parantajaksi"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Lopeta automaattinen tutkiminen"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a compatible healer"
+msgstr "Odotetaan yhteensopivaa parantajaa"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for another route"
+msgstr "Toista reittiä odotellessa"

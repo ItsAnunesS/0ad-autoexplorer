@@ -39,3 +39,11 @@ Tämä modi ei määritä näytön skaalausta, ikkunatilaa, ohjaimia tai GPU-val
 ## Lokit ja tuki
 
 Tavallisessa Linux Flatpak -profiilissa lokit ovat yleensä alla `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Mukautetut polut voivat vaihdella. Tarkista lokit ennen niiden jakamista ja poista henkilötiedot. Käytä [ongelmamallit](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) toistettavia raportteja varten.
+
+## Haavoittunut yksikkö ei peräänny tai jatka toimintaansa
+
+Tarkista AutoExplorerin asetukset, terveyskynnykset ja voiko oma parantaja parantaa kyseisen yksikön. Manuaaliset komennot estävät vetäytymisen kymmeneksi sekunniksi. Toipuminen ei ala ilman yhteensopivaa parantajaa. Se käyttää alkuperäistä juoksua ja polunhakua, joten tavoittamaton tai kiireinen parantaja voi viivyttää paranemista. Jos kaikki parantajat katoavat toipumisen aikana, yksikkö odottaa; antaa käskyn ottaa hallinta välittömästi. Tallennettua työtä jatketaan vasta määritetyn palautusrajan jälkeen. Palautuksen poistaminen käytöstä jatkaa tallennettuja tehtäviä.
+
+## Liikaa ilmoituksia tai odottamattomia tutkimusreittejä
+
+Poista etsintäilmoitukset käytöstä tai valitse jokin muu oletustila AutoExplorerin asetuksista. Mode-komento muuttaa aktiivisen ryhmän yhdessä; sen työkaluvihje näyttää nykyiset asetukset. Pitkän matkan reititys suosii kauempana tunnettuja rajoja, eikä se voi ylittää kiellettyä maastoa tai paljastaa piilotettua tietoa.

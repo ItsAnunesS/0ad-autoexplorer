@@ -42,3 +42,7 @@ Każda strona treści zawiera łącze do jej wydania w języku angielskim i sele
 Dodając ustawienia regionalne modów, zaktualizuj manifest ustawień regionalnych Wiki, przetłumacz wszystkie siedem tematów dokumentacji i zaktualizuj nawigację na stronie, selektor języka i pasek boczny. Testy Wiki porównują zasięg z rzeczywistymi katalogami modów, sprawdzają miejsca docelowe i przykłady techniczne oraz odrzucają brakujące wydania lokalne. Zmieniając stronę, zaktualizuj każde istniejące tłumaczenie przed publikacją. Wstępne tłumaczenia automatyczne wymagają sprawdzenia przez biegłych mówców; automatyczne kontrole weryfikują strukturę i zakres, a nie znaczenie czy terminologię.
 
 Instrukcje dotyczące źródła i publikacji: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Odzyskiwanie, tryby i odkrycia
+
+Kategoria opcji natywnych, stan eksploracji, etykiety trybów, stan odtwarzania i powiadomienia o wykryciu korzystają z tych samych katalogów kontekstowych, co polecenie eksploracji. Zachowaj nazwane symbole zastępcze współrzędnych podczas tłumaczenia powiadomień. Klucze konfiguracyjne, identyfikatory poleceń sieciowych i kody stanu symulacji pozostają w języku angielskim; nie są to etykiety skierowane do użytkownika.

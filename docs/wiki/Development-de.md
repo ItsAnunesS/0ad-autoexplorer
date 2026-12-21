@@ -54,6 +54,14 @@ Das Haupt-Repository speichert Wiki-Quellen zur Überprüfung. Nachdem stabile �
 
 Siehe [Repository-Anweisungen](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) und [Beitragsrichtlinien](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Wiederherstellungs- und Entdeckungsverträge
+
+`mod/simulation/components/zz_local_recovery.js` umschließt native Gesundheitsbenachrichtigungen und validiert synchronisierte Einstellungsbefehle. KI-Spieler sind davon nicht betroffen, bis ihr eigener Einstellungsbefehl die Wiederherstellung ermöglicht. Bei der Wiederherstellung wird ein separater, gemeinsam genutzter 500-Millisekunden-Spieler-Timer verwendet, solange ausstehende oder sich erholende Einheiten vorhanden sind, mit höchstens 32 neuen Kandidaten pro Spielzug. Kompatible eigene Heiler werden für deterministische Distanzbindungen nach Entitäts-ID sortiert. Gespeicherte native Bestellwarteschlangen sind tiefe Kopien; Eigentum, Tod, Garnisonierung, manuelle Löschung und Formationsabgang müssen die Kontrollgrenzen wahren. Vollständig geheilte Einheiten sind weiterhin berechtigt, die Genesung abzuschließen, auch wenn die einheimische Gesundheit sie als nicht heilbar meldet.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` fügt eine Kategorie an, bevor native Optionen eingefroren werden. `mod/gui/session/zz_local_recovery.js` synchronisiert Einstellungen über Netzwerkbefehle, fügt die Benutzeroberfläche für Modus und Wiederherstellungsstatus hinzu und übersetzt vollständige Nachrichten. Simulationscode darf lokale Präferenzen niemals direkt lesen. Bei der Replay-Wiedergabe werden keine Einstellungsbefehle veröffentlicht.
+
+`mod/simulation/components/zz_local_scout_notifications.js` fragt Identitäten in der Nähe ab, überprüft jedoch die tatsächliche Sichtbarkeit, bevor die Entitätsmetadaten überprüft werden. Ressourcenzellen und Benachrichtigungsgrenzen sind serialisierbare Player-Zustände. Die Erkennung dient der Information und kann kein Hidden-State-Routing steuern. `tests/recovery.test.cjs` deckt Wiederherstellung, Wiederaufnahme, manuelle Priorität, Validierung, Serialisierung, Modi und Erkennungsschutz ab. `tests/recovery-probe.js` prüft den echten Heiler-Rückzug, die native Heilung und die automatische Wiederaufnahme der Ordnung auf `random/mainland` in einem isolierten Profil. Halten Sie Probes von Release-Archiven fern.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

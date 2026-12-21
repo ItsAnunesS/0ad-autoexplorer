@@ -40,3 +40,7 @@ Each content page links to its English edition and the topic's language selector
 When adding a mod locale, update the Wiki locale manifest, translate all seven documentation topics, and update page navigation, the language selector, and the sidebar. The Wiki tests compare coverage against the actual mod catalogs, validate destinations and technical examples, and reject missing locale editions. When changing a page, update every existing translation before publishing. Initial automated translations need review by fluent speakers; automated checks verify structure and coverage, not meaning or terminology.
 
 Source and publication instructions: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Recovery, modes, and discoveries
+
+The native options category, exploration status, mode labels, recovery status, and discovery notices use the same contextual catalogs as the exploration command. Preserve named coordinate placeholders exactly when translating notices. Configuration keys, network command identifiers, and simulation status codes stay in English; they are not user-facing labels.

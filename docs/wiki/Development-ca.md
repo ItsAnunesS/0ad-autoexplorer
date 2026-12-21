@@ -54,6 +54,14 @@ El repositori principal emmagatzema les fonts Wiki per a la seva revisió. Despr
 
 Vegeu [instruccions del repositori](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) i [directrius de contribució](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Contractes de recuperació i descoberta
+
+`mod/simulation/components/zz_local_recovery.js` embolcalla les notificacions de salut natives i valida les ordres de configuració sincronitzades. Els jugadors d'IA no es veuen afectats fins que la seva pròpia comanda de configuració permet la recuperació. La recuperació utilitza un temporitzador de jugador compartit independent de 500 mil·lisegons mentre existeixen unitats pendents o en recuperació, amb un màxim de 32 candidats nous per torn. Els curadors propis compatibles s'ordenen per ID d'entitat per a enllaços de distància deterministes. Les cues de comandes natives desades són còpies profundes; la propietat, la mort, la guarnició, la cancel·lació manual i la sortida de la formació han de preservar els límits de control. Les unitats completament curades segueixen sent elegibles per acabar la recuperació encara que la salut nativa les informi com a incurables.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` afegeix una categoria abans que les opcions natives es congelin. `mod/gui/session/zz_local_recovery.js` sincronitza les preferències mitjançant ordres de xarxa, afegeix mode i interfície d'usuari d'estat de recuperació i tradueix missatges complets. El codi de simulació no ha de llegir mai directament les preferències locals. La reproducció de reproducció no publica ordres de preferències.
+
+`mod/simulation/components/zz_local_scout_notifications.js` consulta les identitats properes, però comprova la visibilitat real abans d'inspeccionar les metadades de l'entitat. Les cel·les de recursos i els límits de notificació són estat de reproductor serialitzable. El descobriment és informatiu i no pot impulsar l'encaminament d'estat ocult. `tests/recovery.test.cjs` cobreix la recuperació, la represa, la prioritat manual, la validació, la serialització, els modes i la privadesa de descobriment. `tests/recovery-probe.js` comprova la retirada del curandero real, la curació nativa i la represa automàtica de l'ordre a `random/mainland` en un perfil aïllat. Manteniu les sondes fora dels arxius de llançament.
+
 <!-- documentation-tooling:start -->
 
 ## Disseny de documentació

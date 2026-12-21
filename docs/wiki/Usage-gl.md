@@ -35,3 +35,29 @@ O mod nunca revela terreos ocultos nin le as profundidades de auga ocultas nin a
 O buscador nativo xestiona as costas, os obstáculos e as rutas conectadas. Os destinos inalcanzables están bloqueados temporalmente e téntase outro obxectivo. O mod non se embarca, descarga, pesca nin comercializa automaticamente, nin garante unha cobertura completa nin garante a supervivencia dun explorador. Un barco scout xa pode levar pasaxeiros; a exploración non os cambia.
 
 Se un explorador se detén de forma inesperada, consulte [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-gl).
+
+## Recuperación automática
+
+Abre as opcións do xogo nativo e selecciona a categoría Explorador automático. A recuperación está habilitada de forma predeterminada para as tropas curables e os veciños da aldea, incluídas as unidades que non están explorando. Cun 30 % de saúde ou por debaixo, unha unidade corre cara ao propio curador compatible máis próximo e agarda dentro do rango de curación. O curandeiro mantén o seu comportamento normal; o mod nunca rouba a un cura aliado nin substitúe as ordes manuais dun curador.
+
+Cun 85 % de saúde, a unidade retoma a súa cola de pedidos gardadas, como a reunión, a construción, o movemento ou o combate. No seu lugar, un explorador reúnese ao seu escuadrón orixinal. Cambia ambas as porcentaxes ou desactiva a recuperación nas opcións. O límite de currículo debe exceder o límite de retirada; combinacións non válidas usan 30% e 85%.
+
+Sen un cura cando se producen danos, a unidade mantén as súas ordes actuais. Se o seu cura desaparece despois de comezar a retirada, busca outro; se non queda ningún, agarda ata que estea dispoñible un ou deas unha orde manual. Un comando manual cancela a recuperación e ten prioridade durante dez segundos. A recuperación reacciona aos eventos de dano e activa a función; non explora continuamente exércitos ociosos. A busca nativa aínda determina se se pode acceder a un curador. A recuperación non pode garantir a supervivencia.
+
+## Modos de exploración e estado
+
+O botón de modo fai circular todo o equipo activo seleccionado a través destes modos. A selección dun membro do equipo cambia ese equipo; os escuadróns terrestres e navais separados permanecen separados. A categoría de opcións establece o valor predeterminado para os novos equipos.
+
+| Modo | Preferencia de enrutamento |
+| --- | --- |
+| Equilibrado | fronteiras próximas ponderadas polo espazo circundante inexplorado. |
+| Preto | fronteira coñecida máis próxima para cubrir primeiro a zona circundante. |
+| Longa distancia | fronteiras máis coñecidas para ampliar antes o escultismo. |
+
+Os modos cambian a preferencia do destino, non a velocidade de movemento, a visibilidade ou a elegibilidade do terreo. A cabalería aínda permanece en terra e os barcos exploradores na auga. A información sobre ferramentas AUTO informa de exploración, reagrupación, evasión do perigo, esperando por outra ruta ou ningunha fronteira accesible. Unha icona de curación indica a retirada, a recuperación da saúde ou a espera dun sanador para as unidades de recuperación seleccionadas.
+
+## Avisos de descubrimento
+
+Os exploradores activos poden informar de alimentos, peixes, madeira, pedra, metal e centros cívicos inimigos visibles no chat local, coas coordenadas do mapa. Desactive estes avisos nas opcións de AutoExplorer. Só as entidades visibles actualmente dentro da visión dun explorador son cualificadas; non se inspeccionan as entidades neboadas e ocultas. Os avisos son locais para o xogador, non as mensaxes enviadas aos opoñentes.
+
+A primeira exploración establece unha liña de base. Os escaneos posteriores realízanse cada dous segundos de simulación, fusionan recursos do mesmo tipo dentro de celas de cuadrícula de 128 metros, priorizan os centros inimigos e emiten como máximo un aviso cada quince segundos. Os descubrimentos durante o enfriamento únense sen unha inundación atrasada. O récord está limitado a 1.024 áreas por xogador. Os avisos significan a primeira observación dos exploradores activos, non necesariamente un recurso que o xogador nunca viu antes.

@@ -54,6 +54,14 @@ O repositorio principal almacena as fontes Wiki para a súa revisión. Despois d
 
 Consulte [instrucións do repositorio](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e [directrices de contribución](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Contratos de recuperación e descubrimento
+
+`mod/simulation/components/zz_local_recovery.js` envolve as notificacións de saúde nativas e valida os comandos de configuración sincronizados. Os xogadores de IA non se ven afectados ata que o seu propio comando de configuración permita a recuperación. A recuperación usa un temporizador de reprodutor compartido separado de 500 milisegundos mentres existen unidades pendentes ou en recuperación, con como máximo 32 novos candidatos por turno. Os propios curandeiros compatibles ordénanse por ID de entidade para os lazos de distancia deterministas. As filas de pedidos nativas gardadas son copias profundas; a propiedade, a morte, a guarnición, a cancelación manual e a saída da formación deben preservar os límites de control. As unidades totalmente curadas seguen sendo aptas para rematar a recuperación aínda que a saúde nativa as informe como non curables.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` engade unha categoría antes de que se conxelen as opcións nativas. `mod/gui/session/zz_local_recovery.js` sincroniza preferencias a través de comandos de rede, engade modo e IU de estado de recuperación e traduce mensaxes completas. O código de simulación nunca debe ler as preferencias locais directamente. A reprodución de repetición non publica comandos de preferencias.
+
+`mod/simulation/components/zz_local_scout_notifications.js` consulta as identidades próximas pero comproba a visibilidade real antes de inspeccionar os metadatos da entidade. As celas de recursos e os límites de notificación son estado do xogador serializable. O descubrimento é informativo e non pode dirixir o enrutamento de estado oculto. `tests/recovery.test.cjs` abrangue a recuperación, reanudación, prioridade manual, validación, serialización, modos e privacidade de descubrimento. `tests/recovery-probe.js` comproba a retirada do curador real, a cura nativa e a reanudación automática da orde en `random/mainland` nun perfil illado. Mantén as sondas fóra dos arquivos de versións.
+
 <!-- documentation-tooling:start -->
 
 ## Deseño de documentación

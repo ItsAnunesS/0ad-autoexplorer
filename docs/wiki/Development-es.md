@@ -54,6 +54,14 @@ El repositorio principal almacena fuentes Wiki para su revisión. Después de qu
 
 Consulte [instrucciones del repositorio](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) y [directrices de contribución](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Contratos de recuperación y descubrimiento
+
+`mod/simulation/components/zz_local_recovery.js` envuelve notificaciones de estado nativas y valida comandos de configuración sincronizados. Los jugadores de IA no se ven afectados hasta que su propio comando de configuración permita la recuperación. La recuperación utiliza un temporizador de jugador compartido separado de 500 milisegundos mientras existen unidades pendientes o en recuperación, con un máximo de 32 nuevos candidatos por turno. Los sanadores propios compatibles se clasifican por ID de entidad para vínculos de distancia deterministas. Las colas de pedidos nativos guardadas son copias profundas; la propiedad, la muerte, la guarnición, la cancelación manual y la salida de la formación deben preservar los límites de control. Las unidades completamente curadas siguen siendo elegibles para finalizar la recuperación aunque la salud nativa las informe como no curables.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` agrega una categoría antes de que se congelen las opciones nativas. `mod/gui/session/zz_local_recovery.js` sincroniza las preferencias a través de comandos de red, agrega la interfaz de usuario de modo y estado de recuperación y traduce mensajes completos. El código de simulación nunca debe leer las preferencias locales directamente. La reproducción repetida no publica comandos de preferencias.
+
+`mod/simulation/components/zz_local_scout_notifications.js` consulta identidades cercanas pero verifica la visibilidad real antes de inspeccionar los metadatos de la entidad. Las celdas de recursos y los límites de notificación son estados del jugador serializables. El descubrimiento es informativo y no puede impulsar el enrutamiento de estado oculto. `tests/recovery.test.cjs` cubre recuperación, reanudación, prioridad manual, validación, serialización, modos y privacidad de descubrimiento. `tests/recovery-probe.js` verifica la retirada del sanador real, la curación nativa y la reanudación automática de pedidos en `random/mainland` en un perfil aislado. Mantenga las sondas fuera de los archivos de lanzamiento.
+
 <!-- documentation-tooling:start -->
 
 ## Diseño de documentación

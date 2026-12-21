@@ -42,3 +42,7 @@ Her içerik sayfası, kendi İngilizce sürümüne ve Diller sayfasındaki konun
 Mod yerel ayarı eklerken Wiki yerel ayar bildirimini güncelleyin, yedi belge konusunun tamamını çevirin ve sayfa gezintisini, dil seçiciyi ve kenar çubuğunu güncelleyin. Wiki testleri, kapsamı gerçek mod kataloglarıyla karşılaştırır, hedefleri ve teknik örnekleri doğrular ve eksik yerel ayar sürümlerini reddeder. Bir sayfayı değiştirirken, mevcut tüm çevirileri yayınlamadan önce güncelleyin. İlk otomatik çevirilerin akıcı konuşmacılar tarafından incelenmesi gerekir; Otomatik kontroller anlam veya terminolojiyi değil, yapıyı ve kapsamı doğrular.
 
 Kaynak ve yayın talimatları: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Kurtarma, modlar ve keşifler
+
+Yerel seçenekler kategorisi, keşif durumu, mod etiketleri, kurtarma durumu ve keşif bildirimleri, keşif komutuyla aynı bağlamsal katalogları kullanır. Bildirimleri çevirirken adlandırılmış koordinat yer tutucularını tam olarak koruyun. Yapılandırma anahtarları, ağ komut tanımlayıcıları ve simülasyon durum kodları İngilizce olarak kalır; kullanıcıya yönelik etiketler değildir.

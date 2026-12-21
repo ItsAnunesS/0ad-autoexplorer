@@ -35,3 +35,29 @@ Der Mod enthüllt niemals verborgenes Gelände oder liest verborgene Wassertiefe
 Native Pathfinding berücksichtigt Küstenlinien, Hindernisse und verbundene Routen. Nicht erreichbare Ziele werden vorübergehend gesperrt und es wird ein anderes Ziel versucht. Der Mod führt kein automatisches Einschiffen, Entladen, Fischen oder Handeln durch, garantiert keine vollständige Abdeckung oder garantiert das Überleben eines Spähers. Ein Scout-Schiff kann bereits Passagiere befördern; Die Erkundung verändert sie nicht.
 
 Wenn ein Scout unerwartet stoppt, siehe [Fehlerbehebung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-de).
+
+## Automatische Wiederherstellung
+
+Öffnen Sie die nativen Spieloptionen und wählen Sie die Kategorie AutoExplorer aus. Die Wiederherstellung ist standardmäßig für eigene heilbare Truppen und Dorfbewohner aktiviert, einschließlich Einheiten, die nicht erkundet werden. Bei oder unter 30 % Gesundheit rennt eine Einheit zum nächstgelegenen kompatiblen eigenen Heiler und wartet in Heilungsreichweite. Der Heiler behält sein normales Verhalten; Der Mod stiehlt niemals einen verbündeten Heiler oder ersetzt die manuellen Befehle eines Heilers.
+
+Bei 85 % Gesundheit nimmt die Einheit ihre gespeicherte Befehlswarteschlange wieder auf, z. B. Sammeln, Bauen, Bewegen oder Kämpfen. Stattdessen schließt sich ein Entdecker wieder seinem ursprünglichen Trupp an. Ändern Sie beide Prozentsätze oder deaktivieren Sie die Wiederherstellung in den Optionen. Das Wiederaufnahmelimit muss das Rückzugslimit überschreiten; Ungültige Kombinationen verwenden 30 % und 85 %.
+
+Ohne einen Heiler behält die Einheit bei Schadenseintritt ihre aktuellen Befehle bei. Wenn sein Heiler nach Beginn des Rückzugs verschwindet, sucht er einen anderen; Wenn keines mehr vorhanden ist, wird gewartet, bis eines verfügbar ist oder Sie eine manuelle Bestellung aufgeben. Ein manueller Befehl bricht die Wiederherstellung ab und hat für zehn Sekunden Priorität. Die Wiederherstellung reagiert auf Schadensereignisse und die Aktivierung der Funktion. Es scannt nicht kontinuierlich untätige Armeen. Die native Wegfindung bestimmt immer noch, ob ein Heiler erreichbar ist. Genesung kann kein Überleben garantieren.
+
+## Erkundungsmodi und Status
+
+Mit der Modustaste wechselt der gesamte ausgewählte aktive Trupp durch diese Modi. Durch die Auswahl eines Truppmitglieds wird dieser Trupp geändert. Getrennte Land- und Marinetrupps bleiben getrennt. Die Optionskategorie legt die Standardeinstellung für neue Trupps fest.
+
+| Modus | Routing-Präferenz |
+| --- | --- |
+| Ausgewogen | nahe gelegene Grenzen, gewichtet durch umgebenden unerforschten Raum. |
+| In der Nähe | Nächste bekannte Grenze, um zuerst die Umgebung abzudecken. |
+| Ferngespräche | weiter bekannte Grenzen, um das Scouting früher auszuweiten. |
+
+Modi ändern die Zielpräferenz, nicht die Bewegungsgeschwindigkeit, Sichtbarkeit oder Geländeeignung. Kavallerie bleibt weiterhin an Land und Aufklärungsschiffe auf dem Wasser. Der Tooltip AUTO meldet Erkundungen, Neugruppierungen, das Umgehen von Gefahren, das Warten auf eine andere Route oder keine erreichbare Grenze. Ein Heilungssymbol zeigt für ausgewählte Einheiten, die sich erholen, an, dass sie sich zurückziehen, ihre Gesundheit wiederherstellen oder auf einen Heiler warten.
+
+## Discovery-Benachrichtigungen
+
+Aktive Entdecker können Nahrung, Fisch, Holz, Stein, Metall und sichtbare feindliche Bürgerzentren im lokalen Chat mit Kartenkoordinaten melden. Deaktivieren Sie diese Hinweise in den AutoExplorer-Optionen. Nur Entitäten, die derzeit im Sichtfeld eines Entdeckers sichtbar sind, qualifizieren sich; Verschleierte und verborgene Elemente werden nicht überprüft. Mitteilungen gelten lokal für den Spieler und sind keine Nachrichten, die an Gegner gesendet werden.
+
+Der erste Scan erstellt eine Basislinie. Nachfolgende Scans werden alle zwei Simulationssekunden ausgeführt, führen Ressourcen derselben Art innerhalb von 128-Meter-Rasterzellen zusammen, priorisieren feindliche Zentren und geben höchstens alle fünfzehn Sekunden eine Benachrichtigung aus. Entdeckungen während der Abklingzeit werden ohne verzögerte Flut zusammengeführt. Der Rekord ist auf 1.024 Gebiete pro Spieler begrenzt. Hinweise bedeuten die erste Beobachtung durch aktive Entdecker, nicht unbedingt eine Ressource, die der Spieler noch nie zuvor gesehen hat.

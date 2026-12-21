@@ -42,3 +42,7 @@ Cada pàgina de contingut enllaça a la seva edició en anglès i al selector d'
 Quan afegiu una configuració regional modificada, actualitzeu el manifest de la configuració regional de Wiki, traduïu els set temes de documentació i actualitzeu la navegació de la pàgina, el selector d'idioma i la barra lateral. Les proves de Wiki comparen la cobertura amb els catàlegs de mod reals, validen destinacions i exemples tècnics i rebutgen les edicions locals que falten. Quan canvieu una pàgina, actualitzeu totes les traduccions existents abans de publicar-les. Les traduccions automàtiques inicials necessiten una revisió per part de parlants fluids; les comprovacions automatitzades verifiquen l'estructura i la cobertura, no el significat ni la terminologia.
 
 Font i instruccions de publicació: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Recuperació, modes i descobriments
+
+La categoria d'opcions natives, l'estat d'exploració, les etiquetes de mode, l'estat de recuperació i els avisos de descobriment utilitzen els mateixos catàlegs contextuals que l'ordre d'exploració. Conserveu els marcadors de posició de coordenades amb nom exactament quan traduïu avisos. Les claus de configuració, els identificadors d'ordres de xarxa i els codis d'estat de simulació es mantenen en anglès; no són etiquetes orientades a l'usuari.

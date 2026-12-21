@@ -42,3 +42,7 @@ Setiap halaman konten tertaut ke edisi bahasa Inggrisnya dan pemilih bahasa topi
 Saat menambahkan mod lokal, perbarui manifes lokal Wiki, terjemahkan ketujuh topik dokumentasi, dan perbarui navigasi halaman, pemilih bahasa, dan sidebar. Tes Wiki membandingkan cakupan dengan katalog mod sebenarnya, memvalidasi tujuan dan contoh teknis, dan menolak edisi lokal yang hilang. Saat mengubah halaman, perbarui setiap terjemahan yang ada sebelum dipublikasikan. Terjemahan otomatis awal perlu ditinjau oleh pembicara yang fasih; pemeriksaan otomatis memverifikasi struktur dan cakupan, bukan makna atau terminologi.
 
 Sumber dan instruksi publikasi: [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+## Pemulihan, mode, dan penemuan
+
+Kategori opsi asli, status eksplorasi, label mode, status pemulihan, dan pemberitahuan penemuan menggunakan katalog kontekstual yang sama dengan perintah eksplorasi. Pertahankan placeholder koordinat bernama persis saat menerjemahkan pemberitahuan. Kunci konfigurasi, pengidentifikasi perintah jaringan, dan kode status simulasi tetap dalam bahasa Inggris; itu bukan label yang terlihat oleh pengguna.

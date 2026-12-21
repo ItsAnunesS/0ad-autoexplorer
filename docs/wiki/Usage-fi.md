@@ -35,3 +35,29 @@ Modi ei koskaan paljasta piilotettua maastoa tai lue piilotettuja veden syvyyksi
 Alkuperäinen polunetsintä käsittelee rannikkoviivoja, esteitä ja toisiinsa liittyviä reittejä. Kohteet, joihin ei päästä, estetään väliaikaisesti ja yritetään toista kohdetta. Modi ei nouse, pura, kalasta tai käytä kauppaa automaattisesti, takaa täydellistä kattavuutta tai partiolaisen selviytymistä. Partiolaiva voi jo kuljettaa matkustajia; tutkiminen ei muuta niitä.
 
 Jos tiedustelija pysähtyy odottamatta, katso [Vianetsintä](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-fi).
+
+## Automaattinen palautus
+
+Avaa alkuperäiset pelivaihtoehdot ja valitse AutoExplorer-luokka. Palautus on oletusarvoisesti käytössä omistetuille parantuville joukkoille ja kyläläisille, mukaan lukien yksiköt, jotka eivät ole tutkimassa. Kun terveys on 30 % tai alle, yksikkö juoksee kohti lähimpää yhteensopivaa omaa parantajaa ja odottaa paranemisalueella. Parantaja säilyttää normaalin käyttäytymisensä; modi ei koskaan varasta liittolaista parantajaa tai korvaa parantajan manuaalisia käskyjä.
+
+Kun kunto on 85 %, yksikkö jatkaa tallennettua tilausjonoaan, kuten keräämistä, rakentamista, liikettä tai taistelua. Tutkija liittyy sen sijaan takaisin alkuperäiseen joukkoonsa. Muuta molemmat prosenttiosuudet tai poista palautus käytöstä vaihtoehdoista. Jatkamisrajan on ylitettävä perääntymisraja; virheelliset yhdistelmät käyttävät 30 % ja 85 %.
+
+Ilman parantajaa vaurion sattuessa yksikkö säilyttää nykyiset tilauksensa. Jos sen parantaja katoaa vetäytymisen alkamisen jälkeen, se etsii toista; Jos mitään ei ole jäljellä, se odottaa, kunnes sellainen tulee saataville tai annat manuaalisen tilauksen. Manuaalinen komento peruuttaa palautuksen ja ottaa prioriteetin kymmenen sekunnin ajan. Recovery reagoi vahinkotapahtumiin ja ominaisuuden käyttöönottoon; se ei tarkista jatkuvasti käyttämättömiä armeijoita. Alkuperäinen polun etsintä määrittää silti, onko parantaja tavoitettavissa. Toipuminen ei voi taata selviytymistä.
+
+## Tutkimustilat ja tila
+
+Tilapainike kiertää koko valitun aktiivisen ryhmän näiden tilojen läpi. Yhden joukkueen jäsenen valitseminen muuttaa tätä ryhmää; erilliset maa- ja merijoukot pysyvät erillisinä. Asetusluokka määrittää oletusasetuksen uusille joukkueille.
+
+| Tila | Reititysasetus |
+| --- | --- |
+| Tasapainoinen | lähellä olevat rajat ympäröivän tutkimattoman avaruuden painottamana. |
+| Lähellä | lähin tunnettu raja peittääkseen ensin ympäröivän alueen. |
+| Pitkä matka | kauempana tunnetut rajat laajentaakseen partiotoimintaa nopeammin. |
+
+Tilat muuttavat määränpääasetusta, eivät liikkeen nopeutta, näkyvyyttä tai maaston kelpoisuutta. Ratsuväki pysyy edelleen maassa ja partiolaivat vesillä. AUTO-työkaluvihje kertoo tutkimisesta, uudelleenryhmittymisestä, vaaran välttämisestä, toisen reitin odottamisesta tai rajan puuttumisesta. Paranemiskuvake ilmoittaa vetäytymisestä, terveyteen toipumisesta tai parantajan odottamisesta valituille toipuville yksiköille.
+
+## Löytöilmoitukset
+
+Aktiiviset tutkimusmatkailijat voivat ilmoittaa ruoasta, kaloista, puusta, kivistä, metallista ja näkyvistä vihollisen kansalaiskeskuksista paikallisessa chatissa karttakoordinaateilla. Poista nämä ilmoitukset käytöstä AutoExplorerin asetuksista. Vain tutkijan visiossa tällä hetkellä näkyvät entiteetit ovat kelvollisia; sumuisia ja piilotettuja kokonaisuuksia ei tarkasteta. Ilmoitukset ovat paikallisia pelaajalle, eivät vastustajille lähetettyjä viestejä.
+
+Ensimmäinen skannaus määrittää perusviivan. Seuraavat skannaukset suoritetaan joka toinen simulaatiosekunti, yhdistävät samanlaisia ​​resursseja 128 metrin ruudukon soluihin, priorisoivat viholliskeskukset ja lähettävät enintään yhden ilmoituksen joka viidestoista sekunti. Jäähdytyksen aikana tehdyt löydöt yhdistetään ilman viivästynyttä tulvaa. Ennätyksen yläraja on 1 024 aluetta pelaajaa kohden. Ilmoitukset tarkoittavat aktiivisten tutkimusmatkailijoiden ensimmäistä havaintoa, ei välttämättä resurssia, jota pelaaja ei ole koskaan ennen nähnyt.

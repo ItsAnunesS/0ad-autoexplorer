@@ -54,6 +54,14 @@ Kho lưu trữ chính lưu trữ các nguồn Wiki để xem xét. Sau khi các 
 
 Xem [hướng dẫn kho lưu trữ](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) và [hướng dẫn đóng góp](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
+## Hợp đồng phục hồi và khám phá
+
+`mod/simulation/components/zz_local_recovery.js` bao bọc các thông báo sức khỏe gốc và xác thực các lệnh cài đặt đã đồng bộ hóa. Người chơi AI không bị ảnh hưởng cho đến khi lệnh cài đặt của riêng họ cho phép khôi phục. Quá trình khôi phục sử dụng bộ đếm thời gian 500 mili giây được chia sẻ riêng biệt của người chơi trong khi tồn tại các đơn vị đang chờ xử lý hoặc đang khôi phục, với tối đa 32 ứng cử viên mới mỗi lượt. Những người chữa lành tương thích của riêng họ được sắp xếp theo ID thực thể để xác định mối quan hệ khoảng cách. Hàng đợi đơn hàng gốc đã lưu là bản sao sâu; quyền sở hữu, cái chết, đồn trú, hủy bỏ thủ công và khởi hành đội hình phải duy trì ranh giới kiểm soát. Các đơn vị được chữa lành hoàn toàn vẫn đủ điều kiện để hoàn tất quá trình phục hồi mặc dù cơ quan y tế bản địa báo cáo rằng chúng không thể chữa lành được.
+
+`mod/gui/options/zz_local_autoexplorer_options.js` nối thêm một danh mục trước khi các tùy chọn gốc bị đóng băng. `mod/gui/session/zz_local_recovery.js` đồng bộ hóa các tùy chọn thông qua các lệnh mạng, thêm giao diện người dùng chế độ và trạng thái khôi phục cũng như dịch các tin nhắn hoàn chỉnh. Mã mô phỏng không bao giờ được đọc trực tiếp các tùy chọn cục bộ. Phát lại không gửi lệnh ưu tiên.
+
+`mod/simulation/components/zz_local_scout_notifications.js` truy vấn danh tính lân cận nhưng kiểm tra khả năng hiển thị thực tế trước khi kiểm tra siêu dữ liệu thực thể. Các ô tài nguyên và giới hạn thông báo là trạng thái trình phát có thể tuần tự hóa. Khám phá mang tính thông tin và không thể điều khiển việc định tuyến trạng thái ẩn. `tests/recovery.test.cjs` bao gồm khôi phục, nối lại, ưu tiên thủ công, xác thực, tuần tự hóa, chế độ và quyền riêng tư khám phá. `tests/recovery-probe.js` kiểm tra sự rút lui của người chữa lành thực sự, sự chữa lành tự nhiên và việc khôi phục trật tự tự động trên `random/mainland` trong một hồ sơ biệt lập. Giữ các đầu dò ra khỏi kho lưu trữ phát hành.
+
 <!-- documentation-tooling:start -->
 
 ## Tài liệu thiết kế

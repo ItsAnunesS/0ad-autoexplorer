@@ -110,3 +110,7 @@ Use `tests/naval-probe.js` after the runtime simulation component in a disposabl
 Run probes with separate XDG config, data, and state directories. With Flatpak, export these variables inside a `--command=sh` invocation because the sandbox initializes them at entry. Use `-autostart=scenarios/treasure_islands -autostart-nonvisual -autostart-disable-replay`, capture output, and stop only the disposable process after `AUTOEXPLORER_NAVAL_OK` or an error. Re-run the cavalry probe for regressions. None of the test components may ship in the mod package or replace an active user's profile.
 
 Generated SVG URLs include a content digest so GitHub image caches refresh when translated captions change. This cache key does not depend on release versions.
+
+## Recovery verification
+
+Run `tests/recovery-probe.js` on `random/mainland` in an isolated 0 A.D. 0.28.0 profile. Verify an injured infantry unit retreats to an actual own healer, receives native healing, and resumes its original order queue at the configured threshold. Keep the probe out of installed mods and release archives. Unit tests must cover critical villagers, healer loss, full-health completion, manual priority, ownership changes, garrisoning, saved state, synchronized settings, exploration modes, and discovery visibility. Replay and multiplayer behavior remain unvalidated until tested in those environments.

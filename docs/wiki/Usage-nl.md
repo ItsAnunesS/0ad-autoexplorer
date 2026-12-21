@@ -35,3 +35,29 @@ De mod onthult nooit verborgen terrein of leest verborgen waterdiepten of vijand
 Native pathfinding verwerkt kustlijnen, obstakels en verbonden routes. Onbereikbare bestemmingen worden tijdelijk geblokkeerd en een ander doel wordt geprobeerd. De mod gaat niet automatisch aan boord, lost, vist of handelt, garandeert geen volledige dekking of garandeert de overleving van een verkenner. Een verkenningsschip kan al passagiers vervoeren; verkenning verandert ze niet.
 
 Als een verkenner onverwachts stopt, zie [Problemen oplossen](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-nl).
+
+## Automatisch herstel
+
+Open de oorspronkelijke spelopties en selecteer de categorie AutoExplorer. Herstel is standaard ingeschakeld voor geneesbare troepen en dorpelingen in eigendom, inclusief eenheden die niet aan het verkennen zijn. Met of onder de 30% gezondheid rent een eenheid naar de dichtstbijzijnde compatibele eigen genezer en wacht binnen genezingsbereik. De genezer behoudt zijn normale gedrag; de mod steelt nooit een geallieerde genezer en vervangt nooit de handmatige bevelen van een genezer.
+
+Bij een gezondheid van 85% hervat de eenheid de opgeslagen wachtrij, zoals verzamelen, bouwen, verplaatsen of vechten. In plaats daarvan voegt een ontdekkingsreiziger zich weer bij zijn oorspronkelijke team. Wijzig beide percentages of schakel herstel uit in de opties. De hervattingslimiet moet de terugtrekkingslimiet overschrijden; ongeldige combinaties gebruiken 30% en 85%.
+
+Als er geen genezer is, behoudt de eenheid zijn huidige orders als er schade optreedt. Als zijn genezer verdwijnt nadat de terugtocht is begonnen, zoekt hij een andere; als er geen overblijft, wacht het totdat er een beschikbaar komt of u een handmatige bestelling geeft. Een handmatige opdracht annuleert het herstel en krijgt gedurende tien seconden prioriteit. Herstel reageert op schadegebeurtenissen en schakelt de functie in; het scant niet voortdurend inactieve legers. Native pathfinding bepaalt nog steeds of een genezer bereikbaar is. Herstel kan geen overleving garanderen.
+
+## Verkenningsmodi en status
+
+Met de modusknop bladert het hele geselecteerde actieve team door deze modi. Door één teamlid te selecteren, verandert dat team; afzonderlijke land- en marine-squadrons blijven gescheiden. De optiecategorie stelt de standaard in voor nieuwe squadrons.
+
+| Modus | Routeringsvoorkeur |
+| --- | --- |
+| Evenwichtig | nabijgelegen grenzen, verzwaard door de omringende onontdekte ruimte. |
+| In de buurt | dichtstbijzijnde bekende grens om eerst het omliggende gebied te bestrijken. |
+| Lange afstand | verder bekende grenzen om scouting eerder uit te breiden. |
+
+Modi veranderen de bestemmingsvoorkeur, niet de bewegingssnelheid, zichtbaarheid of geschiktheid voor het terrein. De cavalerie blijft nog steeds aan land en de verkenningsschepen op het water. De tooltip AUTO rapporteert verkenning, hergroepering, ontwijking van gevaar, wachten op een andere route of geen bereikbare grens. Een genezingspictogram meldt zich terugtrekken, herstellende gezondheid of wachten op een genezer voor geselecteerde herstellende eenheden.
+
+## Ontdekkingsmeldingen
+
+Actieve ontdekkingsreizigers kunnen voedsel, vis, hout, steen, metaal en zichtbare vijandelijke stadscentra rapporteren in de lokale chat, met kaartcoördinaten. Schakel deze meldingen uit in de AutoExplorer-opties. Alleen entiteiten die momenteel zichtbaar zijn in de visie van een ontdekkingsreiziger komen in aanmerking; mistige en verborgen entiteiten worden niet geïnspecteerd. Mededelingen zijn lokaal voor de speler, geen berichten die naar tegenstanders worden verzonden.
+
+De eerste scan stelt een basislijn vast. Daaropvolgende scans worden elke twee simulatieseconden uitgevoerd, voegen bronnen van dezelfde soort samen binnen rastercellen van 128 meter, geven prioriteit aan vijandelijke centra en zenden maximaal één melding per vijftien seconden uit. Ontdekkingen tijdens de cooldown worden samengevoegd zonder een vertraagde overstroming. Het record is beperkt tot 1.024 gebieden per speler. Kennisgevingen betekenen de eerste observatie door actieve ontdekkingsreizigers, en niet noodzakelijkerwijs een hulpbron die de speler nog nooit eerder heeft gezien.
