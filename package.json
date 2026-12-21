@@ -1,6 +1,6 @@
 {
   "name": "0ad-autoexplorer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Cavalry auto-exploration mod for 0 A.D. 0.28.0",
   "license": "MIT",

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.1.0...v0.1.1) (2026-12-21)
+
+### Bug Fixes
+
+* keep cavalry moving between exploration waypoints ([35ebc5b](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/35ebc5b9da772ff113768107948db65e2afcccd8))
+
 ## 0.1.0 (2026-12-21)
 
 ### Features
