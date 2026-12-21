@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.5.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.4.0...v0.5.0) (2026-12-21)
+
+### Features
+
+* add configurable healer recovery and exploration feedback ([aad6431](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/aad64312975d34922435470e88ad7e9dac7a8f8f))
+
 ## [0.4.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.3.0...v0.4.0) (2026-12-21)
 
 ### Features
