@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/header.svg?v=9939b44dbb05" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/download.svg" width="180" alt="Download"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/guide.svg" width="180" alt="Read the guide"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/issues.svg" width="180" alt="Report an issue"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/contribute.svg" width="180" alt="Contribute"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/download.svg?v=70ed37d3aeda" width="180" alt="Download"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/guide.svg?v=8dff9cae3ee0" width="180" alt="Read the guide"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/issues.svg?v=7c81a40f1950" width="180" alt="Report an issue"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/contribute.svg?v=d0b42464e15c" width="180" alt="Contribute"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Languages">🌐</a></p>
@@ -16,7 +16,7 @@
 
 ## Missing AUTO button
 
-Check that Auto Explorer is enabled after the base game, restart, and select owned cavalry. Mounted traders and non-cavalry are excluded. Mixed selections display the command when eligible cavalry is present. The badge may be translated in your game language.
+Check that Auto Explorer is enabled after the base game, restart, and select owned cavalry or a Scout Ship. Other ships, mounted traders, and non-cavalry land units are excluded. Mixed selections display the command when eligible scouts are present. The badge may be translated in your game language.
 
 ## Incompatible or missing mod
 
@@ -24,7 +24,7 @@ Use 0 A.D. 0.28.0. Enable the base game and Auto Explorer together. For manual i
 
 ## Scout pauses or stops
 
-A squad can wait for regrouping, a blocked member, or a route. A manual order cancels exploration for its recipients. Full exploration or a lack of accessible destinations can stop it. Water and isolated areas are not traversed. See [Usage](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage) for expected behavior.
+A squad can wait for regrouping, a blocked member, or a route. A manual order cancels exploration for its recipients. Full exploration or a lack of accessible destinations can stop it. Cavalry cannot cross water. Scout Ships require sufficiently deep water with an explored margin near their targets, and cannot cross land between disconnected seas or lakes. A naval squad may also wait for a slower member. See [Usage](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage) for expected behavior.
 
 If exploration repeatedly stops despite accessible unexplored land and no manual commands, report the map, game and mod versions, selected units, reproduction steps, and relevant logs. Do not assume every stop has the same cause.
 

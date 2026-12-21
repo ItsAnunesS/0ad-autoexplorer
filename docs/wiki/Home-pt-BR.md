@@ -1,48 +1,48 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/hero.svg?v=090c3d93ffb8" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/download.svg" width="180" alt="Baixar"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/guide.svg" width="180" alt="Ler o guia"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/issues.svg" width="180" alt="Relatar um problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/contribute.svg" width="180" alt="Contribuir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/download.svg?v=56705761e767" width="180" alt="Baixar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/guide.svg?v=99a55ffa063a" width="180" alt="Ler o guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/issues.svg?v=7aa86c5240da" width="180" alt="Relatar um problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/contribute.svg?v=3e2c81db9be4" width="180" alt="Contribuir"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/br.svg" width="34" height="26" alt="Português (Brasil)" title="Português (Brasil)"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Idiomas">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/scout.svg" width="270" alt="Um explorador"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/squad.svg" width="270" alt="Avançar em grupo"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/control.svg" width="270" alt="Você mantém o controle"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/scout.svg?v=c57f42747fda" width="270" alt="Um explorador"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/squad.svg?v=17562bec9041" width="270" alt="Avançar em grupo"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/control.svg?v=f14c82911d46" width="270" alt="Você mantém o controle"></a>
 </p>
 
 <!-- presentation:end -->
 
-# Wiki do Auto Explorer
+# Auto ExplorerWiki
 
-O Auto Explorer adiciona exploração automática para a cavalaria do jogador no **0 A.D. 0.28.0**. Envie uma unidade para explorar ou várias juntas em grupo. Este é um mod independente da comunidade, com licença MIT.
+Auto Explorer adiciona exploração automática para cavalaria própria e navios de reconhecimento em **0 A.D. 0.28.0**. Envie um batedor ou selecione vários para explorarem juntos. Este mod independente da comunidade usa a licença MIT.
 
 ## Comece aqui
 
 | Documentação | Objetivo |
 | --- | --- |
-| [Instalação](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pt-BR) | instale o mod e ative suas dependências. |
-| [Como usar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR) | explore sozinho, forme grupos e retome o controle manual. |
-| [Atualizações automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pt-BR) | integração opcional com o launcher do Flatpak no Linux. |
-| [Solução de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-BR) | botão ausente, incompatibilidade e exploração interrompida. |
-| [Tradução](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pt-BR) | idiomas do jogo e páginas traduzidas da Wiki. |
-| [Desenvolvimento](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR) | arquitetura, testes, contribuições e releases. |
+| [Instalação](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pt-BR) | instale o mod e habilite suas dependências. |
+| [Uso](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-BR) | explore sozinho, use grupos e retome o controle manual. |
+| [Atualizações automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pt-BR) | integração opcional do iniciador Linux Flatpak. |
+| [Solução de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-BR) | comandos ausentes, mods incompatíveis e exploração interrompida. |
+| [Localização](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pt-BR) | traduções de jogos e páginas Wiki traduzidas. |
+| [Desenvolvimento](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR) | arquitetura, testes, contribuições e lançamentos. |
 
-## Comportamento esperado
+## Comportamento suportado
 
-Somente a cavalaria do jogador pode explorar. Comerciantes montados ficam de fora. Em seleções mistas, apenas a cavalaria sai; as outras unidades mantêm suas ordens. Unidades ativadas juntas se deslocam em grupo e se reúnem quando necessário. Uma ordem manual cancela a exploração somente das unidades que a recebem.
+Somente cavalaria própria e navios com as classes `Ship` e `ScoutShip` podem explorar. Comerciantes montados, barcos de pesca, navios mercantes, outros navios de guerra e unidades de outros jogadores estão excluídos. As seleções mistas criam grupos terrestres e navais separados e deixam unidades inelegíveis em suas tarefas existentes. Os comandos manuais cancelam a exploração apenas para seus destinatários.
 
-A exploração segue os limites do terreno já explorado, sem revelar informações ocultas. Água, terreno inacessível e inimigos podem impedir a exploração completa. O multijogador ainda não foi validado; os participantes precisariam usar o mesmo mod de simulação.
+Os times terrestres usam a formação de coluna fechada do jogo. Os grupos navais compartilham destinos por meio do movimento de navios nativos e esperam ou se reagrupam para permanecerem juntos. Os batedores seguem os limites do terreno já explorado sem revelar informações ocultas. Os navios visam águas com pelo menos um metro de profundidade com uma margem costeira explorada, incluindo mares, rios e lagos acessíveis. Pathfinding nativo lida com rotas e obstruções; destinos bloqueados são tentados novamente. O multijogador permanece não validado e requer mods correspondentes.
 
-## Idiomas da documentação
+## Idiomas de documentação
 
-O inglês é o idioma padrão e a referência da documentação. O seletor de idiomas oferece os mesmos sete temas em inglês americano e nos 27 idiomas de tradução suportados pelo mod, incluindo inglês britânico. A lista em `docs/wiki-locales.json` é comparada com os catálogos reais do mod. As páginas não mudam automaticamente conforme o idioma do GitHub ou do jogo.
+O inglês é a documentação padrão e canônica. O seletor de idioma fornece os mesmos sete tópicos de documentação em inglês dos EUA e todos os 27 locais de tradução suportados pelo mod, incluindo inglês britânico. As edições Wiki usam a lista de localidades em `docs/wiki-locales.json`, verificada em relação aos catálogos de mod reais. As páginas não mudam automaticamente com base no GitHub ou no idioma do jogo.
 
-As novas edições traduzidas foram produzidas com tradução automática e precisam de revisão por falantes de cada idioma. As verificações de cobertura e navegação não comprovam a qualidade linguística.
+Novas edições traduzidas foram produzidas com tradução automática e necessitam de revisão por falantes fluentes. As verificações de cobertura e navegação não comprovam a precisão linguística.
 
-[Releases](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) | [Código-fonte](https://github.com/ItsAnunesS/0ad-autoexplorer) | [Relatar um problema](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)
+[Lançamentos](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) | [Código fonte](https://github.com/ItsAnunesS/0ad-autoexplorer) | [Informar um problema](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)

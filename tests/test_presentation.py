@@ -1,5 +1,6 @@
 """Verify localized assets, generated READMEs, and safe GitHub documentation links."""
 
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -8,7 +9,7 @@ import shutil
 import tempfile
 import unittest
 from unittest import mock
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 import xml.etree.ElementTree as ET
 
 from test_wiki import Links
@@ -80,7 +81,7 @@ class PresentationTests(unittest.TestCase):
             links = Links(path.read_text(encoding="utf-8"))
             for image in links.images:
                 if image["src"].startswith(PRESENTATION.RAW):
-                    relative = image["src"].removeprefix(PRESENTATION.RAW)
+                    relative = urlparse(image["src"]).path.removeprefix("/ItsAnunesS/0ad-autoexplorer/master/")
                     self.assertTrue((ROOT / relative).is_file(), relative)
             for target in links.targets:
                 if target.startswith(PRESENTATION.WIKI):
@@ -89,6 +90,15 @@ class PresentationTests(unittest.TestCase):
         source = json.loads((ROOT / "docs/assets/flags/SOURCE.json").read_text())
         self.assertEqual(source["version"], "v7.9.0")
         self.assertIn("Panayiotis Lipiridis", (ROOT / "docs/assets/flags/LICENSE").read_text())
+
+    def test_graphic_urls_change_when_the_localized_svg_content_changes(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for image in Links(readme).images:
+            if "/presentation/" not in image["src"]:
+                continue
+            url = urlparse(image["src"])
+            path = ROOT / url.path.removeprefix("/ItsAnunesS/0ad-autoexplorer/master/")
+            self.assertEqual(parse_qs(url.query)["v"], [hashlib.sha256(path.read_bytes()).hexdigest()[:12]])
 
     def test_stale_output_is_reported_without_mutating_files(self):
         with tempfile.TemporaryDirectory() as directory:

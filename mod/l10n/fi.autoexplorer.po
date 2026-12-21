@@ -4,6 +4,14 @@ msgid ""
 msgstr "Project-Id-Version: Auto Explorer\nReport-Msgid-Bugs-To: https://github.com/ItsAnunesS/0ad-autoexplorer/issues\nPO-Revision-Date: 2026-12-21 00:00+0000\nLast-Translator: Auto Explorer contributors\nLanguage-Team: fi\nLanguage: fi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgctxt "Auto Explorer"
+msgid "AUTO"
+msgstr "AUTO"
+
+msgctxt "Auto Explorer"
+msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
+msgstr "Ratsuväki tutkii maalla; Partiolaivat tutkivat vettä erillisissä ryhmissä. Manuaaliset komennot ovat etusijalla."
+
+msgctxt "Auto Explorer"
 msgid "Explore automatically"
 msgstr "Tutki automaattisesti"
 
@@ -12,17 +20,9 @@ msgid "Explore automatically as a squad"
 msgstr "Tutki automaattisesti ryhmänä"
 
 msgctxt "Auto Explorer"
+msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
+msgstr "Vain valitut ratsuväki ja partiolaivat tutkivat; muut yksiköt pitävät käskynsä."
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Lopeta automaattinen tutkiminen"
-
-msgctxt "Auto Explorer"
-msgid "Only selected cavalry explores; other units keep their orders."
-msgstr "Vain valittu ratsuväki tutkii; muut yksiköt noudattavat aiempia käskyjään."
-
-msgctxt "Auto Explorer"
-msgid "Cavalry moves together. Manual orders cancel exploration for the commanded units."
-msgstr "Ratsuväki liikkuu yhdessä. Käsin annetut käskyt lopettavat tutkimisen käskyn saaneilta yksiköiltä."
-
-msgctxt "Auto Explorer"
-msgid "AUTO"
-msgstr "AUTO"

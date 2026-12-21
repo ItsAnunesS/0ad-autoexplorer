@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/header.svg?v=4857cf55ab0c" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/download.svg" width="180" alt="Télécharger"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/guide.svg" width="180" alt="Lire le guide"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/issues.svg" width="180" alt="Signaler un problème"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/contribute.svg" width="180" alt="Contribuer"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/download.svg?v=6b607da3c638" width="180" alt="Télécharger"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/guide.svg?v=03d14cddf402" width="180" alt="Lire le guide"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/issues.svg?v=df71e522806e" width="180" alt="Signaler un problème"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/contribute.svg?v=c10b172b785f" width="180" alt="Contribuer"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fr.svg" width="34" height="26" alt="Français" title="Français"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Langues">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Traduction automatique initiale. Une révision par des locuteurs parlant couramment est toujours nécessaire.
-
 # Développement
 
-Utilisez Node.js 24 et Python 3. Préférez Docker pour des contrôles locaux reproductibles. Le mod n'a pas de dépendances d'exécution npm ; les outils de publication sont des dépendances de développement épinglées.
+Utilisez Node.js 24 et Python 3. Préférez Docker pour des vérifications locales reproductibles. Le mod n'a pas de dépendances d'exécution npm ; les outils de publication sont des dépendances de développement épinglées.
 
 ## Architecture
 
 | Chemin | Responsabilité |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Visibilité des commandes, sélection de cavalerie et info-bulles localisées natives |
+| `mod/gui/session/zz_local_autoscout.js` | Visibilité des commandes, sélection de cavalerie et de vaisseaux de reconnaissance éligibles et info-bulles natives localisées |
 | `mod/simulation/components/zz_local_autoscout.js` | Routage déterministe, escouades, annulation et requêtes d'état de l'interface graphique fiable |
 | `mod/l10n/` | Catalogues et modèles gettext natifs |
-| `updater/` | Programme de mise à jour du lanceur externe en option Flatpak |
+| `updater/` | Programme de mise à jour du lanceur Flatpak externe en option |
 | `tests/` | Vérifications des unités, des emballages, des mises à jour, de la localisation et du wiki ; sondes moteur jetables |
 | `docs/wiki/` | Sources des pages Wiki examinées, y compris toutes les éditions locales prises en charge |
 
-Réutilisez les API natives de mouvement et de formation. Gardez le routage déterministe, l'état sérialisable et le traitement limité. N'inspectez pas les terrains cachés, n'émettez pas de commandes aux unités étrangères et n'introduisez pas l'exécution de code hôte téléchargé.
+Réutilisez les API de mouvement natives. La cavalerie utilise des formations indigènes ; les navires utilisent la formation nulle et le mouvement de groupe distribué natif. Diviser les sélections mixtes en groupes terrestres et navals indépendants. Utiliser chaque autorisation de classe de mouvement de navire et au moins un mètre d'eau à des échantillons de destination connue ; n’inspectez jamais des échantillons cachés du rivage. La recherche de chemin native valide les itinéraires réels. Gardez un minuteur de joueur partagé et préservez l'état de cavalerie enregistré.
+
+ Gardez le routage déterministe, l'état sérialisable et le traitement limité. N'inspectez pas les terrains cachés, n'émettez pas de commandes aux unités étrangères et n'introduisez pas l'exécution de code hôte téléchargé.
 
 ## Vérifications obligatoires
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Les modifications de simulation nécessitent également un véritable test 0 A.D. 0.28.0 lorsqu'il est disponible. Les sondes jetables ne doivent pas être expédiées. Exécutez des sondes de localisation lors de la modification de l’intégration de localisation native. Enregistrez ce qui s'est passé et ce qui n'a pas pu s'exécuter.
+Les modifications de simulation nécessitent également un véritable test 0 A.D. 0.28.0 lorsqu'il est disponible. `tests/naval-probe.js` gère trois véritables navires de reconnaissance sur `scenarios/treasure_islands`, vérifie les cibles d'eau, la cohésion, la progression de l'exploration, la séparation de la cavalerie, les ordres de pêche inchangés et l'annulation manuelle partielle. Chargez-le après le composant d'exécution dans un mod de test jetable et utilisez un profil XDG isolé ; n'installez jamais de sondes dans le mod de production. Les sondes jetables ne doivent pas être expédiées. Exécutez des sondes de localisation lors de la modification de l’intégration de localisation native. Enregistrez ce qui s'est passé et ce qui n'a pas pu s'exécuter.
 
 ## Chaque changement de code
 
@@ -50,7 +50,7 @@ Le référentiel principal stocke les sources Wiki pour examen. Une fois que les
 
 ## versions
 
-`master` est stable et `dev` est une intégration. Restez sur votre succursale actuelle à moins que des changements de succursale ne soient autorisés. Utilisez des validations conventionnelles. Un CI réussi sur `master` utilise release-it pour déterminer la version, mettre à jour les métadonnées et le journal des modifications, créer une balise et publier des ressources. Ne modifiez pas manuellement les versions ou les balises de version. Les commits de documentation uniquement ne nécessitent pas de version du jeu.
+`master` est stable et `dev` est une intégration. Restez sur votre succursale actuelle à moins que des changements de succursale ne soient autorisés. Utilisez Conventional Commits. Un CI réussi sur `master` utilise release-it pour déterminer la version, mettre à jour les métadonnées et le journal des modifications, créer une balise et publier des ressources. Ne modifiez pas manuellement les versions ou les balises de version. Les commits de documentation uniquement ne nécessitent pas de version du jeu.
 
 Voir [instructions du référentiel](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) et [directives de contribution](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

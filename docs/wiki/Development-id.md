@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/header.svg?v=a6c923de3bc0" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg" width="180" alt="Unduh"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg" width="180" alt="Baca panduannya"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg" width="180" alt="Laporkan masalah"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg" width="180" alt="Berkontribusi"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg?v=282073d54773" width="180" alt="Unduh"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg?v=59e49f96ae65" width="180" alt="Baca panduannya"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg?v=7188f003dfab" width="180" alt="Laporkan masalah"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg?v=fa194e53151f" width="180" alt="Berkontribusi"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/id.svg" width="34" height="26" alt="Bahasa Indonesia" title="Bahasa Indonesia"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Bahasa">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Terjemahan otomatis awal. Review oleh pembicara yang fasih tetap diperlukan.
-
 # Perkembangan
 
-Gunakan Node.js 24 dan Python 3. Lebih suka Docker untuk pemeriksaan lokal yang dapat direproduksi. Mod tidak memiliki ketergantungan waktu proses npm; alat rilis adalah dependensi pengembangan yang disematkan.
+Gunakan Node.js 24 dan Python 3. Pilih Docker untuk pemeriksaan lokal yang dapat direproduksi. Mod tidak memiliki ketergantungan waktu proses npm; alat rilis adalah dependensi pengembangan yang disematkan.
 
 ## Arsitektur
 
 | Jalur | Tanggung jawab |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Visibilitas perintah, pemilihan kavaleri, dan tooltip lokal lokal |
+| `mod/gui/session/zz_local_autoscout.js` | Visibilitas perintah, pemilihan kavaleri dan Kapal Pramuka yang memenuhi syarat, dan keterangan alat asli yang dilokalkan |
 | `mod/simulation/components/zz_local_autoscout.js` | Perutean deterministik, regu, pembatalan, dan kueri status GUI tepercaya |
 | `mod/l10n/` | Katalog dan templat gettext asli |
-| `updater/` | Pembaru peluncur Flatpak eksternal opsional |
+| `updater/` | Pembaruan peluncur Flatpak eksternal opsional |
 | `tests/` | Unit, pengemasan, pembaru, lokalisasi, dan pemeriksaan Wiki; probe mesin sekali pakai |
 | `docs/wiki/` | Sumber halaman Wiki yang ditinjau, termasuk semua edisi lokal yang didukung |
 
-Gunakan kembali API gerakan dan formasi asli. Jaga agar perutean tetap deterministik, status dapat diserialkan, dan pemrosesan dibatasi. Jangan memeriksa medan tersembunyi, mengeluarkan perintah ke unit asing, atau memasukkan eksekusi kode host yang diunduh.
+Gunakan kembali API gerakan asli. Kavaleri menggunakan formasi asli; kapal menggunakan formasi nol dan pergerakan kelompok terdistribusi asli. Partisi pilihan campuran menjadi kelompok darat dan laut yang independen. Gunakan izin kelas pergerakan setiap kapal dan setidaknya satu meter air pada sampel tujuan yang diketahui; jangan pernah memeriksa sampel garis pantai yang tersembunyi. Pencarian jalur asli memvalidasi rute sebenarnya. Pertahankan satu pengatur waktu pemain bersama dan pertahankan status kavaleri yang disimpan.
+
+ Jaga agar perutean tetap deterministik, status dapat diserialkan, dan pemrosesan dibatasi. Jangan memeriksa medan tersembunyi, mengeluarkan perintah ke unit asing, atau memasukkan eksekusi kode host yang diunduh.
 
 ## Pemeriksaan yang diperlukan
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Perubahan simulasi juga memerlukan tes 0 A.D. 0.28.0 yang sebenarnya bila tersedia. Probe sekali pakai tidak boleh dikirimkan. Jalankan pemeriksaan pelokalan saat mengubah integrasi pelokalan asli. Catat apa yang lulus dan apa yang tidak bisa dijalankan.
+Perubahan simulasi juga memerlukan tes 0 A.D. 0.28.0 yang sebenarnya bila tersedia. `tests/naval-probe.js` menjalankan tiga Kapal Pramuka sebenarnya di `scenarios/treasure_islands`, memeriksa target air, kohesi, kemajuan eksplorasi, pemisahan dari kavaleri, perintah penangkapan ikan yang tidak berubah, dan pembatalan manual sebagian. Muat setelah komponen runtime dalam mod pengujian sekali pakai dan gunakan profil XDG yang terisolasi; jangan pernah memasang probe ke dalam mod produksi. Probe sekali pakai tidak boleh dikirimkan. Jalankan pemeriksaan pelokalan saat mengubah integrasi pelokalan asli. Catat apa yang lulus dan apa yang tidak bisa dijalankan.
 
 ## Setiap kode berubah
 
@@ -50,7 +50,7 @@ Repositori utama menyimpan sumber Wiki untuk ditinjau. Setelah perubahan stabil 
 
 ## Rilis
 
-`master` stabil dan `dev` adalah integrasi. Tetap di cabang Anda saat ini kecuali perubahan cabang diizinkan. Gunakan Komitmen Konvensional. CI yang berhasil di `master` menggunakan rilis-itu untuk menentukan versi, memperbarui metadata dan log perubahan, membuat tag, dan menerbitkan aset. Jangan mengubah versi atau tag rilis secara manual. Komitmen hanya dokumentasi tidak memerlukan rilis game.
+`master` stabil dan `dev` adalah integrasi. Tetap di cabang Anda saat ini kecuali perubahan cabang diizinkan. Gunakan Conventional Commits. CI yang berhasil di `master` menggunakan rilis-itu untuk menentukan versi, memperbarui metadata dan log perubahan, membuat tag, dan menerbitkan aset. Jangan mengubah versi atau tag rilis secara manual. Komitmen hanya dokumentasi tidak memerlukan rilis game.
 
 Lihat [petunjuk repositori](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) dan [pedoman kontribusi](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

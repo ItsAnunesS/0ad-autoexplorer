@@ -4,6 +4,14 @@ msgid ""
 msgstr "Project-Id-Version: Auto Explorer\nReport-Msgid-Bugs-To: https://github.com/ItsAnunesS/0ad-autoexplorer/issues\nPO-Revision-Date: 2026-12-21 00:00+0000\nLast-Translator: Auto Explorer contributors\nLanguage-Team: zh\nLanguage: zh\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgctxt "Auto Explorer"
+msgid "AUTO"
+msgstr "自动"
+
+msgctxt "Auto Explorer"
+msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
+msgstr "骑兵在陆地上探险；侦察船分成不同的组探索水域。手动命令优先。"
+
+msgctxt "Auto Explorer"
 msgid "Explore automatically"
 msgstr "自动探索"
 
@@ -12,17 +20,9 @@ msgid "Explore automatically as a squad"
 msgstr "编队自动探索"
 
 msgctxt "Auto Explorer"
+msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
+msgstr "只有选定的骑兵和侦察船才能探索；其他单位遵守命令。"
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "停止自动探索"
-
-msgctxt "Auto Explorer"
-msgid "Only selected cavalry explores; other units keep their orders."
-msgstr "仅选中的骑兵进行探索，其他单位继续执行原有命令。"
-
-msgctxt "Auto Explorer"
-msgid "Cavalry moves together. Manual orders cancel exploration for the commanded units."
-msgstr "骑兵会一起移动。手动命令会取消接到命令的单位的探索任务。"
-
-msgctxt "Auto Explorer"
-msgid "AUTO"
-msgstr "自动"

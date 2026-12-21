@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/hero.svg?v=439ebcf64690" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/download.svg" width="180" alt="下载"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/guide.svg" width="180" alt="阅读指南"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/issues.svg" width="180" alt="报告问题"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/contribute.svg" width="180" alt="贡献"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/download.svg?v=b570aa88400f" width="180" alt="下载"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/guide.svg?v=9c57c622bbbb" width="180" alt="阅读指南"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/issues.svg?v=e34010fa4be4" width="180" alt="报告问题"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/contribute.svg?v=ef4c4bac21c0" width="180" alt="贡献"></a>
 </p>
 
 <details><summary>🌐 语言</summary>
@@ -44,47 +44,48 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/scout.svg" width="270" alt="独自探索"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/squad.svg" width="270" alt="结伴前进"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/control.svg" width="270" alt="由你掌控"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/scout.svg?v=0758d019f30e" width="270" alt="独自探索"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/squad.svg?v=c2aafec6166b" width="270" alt="结伴前进"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/control.svg?v=5fa6db42c39e" width="270" alt="由你掌控"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer 在**0 A.D. 0.28.0**中增加了对所属骑兵的自动探索。派出一支骑兵部队进行侦察，或者派出几支骑兵部队组成一个小队。这是一个独立的社区模组，已获得 MIT 许可。
+Auto Explorer 在 **0 A.D. 0.28.0** 中添加了对所属骑兵和侦察舰的自动探索。派遣一名侦察兵或选择几名侦察兵一起探索。这个独立的社区模组已获得麻省理工学院的许可。
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
 ## 开始探索
 
 1. 从[最新版本](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest)下载`.pyromod`软件包。
-3. 在模组管理器中，启用**0 A.D. Empires Ascendant**，然后启用**Auto Explorer**。
+3. 在模组管理器中，启用 **0 A.D. Empires Ascendant**，然后启用 **Auto Explorer**。
+5. 开始单人比赛，选择拥有的骑兵或侦察船，然后寻找**自动**命令。标签和工具提示遵循游戏语言。
 
 ## 该命令的作用
 
 | 选型 | 结果 |
 | --- | --- |
-| 一支所属骑兵部队 | 独立探索。 |
-| 几个拥有的骑兵单位 | 一起行动并重新集结。 |
-| 骑兵与其他单位 | 仅限骑兵探索；其他命令保持不变。 |
-| 挂装贸易商或国外单位 | 无法激活探索。 |
+| 拥有一支骑兵部队或侦察船 | 独立探索。 |
+| 拥有数支骑兵部队或侦察船 | 一起行动并重新集结。 |
+| 其他单位的合格侦察员 | 陆地和海军小队分开探索；其他单位继续执行任务。 |
+| 贸易商、渔船、其他军舰或外国单位 | 无法激活探索。 |
 
 ## 行为和限制
 
-只有拥有的骑兵才能探索。安装交易者被排除在外。混合选拔只派出骑兵；其他单位遵守命令。一次激活的成员会一起移动并在必要时重新集结。手动命令仅会取消接收命令的单位的探索。
+只有拥有 `Ship` 和 `ScoutShip` 级别的骑兵和舰船才能探索。贸易商船、渔船、贸易船、其他军舰和外国单位不包括在内。混合选择会创建单独的陆地和海军小队，并让不合格的单位继续执行现有任务。手动命令只会取消其接收者的探索。
 
-探索沿着已经探索过的地形边界进行，不会透露隐藏的信息。水、难以到达的地形和敌人的活动可能会阻碍完整的探索。多人游戏尚未验证；参与者将需要相同的模拟模型。
+陆地小队使用游戏中的封闭纵队阵型。海军小队通过本地船只移动共享目的地，并等待或重新集结以保持在一起。侦察兵沿着已经探索过的地形边界前进，而不会透露隐藏的信息。船舶的目标水域至少为一米深，且已探索过海岸线边缘，包括可进入的海洋、河流和湖泊。原生寻路处理路线和障碍物；将重试被阻止的目的地。多人游戏尚未验证，需要匹配的模组。
 
 ## 文档
 
 | 文档 | 用途 |
 | --- | --- |
-| [安装](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-zh) | 安装模组并启用其依赖项。 |
-| [用法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh) | 单独探索，使用小队，恢复手动控制。 |
+| [安装](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-zh) | 安装 mod 并启用其依赖项。 |
+| [使用方法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh) | 单独探索，使用小队，并恢复手动控制。 |
 | [自动更新](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-zh) | 可选的 Linux Flatpak 启动器集成。 |
-| [疑难解答](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-zh) | 命令缺失、模组不兼容以及探索中断。 |
+| [疑难解答](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-zh) | 缺少命令、不兼容的模组以及中断的探索。 |
 | [本地化](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-zh) | 游戏翻译和翻译的维基页面。 |
 | [开发](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh) | 架构、测试、贡献和发布。 |
 

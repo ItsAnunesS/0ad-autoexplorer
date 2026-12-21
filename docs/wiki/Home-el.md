@@ -1,28 +1,26 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/hero.svg?v=318c040a2da3" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/download.svg" width="180" alt="Λήψη"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/guide.svg" width="180" alt="Διαβάστε τον οδηγό"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/issues.svg" width="180" alt="Αναφέρετε ένα πρόβλημα"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/contribute.svg" width="180" alt="Συνεισφέρετε"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/download.svg?v=a48fee1505a1" width="180" alt="Λήψη"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/guide.svg?v=7c162594726d" width="180" alt="Διαβάστε τον οδηγό"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/issues.svg?v=6f8a43c2c1d0" width="180" alt="Αναφέρετε ένα πρόβλημα"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/contribute.svg?v=7ff4a14fadc0" width="180" alt="Συνεισφέρετε"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/gr.svg" width="34" height="26" alt="Ελληνικά" title="Ελληνικά"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Γλώσσες">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/scout.svg" width="270" alt="Ένας πρόσκοπος"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/squad.svg" width="270" alt="Μετακινηθείτε μαζί"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/control.svg" width="270" alt="Έχετε τον έλεγχο"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/scout.svg?v=63591d3c25e2" width="270" alt="Ένας πρόσκοπος"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/squad.svg?v=7e79614aa116" width="270" alt="Μετακινηθείτε μαζί"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/control.svg?v=2d066015d210" width="270" alt="Έχετε τον έλεγχο"></a>
 </p>
 
 <!-- presentation:end -->
 
-> Αρχική αυτοματοποιημένη μετάφραση. Απαιτείται ακόμη κριτική από άπταιστα ομιλητές.
-
 # Auto Explorer Wiki
 
-Το Auto Explorer προσθέτει αυτόματη εξερεύνηση για ιδιόκτητο ιππικό στο **0 A.D. 0.28.0**. Στείλτε μια μονάδα ιππικού να ανιχνεύσει ή στείλτε πολλές μαζί ως ομάδα. Αυτό είναι ένα ανεξάρτητο μοντέλο κοινότητας, με άδεια χρήσης σύμφωνα με το MIT.
+Το Auto Explorer προσθέτει αυτόματη εξερεύνηση για ιδιόκτητο ιππικό και πλοία προσκόπων στο **0 A.D. 0.28.0**. Στείλτε έναν ανιχνευτή ή επιλέξτε πολλούς για να εξερευνήσετε μαζί. Αυτό το ανεξάρτητο μοντέλο κοινότητας έχει άδεια από το MIT.
 
 ## Ξεκινήστε εδώ
 
@@ -30,16 +28,16 @@
 | --- | --- |
 | [Εγκατάσταση](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-el) | εγκαταστήστε το mod και ενεργοποιήστε τις εξαρτήσεις του. |
 | [Χρήση](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-el) | εξερευνήστε μόνοι σας, χρησιμοποιήστε ομάδες και συνεχίστε τον χειροκίνητο έλεγχο. |
-| [Αυτόματες ενημερώσεις](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-el) | προαιρετική ενσωμάτωση εκτοξευτή Linux Flatpak. |
-| [Αντιμετώπιση προβλημάτων](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-el) | εντολές που λείπουν, μη συμβατά mod και διακοπή εξερεύνησης. |
+| [Αυτόματες ενημερώσεις](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-el) | προαιρετική ενσωμάτωση Linux Flatpak launcher. |
+| [Αντιμετώπιση προβλημάτων](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-el) | εντολές που λείπουν, μη συμβατά mods και διακοπτόμενη εξερεύνηση. |
 | [Τοπική προσαρμογή](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-el) | μεταφράσεις παιχνιδιών και μεταφρασμένες σελίδες Wiki. |
 | [Ανάπτυξη](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-el) | αρχιτεκτονική, δοκιμές, συνεισφορές και εκδόσεις. |
 
 ## Υποστηριζόμενη συμπεριφορά
 
-Μόνο ιδιοκτήτες ιππικού μπορούν να εξερευνήσουν. Εξαιρούνται οι έφιπποι έμποροι. Μικτές επιλογές στέλνουν μόνο ιππικό. άλλες μονάδες κρατούν τις παραγγελίες τους. Τα μέλη μιας ενεργοποίησης μετακινούνται μαζί και ανασυγκροτούνται όταν χρειάζεται. Οι χειροκίνητες εντολές ακυρώνουν την εξερεύνηση μόνο για τις μονάδες που τις λαμβάνουν.
+Μόνο ιδιόκτητο ιππικό και πλοία με κλάσεις `Ship` και `ScoutShip` μπορούν να εξερευνήσουν. Εξαιρούνται οι έφιπποι έμποροι, τα αλιευτικά, τα εμπορικά πλοία, τα άλλα πολεμικά πλοία και οι ξένες μονάδες. Οι μικτές επιλογές δημιουργούν ξεχωριστές ομάδες ξηράς και ναυτικού και αφήνουν μη επιλέξιμες μονάδες στα υπάρχοντα καθήκοντά τους. Οι μη αυτόματες εντολές ακυρώνουν την εξερεύνηση μόνο για τους παραλήπτες τους.
 
-Η εξερεύνηση ακολουθεί τα ήδη εξερευνημένα όρια εδάφους χωρίς να αποκαλύπτονται κρυφές πληροφορίες. Το νερό, το απρόσιτο έδαφος και η εχθρική δραστηριότητα μπορούν να εμποδίσουν την πλήρη εξερεύνηση. Το multiplayer δεν έχει επικυρωθεί. Οι συμμετέχοντες θα χρειάζονταν το ίδιο mod προσομοίωσης.
+Οι ομάδες ξηράς χρησιμοποιούν τον σχηματισμό κλειστής στήλης του παιχνιδιού. Τα ναυτικά τμήματα μοιράζονται προορισμούς μέσω της εγγενούς μετακίνησης πλοίων και περιμένουν ή ανασυντάσσονται για να παραμείνουν μαζί. Οι πρόσκοποι ακολουθούν τα ήδη εξερευνημένα όρια εδάφους χωρίς να αποκαλύπτουν κρυφές πληροφορίες. Τα πλοία στοχεύουν σε νερό βάθους τουλάχιστον ενός μέτρου με εξερευνημένο περιθώριο ακτών, συμπεριλαμβανομένων προσβάσιμων θαλασσών, ποταμών και λιμνών. Το εγγενές μονοπάτι χειρίζεται διαδρομές και εμπόδια. οι αποκλεισμένοι προορισμοί δοκιμάζονται ξανά. Το Multiplayer παραμένει μη επικυρωμένο και απαιτεί αντίστοιχες λειτουργίες.
 
 ## Γλώσσες τεκμηρίωσης
 

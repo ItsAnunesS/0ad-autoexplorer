@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/hero.svg?v=dedf7da0c5b4" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg" width="180" alt="İndir"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg" width="180" alt="Kılavuzu okuyun"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg" width="180" alt="Bir sorun bildirin"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg" width="180" alt="Katkıda Bulunun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg?v=36fcd33f28d2" width="180" alt="İndir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg?v=45c9d31b3739" width="180" alt="Kılavuzu okuyun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg?v=f6d6c79a1213" width="180" alt="Bir sorun bildirin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg?v=2d7d7dd87ce2" width="180" alt="Katkıda Bulunun"></a>
 </p>
 
 <details><summary>🌐 Diller</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/scout.svg" width="270" alt="Bir izci"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/squad.svg" width="270" alt="Birlikte hareket edin"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/control.svg" width="270" alt="Kontrol sizde kalsın"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/scout.svg?v=2127c423a90e" width="270" alt="Bir izci"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/squad.svg?v=87826141ad35" width="270" alt="Birlikte hareket edin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/control.svg?v=50b06d7e1582" width="270" alt="Kontrol sizde kalsın"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer, **0 A.D. 0.28.0**'de sahip olunan süvariler için otomatik keşif ekler. Bir süvari birimini keşif yapması için gönderin veya birkaçını bir ekip olarak birlikte gönderin. Bu, MIT kapsamında lisanslanan bağımsız bir topluluk modudur.
+Auto Explorer, **0 A.D. 0.28.0**'ye sahip olunan süvariler ve Gözcü Gemileri için otomatik keşif ekler. Birlikte keşfetmek için bir izci gönderin veya birkaçını seçin. Bu bağımsız topluluk modu MIT kapsamında lisanslıdır.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -61,33 +61,33 @@ Auto Explorer, **0 A.D. 0.28.0**'de sahip olunan süvariler için otomatik keşi
 
 1. `.pyromod` paketini [en son sürümden](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) indirin.
 2. Paketi yüklemek için 0 A.D. ile açın.
-3. Mod yöneticisinde **0 A.D. Empires Ascendant** ve ardından **Auto Explorer**'yi etkinleştirin.
+3. Mod yöneticisinde **0 A.D. Empires Ascendant**'ı ve ardından **Auto Explorer**'yi etkinleştirin.
 4. Yapılandırmayı kaydedin ve oyunu yeniden başlatın.
-5. Tek oyunculu bir maç başlatın, süvarilerinizi seçin ve **OTO** komutunu arayın. Etiket ve ipucu oyunun dilini takip ediyor.
+5. Tek oyunculu bir maç başlatın, sahip olunan süvarileri veya bir İzci Gemisini seçin ve **OTO** komutunu arayın. Etiket ve ipucu oyunun dilini takip ediyor.
 
 ## Komut ne yapar?
 
 | Seçimi | Sonuç |
 | --- | --- |
-| Sahip olunan bir süvari birimi | Bağımsız olarak araştırır. |
-| Sahip olunan birkaç süvari birimi | Birlikte hareket edin ve yeniden gruplanın. |
-| Süvariler diğer birimlerle birlikte | Yalnızca süvariler keşif yapar; diğer komutlar değişmeden kalır. |
-| Atlı tüccarlar veya yabancı birimler | Keşif etkinleştirilemiyor. |
+| Sahip olunan bir süvari birimi veya İzci Gemisi | Bağımsız olarak araştırır. |
+| Sahip olunan birkaç süvari birimi veya Keşif Gemisi | Birlikte hareket edin ve yeniden gruplanın. |
+| Diğer birimlerle birlikte uygun izciler | Kara ve deniz ekipleri ayrı ayrı keşif yapıyor; diğer birimler görevlerini sürdürüyor. |
+| Tüccarlar, balıkçı tekneleri, diğer savaş gemileri veya yabancı birimler | Keşif etkinleştirilemiyor. |
 
 ## Davranış ve sınırlar
 
-Yalnızca sahip olunan süvariler keşfedebilir. Atlı tüccarlar hariçtir. Karışık seçimler yalnızca süvarileri gönderir; diğer birimler emirlerini yerine getirir. Bir aktivasyonun üyeleri birlikte hareket eder ve gerektiğinde yeniden bir araya gelir. Manuel emirler, keşifleri yalnızca onları alan birimler için iptal eder.
+Yalnızca sahip olunan süvariler ve hem `Ship` hem de `ScoutShip` sınıflarına sahip gemiler keşfedebilir. Atlı tüccarlar, balıkçı tekneleri, ticaret gemileri, diğer savaş gemileri ve yabancı birimler hariçtir. Karışık seçimler ayrı kara ve deniz ekipleri oluşturur ve uygun olmayan birimleri mevcut görevlerinde bırakır. Manuel komutlar, keşfi yalnızca alıcıları için iptal eder.
 
-Keşif, gizli bilgileri açığa çıkarmadan halihazırda keşfedilmiş arazi sınırlarını takip eder. Su, erişilemeyen arazi ve düşman faaliyetleri tam bir keşif yapılmasını engelleyebilir. Çok oyunculu oyun doğrulanmadı; katılımcıların aynı simülasyon moduna ihtiyacı olacaktır.
+Kara ekipleri oyunun kapalı sütun dizilişini kullanır. Donanma ekipleri, yerel gemi hareketi aracılığıyla varış noktalarını paylaşır ve birlikte kalmak için bekler veya yeniden toplanır. İzciler, gizli bilgileri açığa çıkarmadan halihazırda keşfedilmiş arazi sınırlarını takip eder. Gemiler, erişilebilir denizler, nehirler ve göller de dahil olmak üzere keşfedilen kıyı şeridi sınırıyla en az bir metre derinliğindeki suyu hedef alır. Yerel yol bulma, rotaları ve engelleri ele alır; engellenen hedefler yeniden denenir. Çok oyunculu oyun doğrulanmadı ve eşleşen modlar gerektiriyor.
 
 ## Belgeleri
 
 | Belgeleri | Amaç |
 | --- | --- |
-| [Kurulum](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-tr) | modu yükleyin ve bağımlılıklarını etkinleştirin. |
-| [Kullanım](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr) | tek başına keşfe çıkın, ekipleri kullanın ve manuel kontrolü sürdürün. |
+| [Kurulum](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-tr) | Modu kurun ve bağımlılıklarını etkinleştirin. |
+| [Kullanım](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr) | tek başınıza keşfedin, ekipleri kullanın ve manuel kontrolü sürdürün. |
 | [Otomatik güncellemeler](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-tr) | isteğe bağlı Linux Flatpak başlatıcı entegrasyonu. |
-| [Sorun Giderme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-tr) | eksik komutlar, uyumsuz modlar ve kesintiye uğrayan keşif. |
+| [Sorun giderme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-tr) | eksik komutlar, uyumsuz modlar ve kesintiye uğrayan keşif. |
 | [Yerelleştirme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-tr) | oyun çevirileri ve çevrilmiş Wiki sayfaları. |
 | [Geliştirme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr) | mimari, test etme, katkılar ve sürümler. |
 
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Geliştirme
 
-Node.js 24 ve Python 3'yi kullanın. Tekrarlanabilir yerel kontroller için Docker'yi tercih edin. Modun npm çalışma zamanı bağımlılığı yoktur; sürüm araçları sabitlenmiş geliştirme bağımlılıklarıdır.
+Node.js 24 ve Python 3'ü kullanın. Tekrarlanabilir yerel kontroller için Docker'ı tercih edin. Modun npm çalışma zamanı bağımlılığı yoktur; sürüm araçları sabitlenmiş geliştirme bağımlılıklarıdır.
 
 ```sh
 npm ci --ignore-scripts

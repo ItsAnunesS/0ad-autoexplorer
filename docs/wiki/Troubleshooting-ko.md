@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/header.svg?v=7ea0b7e10fea" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/download.svg" width="180" alt="다운로드"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/guide.svg" width="180" alt="가이드 읽기"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/issues.svg" width="180" alt="문제 신고"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/contribute.svg" width="180" alt="기여"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/download.svg?v=7f79a67303d5" width="180" alt="다운로드"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/guide.svg?v=2ab33d741d97" width="180" alt="가이드 읽기"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/issues.svg?v=005e69a6db3d" width="180" alt="문제 신고"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/contribute.svg?v=55744c5c0c84" width="180" alt="기여"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/kr.svg" width="34" height="26" alt="한국어" title="한국어"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="언어">🌐</a></p>
 
 <!-- presentation:end -->
 
-> 초기 자동 번역. 유창한 사용자의 검토가 여전히 필요합니다.
-
 # 문제 해결
 
 ## 자동 버튼 누락
 
-기본 게임 후 Auto Explorer가 활성화되었는지 확인하고 다시 시작한 후 소유한 기병을 선택하세요. 기마상인과 기병이 아닌 사람은 제외됩니다. 혼합 선택은 적합한 기병이 있을 때 명령을 표시합니다. 배지는 귀하의 게임 언어로 번역될 수 있습니다.
+기본 게임 후 Auto Explorer가 활성화되었는지 확인하고 다시 시작한 후 소유한 기병 또는 정찰선을 선택하세요. 기타 선박, 기마상인, 기병이 아닌 지상 유닛은 제외됩니다. 혼합 선택은 적합한 정찰병이 있을 때 명령을 표시합니다. 배지는 귀하의 게임 언어로 번역될 수 있습니다.
 
 ## 모드가 호환되지 않거나 누락되었습니다.
 
@@ -26,7 +24,7 @@
 
 ## 스카우트가 일시 중지되거나 중지됩니다.
 
-분대는 재편성, 차단된 멤버 또는 경로를 기다릴 수 있습니다. 수동 명령은 수신자의 탐색을 취소합니다. 완전한 탐험이나 접근 가능한 목적지의 부족으로 인해 중단될 수 있습니다. 물과 고립된 지역은 횡단되지 않습니다. 예상되는 동작은 [사용법](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko)을 참조하세요.
+분대는 재편성, 차단된 멤버 또는 경로를 기다릴 수 있습니다. 수동 주문은 수신자의 탐색을 취소합니다. 완전한 탐험이나 접근 가능한 목적지의 부족으로 인해 중단될 수 있습니다. 기병은 물을 건너갈 수 없습니다. 정찰선은 목표 근처에 탐험된 마진이 있는 충분히 깊은 물이 필요하며 단절된 바다나 호수 사이의 육지를 횡단할 수 없습니다. 해군 분대는 또한 느린 구성원을 기다릴 수도 있습니다. 예상되는 동작은 [사용법](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko)을 참조하세요.
 
 접근 가능한 미지의 땅과 수동 명령이 없음에도 불구하고 탐색이 반복적으로 중단되는 경우 지도, 게임 및 모드 버전, 선택한 유닛, 재생 단계 및 관련 로그를 보고하십시오. 모든 정류장이 동일한 원인을 가지고 있다고 가정하지 마십시오.
 
@@ -40,4 +38,4 @@
 
 ## 로그 및 지원
 
-표준 Linux Flatpak 프로필에서 로그는 일반적으로 `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/` 아래에 있습니다. 사용자 정의 경로는 다를 수 있습니다. 공유하기 전에 로그를 검토하고 개인 데이터를 제거하세요. 재현 가능한 보고서를 위해 [문제 템플릿](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)을 사용하세요.
+표준 Linux Flatpak 프로필에서 로그는 일반적으로 `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/` 아래에 있습니다. 사용자 정의 경로는 다를 수 있습니다. 공유하기 전에 로그를 검토하고 개인 데이터를 제거하세요. 재현 가능한 보고서를 위해 [이슈 템플릿](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose)을 사용하세요.

@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/header.svg?v=bfb28f0fd337" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/download.svg" width="180" alt="downloaden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/guide.svg" width="180" alt="Lees de handleiding"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/issues.svg" width="180" alt="Een probleem melden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/contribute.svg" width="180" alt="Draag bij"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/download.svg?v=528f3d1e895e" width="180" alt="downloaden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/guide.svg?v=26bfe38b312e" width="180" alt="Lees de handleiding"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/issues.svg?v=d4f25769c663" width="180" alt="Een probleem melden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/contribute.svg?v=a9935621f336" width="180" alt="Draag bij"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/nl.svg" width="34" height="26" alt="Nederlands" title="Nederlands"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Talen">🌐</a></p>
 
 <!-- presentation:end -->
-
-> Initiële automatische vertaling. Beoordeling door vloeiende sprekers is nog steeds nodig.
 
 # Ontwikkeling
 
@@ -22,14 +20,16 @@ Gebruik Node.js 24 en Python 3. Geef de voorkeur aan Docker voor reproduceerbare
 
 | Pad | Verantwoordelijkheid |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Commandozichtbaarheid, cavalerieselectie en native gelokaliseerde tooltips |
+| `mod/gui/session/zz_local_autoscout.js` | Commandozichtbaarheid, selectie van in aanmerking komende cavalerie- en verkenningsschepen en native gelokaliseerde tooltips |
 | `mod/simulation/components/zz_local_autoscout.js` | Deterministische routing, squads, annulering en vertrouwde GUI-statusquery's |
 | `mod/l10n/` | Native gettext-catalogi en -sjabloon |
 | `updater/` | Optionele externe Flatpak launcher-updater |
 | `tests/` | Eenheids-, verpakkings-, updater-, lokalisatie- en Wiki-controles; wegwerpmotorsondes |
 | `docs/wiki/` | Bronnen van wiki-pagina's beoordeeld, inclusief alle ondersteunde landedities |
 
-Hergebruik native bewegings- en formatie-API's. Zorg ervoor dat de routering deterministisch is, dat de status serialiseerbaar is en dat de verwerking begrensd is. Inspecteer geen verborgen terrein, geef geen commando's aan buitenlandse eenheden en voer geen gedownloade hostcode-uitvoering uit.
+Hergebruik native bewegings-API's. Cavalerie gebruikt inheemse formaties; schepen gebruiken de nulformatie en inheemse gedistribueerde groepsbewegingen. Verdeel de gemengde selecties in onafhankelijke land- en marinegroepen. Gebruik elke scheepsbewegingsklasse en minstens één meter water bij bekende bestemmingsmonsters; inspecteer nooit verborgen kustlijnmonsters. Native pathfinding valideert daadwerkelijke routes. Houd één gedeelde spelertimer bij en bewaar de opgeslagen cavaleriestatus.
+
+ Zorg ervoor dat de routering deterministisch is, dat de status serialiseerbaar is en dat de verwerking begrensd is. Inspecteer geen verborgen terrein, geef geen commando's aan buitenlandse eenheden en voer geen gedownloade hostcode-uitvoering uit.
 
 ## Vereiste controles
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Simulatiewijzigingen vereisen ook een echte 0 A.D. 0.28.0-test, indien beschikbaar. Wegwerpsondes mogen niet worden verzonden. Voer lokalisatietests uit wanneer u de systeemeigen lokalisatie-integratie wijzigt. Registreer wat er is gebeurd en wat niet kon worden uitgevoerd.
+Simulatiewijzigingen vereisen ook een echte 0 A.D. 0.28.0-test, indien beschikbaar. `tests/naval-probe.js` bestuurt drie daadwerkelijke verkenningsschepen op `scenarios/treasure_islands`, controleert waterdoelen, cohesie, voortgang van de verkenning, scheiding van cavalerie, ongewijzigde visorders en gedeeltelijke handmatige annulering. Laad het na de runtime-component in een wegwerpbare testmod en gebruik een geïsoleerd XDG-profiel; Installeer nooit probes in de productiemod. Wegwerpsondes mogen niet worden verzonden. Voer lokalisatietests uit wanneer u de systeemeigen lokalisatie-integratie wijzigt. Registreer wat er is gebeurd en wat niet kon worden uitgevoerd.
 
 ## Elke codewijziging
 
@@ -50,7 +50,7 @@ In de hoofdopslagplaats worden Wiki-bronnen opgeslagen ter beoordeling. Nadat st
 
 ## Uitgaven
 
-`master` is stabiel en `dev` is integratie. Blijf bij uw huidige vestiging tenzij wijzigingen in de vestiging zijn toegestaan. Gebruik conventionele commits. Succesvolle CI op `master` gebruikt release-it om de versie te bepalen, metadata en changelog bij te werken, een tag te maken en assets te publiceren. Update releaseversies of tags niet handmatig. Voor commits met alleen documentatie is geen gamerelease vereist.
+`master` is stabiel en `dev` is integratie. Blijf bij uw huidige vestiging tenzij wijzigingen in de vestiging zijn toegestaan. Gebruik Conventional Commits. Succesvolle CI op `master` gebruikt release-it om de versie te bepalen, metadata en changelog bij te werken, een tag te maken en assets te publiceren. Update releaseversies of tags niet handmatig. Voor commits met alleen documentatie is geen gamerelease vereist.
 
 Zie [repository-instructies](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) en [bijdragerichtlijnen](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

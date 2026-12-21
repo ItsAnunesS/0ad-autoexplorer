@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/header.svg?v=1040daba9849" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/download.svg" width="180" alt="下載"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/guide.svg" width="180" alt="閱讀指南"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/issues.svg" width="180" alt="回報問題"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/contribute.svg" width="180" alt="貢獻"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/download.svg?v=a70bcad88c73" width="180" alt="下載"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/guide.svg?v=c2343e769f66" width="180" alt="閱讀指南"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/issues.svg?v=047cacf92f56" width="180" alt="回報問題"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/contribute.svg?v=dc07b450666a" width="180" alt="貢獻"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tw.svg" width="34" height="26" alt="繁體中文" title="繁體中文"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="語言">🌐</a></p>
 
 <!-- presentation:end -->
 
-> 初始自動翻譯。仍需要流利的演講者進行審查。
-
 # 開發
 
-使用 Node.js 24 和 Python 3。首選 Docker 進行可重複的本地檢查。該 mod 沒有 npm 運行時依賴項；發布工具是固定的開發依賴項。
+使用 Node.js 24 和 Python 3。首選 Docker 進行可重複的本機檢查。該 mod 沒有 npm 運行時依賴項；發布工具是固定的開發依賴項。
 
 ## 架構
 
-|路徑|責任|
+| 路徑 | 責任 |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` |命令可見性、騎兵選擇和在地化工具提示 |
-| `mod/simulation/components/zz_local_autoscout.js` |確定性路由、分組、取消和可信任 GUI 狀態查詢 |
-| `mod/l10n/` |原生 gettext 目錄與範本 |
-| `updater/` |可選外部 Flatpak 啟動器更新程式 |
-| `tests/` |單元、包裝、更新程式、本地化和 Wiki 檢查；一次性引擎探頭|
-| `docs/wiki/` |審查了 Wiki 頁面來源，包括所有支援的語言環境版本 |
+| `mod/gui/session/zz_local_autoscout.js` | 指揮可見性、符合條件的騎兵和偵察艦選擇以及本地化工具提示 |
+| `mod/simulation/components/zz_local_autoscout.js` | 確定性路由、分組、取消和可信任 GUI 狀態查詢 |
+| `mod/l10n/` | 原生 gettext 目錄與範本 |
+| `updater/` | 可選的外部 Flatpak 啟動器更新程式 |
+| `tests/` | 單元、包裝、更新程式、本地化和 Wiki 檢查；一次性引擎探頭 |
+| `docs/wiki/` | 檢視了 Wiki 頁面來源，包括所有支援的語言環境版本 |
 
-重複使用本機移動和編隊 API。保持路由確定性、狀態可序列化和處理有界。請勿檢查隱藏地形、向外國單位發出指令或引入下載的主機程式碼執行。
+重用本機運動 API。騎兵使用本土陣型；船舶使用零陣型和本地分佈式群體運動。將混合選擇劃分為獨立的陸地和海軍組。使用每個船舶移動等級間隙和已知目的地至少一公尺水的樣本；切勿檢查隱藏的海岸線樣本。本機尋路驗證實際路線。保留一個共享玩家計時器並保留已儲存的騎兵狀態。
+
+ 保持路由確定性、狀態可序列化和處理有界。請勿檢查隱藏地形、向外國單位發出指令或引入下載的主機程式碼執行。
 
 ## 必要的檢查
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-模擬變更還需要真實的 0 A.D. 0.28.0 測試（如果可用）。不得運送一次性探頭。更改本機本地化整合時執行本地化探測。記錄哪些通過，哪些無法運作。
+模擬變更還需要真實的 0 A.D. 0.28.0 測試（如果可用）。 `tests/naval-probe.js`在`scenarios/treasure_islands`上運行三艘實際的偵察船，檢查水中目標、凝聚力、探索進度、與騎兵的分離、捕魚訂單不變以及部分手動取消。在一次性測試模組中的執行時間元件之後載入它，並使用隔離的 XDG 設定檔；切勿將探針安裝到生產模組中。不得運送一次性探頭。更改本機本地化整合時執行本地化探測。記錄哪些通過，哪些無法運作。
 
 ## 每次程式碼更改
 
@@ -50,7 +50,7 @@ npm run build
 
 ## 發布
 
-`master` 穩定，`dev` 整合。留在目前的分支機構，除非分支機構變更獲得授權。使用常規提交。 `master` 上成功的 CI 使用release-it 來確定版本、更新元資料和變更日誌、建立標籤並發布資產。不要手動更改發布版本或標籤。僅文檔提交不需要遊戲發布。
+`master` 穩定，`dev` 整合。留在目前的分支機構，除非分支機構變更獲得授權。使用 Conventional Commits。 `master` 上成功的 CI 使用release-it 來確定版本、更新元資料和變更日誌、建立標籤並發布資產。不要手動更改發布版本或標籤。僅文檔提交不需要遊戲發布。
 
 請參閱[儲存庫說明](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 和[貢獻指南](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)。
 

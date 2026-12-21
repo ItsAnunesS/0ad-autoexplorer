@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/hero.svg?v=c8741a7c4d19" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/download.svg" width="180" alt="downloaden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/guide.svg" width="180" alt="Lees de handleiding"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/issues.svg" width="180" alt="Een probleem melden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/contribute.svg" width="180" alt="Draag bij"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/download.svg?v=528f3d1e895e" width="180" alt="downloaden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/guide.svg?v=26bfe38b312e" width="180" alt="Lees de handleiding"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/issues.svg?v=d4f25769c663" width="180" alt="Een probleem melden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/contribute.svg?v=a9935621f336" width="180" alt="Draag bij"></a>
 </p>
 
 <details><summary>🌐 Talen</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/scout.svg" width="270" alt="Eén verkenner"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/squad.svg" width="270" alt="Samen bewegen"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/control.svg" width="270" alt="U behoudt de controle"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/scout.svg?v=5352128d6e76" width="270" alt="Eén verkenner"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/squad.svg?v=00c70af89640" width="270" alt="Samen bewegen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/control.svg?v=eae58117da07" width="270" alt="U behoudt de controle"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer voegt automatische verkenning toe voor cavalerie in eigendom in **0 A.D. 0.28.0**. Stuur één cavalerie-eenheid om te verkennen of stuur er meerdere samen als team. Dit is een onafhankelijke communitymod, gelicentieerd onder MIT.
+Auto Explorer voegt automatische verkenning toe voor cavalerie- en verkenningsschepen in eigendom in **0 A.D. 0.28.0**. Stuur één verkenner of selecteer er meerdere om samen te verkennen. Deze onafhankelijke communitymod heeft een licentie onder MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,32 +63,32 @@ Auto Explorer voegt automatische verkenning toe voor cavalerie in eigendom in **
 2. Open het met 0 A.D. om het pakket te installeren.
 3. Schakel in de mod-manager **0 A.D. Empires Ascendant** en vervolgens **Auto Explorer** in.
 4. Sla de configuratie op en start het spel opnieuw.
-5. Start een wedstrijd voor één speler, selecteer je cavalerie en zoek naar de opdracht **AUTO**. Het label en de tooltip volgen de speltaal.
+5. Start een wedstrijd voor één speler, selecteer eigen cavalerie of een verkenningsschip en zoek naar de opdracht **AUTO**. Het label en de tooltip volgen de speltaal.
 
 ## Wat het commando doet
 
 | -selectie | -resultaat |
 | --- | --- |
-| Eén cavalerie-eenheid in eigendom | Verkent zelfstandig. |
-| Verschillende cavalerie-eenheden in eigendom | Samen bewegen en hergroeperen. |
-| Cavalerie met andere eenheden | Alleen cavalerie verkent; andere commando's blijven intact. |
-| Gemonteerde handelaren of buitenlandse eenheden | Kan verkenning niet activeren. |
+| Eén cavalerie-eenheid of verkenningsschip in eigendom | Verkent zelfstandig. |
+| Verschillende eigendommen van cavalerie-eenheden of verkenningsschepen | Samen bewegen en hergroeperen. |
+| In aanmerking komende verkenners met andere eenheden | Land- en marine-squadrons verkennen afzonderlijk; andere eenheden behouden hun taken. |
+| Handelaars, vissersboten, andere oorlogsschepen of buitenlandse eenheden | Kan verkenning niet activeren. |
 
 ## Gedrag en grenzen
 
-Alleen cavalerie in eigendom kan verkennen. Bereden handelaren zijn uitgesloten. Gemengde selecties sturen alleen cavalerie; andere eenheden houden hun orders. Leden van één activatie bewegen samen en hergroeperen zich wanneer dat nodig is. Handmatige orders annuleren de verkenning alleen voor de eenheden die ze ontvangen.
+Alleen cavalerie en schepen in bezit met de klassen `Ship` en `ScoutShip` kunnen verkennen. Handelaars te paard, vissersboten, handelsschepen, andere oorlogsschepen en buitenlandse eenheden zijn uitgesloten. Gemengde selecties creëren afzonderlijke land- en marine-squadrons en laten niet-geschikte eenheden hun bestaande taken uitvoeren. Handmatige opdrachten annuleren de verkenning alleen voor de ontvangers ervan.
 
-De verkenning volgt reeds verkend terreingrenzen zonder verborgen informatie te onthullen. Water, ontoegankelijk terrein en vijandelijke activiteiten kunnen een volledige verkenning verhinderen. Multiplayer is niet gevalideerd; deelnemers zouden dezelfde simulatiemod nodig hebben.
+Landsquadrons gebruiken de gesloten-kolomformatie van het spel. Marinesquadrons delen bestemmingen via inheemse scheepsbewegingen en wachten of hergroeperen zich om bij elkaar te blijven. Scouts volgen reeds verkend terreingrenzen zonder verborgen informatie te onthullen. Schepen richten zich op water van minimaal één meter diep met een onderzochte kustlijn, inclusief toegankelijke zeeën, rivieren en meren. Native pathfinding verwerkt routes en obstakels; geblokkeerde bestemmingen worden opnieuw geprobeerd. Multiplayer blijft niet gevalideerd en vereist bijpassende mods.
 
 ## -documentatie
 
 | -documentatie | Doel |
 | --- | --- |
 | [Installatie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-nl) | installeer de mod en schakel de afhankelijkheden ervan in. |
-| [Gebruik](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl) | alleen verkennen, squadrons gebruiken en de handmatige bediening hervatten. |
+| [Gebruik](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl) | verken alleen, gebruik squadrons en hervat de handmatige bediening. |
 | [Automatische updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-nl) | optionele Linux Flatpak launcher-integratie. |
 | [Problemen oplossen](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-nl) | ontbrekende opdrachten, incompatibele mods en onderbroken verkenning. |
-| [Localisatie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-nl) | spelvertalingen en vertaalde Wiki-pagina's. |
+| [Lokalisatie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-nl) | spelvertalingen en vertaalde Wiki-pagina's. |
 | [Ontwikkeling](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl) | architectuur, testen, bijdragen en releases. |
 
 ## Automatische updates

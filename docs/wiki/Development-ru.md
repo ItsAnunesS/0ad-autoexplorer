@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/header.svg?v=fdc7bcd2a3ee" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/download.svg" width="180" alt="Скачать"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/guide.svg" width="180" alt="Прочитать руководство"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/issues.svg" width="180" alt="Сообщить о проблеме"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/contribute.svg" width="180" alt="Внести вклад"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/download.svg?v=3d971bb39640" width="180" alt="Скачать"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/guide.svg?v=db1f2cd13849" width="180" alt="Прочитать руководство"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/issues.svg?v=a40a0211d8a9" width="180" alt="Сообщить о проблеме"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/contribute.svg?v=7e390938b040" width="180" alt="Внести вклад"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ru.svg" width="34" height="26" alt="Русский" title="Русский"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Языки">🌐</a></p>
 
 <!-- presentation:end -->
-
-> Первоначальный автоматический перевод. Обзор со стороны свободно говорящих ораторов по-прежнему необходим.
 
 # Развитие
 
@@ -22,14 +20,16 @@
 
 | Путь | Ответственность |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Видимость команд, выбор кавалерии и встроенные локализованные подсказки |
+| `mod/gui/session/zz_local_autoscout.js` | Видимость командования, выбор подходящей кавалерии и корабля-разведчика, а также встроенные локализованные всплывающие подсказки |
 | `mod/simulation/components/zz_local_autoscout.js` | Детерминированная маршрутизация, группы, отмена и доверенные запросы состояния графического интерфейса |
 | `mod/l10n/` | Собственные каталоги и шаблоны gettext |
 | `updater/` | Дополнительный внешний модуль обновления Flatpak |
 | `tests/` | Проверка модулей, упаковки, обновлений, локализации и Wiki; одноразовые датчики двигателя |
 | `docs/wiki/` | Просмотрены источники страниц Wiki, включая все поддерживаемые версии локали |
 
-Повторно используйте собственные API-интерфейсы движения и формирования. Сохраняйте детерминированную маршрутизацию, сериализуемость состояния и ограниченность обработки. Не осматривайте скрытую местность, не отдавайте команды чужим подразделениям и не запускайте выполнение загруженного кода хоста.
+Повторно используйте собственные API перемещения. Кавалерия использует местные формирования; корабли используют нулевой строй и собственное распределенное групповое движение. Разделите смешанные выборки на независимые сухопутные и военно-морские группы. Используйте разрешение на движение каждого судна и не менее одного метра воды в известных пробах пункта назначения; никогда не проверяйте скрытые образцы береговой линии. Собственный поиск пути проверяет фактические маршруты. Сохраните один общий таймер игрока и сохраните сохраненное состояние кавалерии.
+
+ Сохраняйте детерминированную маршрутизацию, сериализуемость состояния и ограниченность обработки. Не осматривайте скрытую местность, не отдавайте команды чужим подразделениям и не запускайте выполнение загруженного кода хоста.
 
 ## Обязательные проверки
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Изменения в моделировании также требуют реального теста 0 A.D. 0.28.0, если он доступен. Одноразовые зонды не подлежат отправке. Запускайте проверки локализации при изменении встроенной интеграции локализации. Запишите, что прошло, а что не удалось запустить.
+Изменения в моделировании также требуют реального теста 0 A.D. 0.28.0, если он доступен. `tests/naval-probe.js` управляет тремя настоящими разведывательными кораблями на `scenarios/treasure_islands`, проверяет водные цели, сплоченность, ход разведки, отделение от кавалерии, неизменные приказы о рыбалке и частичную ручную отмену. Загрузите его после компонента времени выполнения в одноразовый тестовый мод и используйте изолированный профиль XDG; никогда не устанавливайте зонды в производственный мод. Одноразовые зонды не подлежат отправке. Запускайте проверки локализации при изменении встроенной интеграции локализации. Запишите, что прошло, а что не удалось запустить.
 
 ## Каждое изменение кода
 
@@ -50,7 +50,7 @@ npm run build
 
 ## Релизы
 
-`master` является стабильным, а `dev` - интеграционным. Оставайтесь в своей текущей ветке, пока не будут разрешены изменения ветки. Используйте обычные коммиты. Успешная CI на `master` использует Release-it для определения версии, обновления метаданных и журнала изменений, создания тега и публикации ресурсов. Не изменяйте версии выпуска или теги вручную. Коммиты только для документации не требуют выпуска игры.
+`master` является стабильным, а `dev` - интеграционным. Оставайтесь в своей текущей ветке, пока не будут разрешены изменения ветки. Используйте Conventional Commits. Успешная CI на `master` использует Release-it для определения версии, обновления метаданных и журнала изменений, создания тега и публикации ресурсов. Не изменяйте версии выпуска или теги вручную. Коммиты только для документации не требуют выпуска игры.
 
 См. [инструкции по репозиторию](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) и [правила внесения вклада](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

@@ -22,7 +22,7 @@ The `zz_` prefix is intentional: extensions load after the game components and s
 
 ## Invariants
 
-Only owned cavalry can activate exploration; exclude mounted traders. Mixed selections must not change non-cavalry orders. Squads use common destinations and regroup before continuing. Manual orders always take precedence for the commanded units. Never inspect hidden terrain or reveal the map. Use simulation time, deterministic iteration, serializable state, and a shared player timer.
+Only owned cavalry and Scout Ships (both Ship and ScoutShip classes, with ship or ship-small movement) can activate exploration. Exclude traders, fishing boats, other warships, and foreign units. Partition mixed selections into independent land and naval squads and leave ineligible units unchanged. Cavalry retains native closed-column formations; ships use native distributed group movement with the null formation. Naval destination samples must be explored and at least one meter deep, with the movement class clearance from the shoreline. Never sample hidden shoreline terrain. Native pathfinding validates actual routes and obstructions. Squads use common destinations and regroup before continuing. Manual orders always take precedence for the commanded units. Never inspect hidden terrain or reveal the map. Use simulation time, deterministic iteration, serializable state, and a shared player timer.
 
 Keep older saved scouting state readable when practical. Unit ownership changes, death, garrisoning, blocked paths, and partial squad cancellation must not permit control of invalid or foreign entities.
 
@@ -47,7 +47,7 @@ npm test
 npm run build
 ```
 
-Simulation changes also require a real 0 A.D. 0.28.0 integration test when the game is available. Report unavailable checks honestly. Preserve unrelated user changes and do not modify graphical or desktop settings as part of mod development.
+Simulation changes also require a real 0 A.D. 0.28.0 integration test when the game is available. Naval changes require the disposable `tests/naval-probe.js` scenario probe, including multiple ships, mixed-domain filtering, and manual cancellation. Use an isolated profile for engine probes. Report unavailable checks honestly. Preserve unrelated user changes and do not modify graphical or desktop settings as part of mod development.
 
 ## Release workflow
 

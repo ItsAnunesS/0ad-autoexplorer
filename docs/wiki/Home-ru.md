@@ -1,49 +1,47 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/hero.svg?v=31859bf2dbf8" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/download.svg" width="180" alt="Скачать"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/guide.svg" width="180" alt="Прочитать руководство"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/issues.svg" width="180" alt="Сообщить о проблеме"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/contribute.svg" width="180" alt="Внести вклад"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/download.svg?v=3d971bb39640" width="180" alt="Скачать"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/guide.svg?v=db1f2cd13849" width="180" alt="Прочитать руководство"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/issues.svg?v=a40a0211d8a9" width="180" alt="Сообщить о проблеме"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/contribute.svg?v=7e390938b040" width="180" alt="Внести вклад"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ru.svg" width="34" height="26" alt="Русский" title="Русский"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Языки">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/scout.svg" width="270" alt="Один разведчик"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/squad.svg" width="270" alt="Двигайтесь вместе"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/control.svg" width="270" alt="Вы остаетесь под контролем"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/scout.svg?v=96d62378b0e9" width="270" alt="Один разведчик"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/squad.svg?v=703a25268864" width="270" alt="Двигайтесь вместе"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/control.svg?v=789f641ec75c" width="270" alt="Вы остаетесь под контролем"></a>
 </p>
 
 <!-- presentation:end -->
 
-> Первоначальный автоматический перевод. Обзор со стороны свободно говорящих ораторов по-прежнему необходим.
-
 # Auto Explorer Вики
 
-Auto Explorer добавляет автоматическое исследование собственной кавалерии в **0 A.D. 0.28.0**. Отправьте одно кавалерийское подразделение на разведку или отправьте несколько вместе в отряд. Это независимый мод сообщества под лицензией MIT.
+Auto Explorer добавляет автоматическое исследование принадлежащей кавалерии и разведывательным кораблям в **0 A.D. 0.28.0**. Отправьте одного разведчика или выберите нескольких для совместного исследования. Этот независимый мод сообщества распространяется под лицензией MIT.
 
 ## Начните здесь
 
 | Документация | Цель |
 | --- | --- |
 | [Установка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ru) | установите мод и включите его зависимости. |
-| [Использование](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru) | исследуйте в одиночку, используйте отряды и возобновляйте ручное управление. |
-| [Автоматические обновления](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ru) | дополнительная интеграция средства запуска Linux Flatpak. |
+| [Использование](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru) | исследуйте в одиночку, используйте отряды и возобновите ручное управление. |
+| [Автоматические обновления](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ru) | дополнительная интеграция с лаунчером Linux Flatpak. |
 | [Устранение неполадок](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ru) | отсутствующие команды, несовместимые моды и прерванное исследование. |
 | [Локализация](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ru) | переводы игр и переведенные страницы Wiki. |
-| [Разработка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru) | архитектура, тестирование, вклад и выпуски. |
+| [Разработка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru) | архитектура, тестирование, участие и выпуски. |
 
 ## Поддерживаемое поведение
 
-Только собственная кавалерия может исследовать территорию. Конные торговцы исключены. Смешанный выбор отправляет только кавалерию; другие подразделения сохраняют свои приказы. Члены одной активации движутся вместе и при необходимости перегруппировываются. Ручные приказы отменяют разведку только для отрядов, которые их получили.
+Исследовать могут только принадлежащая им кавалерия и корабли классов `Ship` и `ScoutShip`. Конные торговцы, рыбацкие лодки, торговые суда, другие военные корабли и иностранные подразделения исключаются. Смешанный отбор создает отдельные сухопутные и военно-морские отряды и оставляет непригодные подразделения для выполнения существующих задач. Ручные команды отменяют исследование только для их получателей.
 
-Исследование следует уже исследованным границам местности, не раскрывая скрытой информации. Вода, недоступная местность и активность противника могут помешать полному исследованию. Мультиплеер не проверен; участникам понадобится один и тот же мод моделирования.
+Сухопутные отряды используют в игре построение закрытых колонн. Отряды военно-морских сил разделяют пункты назначения посредством движения местных кораблей и ждут или перегруппировываются, чтобы оставаться вместе. Разведчики следуют уже исследованным границам местности, не раскрывая скрытой информации. Корабли нацелены на воду глубиной не менее одного метра с разведанной береговой линией, включая доступные моря, реки и озера. Встроенный поиск пути обрабатывает маршруты и препятствия; заблокированные пункты назначения повторяются. Мультиплеер остается непроверенным и требует соответствующих модов.
 
 ## Языки документации
 
-Английский является канонической документацией по умолчанию. Селектор языка предоставляет те же семь разделов документации на английском языке (США) и все 27 языков перевода, поддерживаемых модом, включая британский английский. Вики-версии используют список локалей `docs/wiki-locales.json`, сверенный с реальными каталогами модов. Страницы не переключаются автоматически в зависимости от вашего GitHub или языка игры.
+Английский является канонической документацией по умолчанию. Селектор языка предоставляет те же семь разделов документации на английском языке (США) и все 27 языков перевода, поддерживаемых модом, включая британский английский. Вики-версии используют список локалей в `docs/wiki-locales.json`, сверенный с реальными каталогами модов. Страницы не переключаются автоматически в зависимости от вашего GitHub или языка игры.
 
 Новые переведенные издания были подготовлены с помощью автоматического перевода и нуждаются в проверке свободно говорящими носителями. Проверка покрытия и навигации не подтверждает лингвистическую точность.
 

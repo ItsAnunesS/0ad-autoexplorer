@@ -1,37 +1,37 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/header.svg?v=25f76994f641" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg" width="180" alt="Stáhnout"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg" width="180" alt="Přečtěte si příručku"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg" width="180" alt="Nahlásit problém"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg" width="180" alt="Přispějte"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg?v=4eed2a6cafae" width="180" alt="Stáhnout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg?v=2b5f4d352587" width="180" alt="Přečtěte si příručku"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg?v=d07e82f07406" width="180" alt="Nahlásit problém"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg?v=eb58d7974d14" width="180" alt="Přispějte"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cz.svg" width="34" height="26" alt="Čeština" title="Čeština"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#usage" aria-label="Jazyky">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Počáteční automatický překlad. Stále je zapotřebí kontrola plynulými řečníky.
-
 # Použití
 
 ## Jeden zvěd
 
-Vyberte jednu vlastněnou jezdeckou jednotku a klikněte na **AUTO**. Popisek je **Automaticky prozkoumávat**. Jednotka prozkoumává dostupnou zemi podél hranice známého terénu a používá pasivní postoj. Jeho předchozí postoj se obnoví, když se průzkum zastaví.
+Vyberte jednu vlastněnou jezdeckou jednotku nebo skautskou loď a klikněte na **AUTO**. Popisek je **Automaticky prozkoumávat**. Kavalérie prozkoumává zemi; Průzkumné lodě zkoumají vodu. Ostatní třídy lodí jsou vyloučeny. Zvědové používají pasivní postoj a jejich předchozí postoj se obnoví, když se průzkum zastaví.
 
 ## Tým
 
-Vyberte několik vlastněných jízdních jednotek a jednou klikněte na **AUTO**. Popisek je **Automaticky prozkoumávat jako skupina**. Sdílejí cíle a využívají herní formaci s uzavřeným sloupcem. Široce oddělení členové se shromáždí, než budou pokračovat, a četa čeká na své členy.
+Vyberte několik vhodných jednotek a jednou klikněte na **AUTO**. Popisek je **Automaticky prozkoumávat jako skupina**. Jedna aktivace vytvoří jízdní četu a samostatnou námořní četu, když jsou vybrány oba typy. Každý oddíl sdílí své vlastní cíle, přeskupuje se, když je daleko od sebe, a čeká na své členy.
 
-Samostatné aktivace vytvářejí samostatné čety. Smíšený výběr ovlivňuje pouze způsobilou kavalérii. Pěchota, civilisté, obchodníci a cizí jednotky nejsou posílány na průzkum.
+Kavalérie používá formaci hry s uzavřeným sloupcem. Lodě nemohou používat pozemní formace, takže námořní jednotky využívají přesun skupin domorodých lodí ke společným cílům. Samostatné aktivace vytvářejí nezávislé čety. Pěchota, civilisté, obchodníci na koních, rybářské čluny, obchodní lodě, jiné válečné lodě a cizí jednotky si zachovávají své stávající úkoly.
 
 ## Zastavit nebo přesměrovat
 
-Klikněte znovu na **AUTO**, když vybraná kavalérie již prozkoumává. Popisek se změní na **Zastavit automatický průzkum**. Normální ruční příkazy také ruší automatický průzkum pro své příjemce. Velení jednomu členu nezruší zbytek družstva.
+Klikněte znovu na **AUTO**, když vybrané způsobilé jednotky již prozkoumávají. Popisek se změní na **Zastavit automatický průzkum**. Normální ruční příkazy také zruší průzkum pro své příjemce. Velení jednomu členu ponechá zbytek této skupiny a ostatní skupiny aktivní.
 
 ## Limity
 
-Mod neodhaluje neprozkoumaný terén, neprověřuje skryté nepřátele ani nezaručuje přežití zvěda. Vyhýbá se známému nepřátelskému území, zkouší jiný cíl po dočasných selháních směrování a zastaví se, když nezbývá žádný vhodný cíl průzkumu. Nenaloďuje jednotky ani nepřekračuje vodu.
+Mod nikdy neodhalí skrytý terén ani nečte skryté hloubky vody nebo vlastnictví nepřátel. Námořní cíle potřebují alespoň jeden metr vody a již prozkoumanou rezervu, která odpovídá povolení pohybu lodí. Moře, dostupné řeky a jezera se kvalifikují; toto je vodní filtr, ne detektor slané vody. Lodě nikdy neprozkoumají zemi a kavalérie nikdy neprozkoumá vodu.
+
+Nativní hledání cest si poradí s pobřežím, překážkami a propojenými trasami. Nedosažitelné cíle jsou dočasně blokovány a je zkoušen jiný cíl. Mod se nenalodí, nevyloží, neloví ani neobchoduje automaticky, nezaručuje úplné pokrytí ani nezaručuje přežití zvěda. Průzkumná loď již může přepravovat cestující; průzkum je nemění.
 
 Pokud se průzkumník neočekávaně zastaví, viz [Odstraňování problémů](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-cs).

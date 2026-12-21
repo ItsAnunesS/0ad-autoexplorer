@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/header.svg?v=3a125a69ab33" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/download.svg" width="180" alt="下载"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/guide.svg" width="180" alt="阅读指南"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/issues.svg" width="180" alt="报告问题"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/contribute.svg" width="180" alt="贡献"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/download.svg?v=b570aa88400f" width="180" alt="下载"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/guide.svg?v=9c57c622bbbb" width="180" alt="阅读指南"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/issues.svg?v=e34010fa4be4" width="180" alt="报告问题"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/contribute.svg?v=ef4c4bac21c0" width="180" alt="贡献"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cn.svg" width="34" height="26" alt="简体中文" title="简体中文"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="语言">🌐</a></p>
 
 <!-- presentation:end -->
-
-> 初始自动翻译。仍然需要流利的演讲者进行审阅。
 
 # 开发
 
@@ -20,16 +18,18 @@
 
 ## 架构
 
-|路径|责任|
+| 路径 | 责任 |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` |命令可见性、骑兵选择和本地化工具提示 |
-| `mod/simulation/components/zz_local_autoscout.js` |确定性路由、分组、取消和可信 GUI 状态查询 |
-| `mod/l10n/` |原生 gettext 目录和模板 |
-| `updater/` |可选外部 Flatpak 启动器更新程序 |
-| `tests/` |单元、打包、更新程序、本地化和 Wiki 检查；一次性发动机探头|
-| `docs/wiki/` |审查了 Wiki 页面源，包括所有受支持的语言环境版本 |
+| `mod/gui/session/zz_local_autoscout.js` | 指挥可见性、符合条件的骑兵和侦察舰选择以及本地化工具提示 |
+| `mod/simulation/components/zz_local_autoscout.js` | 确定性路由、分组、取消和可信 GUI 状态查询 |
+| `mod/l10n/` | 原生 gettext 目录和模板 |
+| `updater/` | 可选的外部 Flatpak 启动器更新程序 |
+| `tests/` | 单元、打包、更新程序、本地化和 Wiki 检查；一次性发动机探头 |
+| `docs/wiki/` | 审查了 Wiki 页面源，包括所有受支持的语言环境版本 |
 
-重用本机移动和编队 API。保持路由确定性、状态可序列化和处理有界。不要检查隐藏地形、向外国单位发出命令或引入下载的主机代码执行。
+重用本机运动 API。骑兵使用本土阵型；船舶使用零阵型和本地分布式群体运动。将混合选择划分为独立的陆地和海军组。使用每个船舶移动等级间隙和已知目的地至少一米水的样本；切勿检查隐藏的海岸线样本。本机寻路验证实际路线。保留一个共享玩家计时器并保留已保存的骑兵状态。
+
+ 保持路由确定性、状态可序列化和处理有界。不要检查隐藏地形、向外国单位发出命令或引入下载的主机代码执行。
 
 ## 必要的检查
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-模拟更改还需要真实的 0 A.D. 0.28.0 测试（如果可用）。不得运输一次性探头。更改本机本地化集成时运行本地化探测。记录哪些通过，哪些无法运行。
+模拟更改还需要真实的 0 A.D. 0.28.0 测试（如果可用）。 `tests/naval-probe.js`在`scenarios/treasure_islands`上运行三艘实际的侦察船，检查水中目标、凝聚力、探索进度、与骑兵的分离、捕鱼订单不变以及部分手动取消。在一次性测试模块中的运行时组件之后加载它，并使用隔离的 XDG 配置文件；切勿将探针安装到生产模组中。不得运输一次性探头。更改本机本地化集成时运行本地化探测。记录哪些通过，哪些无法运行。
 
 ## 每次代码更改
 
@@ -50,7 +50,7 @@ npm run build
 
 ## 发布
 
-`master` 稳定，`dev` 集成。留在当前的分支机构，除非分支机构变更获得授权。使用常规提交。 `master` 上成功的 CI 使用release-it 来确定版本、更新元数据和变更日志、创建标签并发布资产。不要手动更改发布版本或标签。仅文档提交不需要游戏发布。
+`master` 稳定，`dev` 集成。留在当前的分支机构，除非分支机构变更获得授权。使用 Conventional Commits。 `master` 上成功的 CI 使用release-it 来确定版本、更新元数据和变更日志、创建标签并发布资产。不要手动更改发布版本或标签。仅文档提交不需要游戏发布。
 
 请参阅[存储库说明](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 和[贡献指南](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)。
 

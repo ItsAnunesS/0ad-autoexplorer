@@ -1,45 +1,43 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/hero.svg?v=21a292d134db" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/download.svg" width="180" alt="Descargar"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/guide.svg" width="180" alt="Leer la guía"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/issues.svg" width="180" alt="Informar un problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/contribute.svg" width="180" alt="Contribuir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/download.svg?v=49ab0e756b52" width="180" alt="Descargar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/guide.svg?v=f8c337dac8df" width="180" alt="Leer la guía"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/issues.svg?v=fde6f3a149e5" width="180" alt="Informar un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/contribute.svg?v=8e287dfda8d7" width="180" alt="Contribuir"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es.svg" width="34" height="26" alt="Español" title="Español"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Idiomas">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/scout.svg" width="270" alt="Un explorador"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/squad.svg" width="270" alt="Moverse juntos"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/control.svg" width="270" alt="Tú mantienes el control"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/scout.svg?v=103572fb900c" width="270" alt="Un explorador"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/squad.svg?v=6237f9f4211f" width="270" alt="Moverse juntos"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/es/control.svg?v=75ec0cc60e70" width="270" alt="Tú mantienes el control"></a>
 </p>
 
 <!-- presentation:end -->
 
-> Traducción automática inicial. Aún es necesaria la revisión por parte de hablantes fluidos.
-
 # Auto Explorer Wiki
 
-Auto Explorer agrega exploración automática para caballería propia en **0 A.D. 0.28.0**. Envía una unidad de caballería para explorar o envía varias juntas como un escuadrón. Este es un mod comunitario independiente, con licencia MIT.
+Auto Explorer agrega exploración automática para la caballería propia y los barcos exploradores en **0 A.D. 0.28.0**. Envía un explorador o selecciona varios para explorar juntos. Este mod comunitario independiente tiene licencia del MIT.
 
 ## Empieza aquí
 
 | Documentación | Propósito |
 | --- | --- |
-| [Instalación](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-es) | instala el mod y habilita sus dependencias. |
+| [Instalación](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-es) | Instale el mod y habilite sus dependencias. |
 | [Uso](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-es) | explora solo, usa escuadrones y retoma el control manual. |
-| [Actualizaciones automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-es) | integración opcional del lanzador Linux Flatpak. |
-| [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-es) | comandos faltantes, mods incompatibles y exploración interrumpida. |
+| [Actualizaciones automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-es) | Integración opcional del iniciador Linux Flatpak. |
+| [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-es) | Comandos faltantes, modificaciones incompatibles y exploración interrumpida. |
 | [Localización](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-es) | traducciones de juegos y páginas Wiki traducidas. |
 | [Desarrollo](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-es) | arquitectura, pruebas, contribuciones y lanzamientos. |
 
 ## Comportamiento admitido
 
-Sólo la caballería propia puede explorar. Quedan excluidos los comerciantes montados. Las selecciones mixtas envían sólo caballería; otras unidades mantienen sus órdenes. Los miembros de una activación se mueven juntos y se reagrupan cuando es necesario. Las órdenes manuales cancelan la exploración solo para las unidades que las reciben.
+Solo la caballería propia y los barcos con las clases `Ship` y `ScoutShip` pueden explorar. Quedan excluidos los comerciantes montados, los barcos pesqueros, los buques mercantes, otros buques de guerra y las unidades extranjeras. Las selecciones mixtas crean escuadrones terrestres y navales separados y dejan unidades no elegibles en sus tareas existentes. Los comandos manuales cancelan la exploración solo para sus destinatarios.
 
-La exploración sigue los límites del terreno ya explorado sin revelar información oculta. El agua, el terreno inaccesible y la actividad enemiga pueden impedir una exploración completa. El modo multijugador no ha sido validado; los participantes necesitarían el mismo mod de simulación.
+Los escuadrones terrestres utilizan la formación de columnas cerradas del juego. Los escuadrones navales comparten destinos a través del movimiento de barcos nativos y esperan o se reagrupan para permanecer juntos. Los exploradores siguen los límites del terreno ya explorados sin revelar información oculta. Los barcos se dirigen a aguas de al menos un metro de profundidad con un margen costero explorado, incluidos mares, ríos y lagos accesibles. La búsqueda de rutas nativa maneja rutas y obstáculos; Se vuelven a intentar los destinos bloqueados. El modo multijugador no está validado y requiere modificaciones coincidentes.
 
 ## Idiomas de la documentación
 

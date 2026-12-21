@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/hero.svg?v=471c7b182090" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg" width="180" alt="Stáhnout"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg" width="180" alt="Přečtěte si příručku"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg" width="180" alt="Nahlásit problém"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg" width="180" alt="Přispějte"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg?v=4eed2a6cafae" width="180" alt="Stáhnout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg?v=2b5f4d352587" width="180" alt="Přečtěte si příručku"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg?v=d07e82f07406" width="180" alt="Nahlásit problém"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg?v=eb58d7974d14" width="180" alt="Přispějte"></a>
 </p>
 
 <details><summary>🌐 Jazyky</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/scout.svg" width="270" alt="Jeden průzkumník"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/squad.svg" width="270" alt="Pohybujte se společně"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/control.svg" width="270" alt="Zůstanete pod kontrolou"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/scout.svg?v=ba407ed879af" width="270" alt="Jeden průzkumník"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/squad.svg?v=76aaf77e388e" width="270" alt="Pohybujte se společně"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/control.svg?v=a1e6fbec53da" width="270" alt="Zůstanete pod kontrolou"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer přidává automatický průzkum pro vlastní kavalérii v **0 A.D. 0.28.0**. Pošlete jednu jezdeckou jednotku na průzkum nebo pošlete několik společně jako četu. Toto je nezávislý komunitní mod, licencovaný pod MIT.
+Auto Explorer přidává automatický průzkum pro vlastní kavalérii a průzkumné lodě v **0 A.D. 0.28.0**. Pošlete jednoho průzkumníka nebo vyberte několik, abyste je společně prozkoumali. Tento nezávislý komunitní mod je licencován pod MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,33 +63,33 @@ Auto Explorer přidává automatický průzkum pro vlastní kavalérii v **0 A.D
 2. Otevřete jej pomocí 0 A.D. a nainstalujte balíček.
 3. Ve správci modů povolte **0 A.D. Empires Ascendant** a poté **Auto Explorer**.
 4. Uložte konfiguraci a restartujte hru.
-5. Zahajte zápas pro jednoho hráče, vyberte svou kavalerii a vyhledejte příkaz **AUTO**. Štítek a popis se řídí jazykem hry.
+5. Zahajte zápas pro jednoho hráče, vyberte vlastněnou kavalerii nebo skautskou loď a vyhledejte příkaz **AUTO**. Štítek a popis se řídí jazykem hry.
 
 ## Co příkaz dělá
 
 | Výběr | Výsledek |
 | --- | --- |
-| Jedna vlastněná jezdecká jednotka | Zkoumá nezávisle. |
-| Několik vlastních jízdních jednotek | Pohybujte se společně a přeskupte se. |
-| Kavalérie s dalšími jednotkami | Prozkoumává pouze kavalérie; ostatní příkazy zůstanou nedotčeny. |
-| Montážní obchodníci nebo zahraniční jednotky | Nelze aktivovat průzkum. |
+| Jedna vlastněná jezdecká jednotka nebo skautská loď | Zkoumá nezávisle. |
+| Několik vlastnilo jízdní jednotky nebo průzkumné lodě | Pohybujte se společně a přeskupte se. |
+| Způsobilí skauti s jinými jednotkami | Pozemní a námořní čety zkoumají odděleně; ostatní jednotky dodržují své úkoly. |
+| Obchodníci, rybářské lodě, jiné válečné lodě nebo cizí jednotky | Nelze aktivovat průzkum. |
 
 ## Chování a limity
 
-Prozkoumávat může pouze vlastní kavalérie. Namontovaní obchodníci jsou vyloučeni. Smíšené výběry posílají pouze kavalérii; ostatní jednotky dodržují své rozkazy. Členové jedné aktivace se pohybují společně a v případě potřeby se přeskupují. Manuální příkazy zruší průzkum pouze pro jednotky, které je obdrží.
+Prozkoumávat může pouze vlastněná kavalérie a lodě s třídami `Ship` a `ScoutShip`. Obchodníci na koni, rybářské čluny, obchodní lodě, jiné válečné lodě a zahraniční jednotky jsou vyloučeny. Smíšené výběry vytvářejí samostatné pozemní a námořní jednotky a nezpůsobilé jednotky ponechají na jejich stávajících úkolech. Ruční příkazy zruší průzkum pouze u svých příjemců.
 
-Průzkum sleduje již prozkoumané hranice terénu, aniž by odhalil skryté informace. Voda, nepřístupný terén a nepřátelská aktivita mohou zabránit úplnému průzkumu. Hra pro více hráčů nebyla ověřena; účastníci by potřebovali stejný simulační mod.
+Pozemní čety používají herní formaci s uzavřeným sloupcem. Námořní jednotky sdílejí cíle prostřednictvím původního pohybu lodí a čekají nebo se přeskupují, aby zůstaly pohromadě. Průzkumníci sledují již prozkoumané hranice terénu, aniž by odhalili skryté informace. Lodě míří na vodu hlubokou nejméně jeden metr s prozkoumaným okrajem pobřeží, včetně přístupných moří, řek a jezer. Nativní hledání cest řeší trasy a překážky; zablokované cíle se opakují. Multiplayer zůstává neověřený a vyžaduje odpovídající mody.
 
 ## Dokumentace
 
 | Dokumentace | Účel |
 | --- | --- |
 | [Instalace](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-cs) | nainstalujte mod a povolte jeho závislosti. |
-| [Použití](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs) | prozkoumejte sami, použijte čety a obnovte ruční ovládání. |
+| [Použití](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs) | prozkoumávejte sám, používejte čety a obnovte ruční ovládání. |
 | [Automatické aktualizace](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-cs) | volitelná integrace spouštěče Linux Flatpak. |
 | [Odstraňování problémů](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-cs) | chybějící příkazy, nekompatibilní mody a přerušený průzkum. |
 | [Lokalizace](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-cs) | překlady her a přeložené stránky Wiki. |
-| [Vývoj](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs) | architektura, testování, příspěvky a verze. |
+| [Vývoj](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs) | architektura, testování, příspěvky a vydání. |
 
 ## Automatické aktualizace
 

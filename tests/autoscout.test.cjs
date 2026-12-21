@@ -30,13 +30,14 @@ function createWorld()
 			{ IsEnemy: owner => owner !== player } : world.player
 	};
 	for (const name of ['Ownership', 'Identity', 'Position', 'UnitAI', 'Timer', 'RangeManager',
-		'Terrain', 'WaterManager', 'TerritoryManager', 'Diplomacy', 'Player', 'UnitMotion'])
+		'Terrain', 'WaterManager', 'TerritoryManager', 'Diplomacy', 'Player', 'UnitMotion', 'Pathfinder'])
 		world['IID_' + name] = name;
 	world.GuiInterface.prototype.exposedFunctions = {};
 	world.player = new world.Player();
 	Object.assign(world.player, { entity: 100, GetPlayerID: () => 1, GetState: () => 'active' });
 	components.set(0, {
 		Timer: timer,
+		Pathfinder: { GetPassabilityClass: name => name, GetClearance: () => 10 },
 		RangeManager: { GetLosCircular: () => false,
 			GetLosVisibilityPosition: (x, z) => x < 90 ? 'visible' : 'hidden' },
 		Terrain: { GetMapSize: () => 192, GetGroundLevel: () => 10 },
@@ -51,7 +52,8 @@ function createWorld()
 		unit.Identity = { GetClassesList: () => unit.classes };
 		unit.Position = { IsInWorld: () => unit.inWorld, GetPosition2D: () => unit.position };
 		unit.walkSpeed = 14;
-		unit.UnitMotion = { GetWalkSpeed: () => unit.walkSpeed };
+		unit.UnitMotion = { GetWalkSpeed: () => unit.walkSpeed,
+			GetPassabilityClassName: () => unit.classes.includes('Ship') ? 'ship' : 'default' };
 		unit.UnitAI = {
 			GetStanceName: () => unit.stance, SwitchToStance: value => { unit.stance = value; },
 			LeaveFormation: () => {}, Stop: () => { unit.orders = []; unit.idle = true; },
@@ -71,7 +73,7 @@ function createWorld()
 			{ cmpPlayer: world.player, entities }) };
 }
 
-test('only owned cavalry can activate; infantry, traders and enemy cavalry are rejected', () => {
+test('cavalry activation rejects infantry, traders and enemy cavalry', () => {
 	const w = createWorld();
 	w.addUnit(1); w.addUnit(2, 2); w.addUnit(3, 1, ['Infantry']);
 	w.addUnit(4, 1, ['Cavalry', 'Trader']);
@@ -151,7 +153,7 @@ test('planner respects circular boundaries and avoids water or enemy territory',
 	assert.ok((result.x - 96) ** 2 + (result.z - 96) ** 2 < 84 ** 2);
 });
 
-test('GUI button appears only for owned cavalry and sends the standard simulation command', () => {
+test('GUI filters ineligible land units and sends the standard simulation command', () => {
 	const w = createWorld();
 	w.addUnit(1);
 	const posted = [];
@@ -318,4 +320,111 @@ test('GUI delegates complete action labels and help to native contextual localiz
 	assert.equal(active.count, 'localized:AUTO');
 	assert.equal(new Set(requests).size, 6);
 	assert.ok(active.tooltip.split('\n').every(line => line.startsWith('localized:')));
+});
+
+
+function addSea(w)
+{
+	w.components.get(0).WaterManager.GetWaterLevel = () => 0;
+	w.components.get(0).Terrain.GetGroundLevel = (x, z) => z > 96 ? -8 : 10;
+}
+
+test('only owned Scout Ships are eligible on water; other ships and traders stay untouched', () => {
+	const w = createWorld(); addSea(w);
+	w.addUnit(1, 1, ['Ship', 'ScoutShip']); w.addUnit(2, 2, ['Ship', 'ScoutShip']);
+	for (const [id, classes] of [[3, ['Ship', 'FishingBoat']], [4, ['Ship', 'Trader']],
+		[5, ['Ship', 'Warship']], [6, ['Ship', 'ScoutShip', 'Trader']]])
+		w.addUnit(id, 1, classes).orders = [{ action: 'preserve' }];
+	w.toggle([1, 2, 3, 4, 5, 6]);
+	assert.deepEqual(Object.keys(w.world.player.localAutoScouts), ['1']);
+	for (const id of [3, 4, 5, 6]) assert.deepEqual(w.components.get(id).orders, [{ action: 'preserve' }]);
+});
+
+test('a mixed activation separates land and water squads and plans targets in their own terrain', () => {
+	const w = createWorld(); addSea(w);
+	w.addUnit(1); w.addUnit(2);
+	for (const id of [3, 4]) w.addUnit(id, 1, ['Ship', 'ScoutShip']).position = { x: 30, y: 145 };
+	w.toggle([1, 3, 2, 4]); w.world.player.LocalAutoScoutTick();
+	assert.equal(w.group(1), w.group(2)); assert.equal(w.group(3), w.group(4));
+	assert.notEqual(w.group(1), w.group(3));
+	assert.ok(w.group(1).target.z < 96); assert.ok(w.group(3).target.z > 106);
+	assert.deepEqual(w.movements[0].entities, [1, 2]);
+	assert.deepEqual(w.movements[1].entities, [3, 4]);
+	assert.equal(w.movements[1].formation, 'special/formations/null');
+	assert.equal(w.world.player.localAutoScoutTimer, 1);
+});
+
+test('water clearance never samples hidden terrain and rejects shallow or shore-adjacent targets', () => {
+	const w = createWorld(); addSea(w);
+	const terrain = w.components.get(0).Terrain;
+	const water = w.components.get(0).WaterManager;
+	assert.equal(w.world.LocalAutoScout.safeWater(60, 100, 10, () => 'visible', terrain, water), false);
+	assert.equal(w.world.LocalAutoScout.safeWater(60, 145, 10, () => 'visible', terrain, water), true);
+	terrain.GetGroundLevel = () => { throw new Error('Hidden depth must not be inspected'); };
+	assert.equal(w.world.LocalAutoScout.safeWater(60, 145, 10, () => 'hidden', terrain, water), false);
+	terrain.GetGroundLevel = () => -0.5;
+	assert.equal(w.world.LocalAutoScout.safeWater(60, 145, 10, () => 'visible', terrain, water), false);
+});
+
+test('manual control of one ship leaves the rest of its squad and the cavalry active', () => {
+	const w = createWorld(); addSea(w); w.addUnit(1);
+	for (const id of [2, 3]) w.addUnit(id, 1, ['Ship', 'ScoutShip']).position = { x: 30, y: 145 };
+	w.toggle([1, 2, 3]); w.world.player.LocalAutoScoutTick();
+	w.world.g_Commands.walk(1, { x: 20, z: 150 }, { cmpPlayer: w.world.player, entities: [2] });
+	w.world.player.LocalAutoScoutTick();
+	assert.equal(w.world.player.localAutoScouts[2], undefined);
+	assert.ok(w.world.player.localAutoScouts[1]); assert.ok(w.world.player.localAutoScouts[3]);
+	assert.equal(w.components.get(2).stance, 'defensive');
+});
+
+test('ships wait for all members and ownership changes never command the new owner', () => {
+	const w = createWorld(); addSea(w);
+	const first = w.addUnit(1, 1, ['Ship', 'ScoutShip']);
+	const second = w.addUnit(2, 1, ['Ship', 'ScoutShip']);
+	first.position = { x: 30, y: 145 }; second.position = { x: 34, y: 145 };
+	w.toggle([1, 2]); w.world.player.LocalAutoScoutTick();
+	const target = w.group(1).target;
+	first.position = { x: target.x, y: target.z }; first.idle = true;
+	w.advance(250); w.world.player.LocalAutoScoutTick();
+	assert.equal(w.group(1).target.key, target.key);
+	first.owner = 2; first.stance = 'aggressive';
+	w.world.player.LocalAutoScoutTick();
+	assert.equal(first.stance, 'aggressive'); assert.equal(w.world.player.localAutoScouts[1], undefined);
+	assert.ok(w.world.player.localAutoScouts[2]);
+});
+
+test('naval GUI includes Scout Ships alongside cavalry, excluding fishing boats and enemy scouts', () => {
+	const posted = [];
+	const context = vm.createContext({ g_EntityCommands: {}, translateWithContext: (c, text) => text,
+		Engine: { GetPlayerID: () => 1, GuiInterfaceCall: () => [], PostNetworkCommand: cmd => posted.push(cmd) } });
+	vm.runInContext(fs.readFileSync(path.join(__dirname, '../mod/gui/session/zz_local_autoscout.js'), 'utf8'), context);
+	const state = (id, player, classes) => ({ id, player, identity: { classes }, unitAI: {} });
+	const states = [state(1, 1, ['Cavalry']), state(2, 1, ['Ship', 'ScoutShip']),
+		state(3, 1, ['Ship', 'FishingBoat']), state(4, 2, ['Ship', 'ScoutShip'])];
+	const button = context.g_EntityCommands['local-auto-scout'];
+	assert.match(button.getInfo(states).tooltip, /Scout Ships explore water in separate groups/);
+	assert.equal(button.getInfo(states.slice(2)), false);
+	button.execute(states); assert.deepEqual(Array.from(posted[0].entities), [1, 2]);
+});
+
+
+test('naval clearance checks visibility before sampling a hidden shoreline offset', () => {
+	const w = createWorld();
+	const visibility = x => x > 60 ? 'hidden' : 'visible';
+	let samples = 0;
+	const terrain = { GetGroundLevel: x => { assert.notEqual(visibility(x), 'hidden'); ++samples; return -10; } };
+	const water = { GetWaterLevel: x => { assert.notEqual(visibility(x), 'hidden'); return 0; } };
+	assert.equal(w.world.LocalAutoScout.safeWater(60, 100, 10, visibility, terrain, water), false);
+	assert.equal(samples, 1);
+});
+
+test('saved naval squads resume together without merging into an active land squad', () => {
+	const w = createWorld(); addSea(w); w.addUnit(1);
+	for (const id of [2, 3]) w.addUnit(id, 1, ['Ship', 'ScoutShip']).position = { x: 30, y: 145 };
+	w.toggle([1, 2, 3]); w.world.player.LocalAutoScoutTick();
+	w.world.player.localAutoScouts = JSON.parse(JSON.stringify(w.world.player.localAutoScouts));
+	w.world.player.localAutoScoutGroups = JSON.parse(JSON.stringify(w.world.player.localAutoScoutGroups));
+	w.advance(11000); w.world.player.LocalAutoScoutTick();
+	assert.equal(w.group(2), w.group(3)); assert.notEqual(w.group(1), w.group(2));
+	assert.ok(w.group(2).target.z > 106);
 });

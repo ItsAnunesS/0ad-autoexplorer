@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/hero.svg?v=1e9422ef1f09" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg" width="180" alt="Unduh"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg" width="180" alt="Baca panduannya"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg" width="180" alt="Laporkan masalah"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg" width="180" alt="Berkontribusi"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg?v=282073d54773" width="180" alt="Unduh"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg?v=59e49f96ae65" width="180" alt="Baca panduannya"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg?v=7188f003dfab" width="180" alt="Laporkan masalah"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg?v=fa194e53151f" width="180" alt="Berkontribusi"></a>
 </p>
 
 <details><summary>🌐 Bahasa</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/scout.svg" width="270" alt="Satu pramuka"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/squad.svg" width="270" alt="Bergerak bersama"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/control.svg" width="270" alt="Anda tetap memegang kendali"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/scout.svg?v=5a50b66971a0" width="270" alt="Satu pramuka"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/squad.svg?v=7b081d8a2e3c" width="270" alt="Bergerak bersama"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/control.svg?v=ef55d082d2c7" width="270" alt="Anda tetap memegang kendali"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer menambahkan eksplorasi otomatis untuk kavaleri yang dimiliki di **0 A.D. 0.28.0**. Kirim satu unit kavaleri untuk mengintai atau kirim beberapa unit bersama-sama sebagai satu regu. Ini adalah mod komunitas independen, berlisensi MIT.
+Auto Explorer menambahkan eksplorasi otomatis untuk kapal kavaleri dan Pramuka milik di **0 A.D. 0.28.0**. Kirim satu pramuka atau pilih beberapa untuk dijelajahi bersama. Mod komunitas independen ini dilisensikan di bawah MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,22 +63,22 @@ Auto Explorer menambahkan eksplorasi otomatis untuk kavaleri yang dimiliki di **
 2. Buka dengan 0 A.D. untuk menginstal paket.
 3. Di pengelola mod, aktifkan **0 A.D. Empires Ascendant** lalu **Auto Explorer**.
 4. Simpan konfigurasi dan restart game.
-5. Mulai pertandingan pemain tunggal, pilih kavaleri Anda, dan cari perintah **AUTO**. Label dan keterangan alat mengikuti bahasa permainan.
+5. Mulai pertandingan pemain tunggal, pilih kavaleri yang dimiliki atau Kapal Pramuka, dan cari perintah **AUTO**. Label dan keterangan alat mengikuti bahasa permainan.
 
 ## Apa yang dilakukan perintah
 
 | Pilihan | Hasil |
 | --- | --- |
-| Satu unit kavaleri yang dimiliki | Menjelajahi secara mandiri. |
-| Beberapa unit kavaleri yang dimiliki | Bergerak bersama dan berkumpul kembali. |
-| Kavaleri dengan unit lainnya | Hanya kavaleri yang menjelajah; perintah lain tetap utuh. |
-| Dipasang pedagang atau unit asing | Tidak dapat mengaktifkan eksplorasi. |
+| Satu kesatuan kavaleri atau Kapal Pramuka yang dimiliki | Menjelajahi secara mandiri. |
+| Beberapa unit kavaleri atau Kapal Pramuka yang dimiliki | Bergerak bersama dan berkumpul kembali. |
+| Pramuka yang memenuhi syarat dengan unit lain | Pasukan darat dan laut melakukan eksplorasi secara terpisah; unit lain tetap menjalankan tugasnya. |
+| Pedagang, kapal penangkap ikan, kapal perang lainnya, atau satuan asing | Tidak dapat mengaktifkan eksplorasi. |
 
 ## Perilaku dan batasan
 
-Hanya kavaleri yang dimiliki yang dapat menjelajah. Pedagang berkuda tidak termasuk. Pilihan campuran hanya mengirim kavaleri; unit lain menjaga pesanan mereka. Anggota dari satu aktivasi bergerak bersama dan berkumpul kembali bila diperlukan. Pesanan manual membatalkan eksplorasi hanya untuk unit yang menerimanya.
+Hanya kavaleri dan kapal milik dengan kelas `Ship` dan `ScoutShip` yang dapat menjelajah. Pedagang berkuda, kapal penangkap ikan, kapal dagang, kapal perang lainnya, dan unit asing tidak termasuk. Seleksi campuran menciptakan regu darat dan angkatan laut yang terpisah dan membiarkan unit yang tidak memenuhi syarat menjalankan tugas mereka saat ini. Perintah manual membatalkan eksplorasi hanya untuk penerimanya.
 
-Eksplorasi mengikuti batas-batas medan yang sudah dieksplorasi tanpa mengungkap informasi tersembunyi. Air, medan yang tidak dapat diakses, dan aktivitas musuh dapat menghalangi eksplorasi sepenuhnya. Multipemain belum divalidasi; peserta akan membutuhkan mod simulasi yang sama.
+Pasukan darat menggunakan formasi kolom tertutup dalam permainan. Pasukan angkatan laut berbagi tujuan melalui pergerakan kapal asli dan menunggu atau berkumpul kembali untuk tetap bersama. Pramuka mengikuti batas medan yang sudah dijelajahi tanpa mengungkapkan informasi tersembunyi. Kapal menargetkan perairan dengan kedalaman setidaknya satu meter dengan batas garis pantai yang telah dieksplorasi, termasuk laut, sungai, dan danau yang dapat diakses. Pencarian jalan asli menangani rute dan hambatan; tujuan yang diblokir dicoba lagi. Multipemain tetap tidak divalidasi dan memerlukan mod yang cocok.
 
 ## Dokumentasi
 
@@ -87,8 +87,8 @@ Eksplorasi mengikuti batas-batas medan yang sudah dieksplorasi tanpa mengungkap 
 | [Instalasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-id) | instal mod dan aktifkan dependensinya. |
 | [Penggunaan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id) | jelajahi sendiri, gunakan regu, dan lanjutkan kontrol manual. |
 | [Pembaruan otomatis](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-id) | integrasi peluncur Linux Flatpak opsional. |
-| [Pemecahan Masalah](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-id) | perintah hilang, mod tidak kompatibel, dan eksplorasi terhenti. |
-| [Lokalisasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-id) | terjemahan game dan halaman Wiki yang diterjemahkan. |
+| [Pemecahan Masalah](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-id) | perintah hilang, mod tidak kompatibel, dan eksplorasi terputus. |
+| [Lokalisasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-id) | terjemahan permainan dan halaman Wiki yang diterjemahkan. |
 | [Pengembangan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id) | arsitektur, pengujian, kontribusi, dan rilis. |
 
 ## Pembaruan otomatis
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Perkembangan
 
-Gunakan Node.js 24 dan Python 3. Lebih suka Docker untuk pemeriksaan lokal yang dapat direproduksi. Mod tidak memiliki ketergantungan waktu proses npm; alat rilis adalah dependensi pengembangan yang disematkan.
+Gunakan Node.js 24 dan Python 3. Pilih Docker untuk pemeriksaan lokal yang dapat direproduksi. Mod tidak memiliki ketergantungan waktu proses npm; alat rilis adalah dependensi pengembangan yang disematkan.
 
 ```sh
 npm ci --ignore-scripts

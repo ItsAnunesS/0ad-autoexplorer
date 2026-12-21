@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/header.svg?v=25f76994f641" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg" width="180" alt="Stáhnout"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg" width="180" alt="Přečtěte si příručku"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg" width="180" alt="Nahlásit problém"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg" width="180" alt="Přispějte"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg?v=4eed2a6cafae" width="180" alt="Stáhnout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg?v=2b5f4d352587" width="180" alt="Přečtěte si příručku"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg?v=d07e82f07406" width="180" alt="Nahlásit problém"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg?v=eb58d7974d14" width="180" alt="Přispějte"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cz.svg" width="34" height="26" alt="Čeština" title="Čeština"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Jazyky">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Počáteční automatický překlad. Stále je zapotřebí kontrola plynulými řečníky.
-
 # Odstraňování problémů
 
 ## Chybí tlačítko AUTO
 
-Zkontrolujte, zda je Auto Explorer povoleno po základní hře, restartu a výběru vlastněné kavalérie. Jízdní obchodníci a nejezdci jsou vyloučeni. Smíšené výběry zobrazují příkaz, když je přítomna způsobilá kavalerie. Odznak může být přeložen do vašeho herního jazyka.
+Zkontrolujte, zda je Auto Explorer povoleno po základní hře, restartu a výběru vlastněné kavalérie nebo skautské lodi. Ostatní lodě, obchodníci na koních a nejezdecké pozemní jednotky jsou vyloučeny. Smíšené výběry zobrazí příkaz, když jsou přítomni způsobilí průzkumníci. Odznak může být přeložen do vašeho herního jazyka.
 
 ## Nekompatibilní nebo chybějící mod
 
@@ -26,7 +24,7 @@ Použijte 0 A.D. 0.28.0. Aktivujte základní hru a Auto Explorer společně. V 
 
 ## Scout se zastaví nebo zastaví
 
-Jednotka může čekat na přeskupení, zablokovaného člena nebo trasu. Ruční rozkaz zruší průzkum pro své příjemce. Může to zastavit úplný průzkum nebo nedostatek dostupných destinací. Vodou a izolovanými oblastmi se neprochází. Očekávané chování viz [Užití](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs).
+Jednotka může čekat na přeskupení, zablokovaného člena nebo trasu. Ruční objednávka zruší průzkum pro své příjemce. Může to zastavit úplný průzkum nebo nedostatek dostupných destinací. Kavalérie nemůže překročit vodu. Průzkumné lodě vyžadují dostatečně hlubokou vodu s prozkoumaným okrajem poblíž svých cílů a nemohou překročit pevninu mezi odpojenými moři nebo jezery. Námořní četa může také čekat na pomalejšího člena. Očekávané chování viz [Užití](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-cs).
 
 Pokud se průzkum opakovaně zastaví i přes dostupnou neprozkoumanou zemi a bez ručních příkazů, nahlaste mapu, verzi hry a modu, vybrané jednotky, kroky reprodukce a příslušné protokoly. Nepředpokládejte, že každá zastávka má stejnou příčinu.
 
@@ -36,7 +34,7 @@ Po uložení hru zavřete a poté spusťte `--check` nebo `--update`. Zkontroluj
 
 ## Problémy s pozicí myši nebo grafikou
 
-Tento mod nekonfiguruje měřítko zobrazení, režim okna, ovladače ani výběr GPU. Tyto problémy vyžadují samostatnou diagnostiku hry a plochy. Nahlaste svou platformu, verzi hry, režim zobrazení, rozlišení, škálování a zda se problém vyskytuje také při vypnutém Auto Explorer. Nenahrazujte nastavení grafiky jako zástupce pro řešení problémů s modem.
+Tento mod nekonfiguruje měřítko zobrazení, režim okna, ovladače ani výběr GPU. Tyto problémy vyžadují samostatnou diagnostiku hry a plochy. Nahlaste svou platformu, verzi hry, režim zobrazení, rozlišení, škálování a zda k problému dochází také při vypnutém Auto Explorer. Nenahrazujte nastavení grafiky jako zástupce pro řešení problémů s modem.
 
 ## Protokoly a podpora
 

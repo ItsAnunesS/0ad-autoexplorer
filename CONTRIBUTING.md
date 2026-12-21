@@ -14,7 +14,9 @@ Use Conventional Commits. Preserve meaningful feature/fix commit messages when m
 
 ## Required behavior
 
-- Only owned, controllable cavalry may explore. Mounted traders are excluded.
+- Only owned, controllable cavalry and Scout Ships may explore. Mounted traders and other ship classes are excluded.
+- Mixed land and naval selections must create separate squads. Naval groups use native ship movement without land formations.
+- Sample water depth only after confirming visibility for every point in the shoreline clearance. Require at least one meter of depth and let native pathfinding validate actual routes.
 - Mixed selections must leave other units and their orders untouched.
 - All members of one squad must share exploration destinations.
 - Manual commands must override automation without cancelling unrelated squads.
@@ -100,3 +102,11 @@ Do not edit generated SVGs, README files, visual navigation blocks, or documenta
 Flags are vendored from [flag-icons v7.9.0](https://github.com/lipis/flag-icons/releases/tag/v7.9.0). Their original MIT License and source metadata are stored in `docs/assets/flags/`; preserve both when updating them. These files are documentation assets and must not enter the game mod package. The custom banner, compass, cavalry emblem, and cards are original project artwork under this repository's MIT License.
 
 Publish the main repository first so raw asset URLs are available, then publish the Wiki pages using the procedure above. Verify rendered assets, links, language selection, and the matching README editions after publication.
+
+## Naval integration checks
+
+Use `tests/naval-probe.js` after the runtime simulation component in a disposable mod with 0 A.D. 0.28.0 and `scenarios/treasure_islands`. The fixture places three Scout Ships in deep water inside the playable map, starts them alongside cavalry and a fishing boat, and checks exploration progress, common naval state, water targets, cohesion, unchanged fishing orders, and partial manual cancellation. The fixture may inspect terrain to place test units; production planning must never inspect hidden terrain.
+
+Run probes with separate XDG config, data, and state directories. With Flatpak, export these variables inside a `--command=sh` invocation because the sandbox initializes them at entry. Use `-autostart=scenarios/treasure_islands -autostart-nonvisual -autostart-disable-replay`, capture output, and stop only the disposable process after `AUTOEXPLORER_NAVAL_OK` or an error. Re-run the cavalry probe for regressions. None of the test components may ship in the mod package or replace an active user's profile.
+
+Generated SVG URLs include a content digest so GitHub image caches refresh when translated captions change. This cache key does not depend on release versions.

@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/header.svg?v=090efcb9b53d" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/download.svg" width="180" alt="Tải xuống"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/guide.svg" width="180" alt="Đọc hướng dẫn"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/issues.svg" width="180" alt="Báo cáo sự cố"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/contribute.svg" width="180" alt="Đóng góp"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/download.svg?v=5c1ef349d99a" width="180" alt="Tải xuống"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/guide.svg?v=b67230c45d53" width="180" alt="Đọc hướng dẫn"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/issues.svg?v=894748c14a95" width="180" alt="Báo cáo sự cố"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/contribute.svg?v=e74deec964f3" width="180" alt="Đóng góp"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/vn.svg" width="34" height="26" alt="Tiếng Việt" title="Tiếng Việt"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Ngôn ngữ">🌐</a></p>
 
 <!-- presentation:end -->
-
-> Bản dịch tự động ban đầu. Việc đánh giá bởi những người nói lưu loát vẫn cần thiết.
 
 # Phát triển
 
@@ -22,14 +20,16 @@ Sử dụng Node.js 24 và Python 3. Ưu tiên Docker để kiểm tra cục b�
 
 | Đường dẫn | Trách nhiệm |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Khả năng hiển thị lệnh, lựa chọn kỵ binh và chú giải công cụ bản địa hóa |
+| `mod/gui/session/zz_local_autoscout.js` | Khả năng hiển thị chỉ huy, lựa chọn kỵ binh và Tàu trinh sát đủ điều kiện cũng như các chú giải công cụ được bản địa hóa |
 | `mod/simulation/components/zz_local_autoscout.js` | Định tuyến xác định, nhóm, hủy và truy vấn trạng thái GUI đáng tin cậy |
 | `mod/l10n/` | Danh mục và mẫu gettext gốc |
 | `updater/` | Trình cập nhật trình khởi chạy Flatpak bên ngoài tùy chọn |
 | `tests/` | Kiểm tra đơn vị, đóng gói, cập nhật, bản địa hóa và Wiki; đầu dò động cơ dùng một lần |
 | `docs/wiki/` | Các nguồn trang Wiki đã được đánh giá, bao gồm tất cả các phiên bản ngôn ngữ được hỗ trợ |
 
-Tái sử dụng các API chuyển động và hình thành gốc. Giữ định tuyến xác định, tuần tự hóa trạng thái và giới hạn xử lý. Không kiểm tra địa hình ẩn, ra lệnh cho các đơn vị nước ngoài hoặc giới thiệu việc thực thi mã máy chủ đã tải xuống.
+Tái sử dụng API chuyển động gốc. Kỵ binh sử dụng đội hình bản địa; tàu sử dụng đội hình null và chuyển động nhóm phân tán bản địa. Phân chia các lựa chọn hỗn hợp thành các nhóm trên bộ và hải quân độc lập. Sử dụng từng loại chuyển động của tàu và ít nhất một mét nước tại các mẫu đích đã biết; không bao giờ kiểm tra các mẫu bờ biển ẩn. Tính năng tìm đường gốc xác thực các tuyến đường thực tế. Giữ một bộ đếm thời gian cho người chơi được chia sẻ và duy trì trạng thái kỵ binh đã lưu.
+
+ Giữ định tuyến xác định, tuần tự hóa trạng thái và giới hạn xử lý. Không kiểm tra địa hình ẩn, ra lệnh cho các đơn vị nước ngoài hoặc giới thiệu việc thực thi mã máy chủ đã tải xuống.
 
 ## Kiểm tra bắt buộc
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Các thay đổi mô phỏng cũng cần thử nghiệm 0 A.D. 0.28.0 thực tế khi có sẵn. Đầu dò dùng một lần không được phép vận chuyển. Chạy thăm dò bản địa hóa khi thay đổi tích hợp bản địa hóa gốc. Ghi lại những gì đã vượt qua và những gì không thể chạy.
+Các thay đổi mô phỏng cũng cần thử nghiệm 0 A.D. 0.28.0 thực tế khi có sẵn. `tests/naval-probe.js` điều hành ba Tàu Trinh sát thực tế trên `scenarios/treasure_islands`, kiểm tra các mục tiêu dưới nước, sự gắn kết, tiến trình thăm dò, tách khỏi kỵ binh, lệnh đánh cá không thay đổi và hủy bỏ một phần thủ công. Tải nó sau thành phần thời gian chạy trong mod thử nghiệm dùng một lần và sử dụng cấu hình XDG riêng biệt; không bao giờ cài đặt đầu dò vào mod sản xuất. Đầu dò dùng một lần không được phép vận chuyển. Chạy thăm dò bản địa hóa khi thay đổi tích hợp bản địa hóa gốc. Ghi lại những gì đã vượt qua và những gì không thể chạy.
 
 ## Mỗi lần thay đổi mã
 
@@ -50,7 +50,7 @@ Kho lưu trữ chính lưu trữ các nguồn Wiki để xem xét. Sau khi các 
 
 ## Phát hành
 
-`master` ổn định và `dev` được tích hợp. Ở lại chi nhánh hiện tại của bạn trừ khi thay đổi chi nhánh được cho phép. Sử dụng các cam kết thông thường. CI thành công trên `master` sử dụng bản phát hành để xác định phiên bản, cập nhật siêu dữ liệu và nhật ký thay đổi, tạo thẻ và xuất bản nội dung. Không làm xáo trộn các phiên bản hoặc thẻ phát hành theo cách thủ công. Cam kết chỉ có tài liệu không yêu cầu phát hành trò chơi.
+`master` ổn định và `dev` được tích hợp. Ở lại chi nhánh hiện tại của bạn trừ khi thay đổi chi nhánh được cho phép. Sử dụng Conventional Commits. CI thành công trên `master` sử dụng bản phát hành để xác định phiên bản, cập nhật siêu dữ liệu và nhật ký thay đổi, tạo thẻ và xuất bản nội dung. Không làm xáo trộn các phiên bản hoặc thẻ phát hành theo cách thủ công. Cam kết chỉ có tài liệu không yêu cầu phát hành trò chơi.
 
 Xem [hướng dẫn kho lưu trữ](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) và [hướng dẫn đóng góp](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

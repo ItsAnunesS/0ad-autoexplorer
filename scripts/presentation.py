@@ -2,6 +2,7 @@
 
 import argparse
 import html
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -135,14 +136,15 @@ def readme_url(locale):
     return REPO + "/blob/master/" + ("README.md" if locale["locale"] == "en_US" else "docs/readme/README" + locale["suffix"] + ".md")
 
 
-def presentation(locale, copy, locales, topic="Home", readme=False):
+def presentation(locale, copy, locales, revisions, topic="Home", readme=False):
     assets = RAW + "docs/assets/presentation/" + locale["locale"] + "/"
+    asset_url = lambda name: assets + name + "?v=" + revisions[name]
     suffix = locale["suffix"]
     image = "hero.svg" if topic == "Home" else "header.svg"
-    output = START + f'\n<p align="center"><img src="{assets}{image}" width="1100" alt="Auto Explorer"></p>\n\n'
+    output = START + f'\n<p align="center"><img src="{asset_url(image)}" width="1100" alt="Auto Explorer"></p>\n\n'
     destinations = {"download": REPO + "/releases/latest", "guide": WIKI + "Home" + suffix,
                     "issues": REPO + "/issues/new/choose", "contribute": WIKI + "Development" + suffix}
-    output += '<p align="center">\n' + "\n".join(f'<a href="{url}"><img src="{assets}{key}.svg" width="180" alt="{html.escape(copy[key], quote=True)}"></a>' for key, url in destinations.items()) + "\n</p>\n\n"
+    output += '<p align="center">\n' + "\n".join(f'<a href="{url}"><img src="{asset_url(key + ".svg")}" width="180" alt="{html.escape(copy[key], quote=True)}"></a>' for key, url in destinations.items()) + "\n</p>\n\n"
     if readme:
         output += f'<details><summary>🌐 {html.escape(copy["languages"])}</summary>\n\n<p align="center">\n'
         output += "\n".join(flag(item, readme_url(item)) for item in locales) + "\n</p>\n\n</details>\n\n"
@@ -152,7 +154,7 @@ def presentation(locale, copy, locales, topic="Home", readme=False):
             output += " " + flag(locale, WIKI + topic + suffix)
         output += f' <a href="{WIKI}Languages#{topic.lower()}" aria-label="{html.escape(copy["languages"], quote=True)}">🌐</a></p>\n\n'
     if topic == "Home":
-        output += '<p align="center">\n' + "\n".join(f'<a href="{WIKI}Usage{suffix}"><img src="{assets}{key}.svg" width="270" alt="{html.escape(copy[key + "_title"], quote=True)}"></a>' for key in ICONS) + "\n</p>\n\n"
+        output += '<p align="center">\n' + "\n".join(f'<a href="{WIKI}Usage{suffix}"><img src="{asset_url(key + ".svg")}" width="270" alt="{html.escape(copy[key + "_title"], quote=True)}"></a>' for key in ICONS) + "\n</p>\n\n"
     return output + END + "\n\n"
 
 
@@ -176,11 +178,11 @@ def paragraphs(text):
     return [part for part in re.split(r"\n\n+", text.strip()) if not part.startswith(("#", ">", "- ", "|", "[", "```"))]
 
 
-def readme(locale, copy, locales, pages):
+def readme(locale, copy, locales, pages, revisions):
     home = pages["Home"]
     intro = paragraphs(home)[0]
     headings = {topic: re.search(r"^# (.+)$", text, re.M)[1] for topic, text in pages.items()}
-    result = presentation(locale, copy, locales, readme=True) + "# Auto Explorer\n\n" + intro + "\n\n"
+    result = presentation(locale, copy, locales, revisions, readme=True) + "# Auto Explorer\n\n" + intro + "\n\n"
     result += f'[![CI]({REPO}/actions/workflows/ci.yml/badge.svg)]({REPO}/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)]({REPO}/blob/master/LICENSE)\n\n'
     result += "## " + copy["start"] + "\n\n" + "\n".join(re.findall(r"^\d+\. .+$", pages["Installation"], re.M)) + "\n\n"
     result += f'## {copy["behavior"]}\n\n| {copy["selection"]} | {copy["result"]} |\n| --- | --- |\n'
@@ -206,7 +208,9 @@ def outputs():
     for locale in locales:
         code = locale["locale"]
         messages = copy[code]
-        for name, content in graphics(code, messages, version):
+        assets = dict(graphics(code, messages, version))
+        revisions = {name: hashlib.sha256(content.encode("utf-8")).hexdigest()[:12] for name, content in assets.items()}
+        for name, content in assets.items():
             yield ROOT / "docs/assets/presentation" / code / name, content
         pages = {}
         for topic in TOPICS:
@@ -225,9 +229,9 @@ def outputs():
                 else:
                     content = content.rstrip() + "\n\n" + section + "\n"
             pages[topic] = content
-            yield path, presentation(locale, messages, locales, topic) + content
+            yield path, presentation(locale, messages, locales, revisions, topic) + content
         path = ROOT / ("README.md" if code == "en_US" else "docs/readme/README" + locale["suffix"] + ".md")
-        yield path, readme(locale, messages, locales, pages)
+        yield path, readme(locale, messages, locales, pages, revisions)
     selector = "# 🌐\n\n"
     for topic in TOPICS:
         selector += "## " + topic + "\n\n<p>\n" + "\n".join(flag(locale, WIKI + topic + locale["suffix"]) for locale in locales) + "\n</p>\n\n"

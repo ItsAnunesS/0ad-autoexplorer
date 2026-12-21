@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/hero.svg?v=fa1ae9e2a9da" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/download.svg" width="180" alt="下載"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/guide.svg" width="180" alt="閱讀指南"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/issues.svg" width="180" alt="回報問題"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/contribute.svg" width="180" alt="貢獻"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/download.svg?v=a70bcad88c73" width="180" alt="下載"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/guide.svg?v=c2343e769f66" width="180" alt="閱讀指南"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/issues.svg?v=047cacf92f56" width="180" alt="回報問題"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/contribute.svg?v=dc07b450666a" width="180" alt="貢獻"></a>
 </p>
 
 <details><summary>🌐 語言</summary>
@@ -44,49 +44,50 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/scout.svg" width="270" alt="獨自探索"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/squad.svg" width="270" alt="結伴前進"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/control.svg" width="270" alt="由你掌控"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/scout.svg?v=3fe25efca800" width="270" alt="獨自探索"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/squad.svg?v=c00f5c659be5" width="270" alt="結伴前進"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh_TW/control.svg?v=2e8f438a1887" width="270" alt="由你掌控"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer 在**0 A.D. 0.28.0**中增加了對所屬騎兵的自動探索。派出一支騎兵部隊進行偵察，或派出幾支騎兵部隊組成一個小隊。這是一個獨立的社群模組，已獲得 MIT 許可。
+Auto Explorer 在 **0 A.D. 0.28.0** 中加入了對所屬騎兵和偵察艦的自動探索。派遣一名偵察兵或選擇幾名偵察兵一起探索。這個獨立的社區模組已獲得麻省理工學院的許可。
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
 ## 開始探索
 
 1. 從[最新版本](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest)下載`.pyromod`軟體套件。
-3. 在模組管理器中，啟用**0 A.D. Empires Ascendant**，然後啟用**Auto Explorer**。
+3. 在模組管理器中，啟用 **0 A.D. Empires Ascendant**，然後啟用 **Auto Explorer**。
+5. 開始單人比賽，選擇擁有的騎兵或偵察船，然後尋找**自動**命令。標籤和工具提示遵循遊戲語言。
 
 ## 此指令的作用
 
 | 選型 | 結果 |
 | --- | --- |
-| 一支所屬騎兵部隊 | 獨立探索。 |
-| 幾個擁有的騎兵單位 | 一起行動並重新集結。 |
-| 騎兵與其他單位 | 僅限騎兵探索；其他命令不變。 |
-| 掛裝貿易商或國外單位 | 無法啟動探索。 |
+| 擁有一支騎兵部隊或偵察船 | 獨立探索。 |
+| 擁有數支騎兵部隊或偵察船 | 一起行動並重新集結。 |
+| 其他單位的合格偵察員 | 陸地和海軍小隊分開探索；其他單位繼續執行任務。 |
+| 貿易商、漁船、其他軍艦或外國單位 | 無法啟動探索。 |
 
 ## 行為與限制
 
-只有擁有的騎兵才能探索。安裝交易者被排除在外。混合選拔只派出騎兵；其他單位遵守命令。一次啟動的成員會一起移動並在必要時重新集結。手動命令僅會取消接收命令的單位的探索。
+只有擁有 `Ship` 和 `ScoutShip` 等級的騎兵和船艦才能探索。貿易商船、漁船、貿易船、其他軍艦和外國單位不包括在內。混合選擇會創建單獨的陸地和海軍小隊，並讓不合格的單位繼續執行現有任務。手動命令只會取消其接收者的探索。
 
-探索沿著已經探索過的地形邊界進行，不會透露隱藏的資訊。水、難以到達的地形和敵人的活動可能會阻礙完整的探索。多人遊戲尚未驗證；參與者將需要相同的模擬模型。
+陸地小隊使用遊戲中的封閉縱隊陣型。海軍小隊透過本地船隻移動共享目的地，並等待或重新集結以保持在一起。偵察兵沿著已經探索過的地形邊界前進，而不會透露隱藏的訊息。船舶的目標水域至少為一公尺深，且已探索過海岸線邊緣，包括可進入的海洋、河流和湖泊。原生尋路處理路線和障礙物；將重試被阻止的目的地。多人遊戲尚未驗證，需要相符的模組。
 
 ## 文檔
 
 | 文檔 | 用途 |
 | --- | --- |
-| [安裝](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-zh-TW) | 安裝模組並啟用其相依性。 |
-| [用法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW) | 單獨探索，使用小隊，恢復手動控制。 |
+| [安裝](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-zh-TW) | 安裝 mod 並啟用其相依性。 |
+| [使用方法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh-TW) | 單獨探索，使用小隊，並恢復手動控制。 |
 | [自動更新](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-zh-TW) | 可選的 Linux Flatpak 啟動器整合。 |
-| [疑難排解](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-zh-TW) | 指令缺失、模組不相容以及探索中斷。 |
-| [在地化](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-zh-TW) | 遊戲翻譯和翻譯的維基頁面。 |
-| [開發](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh-TW) | 架構、測試、貢獻和發布。 |
+| [疑難排解](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-zh-TW) | 缺少指令、不相容的模組、中斷的探索。 |
+| [本地化](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-zh-TW) | 遊戲翻譯和翻譯的維基頁面。 |
+| [開發](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh-TW) | 架構、測試、貢獻與發布。 |
 
 ## 自動更新
 
@@ -100,7 +101,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## 開發
 
-使用 Node.js 24 和 Python 3。首選 Docker 進行可重複的本地檢查。該 mod 沒有 npm 運行時依賴項；發布工具是固定的開發依賴項。
+使用 Node.js 24 和 Python 3。首選 Docker 進行可重複的本機檢查。該 mod 沒有 npm 運行時依賴項；發布工具是固定的開發依賴項。
 
 ```sh
 npm ci --ignore-scripts

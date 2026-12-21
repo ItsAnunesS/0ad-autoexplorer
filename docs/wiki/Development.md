@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/header.svg?v=9939b44dbb05" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/download.svg" width="180" alt="Download"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/guide.svg" width="180" alt="Read the guide"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/issues.svg" width="180" alt="Report an issue"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/contribute.svg" width="180" alt="Contribute"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/download.svg?v=70ed37d3aeda" width="180" alt="Download"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/guide.svg?v=8dff9cae3ee0" width="180" alt="Read the guide"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/issues.svg?v=7c81a40f1950" width="180" alt="Report an issue"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/contribute.svg?v=d0b42464e15c" width="180" alt="Contribute"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Languages">🌐</a></p>
@@ -20,14 +20,16 @@ Use Node.js 24 and Python 3. Prefer Docker for reproducible local checks. The mo
 
 | Path | Responsibility |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Command visibility, cavalry selection, and native localized tooltips |
+| `mod/gui/session/zz_local_autoscout.js` | Command visibility, eligible cavalry and Scout Ship selection, and native localized tooltips |
 | `mod/simulation/components/zz_local_autoscout.js` | Deterministic routing, squads, cancellation, and trusted GUI state queries |
 | `mod/l10n/` | Native gettext catalogs and template |
 | `updater/` | Optional external Flatpak launcher updater |
 | `tests/` | Unit, packaging, updater, localization, and Wiki checks; disposable engine probes |
 | `docs/wiki/` | Reviewed Wiki page sources, including all supported locale editions |
 
-Reuse native movement and formation APIs. Keep routing deterministic, state serializable, and processing bounded. Do not inspect hidden terrain, issue commands to foreign units, or introduce downloaded host code execution.
+Reuse native movement APIs. Cavalry uses native formations; ships use the null formation and native distributed group movement. Partition mixed selections into independent land and naval groups. Use each ship movement class clearance and at least one meter of water at known destination samples; never inspect hidden shoreline samples. Native pathfinding validates actual routes. Keep one shared player timer and preserve saved cavalry state.
+
+ Keep routing deterministic, state serializable, and processing bounded. Do not inspect hidden terrain, issue commands to foreign units, or introduce downloaded host code execution.
 
 ## Required checks
 
@@ -38,7 +40,7 @@ npm test
 npm run build
 ```
 
-Simulation changes also need a real 0 A.D. 0.28.0 test when available. Disposable probes must not ship. Run localization probes when changing the native localization integration. Record what passed and what could not run.
+Simulation changes also need a real 0 A.D. 0.28.0 test when available. `tests/naval-probe.js` runs three actual Scout Ships on `scenarios/treasure_islands`, checks water targets, cohesion, exploration progress, separation from cavalry, unchanged fishing orders, and partial manual cancellation. Load it after the runtime component in a disposable test mod and use an isolated XDG profile; never install probes into the production mod. Disposable probes must not ship. Run localization probes when changing the native localization integration. Record what passed and what could not run.
 
 ## Every code change
 

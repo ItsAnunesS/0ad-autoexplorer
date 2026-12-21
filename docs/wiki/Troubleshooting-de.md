@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/header.svg?v=4e6b831d6843" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/download.svg" width="180" alt="Herunterladen"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/guide.svg" width="180" alt="Lesen Sie die Anleitung"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/issues.svg" width="180" alt="Ein Problem melden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/contribute.svg" width="180" alt="Mitmachen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/download.svg?v=37c7535d5336" width="180" alt="Herunterladen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/guide.svg?v=3ce5b512e57d" width="180" alt="Lesen Sie die Anleitung"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/issues.svg?v=b563ccc5799d" width="180" alt="Ein Problem melden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/contribute.svg?v=7e674ad59665" width="180" alt="Mitmachen"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/de.svg" width="34" height="26" alt="Deutsch" title="Deutsch"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Sprachen">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Erste automatisierte Übersetzung. Eine Überprüfung durch fließende Redner ist noch erforderlich.
-
 # Fehlerbehebung
 
 ## Fehlende AUTO-Schaltfläche
 
-Überprüfen Sie, ob Auto Explorer nach dem Basisspiel aktiviert ist, starten Sie es neu und wählen Sie die eigene Kavallerie aus. Berittene Händler und Nichtkavalleristen sind ausgeschlossen. Bei gemischten Auswahlen wird der Befehl angezeigt, wenn berechtigte Kavallerie anwesend ist. Das Abzeichen kann in die Sprache Ihres Spiels übersetzt werden.
+Überprüfen Sie, ob Auto Explorer nach dem Basisspiel aktiviert ist, starten Sie es neu und wählen Sie eigene Kavallerie oder ein Scout-Schiff aus. Andere Schiffe, berittene Händler und Landeinheiten, die keine Kavallerie sind, sind ausgeschlossen. Bei gemischten Auswahlen wird der Befehl angezeigt, wenn berechtigte Scouts vorhanden sind. Das Abzeichen kann in die Sprache Ihres Spiels übersetzt werden.
 
 ## Inkompatibler oder fehlender Mod
 
@@ -26,7 +24,7 @@ Verwenden Sie 0 A.D. 0.28.0. Aktivieren Sie das Basisspiel und Auto Explorer zus
 
 ## Scout pausiert oder stoppt
 
-Ein Trupp kann auf eine Neugruppierung, ein blockiertes Mitglied oder eine Route warten. Bei einer manuellen Bestellung wird die Erkundung für die Empfänger abgebrochen. Eine vollständige Erkundung oder ein Mangel an zugänglichen Zielen kann dies verhindern. Gewässer und isolierte Gebiete werden nicht durchquert. Informationen zum erwarteten Verhalten finden Sie unter [Verwendung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de).
+Ein Trupp kann auf eine Neugruppierung, ein blockiertes Mitglied oder eine Route warten. Bei einer manuellen Bestellung wird die Erkundung für die Empfänger abgebrochen. Eine vollständige Erkundung oder ein Mangel an zugänglichen Zielen kann dies verhindern. Kavallerie kann kein Wasser überqueren. Aufklärungsschiffe benötigen ausreichend tiefes Wasser mit einem erkundeten Rand in der Nähe ihrer Ziele und können kein Land zwischen getrennten Meeren oder Seen überqueren. Ein Marinetrupp kann auch auf ein langsameres Mitglied warten. Informationen zum erwarteten Verhalten finden Sie unter [Verwendung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de).
 
 Wenn die Erkundung wiederholt stoppt, obwohl zugängliches unerforschtes Land und keine manuellen Befehle vorliegen, melden Sie die Karte, die Spiel- und Mod-Versionen, die ausgewählten Einheiten, die Reproduktionsschritte und relevante Protokolle. Gehen Sie nicht davon aus, dass jeder Stopp die gleiche Ursache hat.
 
@@ -40,4 +38,4 @@ Dieser Mod konfiguriert keine Anzeigeskalierung, Fenstermodus, Treiber oder GPU-
 
 ## Protokolle und Support
 
-Im Standardprofil Linux Flatpak befinden sich Protokolle normalerweise unter `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Benutzerdefinierte Pfade können unterschiedlich sein. Überprüfen Sie Protokolle, bevor Sie sie weitergeben, und entfernen Sie personenbezogene Daten. Verwenden Sie die [Problemvorlagen](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) für reproduzierbare Berichte.
+Im Standard-Linux-Flatpak-Profil befinden sich Protokolle normalerweise unter `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Benutzerdefinierte Pfade können unterschiedlich sein. Überprüfen Sie Protokolle, bevor Sie sie weitergeben, und entfernen Sie personenbezogene Daten. Verwenden Sie die [Problemvorlagen](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) für reproduzierbare Berichte.

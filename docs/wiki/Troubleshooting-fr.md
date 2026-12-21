@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/header.svg?v=4857cf55ab0c" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/download.svg" width="180" alt="Télécharger"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/guide.svg" width="180" alt="Lire le guide"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/issues.svg" width="180" alt="Signaler un problème"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/contribute.svg" width="180" alt="Contribuer"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/download.svg?v=6b607da3c638" width="180" alt="Télécharger"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/guide.svg?v=03d14cddf402" width="180" alt="Lire le guide"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/issues.svg?v=df71e522806e" width="180" alt="Signaler un problème"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/contribute.svg?v=c10b172b785f" width="180" alt="Contribuer"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fr.svg" width="34" height="26" alt="Français" title="Français"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Langues">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Traduction automatique initiale. Une révision par des locuteurs parlant couramment est toujours nécessaire.
-
 # Dépannage
 
 ## Bouton AUTO manquant
 
-Vérifiez que Auto Explorer est activé après le jeu de base, redémarrez et sélectionnez la cavalerie possédée. Les commerçants montés et les non-cavaliers sont exclus. Les sélections mixtes affichent le commandement lorsqu'une cavalerie éligible est présente. Le badge peut être traduit dans votre langue de jeu.
+Vérifiez que Auto Explorer est activé après le jeu de base, redémarrez et sélectionnez la cavalerie possédée ou un vaisseau éclaireur. Les autres navires, les commerçants à cheval et les unités terrestres autres que la cavalerie sont exclus. Les sélections mixtes affichent la commande lorsque des éclaireurs éligibles sont présents. Le badge peut être traduit dans votre langue de jeu.
 
 ## Mod incompatible ou manquant
 
@@ -26,7 +24,7 @@ Utilisez 0 A.D. 0.28.0. Activez le jeu de base et Auto Explorer ensemble. Pour l
 
 ## Scout fait une pause ou s'arrête
 
-Une escouade peut attendre un regroupement, un membre bloqué ou un itinéraire. Une commande manuelle annule l'exploration pour ses destinataires. Une exploration complète ou un manque de destinations accessibles peuvent l’arrêter. L'eau et les zones isolées ne sont pas traversées. Voir [Utilisation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr) pour connaître le comportement attendu.
+Une escouade peut attendre un regroupement, un membre bloqué ou un itinéraire. Une commande manuelle annule l'exploration pour ses destinataires. Une exploration complète ou un manque de destinations accessibles peuvent l’arrêter. La cavalerie ne peut pas traverser l'eau. Les navires éclaireurs ont besoin d'eau suffisamment profonde avec une marge explorée à proximité de leurs cibles et ne peuvent pas traverser les terres entre des mers ou des lacs déconnectés. Une escouade navale peut également attendre un membre plus lent. Voir [Utilisation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr) pour connaître le comportement attendu.
 
 Si l'exploration s'arrête à plusieurs reprises malgré des terres inexplorées accessibles et aucune commande manuelle, signalez la carte, les versions du jeu et du mod, les unités sélectionnées, les étapes de reproduction et les journaux pertinents. Ne présumez pas que chaque arrêt a la même cause.
 
@@ -40,4 +38,4 @@ Ce mod ne configure pas la mise à l'échelle de l'affichage, le mode fenêtre, 
 
 ## Journaux et assistance
 
-Sur le profil standard Linux Flatpak, les journaux se trouvent généralement sous `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Les chemins personnalisés peuvent différer. Consultez les journaux avant de les partager et supprimez les données personnelles. Utilisez les [modèles de problèmes](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) pour des rapports reproductibles.
+Sur le profil Linux Flatpak standard, les journaux se trouvent généralement sous `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Les chemins personnalisés peuvent différer. Consultez les journaux avant de les partager et supprimez les données personnelles. Utilisez les [modèles de problèmes](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) pour des rapports reproductibles.

@@ -1,49 +1,47 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/hero.svg?v=0a335e329357" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/download.svg" width="180" alt="Lataa"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/guide.svg" width="180" alt="Lue opas"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/issues.svg" width="180" alt="Ilmoita ongelmasta"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/contribute.svg" width="180" alt="Osallistu"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/download.svg?v=3bbf873cc18e" width="180" alt="Lataa"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/guide.svg?v=1ed5fdb1978f" width="180" alt="Lue opas"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/issues.svg?v=627aa8abf729" width="180" alt="Ilmoita ongelmasta"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/contribute.svg?v=fbf49d3dfa9d" width="180" alt="Osallistu"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fi.svg" width="34" height="26" alt="Suomi" title="Suomi"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Kielet">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/scout.svg" width="270" alt="Yksi tiedustelija"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/squad.svg" width="270" alt="Liiku yhdessä"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/control.svg" width="270" alt="Pysyt hallinnassa"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/scout.svg?v=96cdec43c532" width="270" alt="Yksi tiedustelija"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/squad.svg?v=85861d48870f" width="270" alt="Liiku yhdessä"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/control.svg?v=4e5c9aae820d" width="270" alt="Pysyt hallinnassa"></a>
 </p>
 
 <!-- presentation:end -->
 
-> Ensimmäinen automaattinen käännös. Sujuvien puhujien arvostelua tarvitaan edelleen.
-
 # Auto Explorer Wiki
 
-Auto Explorer lisää automaattisen tutkimisen omistamalle ratsuväelle **0 A.D. 0.28.0**:ssä. Lähetä yksi ratsuväen yksikkö tiedustelemaan tai lähetä useita yhdessä ryhmänä. Tämä on itsenäinen yhteisömodi, jonka käyttöoikeus on MIT.
+Auto Explorer lisää **0 A.D. 0.28.0**:ssa omistetun ratsuväen ja partiolaivojen automaattisen tutkimisen. Lähetä yksi tiedustelija tai valitse useita tutkittavaksi yhdessä. Tämä itsenäinen yhteisömodi on lisensoitu MIT:n alaisuudessa.
 
 ## Aloita tästä
 
 | Dokumentaatio | Tarkoitus |
 | --- | --- |
-| [Asennus](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-fi) | asenna modi ja ota sen riippuvuudet käyttöön. |
-| [Käyttö](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi) | tutki yksin, käytä ryhmiä ja jatka manuaalista ohjausta. |
-| [Automaattiset päivitykset](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-fi) | valinnainen Linux Flatpak-kantoraketin integrointi. |
+| [Asennus](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-fi) | asenna mod ja ota sen riippuvuudet käyttöön. |
+| [Käyttö](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi) | tutkia yksin, käyttää ryhmiä ja jatkaa manuaalista ohjausta. |
+| [Automaattiset päivitykset](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-fi) | valinnainen Linux Flatpak -käynnistysohjelman integrointi. |
 | [Vianetsintä](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-fi) | puuttuvat komennot, yhteensopimattomat modit ja keskeytetty tutkiminen. |
 | [Lokalisointi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-fi) | pelien käännökset ja käännetyt Wiki-sivut. |
-| [Kehitys](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi) | arkkitehtuuri, testaus, lisäykset ja julkaisut. |
+| [Kehitys](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi) | arkkitehtuuri, testaus, panokset ja julkaisut. |
 
 ## Tuettu käyttäytyminen
 
-Vain omistama ratsuväki voi tutkia. Asennetut kauppiaat eivät ole mukana. Sekavalikoima lähettää vain ratsuväkeä; muut yksiköt pitävät käskynsä. Yhden aktivoinnin jäsenet liikkuvat yhdessä ja ryhmittyvät tarvittaessa uudelleen. Manuaaliset komennot peruuttavat tutkimisen vain niitä vastaanottavilta yksiköiltä.
+Vain omistama ratsuväki ja alukset, joilla on sekä `Ship`- että `ScoutShip`-luokat, voivat tutkia. Ratsastaneet kauppiaat, kalastusalukset, kauppa-alukset, muut sota-alukset ja ulkomaiset yksiköt eivät sisälly tähän. Sekavalinnat luovat erilliset maa- ja laivastoryhmät ja jättävät kelpaamattomia yksiköitä olemassa oleviin tehtäviinsä. Manuaaliset komennot peruuttavat tutkimisen vain niiden vastaanottajien osalta.
 
-Tutkimus seuraa jo tutkittuja maastorajoja paljastamatta piilotettua tietoa. Vesi, vaikeapääsyinen maasto ja vihollisen toiminta voivat estää täydellisen tutkimisen. Moninpeliä ei ole vahvistettu; osallistujat tarvitsisivat saman simulaatiomuodon.
+Maajoukkueet käyttävät pelin suljetun sarakkeen kokoonpanoa. Merivoimien joukot jakavat määränpäät alkuperäisten alusten liikkeen kautta ja odottavat tai ryhmittyvät uudelleen pysyäkseen yhdessä. Partiolaiset seuraavat jo tutkittuja maastorajoja paljastamatta piilotettua tietoa. Laivat kohdistavat veteen vähintään metrin syvyyteen tutkitulla rantamarginaalilla, mukaan lukien saavutettavat meret, joet ja järvet. Alkuperäinen polunhaku käsittelee reittejä ja esteitä; estettyjä kohteita yritetään uudelleen. Moninpeli pysyy validoimattomana ja vaatii vastaavat modit.
 
 ## Dokumentaatiokielet
 
-Englanti on oletus- ja kanoninen dokumentaatio. Kielenvalitsin tarjoaa samat seitsemän dokumentaatioaihetta Yhdysvaltain englanniksi ja kaikki modin tukemat 27 käännösaluetta, mukaan lukien brittienglanti. Wikiversiot käyttävät `docs/wiki-locales.json`:n alueluetteloa, joka on verrattu todellisiin modiluetteloihin. Sivut eivät vaihdu automaattisesti GitHub- tai pelikielesi perusteella.
+Englanti on oletus- ja kanoninen dokumentaatio. Kielenvalitsin tarjoaa samat seitsemän dokumentaatioaihetta Yhdysvaltain englanniksi ja kaikki modin tukemat 27 käännösaluetta, mukaan lukien brittienglanti. Wikiversiot käyttävät `docs/wiki-locales.json`:n alueluetteloa, joka on verrattu todellisiin mod-luetteloihin. Sivut eivät vaihdu automaattisesti GitHubin tai pelin kielen perusteella.
 
 Uudet käännetyt painokset tuotettiin automaattisella käännöksellä, ja ne tarvitsevat sujuvan puhujan tarkistamisen. Kattavuus- ja navigointitarkastukset eivät todista kielellistä tarkkuutta.
 

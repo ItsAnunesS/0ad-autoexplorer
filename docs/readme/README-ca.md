@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/hero.svg?v=21ec5b856613" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg" width="180" alt="Descarregar"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg" width="180" alt="Llegiu la guia"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg" width="180" alt="Informa d&#x27;un problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg" width="180" alt="Contribueix"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg?v=e831eae00f8c" width="180" alt="Descarregar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg?v=2bee14cbb124" width="180" alt="Llegiu la guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg?v=c5c685eb0bcf" width="180" alt="Informa d&#x27;un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg?v=452924283511" width="180" alt="Contribueix"></a>
 </p>
 
 <details><summary>🌐 Idiomes</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/scout.svg" width="270" alt="Un explorador"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/squad.svg" width="270" alt="Mou-te junts"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/control.svg" width="270" alt="Manteniu el control"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/scout.svg?v=468658eebd37" width="270" alt="Un explorador"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/squad.svg?v=616de3fc7d44" width="270" alt="Mou-te junts"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/control.svg?v=ebf46c4bab4c" width="270" alt="Manteniu el control"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer afegeix l'exploració automàtica per a la cavalleria pròpia a **0 A.D. 0.28.0**. Envieu una unitat de cavalleria per explorar o enviar-ne diverses juntes com a equip. Aquest és un mod de comunitat independent, amb llicència MIT.
+Auto Explorer afegeix l'exploració automàtica per a la cavalleria i els vaixells escoltes de propietat a **0 A.D. 0.28.0**. Envieu un explorador o seleccioneu-ne diversos per explorar junts. Aquest mod de comunitat independent té llicència MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,31 +63,31 @@ Auto Explorer afegeix l'exploració automàtica per a la cavalleria pròpia a **
 2. Obriu-lo amb 0 A.D. per instal·lar el paquet.
 3. Al gestor de modificacions, activeu **0 A.D. Empires Ascendant** i després **Auto Explorer**.
 4. Desa la configuració i reinicia el joc.
-5. Inicia una partida per a un sol jugador, selecciona la teva cavalleria i cerca l'ordre **AUTO**. L'etiqueta i la informació sobre eines segueixen l'idioma del joc.
+5. Inicieu una partida per a un sol jugador, seleccioneu la cavalleria de propietat o un vaixell d'exploració i cerqueu l'ordre **AUTO**. L'etiqueta i la informació sobre eines segueixen l'idioma del joc.
 
 ## Què fa l'ordre
 
 | Selecció | Resultat |
 | --- | --- |
-| Una unitat de cavalleria propietat | Explora de manera independent. |
-| Diverses unitats de cavalleria propietat | Mou-te junts i reagrupa't. |
-| Cavalleria amb altres unitats | Només la cavalleria explora; altres ordres es mantenen intactes. |
-| Comerciants muntats o unitats estrangeres | No es pot activar l'exploració. |
+| Una unitat de cavalleria o un vaixell d'escolta de propietat | Explora de manera independent. |
+| Diverses unitats de cavalleria o vaixells escoltes posseïen | Mou-te junts i reagrupa't. |
+| Exploradors elegibles amb altres unitats | Els escamots terrestres i navals exploren per separat; altres unitats mantenen les seves tasques. |
+| Comerciants, vaixells de pesca, altres vaixells de guerra o unitats estrangeres | No es pot activar l'exploració. |
 
 ## Comportament i límits
 
-Només la cavalleria propietat pot explorar. Queden exclosos els comerciants muntats. Seleccions mixtes només envien cavalleria; altres unitats mantenen les seves ordres. Els membres d'una activació es mouen junts i s'agrupen quan cal. Les comandes manuals cancel·len l'exploració només per a les unitats que les reben.
+Només poden explorar la cavalleria i els vaixells de propietat amb les classes `Ship` i `ScoutShip`. Queden exclosos els comerciants muntats, els vaixells de pesca, els vaixells comercials, altres vaixells de guerra i les unitats estrangeres. Les seleccions mixtes creen equips terrestres i navals separats i deixen unitats no elegibles a les seves tasques existents. Les ordres manuals cancel·len l'exploració només per als seus destinataris.
 
-L'exploració segueix els límits del terreny ja explorats sense revelar informació oculta. L'aigua, el terreny inaccessible i l'activitat enemiga poden impedir l'exploració completa. El multijugador no s'ha validat; els participants necessitarien el mateix mod de simulació.
+Els equips terrestres utilitzen la formació de columna tancada del joc. Els esquadrons navals comparteixen destinacions mitjançant el moviment dels vaixells natius i esperen o reagrupen per mantenir-se junts. Els escoltes segueixen els límits del terreny ja explorats sense revelar informació oculta. Els vaixells apunten a l'aigua d'almenys un metre de profunditat amb un marge de costa explorat, inclosos mars, rius i llacs accessibles. La cerca nativa gestiona rutes i obstruccions; les destinacions bloquejades es tornen a intentar. El multijugador continua sense validar i requereix modificacions coincidents.
 
 ## Documentació
 
 | Documentació | Finalitat |
 | --- | --- |
 | [Instal·lació](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ca) | instal·leu el mod i habiliteu les seves dependències. |
-| [Ús](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca) | explora sol, utilitza esquadres i reprèn el control manual. |
-| [Actualitzacions automàtiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ca) | integració opcional del llançador Linux Flatpak. |
-| [Resolució de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ca) | falten ordres, modificacions incompatibles i exploració interrompuda. |
+| [Ús](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca) | Exploreu sol, feu servir esquadres i reprendre el control manual. |
+| [Actualitzacions automàtiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ca) | integració opcional del llançador de Flatpak de Linux. |
+| [Resolució de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ca) | ordres que falten, modificacions incompatibles i exploració interrompuda. |
 | [Localització](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ca) | traduccions de jocs i pàgines Wiki traduïdes. |
 | [Desenvolupament](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca) | arquitectura, proves, contribucions i llançaments. |
 

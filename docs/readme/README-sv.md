@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/hero.svg?v=289a8b7d9426" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/download.svg" width="180" alt="Ladda ner"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/guide.svg" width="180" alt="Läs guiden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/issues.svg" width="180" alt="Rapportera ett problem"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/contribute.svg" width="180" alt="Bidra"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/download.svg?v=9ad5b48a76b1" width="180" alt="Ladda ner"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/guide.svg?v=fa7784eedbcb" width="180" alt="Läs guiden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/issues.svg?v=4f8d63a188c4" width="180" alt="Rapportera ett problem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/contribute.svg?v=abccaccf0789" width="180" alt="Bidra"></a>
 </p>
 
 <details><summary>🌐 Språk</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/scout.svg" width="270" alt="En scout"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/squad.svg" width="270" alt="Flytta ihop"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/control.svg" width="270" alt="Du behåller kontrollen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/scout.svg?v=c25dd9145c06" width="270" alt="En scout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/squad.svg?v=77cd1c8f6e25" width="270" alt="Flytta ihop"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/control.svg?v=292f147209e0" width="270" alt="Du behåller kontrollen"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer lägger till automatisk utforskning för ägt kavalleri i **0 A.D. 0.28.0**. Skicka en kavallerienhet för att scouta eller skicka flera tillsammans som en trupp. Detta är en oberoende community-mod, licensierad under MIT.
+Auto Explorer lägger till automatisk utforskning av ägda kavalleri- och scoutfartyg i **0 A.D. 0.28.0**. Skicka en scout eller välj flera att utforska tillsammans. Denna oberoende community-mod är licensierad under MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,22 +63,22 @@ Auto Explorer lägger till automatisk utforskning för ägt kavalleri i **0 A.D.
 2. Öppna den med 0 A.D. för att installera paketet.
 3. Aktivera **0 A.D. Empires Ascendant** i modshanteraren och sedan **Auto Explorer**.
 4. Spara konfigurationen och starta om spelet.
-5. Starta en enspelarmatch, välj ditt kavalleri och leta efter kommandot **AUTO**. Etiketten och verktygstipset följer spelspråket.
+5. Starta en enspelarmatch, välj ägt kavalleri eller ett scoutskepp och leta efter kommandot **AUTO**. Etiketten och verktygstipset följer spelspråket.
 
 ## Vad kommandot gör
 
 | Val | Resultat |
 | --- | --- |
-| En ägd kavallerienhet | Utforskar självständigt. |
-| Flera ägda kavalleriförband | Flytta ihop och omgruppera. |
-| Kavalleri med andra enheter | Endast kavalleri utforskar; andra kommandon förblir intakta. |
-| Monterade handlare eller utländska enheter | Kan inte aktivera utforskning. |
+| En ägd kavallerienhet eller scoutskepp | Utforskar självständigt. |
+| Flera ägde kavalleriförband eller scoutskepp | Flytta ihop och omgruppera. |
+| Valbara scouter med andra enheter | Land- och sjöpatruller utforskar separat; övriga enheter behåller sina uppgifter. |
+| Handlare, fiskebåtar, andra krigsfartyg eller utländska enheter | Kan inte aktivera utforskning. |
 
 ## Beteende och gränser
 
-Endast ägt kavalleri kan utforska. Monterade handlare är undantagna. Blandade urval skickar endast kavalleri; andra enheter håller sina order. Medlemmar av en aktivering flyttar tillsammans och omgrupperar sig vid behov. Manuella order avbryter utforskningen endast för de enheter som tar emot dem.
+Endast ägt kavalleri och fartyg med både klasserna `Ship` och `ScoutShip` kan utforska. Beridna handlare, fiskebåtar, handelsfartyg, andra örlogsfartyg och utländska enheter är undantagna. Blandade urval skapar separata land- och sjölag och lämnar otillåtna enheter på sina befintliga uppgifter. Manuella kommandon avbryter utforskning endast för sina mottagare.
 
-Utforskning följer redan utforskade terränggränser utan att avslöja dold information. Vatten, otillgänglig terräng och fiendens aktivitet kan förhindra fullständig utforskning. Multiplayer har inte validerats; deltagare skulle behöva samma simuleringsmod.
+Landslag använder spelets slutna kolumnformation. Naval squads delar destinationer genom inhemska fartygsrörelser och väntar eller omgrupperar sig för att stanna tillsammans. Scouterna följer redan utforskade terränggränser utan att avslöja dold information. Fartyg riktar sig mot vatten på minst en meter djupt med en utforskad strandlinje, inklusive tillgängliga hav, floder och sjöar. Native pathfinding hanterar rutter och hinder; blockerade destinationer försöks igen. Multiplayer förblir ovaliderad och kräver matchande mods.
 
 ## Dokumentation
 
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Utveckling
 
-Använd Node.js 24 och Python 3. Föredra Docker för reproducerbara lokala kontroller. Moden har inga npm runtime-beroenden; releaseverktyg är fästa utvecklingsberoenden.
+Använd Node.js 24 och Python 3. Föredrar Docker för reproducerbara lokala kontroller. Moden har inga npm runtime-beroenden; releaseverktyg är fästa utvecklingsberoenden.
 
 ```sh
 npm ci --ignore-scripts

@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/header.svg?v=a7d670f84b34" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/download.svg" width="180" alt="Descarga"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/guide.svg" width="180" alt="Le a guía"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/issues.svg" width="180" alt="Informar dun problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/contribute.svg" width="180" alt="Contribuír"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/download.svg?v=e74f2df87d29" width="180" alt="Descarga"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/guide.svg?v=dedfed507226" width="180" alt="Le a guía"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/issues.svg?v=e599c07bdb68" width="180" alt="Informar dun problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/contribute.svg?v=e6369b6cbbce" width="180" alt="Contribuír"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ga.svg" width="34" height="26" alt="Galego" title="Galego"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Idiomas">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Tradución automática inicial. Aínda é necesario a revisión por parte de falantes fluídos.
-
 # Solución de problemas
 
 ## Falta o botón AUTO
 
-Comproba que Auto Explorer estea activado despois do xogo base, reinicia e selecciona a cabalería da súa propiedade. Quedan excluídos os comerciantes montados e os que non sexan de cabalería. As seleccións mixtas mostran o comando cando hai cabalería elixible. É posible que a insignia se traduza ao idioma do teu xogo.
+Comproba que Auto Explorer está activado despois do xogo base, reinicia e selecciona a cabalería da súa propiedade ou un barco explorador. Quedan excluídos outros buques, comerciantes montados e unidades terrestres non de cabalería. As seleccións mixtas mostran o comando cando os exploradores elixibles están presentes. É posible que a insignia se traduza ao idioma do teu xogo.
 
 ## Mod incompatible ou faltante
 
@@ -26,7 +24,7 @@ Use 0 A.D. 0.28.0. Activa o xogo base e Auto Explorer xuntos. Para instalacións
 
 ## O explorador fai pausas ou para
 
-Un escuadrón pode esperar a que se reagrupe, un membro bloqueado ou unha ruta. Unha orde manual cancela a exploración para os seus destinatarios. A exploración completa ou a falta de destinos accesibles pode impedilo. Non se atravesan augas e zonas illadas. Consulte [Uso](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl) para coñecer o comportamento esperado.
+Un escuadrón pode esperar a que se reagrupe, un membro bloqueado ou unha ruta. Unha orde manual cancela a exploración para os seus destinatarios. A exploración completa ou a falta de destinos accesibles pode impedilo. A cabalería non pode cruzar a auga. Os barcos exploradores requiren augas suficientemente profundas cunha marxe explorada preto dos seus obxectivos e non poden cruzar terra entre mares ou lagos desconectados. Un escuadrón naval tamén pode esperar a un membro máis lento. Consulte [Uso](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl) para coñecer o comportamento esperado.
 
 Se a exploración se detén repetidamente a pesar de ter acceso a terras inexploradas e sen ordes manuais, informa do mapa, das versións do xogo e do mod, das unidades seleccionadas, dos pasos de reprodución e dos rexistros pertinentes. Non asumas que todas as paradas teñen a mesma causa.
 
@@ -40,4 +38,4 @@ Este mod non configura a escala de visualización, o modo de xanela, os controla
 
 ## Rexistros e soporte
 
-No perfil estándar Linux Flatpak, os rexistros adoitan estar baixo `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Os camiños personalizados poden diferir. Revisa os rexistros antes de compartilos e elimina os datos persoais. Use os [modelos de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) para informes reproducibles.
+No perfil estándar de Linux Flatpak, os rexistros adoitan estar baixo `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Os camiños personalizados poden diferir. Revisa os rexistros antes de compartilos e elimina os datos persoais. Use os [modelos de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) para informes reproducibles.

@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/hero.svg?v=0a335e329357" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/download.svg" width="180" alt="Lataa"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/guide.svg" width="180" alt="Lue opas"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/issues.svg" width="180" alt="Ilmoita ongelmasta"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/contribute.svg" width="180" alt="Osallistu"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/download.svg?v=3bbf873cc18e" width="180" alt="Lataa"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/guide.svg?v=1ed5fdb1978f" width="180" alt="Lue opas"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/issues.svg?v=627aa8abf729" width="180" alt="Ilmoita ongelmasta"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/contribute.svg?v=fbf49d3dfa9d" width="180" alt="Osallistu"></a>
 </p>
 
 <details><summary>🌐 Kielet</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/scout.svg" width="270" alt="Yksi tiedustelija"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/squad.svg" width="270" alt="Liiku yhdessä"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/control.svg" width="270" alt="Pysyt hallinnassa"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/scout.svg?v=96cdec43c532" width="270" alt="Yksi tiedustelija"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/squad.svg?v=85861d48870f" width="270" alt="Liiku yhdessä"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/control.svg?v=4e5c9aae820d" width="270" alt="Pysyt hallinnassa"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer lisää automaattisen tutkimisen omistamalle ratsuväelle **0 A.D. 0.28.0**:ssä. Lähetä yksi ratsuväen yksikkö tiedustelemaan tai lähetä useita yhdessä ryhmänä. Tämä on itsenäinen yhteisömodi, jonka käyttöoikeus on MIT.
+Auto Explorer lisää **0 A.D. 0.28.0**:ssa omistetun ratsuväen ja partiolaivojen automaattisen tutkimisen. Lähetä yksi tiedustelija tai valitse useita tutkittavaksi yhdessä. Tämä itsenäinen yhteisömodi on lisensoitu MIT:n alaisuudessa.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -61,35 +61,35 @@ Auto Explorer lisää automaattisen tutkimisen omistamalle ratsuväelle **0 A.D.
 
 1. Lataa `.pyromod`-paketti [uusimmasta julkaisusta](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest).
 2. Asenna paketti avaamalla se 0 A.D.:lla.
-3. Ota mod managerissa käyttöön **0 A.D. Empires Ascendant** ja sitten **Auto Explorer**.
+3. Ota modihallinnassa käyttöön **0 A.D. Empires Ascendant** ja sitten **Auto Explorer**.
 4. Tallenna asetukset ja käynnistä peli uudelleen.
-5. Aloita yksinpeli, valitse ratsuväki ja etsi komento **AUTO**. Etiketti ja työkaluvihje noudattavat pelin kieltä.
+5. Aloita yksinpeli, valitse omistama ratsuväki tai partiolaiva ja etsi komento **AUTO**. Etiketti ja työkaluvihje noudattavat pelin kieltä.
 
 ## Mitä komento tekee
 
 | Valinta | Tulos |
 | --- | --- |
-| Yksi omistama ratsuväkiyksikkö | Tutkii itsenäisesti. |
-| Useita omistamia ratsuväen yksiköitä | Liiku yhdessä ja ryhmittele uudelleen. |
-| ratsuväki muiden yksiköiden kanssa | Vain ratsuväki tutkii; muut komennot pysyvät ennallaan. |
-| Kiinnitetyt kauppiaat tai ulkomaiset yksiköt | Tutkimusta ei voi aktivoida. |
+| Yksi omistama ratsuväkiyksikkö tai partiolaiva | Tutkii itsenäisesti. |
+| Useita omistamia ratsuväen yksiköitä tai partiolaivoja | Liiku yhdessä ja ryhmittele uudelleen. |
+| Tukikelpoiset partiolaiset muiden yksiköiden kanssa | Maa- ja laivastoryhmät tutkivat erikseen; muut yksiköt pitävät tehtävänsä. |
+| Kauppiaat, kalastusalukset, muut sota-alukset tai ulkomaiset yksiköt | Tutkimusta ei voi aktivoida. |
 
 ## Käyttäytyminen ja rajat
 
-Vain omistama ratsuväki voi tutkia. Asennetut kauppiaat eivät ole mukana. Sekavalikoima lähettää vain ratsuväkeä; muut yksiköt pitävät käskynsä. Yhden aktivoinnin jäsenet liikkuvat yhdessä ja ryhmittyvät tarvittaessa uudelleen. Manuaaliset komennot peruuttavat tutkimisen vain niitä vastaanottavilta yksiköiltä.
+Vain omistama ratsuväki ja alukset, joilla on sekä `Ship`- että `ScoutShip`-luokat, voivat tutkia. Ratsastaneet kauppiaat, kalastusalukset, kauppa-alukset, muut sota-alukset ja ulkomaiset yksiköt eivät sisälly tähän. Sekavalinnat luovat erilliset maa- ja laivastoryhmät ja jättävät kelpaamattomia yksiköitä olemassa oleviin tehtäviinsä. Manuaaliset komennot peruuttavat tutkimisen vain niiden vastaanottajien osalta.
 
-Tutkimus seuraa jo tutkittuja maastorajoja paljastamatta piilotettua tietoa. Vesi, vaikeapääsyinen maasto ja vihollisen toiminta voivat estää täydellisen tutkimisen. Moninpeliä ei ole vahvistettu; osallistujat tarvitsisivat saman simulaatiomuodon.
+Maajoukkueet käyttävät pelin suljetun sarakkeen kokoonpanoa. Merivoimien joukot jakavat määränpäät alkuperäisten alusten liikkeen kautta ja odottavat tai ryhmittyvät uudelleen pysyäkseen yhdessä. Partiolaiset seuraavat jo tutkittuja maastorajoja paljastamatta piilotettua tietoa. Laivat kohdistavat veteen vähintään metrin syvyyteen tutkitulla rantamarginaalilla, mukaan lukien saavutettavat meret, joet ja järvet. Alkuperäinen polunhaku käsittelee reittejä ja esteitä; estettyjä kohteita yritetään uudelleen. Moninpeli pysyy validoimattomana ja vaatii vastaavat modit.
 
 ## Dokumentaatio
 
 | Dokumentaatio | Tarkoitus |
 | --- | --- |
-| [Asennus](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-fi) | asenna modi ja ota sen riippuvuudet käyttöön. |
-| [Käyttö](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi) | tutki yksin, käytä ryhmiä ja jatka manuaalista ohjausta. |
-| [Automaattiset päivitykset](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-fi) | valinnainen Linux Flatpak-kantoraketin integrointi. |
+| [Asennus](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-fi) | asenna mod ja ota sen riippuvuudet käyttöön. |
+| [Käyttö](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fi) | tutkia yksin, käyttää ryhmiä ja jatkaa manuaalista ohjausta. |
+| [Automaattiset päivitykset](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-fi) | valinnainen Linux Flatpak -käynnistysohjelman integrointi. |
 | [Vianetsintä](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-fi) | puuttuvat komennot, yhteensopimattomat modit ja keskeytetty tutkiminen. |
 | [Lokalisointi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-fi) | pelien käännökset ja käännetyt Wiki-sivut. |
-| [Kehitys](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi) | arkkitehtuuri, testaus, lisäykset ja julkaisut. |
+| [Kehitys](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi) | arkkitehtuuri, testaus, panokset ja julkaisut. |
 
 ## Automaattiset päivitykset
 
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Kehitys
 
-Käytä Node.js 24 ja Python 3. Valitse Docker toistettavia paikallisia tarkastuksia varten. Modilla ei ole npm-ajonaikaisia ​​riippuvuuksia; julkaisutyökalut ovat kiinnitettyjä kehitysriippuvuuksia.
+Käytä Node.js 24:ää ja Python 3:a. Suosi Dockeria toistettaviin paikallisiin tarkistuksiin. Modilla ei ole npm-ajonaikaisia ​​riippuvuuksia; julkaisutyökalut ovat kiinnitettyjä kehitysriippuvuuksia.
 
 ```sh
 npm ci --ignore-scripts

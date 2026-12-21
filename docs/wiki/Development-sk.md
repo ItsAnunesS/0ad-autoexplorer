@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/header.svg?v=40b3b6c05935" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/download.svg" width="180" alt="Stiahnite si"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/guide.svg" width="180" alt="Prečítajte si príručku"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/issues.svg" width="180" alt="Nahláste problém"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/contribute.svg" width="180" alt="Prispejte"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/download.svg?v=0057611fe125" width="180" alt="Stiahnite si"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/guide.svg?v=efbe23cf646a" width="180" alt="Prečítajte si príručku"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/issues.svg?v=72c38f5d6695" width="180" alt="Nahláste problém"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/contribute.svg?v=0779f4edcaa8" width="180" alt="Prispejte"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/sk.svg" width="34" height="26" alt="Slovenčina" title="Slovenčina"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Jazyky">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Počiatočný automatický preklad. Stále je potrebná kontrola plynule rečníkom.
-
 # Rozvoj
 
-Použite Node.js 24 a Python 3. Pre reprodukovateľné lokálne kontroly uprednostňujte Docker. Mod nemá žiadne závislosti od npm runtime; nástroje na uvoľnenie sú pripnuté vývojové závislosti.
+Použite Node.js 24 a Python 3. Pre reprodukovateľné lokálne kontroly uprednostnite Docker. Mod nemá žiadne závislosti od npm runtime; nástroje na uvoľnenie sú pripnuté vývojové závislosti.
 
 ## Architektúra
 
 | Cesta | Zodpovednosť |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Viditeľnosť velenia, výber kavalérie a natívne lokalizované popisky |
+| `mod/gui/session/zz_local_autoscout.js` | Viditeľnosť velenia, vhodný výber kavalérie a skautskej lode a natívne lokalizované popisky |
 | `mod/simulation/components/zz_local_autoscout.js` | Deterministické smerovanie, čaty, zrušenie a dôveryhodné dotazy na stav GUI |
 | `mod/l10n/` | Natívne katalógy gettext a šablóna |
 | `updater/` | Voliteľný externý aktualizátor spúšťača Flatpak |
 | `tests/` | Kontrola jednotiek, balenia, aktualizácie, lokalizácie a Wiki; jednorazové motorové sondy |
 | `docs/wiki/` | Skontrolované zdroje stránok Wiki, vrátane všetkých podporovaných vydaní miestnych nastavení |
 
-Opätovne použite natívne API pre pohyb a formáciu. Udržujte smerovanie deterministické, stavové serializovateľné a spracovanie obmedzené. Nekontrolujte skrytý terén, nevydávajte príkazy cudzím jednotkám ani nezavádzajte spustenie prevzatého kódu hostiteľa.
+Opätovne použite natívne rozhrania API na pohyb. Kavaléria využíva pôvodné formácie; lode využívajú nulovú formáciu a natívny distribuovaný skupinový pohyb. Rozdelenie zmiešaných výberov do nezávislých pozemných a námorných skupín. Použiť vzdialenosť každej triedy pohybu lode a aspoň jeden meter vody v známych vzorkách určenia; nikdy nekontrolujte skryté vzorky pobrežia. Natívne vyhľadávanie ciest overuje skutočné trasy. Ponechajte si jeden zdieľaný časovač hráča a zachovajte uložený stav kavalérie.
+
+ Udržujte smerovanie deterministické, stavové serializovateľné a spracovanie obmedzené. Nekontrolujte skrytý terén, nevydávajte príkazy cudzím jednotkám ani nezavádzajte spustenie prevzatého kódu hostiteľa.
 
 ## Požadované kontroly
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Zmeny simulácie tiež vyžadujú skutočný test 0 A.D. 0.28.0, ak je k dispozícii. Jednorazové sondy sa nesmú odosielať. Pri zmene integrácie natívnej lokalizácie spustite lokalizačné sondy. Zaznamenajte, čo prešlo a čo sa nepodarilo spustiť.
+Zmeny simulácie tiež vyžadujú skutočný test 0 A.D. 0.28.0, ak je k dispozícii. `tests/naval-probe.js` prevádzkuje tri skutočné skautské lode na `scenarios/treasure_islands`, kontroluje vodné ciele, súdržnosť, pokrok v prieskume, oddelenie od kavalérie, nezmenené rybárske príkazy a čiastočné manuálne zrušenie. Načítajte ho po runtime komponente v jednorazovom testovacom režime a použite izolovaný XDG profil; nikdy neinštalujte sondy do výrobného modu. Jednorazové sondy sa nesmú odosielať. Pri zmene integrácie natívnej lokalizácie spustite lokalizačné sondy. Zaznamenajte, čo prešlo a čo sa nepodarilo spustiť.
 
 ## Každá zmena kódu
 
@@ -50,7 +50,7 @@ Hlavné úložisko ukladá zdroje Wiki na kontrolu. Keď stabilné zmeny dosiahn
 
 ## Vydania
 
-`master` je stabilný a `dev` je integračný. Zostaňte na svojej aktuálnej pobočke, pokiaľ nebudú povolené zmeny pobočky. Použite konvenčné záväzky. Úspešné CI na `master` používa release-it na určenie verzie, aktualizáciu metadát a protokolu zmien, vytvorenie značky a zverejnenie aktív. Nenarážajte manuálne verzie alebo značky. Záväzky len s dokumentáciou nevyžadujú vydanie hry.
+`master` je stabilný a `dev` je integračný. Zostaňte na svojej aktuálnej pobočke, pokiaľ nebudú povolené zmeny pobočky. Použite Conventional Commits. Úspešné CI na `master` používa release-it na určenie verzie, aktualizáciu metadát a protokolu zmien, vytvorenie značky a zverejnenie aktív. Nenarážajte manuálne verzie alebo značky. Záväzky len s dokumentáciou nevyžadujú vydanie hry.
 
 Pozrite si [pokyny k úložisku](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) a [pokyny pre príspevky](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

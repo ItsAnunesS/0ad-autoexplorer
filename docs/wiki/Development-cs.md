@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/header.svg?v=25f76994f641" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg" width="180" alt="Stáhnout"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg" width="180" alt="Přečtěte si příručku"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg" width="180" alt="Nahlásit problém"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg" width="180" alt="Přispějte"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/download.svg?v=4eed2a6cafae" width="180" alt="Stáhnout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/guide.svg?v=2b5f4d352587" width="180" alt="Přečtěte si příručku"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/issues.svg?v=d07e82f07406" width="180" alt="Nahlásit problém"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/cs/contribute.svg?v=eb58d7974d14" width="180" alt="Přispějte"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cz.svg" width="34" height="26" alt="Čeština" title="Čeština"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Jazyky">🌐</a></p>
 
 <!-- presentation:end -->
-
-> Počáteční automatický překlad. Stále je zapotřebí kontrola plynulými řečníky.
 
 # Vývoj
 
@@ -22,14 +20,16 @@ Použijte Node.js 24 a Python 3. Upřednostněte Docker pro reprodukovatelné m�
 
 | Cesta | Odpovědnost |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Viditelnost velení, výběr kavalérie a nativní lokalizované popisky |
+| `mod/gui/session/zz_local_autoscout.js` | Viditelnost velení, výběr vhodného kavalerie a průzkumné lodi a nativní lokalizované popisky |
 | `mod/simulation/components/zz_local_autoscout.js` | Deterministické směrování, čety, zrušení a důvěryhodné dotazy na stav GUI |
 | `mod/l10n/` | Nativní katalogy gettext a šablona |
 | `updater/` | Volitelný externí aktualizátor spouštěče Flatpak |
 | `tests/` | Kontrola jednotek, balení, aktualizace, lokalizace a Wiki; jednorázové motorové sondy |
 | `docs/wiki/` | Zkontrolované zdroje Wiki stránek, včetně všech podporovaných edic národního prostředí |
 
-Znovu použijte nativní rozhraní API pro pohyb a formaci. Udržujte směrování deterministické, stavové serializovatelné a zpracování omezené. Nekontrolujte skrytý terén, nevydávejte příkazy cizím jednotkám ani nezavádějte spouštění staženého hostitelského kódu.
+Znovu použijte nativní rozhraní API pro pohyb. Kavalérie používá přirozené formace; lodě používají nulovou formaci a nativní distribuovaný skupinový pohyb. Rozdělte smíšené výběry do nezávislých pozemních a námořních skupin. Použijte každou třídu pohybu lodi a alespoň jeden metr vody ve vzorcích známého určení; nikdy nekontrolujte skryté vzorky pobřeží. Nativní hledání cest ověřuje skutečné trasy. Udržujte jeden sdílený časovač hráče a zachovejte uložený stav kavalérie.
+
+ Udržujte směrování deterministické, stavové serializovatelné a zpracování omezené. Nekontrolujte skrytý terén, nevydávejte příkazy cizím jednotkám ani nezavádějte spouštění staženého hostitelského kódu.
 
 ## Požadované kontroly
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Změny simulace také vyžadují skutečný test 0 A.D. 0.28.0, pokud je k dispozici. Jednorázové sondy se nesmí dodávat. Při změně integrace nativní lokalizace spusťte lokalizační sondy. Zaznamenejte, co prošlo a co nemohlo běžet.
+Změny simulace také vyžadují skutečný test 0 A.D. 0.28.0, pokud je k dispozici. `tests/naval-probe.js` provozuje tři skutečné skautské lodě na `scenarios/treasure_islands`, kontroluje vodní cíle, soudržnost, postup průzkumu, oddělení od kavalérie, nezměněné příkazy k rybolovu a částečné ruční zrušení. Načtěte jej po runtime komponentě v jednorázovém testovacím modu a použijte izolovaný profil XDG; nikdy neinstalujte sondy do produkčního modu. Jednorázové sondy se nesmí dodávat. Při změně integrace nativní lokalizace spusťte lokalizační sondy. Zaznamenejte, co prošlo a co nemohlo běžet.
 
 ## Každá změna kódu
 
@@ -50,7 +50,7 @@ Hlavní úložiště uchovává zdroje Wiki pro kontrolu. Poté, co stabilní zm
 
 ## Vydání
 
-`master` je stabilní a `dev` je integrační. Zůstaňte na své aktuální pobočce, pokud nejsou povoleny změny pobočky. Použijte konvenční závazky. Úspěšná CI na `master` používá release-it k určení verze, aktualizaci metadat a changelogu, vytvoření tagu a publikování datových zdrojů. Nenarážejte ručně na verze nebo značky. Závazky pouze pro dokumentaci nevyžadují vydání hry.
+`master` je stabilní a `dev` je integrační. Zůstaňte na své aktuální pobočce, pokud nejsou povoleny změny pobočky. Použijte Conventional Commits. Úspěšná CI na `master` používá release-it k určení verze, aktualizaci metadat a changelogu, vytvoření tagu a publikování datových zdrojů. Nenarážejte ručně na verze nebo značky. Závazky pouze pro dokumentaci nevyžadují vydání hry.
 
 Viz [pokyny k úložišti](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) a [pokyny pro příspěvky](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

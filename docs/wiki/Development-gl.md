@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/header.svg?v=a7d670f84b34" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/download.svg" width="180" alt="Descarga"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/guide.svg" width="180" alt="Le a guía"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/issues.svg" width="180" alt="Informar dun problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/contribute.svg" width="180" alt="Contribuír"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/download.svg?v=e74f2df87d29" width="180" alt="Descarga"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/guide.svg?v=dedfed507226" width="180" alt="Le a guía"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/issues.svg?v=e599c07bdb68" width="180" alt="Informar dun problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/contribute.svg?v=e6369b6cbbce" width="180" alt="Contribuír"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ga.svg" width="34" height="26" alt="Galego" title="Galego"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Idiomas">🌐</a></p>
 
 <!-- presentation:end -->
-
-> Tradución automática inicial. Aínda é necesario a revisión por parte de falantes fluídos.
 
 # Desenvolvemento
 
@@ -22,14 +20,16 @@ Use Node.js 24 e Python 3. Prefire Docker para verificacións locais reproducibl
 
 | Camiño | Responsabilidade |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Visibilidade de comandos, selección de cabalería e consellos de ferramentas localizados nativos |
+| `mod/gui/session/zz_local_autoscout.js` | Visibilidade do mando, selección de cabalerías e naves de exploración elegibles e consellos de ferramentas localizados nativos |
 | `mod/simulation/components/zz_local_autoscout.js` | Enrutamento determinista, escuadróns, cancelación e consultas de estado da GUI de confianza |
 | `mod/l10n/` | Catálogos e modelos nativos de gettext |
-| `updater/` | Actualizador externo opcional do lanzador Flatpak |
+| `updater/` | Actualizador externo opcional do lanzador de Flatpak |
 | `tests/` | Comprobacións de unidades, empaquetado, actualización, localización e Wiki; sondas de motor desbotables |
 | `docs/wiki/` | As fontes das páxinas Wiki revisadas, incluídas todas as edicións locais admitidas |
 
-Reutiliza as API nativas de movemento e formación. Mantén o enrutamento determinista, serializable por estado e limitado polo procesamento. Non inspecciones terreos ocultos, emitas ordes a unidades estranxeiras nin introduzas a execución do código de host descargado.
+Reutiliza as API de movemento nativas. A cabalería utiliza formacións nativas; os barcos utilizan a formación nula e o movemento de grupo distribuído nativo. Dividir as seleccións mixtas en grupos independentes terrestres e navais. Utilizar cada autorización de clase de movemento de buques e polo menos un metro de auga en mostras de destino coñecidos; nunca inspeccione mostras de costas ocultas. A busca nativa de rutas valida as rutas reais. Mantén un temporizador de xogador compartido e mantén o estado de cabalería gardado.
+
+ Mantén o enrutamento determinista, serializable por estado e limitado polo procesamento. Non inspecciones terreos ocultos, emitas ordes a unidades estranxeiras nin introduzas a execución do código de host descargado.
 
 ## Verificacións obrigatorias
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Os cambios de simulación tamén precisan dunha proba real 0 A.D. 0.28.0 cando estean dispoñibles. As sondas desbotables non deben enviarse. Executar sondas de localización ao cambiar a integración de localización nativa. Grava o que pasou e o que non se puido executar.
+Os cambios de simulación tamén precisan dunha proba real 0 A.D. 0.28.0 cando estean dispoñibles. `tests/naval-probe.js` executa tres barcos exploradores reais en `scenarios/treasure_islands`, comproba os obxectivos de auga, a cohesión, o progreso da exploración, a separación da cabalería, as ordes de pesca sen cambios e a cancelación manual parcial. Cargueo despois do compoñente de execución nun mod de proba desbotable e use un perfil XDG illado; nunca instale sondas no mod de produción. As sondas desbotables non deben enviarse. Executar sondas de localización ao cambiar a integración de localización nativa. Grava o que pasou e o que non se puido executar.
 
 ## Cada cambio de código
 
@@ -50,7 +50,7 @@ O repositorio principal almacena as fontes Wiki para a súa revisión. Despois d
 
 ## Lanzamentos
 
-`master` é estable e `dev` é integración. Permanece na túa rama actual a menos que se autoricen cambios de rama. Use Conventional Commits. O CI exitoso en `master` usa release-it para determinar a versión, actualizar metadatos e rexistro de cambios, crear unha etiqueta e publicar recursos. Non superes manualmente as versións ou as etiquetas. Os compromisos de só documentación non requiren un lanzamento do xogo.
+`master` é estable e `dev` é integración. Permanece na túa sucursal actual a menos que se autoricen cambios de sucursal. Use Conventional Commits. O CI exitoso en `master` usa release-it para determinar a versión, actualizar metadatos e rexistro de cambios, crear unha etiqueta e publicar recursos. Non superes manualmente as versións ou as etiquetas. Os compromisos de só documentación non requiren un lanzamento do xogo.
 
 Consulte [instrucións do repositorio](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e [directrices de contribución](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

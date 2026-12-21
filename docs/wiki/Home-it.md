@@ -1,28 +1,26 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/hero.svg?v=28a29e017a4e" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/download.svg" width="180" alt="Scarica"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/guide.svg" width="180" alt="Leggi la guida"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/issues.svg" width="180" alt="Segnala un problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/contribute.svg" width="180" alt="Contribuisci"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/download.svg?v=6027ef7765c5" width="180" alt="Scarica"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/guide.svg?v=4dab5888279c" width="180" alt="Leggi la guida"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/issues.svg?v=e1982647a281" width="180" alt="Segnala un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/contribute.svg?v=4a01cd88f05f" width="180" alt="Contribuisci"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/it.svg" width="34" height="26" alt="Italiano" title="Italiano"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Lingue">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/scout.svg" width="270" alt="Un esploratore"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/squad.svg" width="270" alt="Muoversi insieme"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/control.svg" width="270" alt="Mantieni il controllo"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/scout.svg?v=e371de20ceb8" width="270" alt="Un esploratore"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/squad.svg?v=5d57d2617b75" width="270" alt="Muoversi insieme"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/control.svg?v=ec9d8808bcfa" width="270" alt="Mantieni il controllo"></a>
 </p>
 
 <!-- presentation:end -->
 
-> Traduzione automatizzata iniziale. È ancora necessaria la revisione da parte di parlanti fluenti.
-
 # Auto Explorer Wiki
 
-Auto Explorer aggiunge l'esplorazione automatica per la cavalleria posseduta in **0 A.D. 0.28.0**. Invia un'unità di cavalleria in esplorazione o inviane diverse insieme come squadra. Questa è una mod della community indipendente, concessa in licenza con MIT.
+Auto Explorer aggiunge l'esplorazione automatica per la cavalleria posseduta e le navi da ricognizione in **0 A.D. 0.28.0**. Invia uno scout o selezionane diversi da esplorare insieme. Questa mod della comunità indipendente è autorizzata dal MIT.
 
 ## Inizia da qui
 
@@ -37,9 +35,9 @@ Auto Explorer aggiunge l'esplorazione automatica per la cavalleria posseduta in 
 
 ## Comportamento supportato
 
-Solo la cavalleria posseduta può esplorare. Sono esclusi i commercianti montati. Le selezioni miste inviano solo la cavalleria; le altre unità mantengono i loro ordini. I membri di un'attivazione si muovono insieme e si raggruppano quando necessario. Gli ordini manuali annullano l'esplorazione solo per le unità che li ricevono.
+Possono esplorare solo la cavalleria e le navi possedute con entrambe le classi `Ship` e `ScoutShip`. Sono esclusi i commercianti a cavallo, i pescherecci, le navi mercantili, le altre navi da guerra e le unità straniere. Le selezioni miste creano squadre terrestri e navali separate e lasciano unità non idonee ai compiti esistenti. I comandi manuali annullano l'esplorazione solo per i relativi destinatari.
 
-L'esplorazione segue i confini del terreno già esplorato senza rivelare informazioni nascoste. Acqua, terreno inaccessibile e attività nemica possono impedire l'esplorazione completa. Il multiplayer non è stato convalidato; i partecipanti avrebbero bisogno della stessa modalità di simulazione.
+Le squadre di terra utilizzano la formazione a colonne chiuse del gioco. Le squadre navali condividono le destinazioni attraverso il movimento delle navi native e aspettano o si raggruppano per stare insieme. Gli esploratori seguono i confini del terreno già esplorato senza rivelare informazioni nascoste. Le navi prendono di mira acque profonde almeno un metro con un margine costiero esplorato, compresi mari, fiumi e laghi accessibili. Il pathfinding nativo gestisce percorsi e ostacoli; le destinazioni bloccate vengono ritentate. Il multiplayer rimane non convalidato e richiede mod corrispondenti.
 
 ## Lingue della documentazione
 

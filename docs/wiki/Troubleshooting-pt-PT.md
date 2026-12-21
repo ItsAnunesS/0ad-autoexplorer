@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/header.svg?v=7150f369210f" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/download.svg" width="180" alt="Descarregar"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/guide.svg" width="180" alt="Ler o guia"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/issues.svg" width="180" alt="Relatar um problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/contribute.svg" width="180" alt="Contribuir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/download.svg?v=5c3754ca04e4" width="180" alt="Descarregar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/guide.svg?v=547eda0e3a9b" width="180" alt="Ler o guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/issues.svg?v=361a47e70797" width="180" alt="Relatar um problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/contribute.svg?v=671e6d7f414b" width="180" alt="Contribuir"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pt.svg" width="34" height="26" alt="Português (Portugal)" title="Português (Portugal)"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Idiomas">🌐</a></p>
@@ -14,28 +14,28 @@
 
 # Solução de problemas
 
-## O botão AUTO não aparece
+## Botão AUTO em falta
 
-Confira se o Auto Explorer está ativado depois do jogo base, reinicie e selecione cavalaria sua. Comerciantes montados e outras classes ficam de fora. Seleções mistas exibem o comando quando incluem cavalaria permitida. O etiqueta pode estar traduzido no idioma do jogo.
+Verifique se Auto Explorer está ativado após o jogo base, reinicie e selecione a cavalaria da sua propriedade ou um navio de reconhecimento. Estão excluídos outros navios, comerciantes montados e unidades terrestres que não sejam de cavalaria. As seleções mistas apresentam o comando quando estão presentes batedores elegíveis. O emblema pode ser traduzido para o idioma do seu jogo.
 
-## Mod incompatível ou ausente
+## Mod incompatível ou em falta
 
-Use o 0 A.D. 0.28.0. Ative o jogo base e o Auto Explorer juntos. Na instalação manual, confirme que `local-autoscout/mod.json` está diretamente dentro do diretório de mods do utilizador. Descarregue uma release compatível em vez de alterar seus metadados de dependência.
+Utilize 0 A.D. 0.28.0. Active o jogo base e Auto Explorer em conjunto. Para instalações manuais, confirme se `local-autoscout/mod.json` existe diretamente no diretório de mods do utilizador. Transfira a versão correspondente em vez de alterar os seus metadados de dependência.
 
-## O explorador pausa ou para
+## Scout pausa ou para
 
-Um grupo pode esperar para se reunir, aguardar um integrante bloqueado ou uma rota. Uma ordem manual cancela a exploração das unidades que a recebem. A exploração completa ou a falta de destinos acessíveis pode encerrá-la. Água e áreas isoladas não são atravessadas. Veja o comportamento esperado em [Como usar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-PT).
+Um grupo pode esperar por reagrupamento, um membro bloqueado ou uma rota. Um pedido manual cancela a exploração aos seus destinatários. A exploração total ou a falta de destinos acessíveis podem impedi-lo. A cavalaria não pode atravessar a água. Os navios de reconhecimento necessitam de águas suficientemente profundas com uma margem explorada perto dos seus alvos e não podem atravessar terras entre mares ou lagos desconectados. Um grupo naval também pode esperar por um membro mais lento. Consulte [Utilização](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pt-PT) para saber o comportamento esperado.
 
-Se a exploração parar repetidamente apesar de haver terreno inexplorado acessível e nenhuma ordem manual, informe o mapa, as versões do jogo e do mod, as unidades selecionadas, os passos para reproduzir e os logs relevantes. Nem toda parada tem a mesma causa.
+Se a exploração parar repetidamente apesar da terra inexplorada acessível e da ausência de comandos manuais, comunique o mapa, as versões do jogo e do mod, as unidades selecionadas, as etapas de reprodução e os registos relevantes. Não presuma que todas as paragens têm a mesma causa.
 
-## O atualizador ignora uma release
+## O atualizador salta uma versão
 
-Salve e feche o jogo, depois execute `--check` ou `--update`. Confira a conexão e a compatibilidade do jogo. O atualizador da v0.2.0 precisa ser reinstalado manualmente para aceitar os catálogos de tradução. Atualizações com falha preservam o mod instalado. Veja [Atualizações automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pt-PT).
+Feche o jogo após guardar e execute `--check` ou `--update`. Verifique a conectividade e a compatibilidade do jogo. Um atualizador de host v0.2.0 necessita de reinstalação manual antes de poder aceitar catálogos de tradução. As atualizações com falhas preservam o mod instalado. Consulte [Atualizações automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pt-PT).
 
-## Problemas de posição do mouse ou gráficos
+## Problemas de posição do rato ou gráficos
 
-Este mod não configura escala de ecrã, modo de janela, drivers nem seleção de GPU. Esses problemas exigem diagnóstico separado do jogo e do ambiente gráfico. Informe a plataforma, versão do jogo, modo de exibição, resolução, escala e se o problema também acontece com o Auto Explorer desativado. Não substitua configurações gráficas como atalho para corrigir o mod.
+Este mod não configura a escala de visualização, o modo de janela, os controladores ou a seleção de GPU. Estes problemas exigem diagnósticos separados de jogos e desktops. Informe a sua plataforma, versão do jogo, modo de visualização, resolução, escala e se o problema também ocorre com Auto Explorer desativado. Não substitua as definições gráficas como atalho para a resolução de problemas de mods.
 
-## Logs e suporte
+## Registos e suporte
 
-No perfil padrão do Flatpak no Linux, os logs costumam ficar em `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Caminhos personalizados podem variar. Revise os logs antes de partilhá-los e remova dados pessoais. Use os [modelos de issue](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) para relatar problemas reproduzíveis.
+No perfil Linux Flatpak padrão, os registos estão normalmente em `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Os caminhos personalizados podem ser diferentes. Reveja os registos antes de os partilhar e remova dados pessoais. Utilize os [modelos de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) para relatórios reproduzíveis.

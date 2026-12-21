@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/header.svg?v=169b2e0ba448" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/download.svg" width="180" alt="Lataa"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/guide.svg" width="180" alt="Lue opas"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/issues.svg" width="180" alt="Ilmoita ongelmasta"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/contribute.svg" width="180" alt="Osallistu"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/download.svg?v=3bbf873cc18e" width="180" alt="Lataa"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/guide.svg?v=1ed5fdb1978f" width="180" alt="Lue opas"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/issues.svg?v=627aa8abf729" width="180" alt="Ilmoita ongelmasta"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fi/contribute.svg?v=fbf49d3dfa9d" width="180" alt="Osallistu"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fi.svg" width="34" height="26" alt="Suomi" title="Suomi"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Kielet">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Ensimmäinen automaattinen käännös. Sujuvien puhujien arvostelua tarvitaan edelleen.
-
 # Kehitys
 
-Käytä Node.js 24 ja Python 3. Valitse Docker toistettavia paikallisia tarkastuksia varten. Modilla ei ole npm-ajonaikaisia ​​riippuvuuksia; julkaisutyökalut ovat kiinnitettyjä kehitysriippuvuuksia.
+Käytä Node.js 24:ää ja Python 3:a. Suosi Dockeria toistettaviin paikallisiin tarkistuksiin. Modilla ei ole npm-ajonaikaisia ​​riippuvuuksia; julkaisutyökalut ovat kiinnitettyjä kehitysriippuvuuksia.
 
 ## Arkkitehtuuri
 
 | Polku | Vastuu |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Komentojen näkyvyys, ratsuväen valinta ja paikalliset työkaluvinkit |
+| `mod/gui/session/zz_local_autoscout.js` | Komentojen näkyvyys, kelvollisen ratsuväen ja partiolaivan valinta sekä paikalliset työkaluvinkit |
 | `mod/simulation/components/zz_local_autoscout.js` | Deterministinen reititys, ryhmät, peruutus ja luotetun graafisen käyttöliittymän tilakyselyt |
 | `mod/l10n/` | Alkuperäiset gettext-luettelot ja -malli |
-| `updater/` | Valinnainen ulkoinen Flatpak-kantorakettipäivitys |
+| `updater/` | Valinnainen ulkoinen Flatpak-käynnistinpäivitys |
 | `tests/` | Yksikkö-, pakkaus-, päivitys-, lokalisointi- ja Wiki-tarkistukset; kertakäyttöiset moottorin anturit |
 | `docs/wiki/` | Arvostellut Wiki-sivujen lähteet, mukaan lukien kaikki tuetut kieliversiot |
 
-Käytä uudelleen alkuperäisiä liike- ja muodostussovellusliittymiä. Pidä reititys deterministisenä, tila serialoitavissa ja käsittely rajoitettuna. Älä tarkasta piilotettua maastoa, anna komentoja vieraille yksiköille tai käytä ladattua isäntäkoodin suorittamista.
+Käytä natiiviliikesovellusliittymiä uudelleen. Ratsuväki käyttää alkuperäisiä kokoonpanoja; alukset käyttävät nollamuodostusta ja alkuperäistä hajautettua ryhmäliikettä. Erota yhdistetyt valinnat itsenäisiin maa- ja laivastoryhmiin. Käytä jokaista aluksen liikeluokkaa ja vähintään yhtä metriä vettä tunnetuissa kohdenäytteissä; Älä koskaan tarkasta piilotettuja rantaviivanäytteitä. Alkuperäinen polunhaku vahvistaa todelliset reitit. Pidä yksi jaettu pelaajaajastin ja säilytä tallennettu ratsuväen tila.
+
+ Pidä reititys deterministisenä, tila serialoitavissa ja käsittely rajoitettuna. Älä tarkasta piilotettua maastoa, anna komentoja vieraille yksiköille tai käytä ladattua isäntäkoodin suorittamista.
 
 ## Pakolliset tarkistukset
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Simulaatiomuutokset vaativat myös todellisen 0 A.D. 0.28.0-testin, kun se on saatavilla. Kertakäyttöisiä antureita ei saa lähettää. Suorita lokalisointiselvityksiä, kun muutat alkuperäistä lokalisoinnin integraatiota. Kirjaa ylös, mikä meni läpi ja mikä ei.
+Simulaatiomuutokset vaativat myös todellisen 0 A.D. 0.28.0-testin, kun se on saatavilla. `tests/naval-probe.js` ajaa kolmea todellista partiolaivaa `scenarios/treasure_islands`-aluksella, tarkastaa vesikohteet, koheesion, tutkimusten edistymisen, erottamisen ratsuväestä, muuttumattomia kalastuskäskyjä ja osittaisen manuaalisen peruutuksen. Lataa se ajonaikaisen komponentin jälkeen kertakäyttöiseen testimoodiin ja käytä eristettyä XDG-profiilia; älä koskaan asenna antureita tuotantomoodiin. Kertakäyttöisiä antureita ei saa lähettää. Suorita lokalisointiselvityksiä, kun muutat alkuperäistä lokalisoinnin integraatiota. Kirjaa ylös, mikä meni läpi ja mikä ei.
 
 ## Jokainen koodin muutos
 
@@ -50,9 +50,9 @@ Päätietovarasto tallentaa Wiki-lähteet tarkastettavaksi. Kun vakaat muutokset
 
 ## Julkaisuja
 
-`master` on vakaa ja `dev` on integraatio. Pysy nykyisessä haaratoimistossasi, ellei sivukonttorin muutoksille ole lupaa. Käytä perinteisiä sitoumuksia. Onnistunut CI `master`:ssä käyttää release-itiä version määrittämiseen, metatietojen ja muutoslokin päivittämiseen, tunnisteen luomiseen ja resurssien julkaisemiseen. Älä kosketa julkaisuversioita tai -tageja manuaalisesti. Vain dokumentaatiota koskevat sitoumukset eivät vaadi pelin julkaisua.
+`master` on vakaa ja `dev` on integraatio. Pysy nykyisessä haaratoimistossasi, ellei sivukonttorin muutoksille ole lupaa. Käytä Conventional Commits. Onnistunut CI `master`:ssä käyttää release-itiä version määrittämiseen, metatietojen ja muutoslokin päivittämiseen, tunnisteen luomiseen ja resurssien julkaisemiseen. Älä kosketa julkaisuversioita tai -tageja manuaalisesti. Vain dokumentaatiota koskevat sitoumukset eivät vaadi pelin julkaisua.
 
-Katso [arkiston ohjeet](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) ja [sisältöohjeet](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+Katso [arkiston ohjeet](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) ja [toimitusohjeet](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
 <!-- documentation-tooling:start -->
 

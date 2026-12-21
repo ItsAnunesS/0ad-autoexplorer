@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/header.svg?v=fdc7bcd2a3ee" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/download.svg" width="180" alt="Скачать"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/guide.svg" width="180" alt="Прочитать руководство"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/issues.svg" width="180" alt="Сообщить о проблеме"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/contribute.svg" width="180" alt="Внести вклад"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/download.svg?v=3d971bb39640" width="180" alt="Скачать"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/guide.svg?v=db1f2cd13849" width="180" alt="Прочитать руководство"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/issues.svg?v=a40a0211d8a9" width="180" alt="Сообщить о проблеме"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/contribute.svg?v=7e390938b040" width="180" alt="Внести вклад"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ru.svg" width="34" height="26" alt="Русский" title="Русский"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Языки">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Первоначальный автоматический перевод. Обзор со стороны свободно говорящих ораторов по-прежнему необходим.
-
 # Устранение неполадок
 
 ## Отсутствует кнопка АВТО
 
-После основной игры убедитесь, что Auto Explorer включен, перезапустите игру и выберите принадлежащую ей кавалерию. Конные торговцы и некавалерия исключены. При смешанном выборе команда отображается при наличии подходящей кавалерии. Значок может быть переведен на язык вашей игры.
+Убедитесь, что Auto Explorer включен после основной игры, перезапустите игру и выберите принадлежащую ей кавалерию или корабль-разведчик. Другие корабли, конные торговцы и некавалерийские сухопутные подразделения исключены. При смешанном выборе команда отображается при наличии подходящих разведчиков. Значок может быть переведен на язык вашей игры.
 
 ## Несовместимый или отсутствующий мод
 
@@ -26,7 +24,7 @@
 
 ## Разведчик приостанавливает или останавливается
 
-Отряд может ждать перегруппировки, заблокированного участника или маршрута. Ручной приказ отменяет исследование для его получателей. Полное исследование или отсутствие доступных направлений могут остановить это. Воды и изолированные территории не пересекаются. Ожидаемое поведение см. в разделе [Использование](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru).
+Отряд может ждать перегруппировки, заблокированного участника или маршрута. Ручной заказ отменяет исследование для его получателей. Полное исследование или отсутствие доступных направлений могут остановить это. Кавалерия не может пересекать воду. Кораблям-разведчикам требуется достаточно глубокая вода с разведанным запасом вблизи их целей, и они не могут пересекать сушу между несвязанными морями или озерами. Военно-морской отряд также может дождаться более медленного члена. Ожидаемое поведение см. в разделе [Использование](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru).
 
 Если исследование неоднократно прекращается, несмотря на доступную неисследованную землю и отсутствие ручных команд, сообщите о карте, версиях игры и модов, выбранных юнитах, этапах воспроизведения и соответствующих журналах. Не думайте, что каждая остановка имеет одну и ту же причину.
 
@@ -40,4 +38,4 @@
 
 ## Журналы и поддержка
 
-В стандартном профиле Linux Flatpak журналы обычно находятся под `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Пользовательские пути могут отличаться. Просмотрите журналы, прежде чем делиться ими, и удалите личные данные. Используйте [шаблоны проблем](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) для воспроизводимых отчетов.
+В стандартном профиле Linux Flatpak журналы обычно находятся под номером `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Пользовательские пути могут отличаться. Просмотрите журналы, прежде чем делиться ими, и удалите личные данные. Используйте [шаблоны проблем](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) для воспроизводимых отчетов.

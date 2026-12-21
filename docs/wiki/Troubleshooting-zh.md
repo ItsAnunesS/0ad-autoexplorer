@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/header.svg?v=3a125a69ab33" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/download.svg" width="180" alt="下载"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/guide.svg" width="180" alt="阅读指南"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/issues.svg" width="180" alt="报告问题"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/contribute.svg" width="180" alt="贡献"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/download.svg?v=b570aa88400f" width="180" alt="下载"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/guide.svg?v=9c57c622bbbb" width="180" alt="阅读指南"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/issues.svg?v=e34010fa4be4" width="180" alt="报告问题"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/contribute.svg?v=ef4c4bac21c0" width="180" alt="贡献"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cn.svg" width="34" height="26" alt="简体中文" title="简体中文"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="语言">🌐</a></p>
 
 <!-- presentation:end -->
 
-> 初始自动翻译。仍然需要流利的演讲者进行审阅。
-
 # 故障排除
 
 ## 缺少 自动 按钮
 
-在基础游戏后检查 Auto Explorer 是否已启用，重新启动并选择拥有的骑兵。骑马商人和非骑兵被排除在外。当符合条件的骑兵出现时，混合选择会显示命令。徽章可能会被翻译成您的游戏语言。
+检查基础游戏后 Auto Explorer 是否已启用，重新启动，然后选择拥有的骑兵或侦察船。其他船只、贸易商和非骑兵陆地单位不包括在内。当符合条件的侦察兵出现时，混合选择会显示命令。徽章可能会被翻译成您的游戏语言。
 
 ## 不兼容或缺少模组
 
@@ -26,7 +24,7 @@
 
 ## 侦察兵暂停或停止
 
-小队可以等待重新组合、阻塞的成员或路线。手动命令会取消其接收者的探索。全面探索或缺乏可到达的目的地可能会阻止它。不穿越水域和孤立区域。有关预期行为，请参阅[用法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh)。
+小队可以等待重新组合、阻塞的成员或路线。手动订单会取消其接收者的探索。全面探索或缺乏可到达的目的地可能会阻止它。骑兵不能渡水。侦察船需要足够深的水，并在目标附近有探索的边缘，并且不能穿越不相连的海洋或湖泊之间的陆地。海军小队也可能会等待速度较慢的成员。有关预期行为，请参阅[用法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-zh)。
 
 如果尽管可进入的未探索土地且没有手动命令，但探索反复停止，请报告地图、游戏和模组版本、选定的单位、复制步骤和相关日志。不要假设每次停止都有相同的原因。
 

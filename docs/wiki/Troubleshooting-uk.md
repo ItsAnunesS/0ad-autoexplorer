@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/header.svg?v=3a40e0e383c7" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/download.svg" width="180" alt="Завантажити"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/guide.svg" width="180" alt="Прочитайте посібник"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/issues.svg" width="180" alt="Повідомити про проблему"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/contribute.svg" width="180" alt="Внести свій внесок"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/download.svg?v=154037bfd18b" width="180" alt="Завантажити"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/guide.svg?v=e1baf9aaba83" width="180" alt="Прочитайте посібник"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/issues.svg?v=05edc1ee8a86" width="180" alt="Повідомити про проблему"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/contribute.svg?v=662b9541ea0b" width="180" alt="Внести свій внесок"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ua.svg" width="34" height="26" alt="Українська" title="Українська"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Мови">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Початковий автоматизований переклад. Ще потрібен огляд вільномовцями.
-
 # Усунення несправностей
 
 ## Відсутня кнопка АВТО
 
-Переконайтеся, що Auto Explorer увімкнено після базової гри, перезапустіть і виберіть кавалерію. Кінні торговці та некавалерія виключені. Змішаний вибір відображає команду, коли присутня відповідна кавалерія. Значок може бути перекладено вашою мовою гри.
+Переконайтеся, що Auto Explorer увімкнено після базової гри, перезапустіть і виберіть кавалерію чи корабель розвідника. Інші кораблі, кінні торговці та некавалерійські сухопутні підрозділи виключені. Змішаний вибір відображає команду, коли присутні відповідні розвідники. Значок може бути перекладено вашою мовою гри.
 
 ## Несумісний або відсутній мод
 
@@ -26,7 +24,7 @@
 
 ## Scout робить паузу або зупинку
 
-Загін може чекати перегрупування, заблокованого учасника або маршруту. Ручний наказ скасовує дослідження для своїх одержувачів. Повне дослідження або відсутність доступних напрямків може зупинити це. Водні та ізольовані території не проходять. Див. [Використання](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk) для очікуваної поведінки.
+Загін може чекати перегрупування, заблокованого учасника або маршруту. Ручне замовлення скасовує дослідження для своїх одержувачів. Повне дослідження або відсутність доступних напрямків може зупинити це. Кавалерія не може переплисти воду. Розвідувальним кораблям потрібна досить глибока вода з дослідженою маржею поблизу їхніх цілей, і вони не можуть перетинати землю між відключеними морями чи озерами. Морський загін також може чекати повільнішого члена. Перегляньте [Використання](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk) для очікуваної поведінки.
 
 Якщо дослідження постійно припиняється, незважаючи на доступні недосліджені землі та відсутність ручних команд, повідомте про карту, версії гри та модифікації, вибрані одиниці, етапи відтворення та відповідні журнали. Не думайте, що кожна зупинка має одну й ту саму причину.
 

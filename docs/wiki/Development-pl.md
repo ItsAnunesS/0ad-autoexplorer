@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/header.svg?v=391f7fa47f51" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/download.svg" width="180" alt="Pobieranie"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/guide.svg" width="180" alt="Przeczytaj instrukcję"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/issues.svg" width="180" alt="Zgłoś problem"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/contribute.svg" width="180" alt="Wesprzyj"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/download.svg?v=1702f03767b3" width="180" alt="Pobieranie"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/guide.svg?v=09d65df29852" width="180" alt="Przeczytaj instrukcję"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/issues.svg?v=5e2b93fa02b3" width="180" alt="Zgłoś problem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/contribute.svg?v=3cd8ed12546e" width="180" alt="Wesprzyj"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pl.svg" width="34" height="26" alt="Polski" title="Polski"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Języki">🌐</a></p>
 
 <!-- presentation:end -->
-
-> Wstępne tłumaczenie automatyczne. Nadal potrzebna jest recenzja dokonana przez biegłych mówców.
 
 # Rozwój
 
@@ -22,14 +20,16 @@ Użyj Node.js 24 i Python 3. Preferuj Docker do powtarzalnych kontroli lokalnych
 
 | Ścieżka | Odpowiedzialność |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Widoczność poleceń, wybór kawalerii i natywne zlokalizowane podpowiedzi |
+| `mod/gui/session/zz_local_autoscout.js` | Widoczność poleceń, wybór kwalifikującej się kawalerii i statku zwiadowczego oraz natywnie zlokalizowane podpowiedzi |
 | `mod/simulation/components/zz_local_autoscout.js` | Deterministyczne routing, składy, anulowanie i zaufane zapytania o stan GUI |
 | `mod/l10n/` | Natywne katalogi i szablony gettext |
 | `updater/` | Opcjonalny zewnętrzny aktualizator programu uruchamiającego Flatpak |
 | `tests/` | Kontrole jednostek, opakowań, aktualizacji, lokalizacji i Wiki; jednorazowe sondy silnikowe |
 | `docs/wiki/` | Przejrzałem źródła stron Wiki, w tym wszystkie obsługiwane wersje lokalne |
 
-Ponownie wykorzystuj natywne interfejsy API ruchu i formacji. Zachowaj determinizm routingu, możliwość serializacji stanu i ograniczone przetwarzanie. Nie przeprowadzaj inspekcji ukrytego terenu, nie wydawaj poleceń obcym jednostkom ani nie wprowadzaj wykonania pobranego kodu hosta.
+Ponownie użyj natywnych interfejsów API ruchu. Kawaleria używa rodzimych formacji; statki korzystają z formacji zerowej i natywnego ruchu grupowego rozproszonego. Podziel mieszane selekcje na niezależne grupy lądowe i morskie. Użyj zezwolenia dla każdej klasy ruchu statku i co najmniej jednego metra wody w znanych próbkach docelowych; nigdy nie sprawdzaj ukrytych próbek z linii brzegowej. Natywne wyszukiwanie ścieżek sprawdza rzeczywiste trasy. Zachowaj jeden wspólny licznik czasu gracza i zachowaj zapisany stan kawalerii.
+
+ Zachowaj determinizm routingu, możliwość serializacji stanu i ograniczone przetwarzanie. Nie przeprowadzaj inspekcji ukrytego terenu, nie wydawaj poleceń obcym jednostkom ani nie wprowadzaj wykonania pobranego kodu hosta.
 
 ## Wymagane kontrole
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Zmiany w symulacji wymagają również prawdziwego testu 0 A.D. 0.28.0, jeśli jest on dostępny. Sondy jednorazowe nie mogą być wysyłane. Uruchom sondy lokalizacyjne podczas zmiany integracji lokalizacji natywnej. Zapisuj, co przeszło, a czego nie udało się uruchomić.
+Zmiany w symulacji wymagają również prawdziwego testu 0 A.D. 0.28.0, jeśli jest on dostępny. `tests/naval-probe.js` obsługuje trzy rzeczywiste statki zwiadowcze na `scenarios/treasure_islands`, sprawdza cele wodne, spójność, postęp eksploracji, separację od kawalerii, niezmienione rozkazy połowowe i częściowe ręczne anulowanie. Załaduj go po komponencie wykonawczym w jednorazowym trybie testowym i użyj izolowanego profilu XDG; nigdy nie instaluj sond w modzie produkcyjnym. Sondy jednorazowe nie mogą być wysyłane. Uruchom sondy lokalizacyjne podczas zmiany integracji lokalizacji natywnej. Zapisuj, co przeszło, a czego nie udało się uruchomić.
 
 ## Każda zmiana kodu
 
@@ -50,7 +50,7 @@ Główne repozytorium przechowuje źródła Wiki do przeglądu. Gdy stabilne zmi
 
 ## Wydania
 
-`master` jest stabilny, a `dev` to integracja. Pozostań w swoim obecnym oddziale, chyba że zezwolono na zmianę oddziału. Użyj konwencjonalnych zatwierdzeń. Pomyślny CI w `master` używa release-it do określenia wersji, aktualizacji metadanych i dziennika zmian, utworzenia tagu i opublikowania zasobów. Nie zmieniaj ręcznie wersji wersji ani tagów. Zatwierdzenia zawierające wyłącznie dokumentację nie wymagają wydania gry.
+`master` jest stabilny, a `dev` to integracja. Pozostań w swoim obecnym oddziale, chyba że zezwolono na zmianę oddziału. Użyj Conventional Commits. Pomyślny CI w `master` używa release-it do określenia wersji, aktualizacji metadanych i dziennika zmian, utworzenia tagu i opublikowania zasobów. Nie zmieniaj ręcznie wersji wersji ani tagów. Zatwierdzenia zawierające wyłącznie dokumentację nie wymagają wydania gry.
 
 Zobacz [instrukcje repozytorium](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) i [wytyczne dotyczące wkładu](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

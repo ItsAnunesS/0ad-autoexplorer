@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/header.svg?v=5450b82343af" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg" width="180" alt="İndir"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg" width="180" alt="Kılavuzu okuyun"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg" width="180" alt="Bir sorun bildirin"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg" width="180" alt="Katkıda Bulunun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg?v=36fcd33f28d2" width="180" alt="İndir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg?v=45c9d31b3739" width="180" alt="Kılavuzu okuyun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg?v=f6d6c79a1213" width="180" alt="Bir sorun bildirin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg?v=2d7d7dd87ce2" width="180" alt="Katkıda Bulunun"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tr.svg" width="34" height="26" alt="Türkçe" title="Türkçe"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Diller">🌐</a></p>
 
 <!-- presentation:end -->
 
-> İlk otomatik çeviri. Akıcı konuşmacıların incelemesine hala ihtiyaç vardır.
-
 # Geliştirme
 
-Node.js 24 ve Python 3'yi kullanın. Tekrarlanabilir yerel kontroller için Docker'yi tercih edin. Modun npm çalışma zamanı bağımlılığı yoktur; sürüm araçları sabitlenmiş geliştirme bağımlılıklarıdır.
+Node.js 24 ve Python 3'ü kullanın. Tekrarlanabilir yerel kontroller için Docker'ı tercih edin. Modun npm çalışma zamanı bağımlılığı yoktur; sürüm araçları sabitlenmiş geliştirme bağımlılıklarıdır.
 
 ## Mimarlık
 
 | Yol | Sorumluluk |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Komut görünürlüğü, süvari seçimi ve yerel yerelleştirilmiş araç ipuçları |
+| `mod/gui/session/zz_local_autoscout.js` | Komut görünürlüğü, uygun süvari ve Keşif Gemisi seçimi ve yerel yerelleştirilmiş araç ipuçları |
 | `mod/simulation/components/zz_local_autoscout.js` | Deterministik yönlendirme, ekipler, iptal ve güvenilir GUI durumu sorguları |
 | `mod/l10n/` | Yerel gettext katalogları ve şablonu |
 | `updater/` | İsteğe bağlı harici Flatpak başlatıcı güncelleyici |
 | `tests/` | Birim, paketleme, güncelleyici, yerelleştirme ve Wiki kontrolleri; tek kullanımlık motor sondaları |
 | `docs/wiki/` | Desteklenen tüm yerel sürümler de dahil olmak üzere Wiki sayfası kaynakları incelendi |
 
-Yerel hareket ve oluşum API'lerini yeniden kullanın. Yönlendirmeyi belirleyici, durum serileştirilebilir ve işlemeyi sınırlı tutun. Gizli araziyi incelemeyin, yabancı birimlere komut vermeyin veya indirilen ana bilgisayar kodunun çalıştırılmasını gerçekleştirmeyin.
+Yerel hareket API'lerini yeniden kullanın. Süvariler yerel oluşumları kullanır; gemiler sıfır oluşumunu ve yerel dağıtılmış grup hareketini kullanır. Karma seçimleri bağımsız kara ve deniz gruplarına ayırın. Bilinen varış yeri numunelerinde her gemi hareket sınıfı iznini ve en az bir metre su kullanın; Gizli kıyı şeridi örneklerini asla incelemeyin. Yerel yol bulma gerçek rotaları doğrular. Paylaşılan bir oyuncu zamanlayıcısını tutun ve kayıtlı süvari durumunu koruyun.
+
+ Yönlendirmeyi belirleyici, durum serileştirilebilir ve işlemeyi sınırlı tutun. Gizli araziyi incelemeyin, yabancı birimlere komut vermeyin veya indirilen ana bilgisayar kodunun çalıştırılmasını gerçekleştirmeyin.
 
 ## Gerekli kontroller
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Simülasyon değişiklikleri aynı zamanda mevcut olduğunda gerçek bir 0 A.D. 0.28.0 testine de ihtiyaç duyar. Tek kullanımlık problar gönderilmemelidir. Yerel yerelleştirme entegrasyonunu değiştirirken yerelleştirme araştırmalarını çalıştırın. Neyin geçtiğini ve nelerin koşamadığını kaydedin.
+Simülasyon değişiklikleri aynı zamanda mümkün olduğunda gerçek bir 0 A.D. 0.28.0 testine de ihtiyaç duyar. `tests/naval-probe.js`, `scenarios/treasure_islands` üzerinde üç gerçek Keşif Gemisi çalıştırır, su hedeflerini, uyumu, keşif ilerlemesini, süvarilerden ayrılmayı, değiştirilmemiş balıkçılık emirlerini ve kısmi manuel iptali kontrol eder. Çalışma zamanı bileşeninden sonra tek kullanımlık bir test moduna yükleyin ve yalıtılmış bir XDG profili kullanın; Probları asla üretim moduna takmayın. Tek kullanımlık problar gönderilmemelidir. Yerel yerelleştirme entegrasyonunu değiştirirken yerelleştirme araştırmalarını çalıştırın. Neyin geçtiğini ve nelerin koşamadığını kaydedin.
 
 ## Her kod değişikliği
 
@@ -50,7 +50,7 @@ Ana depo, Wiki kaynaklarını incelenmek üzere saklar. Kararlı değişiklikler
 
 ## Sürümler
 
-`master` kararlıdır ve `dev` entegrasyondur. Şube değişikliğine izin verilmediği sürece mevcut şubenizde kalın. Geleneksel Taahhütleri kullanın. `master` üzerinde başarılı CI, sürümü belirlemek, meta verileri ve değişiklik günlüğünü güncellemek, bir etiket oluşturmak ve varlıkları yayınlamak için yayın-it'i kullanır. Sürüm sürümlerini veya etiketleri manuel olarak öne çıkarmayın. Yalnızca belgelere dayalı taahhütler, oyunun yayınlanmasını gerektirmez.
+`master` kararlıdır ve `dev` entegrasyondur. Şube değişikliğine izin verilmediği sürece mevcut şubenizde kalın. Conventional Commits'yi kullanın. `master` üzerinde başarılı CI, sürümü belirlemek, meta verileri ve değişiklik günlüğünü güncellemek, bir etiket oluşturmak ve varlıkları yayınlamak için yayın-it'i kullanır. Sürüm sürümlerini veya etiketleri manuel olarak öne çıkarmayın. Yalnızca belgelere dayalı taahhütler, oyunun yayınlanmasını gerektirmez.
 
 Bkz. [depo talimatları](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) ve [katkı yönergeleri](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

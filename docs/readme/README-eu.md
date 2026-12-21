@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/hero.svg?v=a3c41b381d93" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/download.svg" width="180" alt="Deskargatu"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/guide.svg" width="180" alt="Irakurri gida"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/issues.svg" width="180" alt="Eman arazo bat"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/contribute.svg" width="180" alt="Egin ekarpena"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/download.svg?v=31e30a4113a9" width="180" alt="Deskargatu"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/guide.svg?v=f227778f7f18" width="180" alt="Irakurri gida"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/issues.svg?v=89819d315e9d" width="180" alt="Eman arazo bat"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/contribute.svg?v=06adfcb70436" width="180" alt="Egin ekarpena"></a>
 </p>
 
 <details><summary>🌐 Hizkuntzak</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/scout.svg" width="270" alt="Scout bat"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/squad.svg" width="270" alt="Mugitu elkarrekin"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/control.svg" width="270" alt="Kontrola izaten jarraitzen duzu"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/scout.svg?v=06ea9b7e4a29" width="270" alt="Scout bat"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/squad.svg?v=b2fe83123c49" width="270" alt="Mugitu elkarrekin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/control.svg?v=f88004c6638c" width="270" alt="Kontrola izaten jarraitzen duzu"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer-k esplorazio automatikoa gehitzen du jabetzako zalditeriarentzat **0 A.D. 0.28.0**-n. Bidali zalditeria-unitate bat bilatzera edo bidali hainbat elkarrekin talde gisa. Komunitate mod independente bat da, MIT lizentziapean.
+Auto Explorer-k esplorazio automatikoa gehitzen du **0 A.D. 0.28.0**-n jabegoko zalditeria eta Scout ontzietarako. Bidali esploratzaile bat edo hautatu hainbat elkarrekin arakatzeko. Komunitate independentearen mod honek MITren lizentzia du.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,32 +63,32 @@ Auto Explorer-k esplorazio automatikoa gehitzen du jabetzako zalditeriarentzat *
 2. Ireki 0 A.D.-rekin paketea instalatzeko.
 3. Mod kudeatzailean, gaitu **0 A.D. Empires Ascendant** eta gero **Auto Explorer**.
 4. Gorde konfigurazioa eta berrabiarazi jokoa.
-5. Hasi jokalari bakarreko partida bat, hautatu zure zalditeria eta bilatu **AUTO** komandoa. Etiketak eta tresna-informazioa jokoaren hizkuntzari jarraitzen diote.
+5. Hasi jokalari bakarreko partida bat, hautatu jabetzako zalditeria edo Scout-ontzi bat eta bilatu **AUTO** komandoa. Etiketak eta tresna-informazioa jokoaren hizkuntzari jarraitzen diote.
 
 ## Komandoak zer egiten duen
 
 | Hautaketa | Emaitza |
 | --- | --- |
-| Jabetzako zalditeria unitate bat | independentean arakatzen du. |
-| Jabetzako hainbat zalditeria-unitate | Mugitu elkarrekin eta elkartu. |
-| Zalditeria beste unitate batzuekin | Zalditeria bakarrik esploratzen du; gainerako komandoak osorik mantentzen dira. |
-| Muntatutako merkatariak edo atzerriko unitateak | Ezin da esplorazioa aktibatu. |
+| Jabetzako zalditeria-unitate edo Scout-ontzi bat | independentean arakatzen du. |
+| Zenbait zalditeria-unitate edo Scout-ontzien jabe ziren | Mugitu elkarrekin eta elkartu. |
+| Beste unitate batzuekin eskaut hautagarriak | Lehorreko eta itsas armadako taldeek banan-banan arakatzen dute; beste unitate batzuek beren zereginak mantentzen dituzte. |
+| Merkatariak, arrantza-ontziak, beste gerra-ontzi batzuk edo atzerriko unitateak | Ezin da esplorazioa aktibatu. |
 
 ## Portaera eta mugak
 
-Jabetzako zalditeria bakarrik arakatu dezake. Salbuetsita daude muntatutako merkatariak. Hautapen mistoek zalditeria bakarrik bidaltzen dute; beste unitate batzuek beren aginduak mantentzen dituzte. Aktibazio bateko kideak elkarrekin mugitzen dira eta beharrezkoa denean berriro biltzen dira. Eskuzko eskaerek esplorazioa bertan behera uzten dute jasotzen dituzten unitateentzat soilik.
+`Ship` eta `ScoutShip` klaseak dituzten zalditeria eta ontziak soilik arakatu ditzakete. Salbuesten dira mendiko merkatariak, arrantza-ontziak, merkataritza-ontziak, beste gerra-ontzi batzuk eta atzerriko unitateak. Hautapen mistoek lehorreko eta itsas armadako talde bereiziak sortzen dituzte eta hautaezinak diren unitateak uzten dituzte lehendik dauden zereginetan. Eskuzko komandoek esplorazioa bertan behera uzten dute hartzaileek soilik.
 
-Esplorazioak dagoeneko esploratutako lur-mugak jarraitzen ditu ezkutuko informazioa agerian utzi gabe. Urak, eskuraezinak diren lurrak eta etsaien jarduerak esplorazio osoa eragotzi dezakete. Jokalari anitzekoa ez da balioztatu; parte-hartzaileek simulazio-modu bera beharko lukete.
+Lurreko taldeek jokoaren zutabe itxien eraketa erabiltzen dute. Itsas kuadrillek helmugak partekatzen dituzte bertako ontzien mugimenduaren bidez eta itxaron edo elkartu elkarrekin egoteko. Esploratzaileek dagoeneko esploratutako lur-mugak jarraitzen dituzte ezkutuko informazioa agerian utzi gabe. Itsasontziek gutxienez metro bateko sakonera dute ura aztertzen duten itsasertzeko marjinarekin, itsasoak, ibaiak eta lakuak barne. Native pathfinding ibilbideak eta oztopoak kudeatzen ditu; blokeatutako helmugak berriro saiatzen dira. Jokalari anitzekoak baliorik gabe jarraitzen du eta bat datozen modak behar ditu.
 
 ## Dokumentazioa
 
 | Dokumentazioa | Xedea |
 | --- | --- |
-| [Instalazioa](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-eu) | instalatu mod eta bere menpekotasunak gaitu. |
-| [Erabilera](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu) | arakatu bakarrik, erabili esku-taldeak eta berrekin eskuzko kontrolari. |
-| [Eguneratze automatikoak](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-eu) | aukerakoa Linux Flatpak abiarazlearen integrazioa. |
+| [Instalazioa](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-eu) | instalatu mod eta gaitu bere menpekotasunak. |
+| [Erabilera](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-eu) | arakatu bakarrik, erabili kuadrillak eta berrekin eskuzko kontrolari. |
+| [Eguneratze automatikoak](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-eu) | aukerako Linux Flatpak abiarazlearen integrazioa. |
 | [Arazoak konpontzea](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-eu) | komandoak falta dira, mod bateraezinak eta esplorazioa eten. |
-| [Lokalizazioa](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-eu) | jokoen itzulpenak eta itzulitako Wiki orriak. |
+| [Kokapena](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-eu) | jokoen itzulpenak eta itzulitako Wiki orrialdeak. |
 | [Garapena](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-eu) | arkitektura, probak, ekarpenak eta oharra. |
 
 ## Eguneratze automatikoak
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Garapena
 
-Erabili Node.js 24 eta Python 3. Nahiago Docker tokiko egiaztapen erreproduzigarriak egiteko. Modak ez du npm exekuzio-denboraren menpekotasunik; kaleratzeko tresnak garapen-menpekotasun ainguratuak dira.
+Erabili Node.js 24 eta Python 3. Hobestu Docker tokiko egiaztapen erreproduzigarriak egiteko. Modak ez du npm exekuzio-denboraren menpekotasunik; kaleratzeko tresnak garapen-menpekotasun ainguratuak dira.
 
 ```sh
 npm ci --ignore-scripts

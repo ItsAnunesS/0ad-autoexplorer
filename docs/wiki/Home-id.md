@@ -1,28 +1,26 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/hero.svg?v=1e9422ef1f09" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg" width="180" alt="Unduh"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg" width="180" alt="Baca panduannya"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg" width="180" alt="Laporkan masalah"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg" width="180" alt="Berkontribusi"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg?v=282073d54773" width="180" alt="Unduh"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg?v=59e49f96ae65" width="180" alt="Baca panduannya"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg?v=7188f003dfab" width="180" alt="Laporkan masalah"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg?v=fa194e53151f" width="180" alt="Berkontribusi"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/id.svg" width="34" height="26" alt="Bahasa Indonesia" title="Bahasa Indonesia"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Bahasa">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/scout.svg" width="270" alt="Satu pramuka"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/squad.svg" width="270" alt="Bergerak bersama"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/control.svg" width="270" alt="Anda tetap memegang kendali"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/scout.svg?v=5a50b66971a0" width="270" alt="Satu pramuka"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/squad.svg?v=7b081d8a2e3c" width="270" alt="Bergerak bersama"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/control.svg?v=ef55d082d2c7" width="270" alt="Anda tetap memegang kendali"></a>
 </p>
 
 <!-- presentation:end -->
 
-> Terjemahan otomatis awal. Review oleh pembicara yang fasih tetap diperlukan.
+# Wiki Auto Explorer
 
-# Auto Explorer Wiki
-
-Auto Explorer menambahkan eksplorasi otomatis untuk kavaleri yang dimiliki di **0 A.D. 0.28.0**. Kirim satu unit kavaleri untuk mengintai atau kirim beberapa unit bersama-sama sebagai satu regu. Ini adalah mod komunitas independen, berlisensi MIT.
+Auto Explorer menambahkan eksplorasi otomatis untuk kapal kavaleri dan Pramuka milik di **0 A.D. 0.28.0**. Kirim satu pramuka atau pilih beberapa untuk dijelajahi bersama. Mod komunitas independen ini dilisensikan di bawah MIT.
 
 ## Mulai di sini
 
@@ -31,19 +29,19 @@ Auto Explorer menambahkan eksplorasi otomatis untuk kavaleri yang dimiliki di **
 | [Instalasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-id) | instal mod dan aktifkan dependensinya. |
 | [Penggunaan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id) | jelajahi sendiri, gunakan regu, dan lanjutkan kontrol manual. |
 | [Pembaruan otomatis](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-id) | integrasi peluncur Linux Flatpak opsional. |
-| [Pemecahan Masalah](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-id) | perintah hilang, mod tidak kompatibel, dan eksplorasi terhenti. |
-| [Lokalisasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-id) | terjemahan game dan halaman Wiki yang diterjemahkan. |
+| [Pemecahan Masalah](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-id) | perintah hilang, mod tidak kompatibel, dan eksplorasi terputus. |
+| [Lokalisasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-id) | terjemahan permainan dan halaman Wiki yang diterjemahkan. |
 | [Pengembangan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id) | arsitektur, pengujian, kontribusi, dan rilis. |
 
 ## Perilaku yang didukung
 
-Hanya kavaleri yang dimiliki yang dapat menjelajah. Pedagang berkuda tidak termasuk. Pilihan campuran hanya mengirim kavaleri; unit lain menjaga pesanan mereka. Anggota dari satu aktivasi bergerak bersama dan berkumpul kembali bila diperlukan. Pesanan manual membatalkan eksplorasi hanya untuk unit yang menerimanya.
+Hanya kavaleri dan kapal milik dengan kelas `Ship` dan `ScoutShip` yang dapat menjelajah. Pedagang berkuda, kapal penangkap ikan, kapal dagang, kapal perang lainnya, dan unit asing tidak termasuk. Seleksi campuran menciptakan regu darat dan angkatan laut yang terpisah dan membiarkan unit yang tidak memenuhi syarat menjalankan tugas mereka saat ini. Perintah manual membatalkan eksplorasi hanya untuk penerimanya.
 
-Eksplorasi mengikuti batas-batas medan yang sudah dieksplorasi tanpa mengungkap informasi tersembunyi. Air, medan yang tidak dapat diakses, dan aktivitas musuh dapat menghalangi eksplorasi sepenuhnya. Multipemain belum divalidasi; peserta akan membutuhkan mod simulasi yang sama.
+Pasukan darat menggunakan formasi kolom tertutup dalam permainan. Pasukan angkatan laut berbagi tujuan melalui pergerakan kapal asli dan menunggu atau berkumpul kembali untuk tetap bersama. Pramuka mengikuti batas medan yang sudah dijelajahi tanpa mengungkapkan informasi tersembunyi. Kapal menargetkan perairan dengan kedalaman setidaknya satu meter dengan batas garis pantai yang telah dieksplorasi, termasuk laut, sungai, dan danau yang dapat diakses. Pencarian jalan asli menangani rute dan hambatan; tujuan yang diblokir dicoba lagi. Multipemain tetap tidak divalidasi dan memerlukan mod yang cocok.
 
 ## Bahasa dokumentasi
 
-Bahasa Inggris adalah dokumentasi default dan kanonik. Pemilih bahasa menyediakan tujuh topik dokumentasi yang sama dalam bahasa Inggris AS dan 27 terjemahan lokal yang didukung oleh mod, termasuk bahasa Inggris British. Edisi Wiki menggunakan daftar lokal di `docs/wiki-locales.json`, diperiksa berdasarkan katalog mod sebenarnya. Halaman tidak berpindah secara otomatis berdasarkan GitHub atau bahasa game Anda.
+Bahasa Inggris adalah dokumentasi default dan kanonik. Pemilih bahasa menyediakan tujuh topik dokumentasi yang sama dalam bahasa Inggris AS dan 27 terjemahan lokal yang didukung oleh mod, termasuk bahasa Inggris British. Edisi Wiki menggunakan daftar lokal di `docs/wiki-locales.json`, diperiksa berdasarkan katalog mod sebenarnya. Halaman tidak otomatis berpindah berdasarkan GitHub atau bahasa game Anda.
 
 Edisi terjemahan baru diproduksi dengan terjemahan otomatis dan perlu ditinjau oleh pembicara yang fasih. Pemeriksaan cakupan dan navigasi tidak membuktikan keakuratan linguistik.
 

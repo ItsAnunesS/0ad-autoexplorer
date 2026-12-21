@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/header.svg?v=c71d1aaf60f7" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/download.svg" width="180" alt="ダウンロード"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/guide.svg" width="180" alt="ガイドを読む"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/issues.svg" width="180" alt="問題を報告"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/contribute.svg" width="180" alt="開発に参加"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/download.svg?v=7e83958140a8" width="180" alt="ダウンロード"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/guide.svg?v=2631a6468143" width="180" alt="ガイドを読む"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/issues.svg?v=2d100cff9d64" width="180" alt="問題を報告"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/contribute.svg?v=08f35e835009" width="180" alt="開発に参加"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/jp.svg" width="34" height="26" alt="日本語" title="日本語"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="言語">🌐</a></p>
 
 <!-- presentation:end -->
 
-> 初期の自動翻訳。流暢な話者によるレビューが依然として必要です。
-
 # トラブルシューティング
 
 ## 自動 ボタンがありません
 
-基本ゲーム後に Auto Explorer が有効になっていることを確認し、再起動し、所有する騎兵を選択します。騎馬商人および非騎兵は除外されます。混合選択では、適格な騎兵が存在する場合にコマンドが表示されます。バッジはゲーム言語に翻訳される場合があります。
+基本ゲーム後に Auto Explorer が有効になっていることを確認し、再起動して、所有する騎兵または偵察船を選択します。他の船、騎馬商人、および騎兵以外の陸上ユニットは除外されます。混合選択では、適格なスカウトが存在する場合にコマンドが表示されます。バッジはゲーム言語に翻訳される場合があります。
 
 ## 互換性がないか、MOD が見つかりません
 
@@ -26,13 +24,13 @@
 
 ## スカウトが一時停止または停止する
 
-分隊は、再編成、ブロックされたメンバー、またはルートを待つことができます。手動命令では、受信者の探索がキャンセルされます。完全に探索したり、アクセスできる目的地が不足したりすると、それが阻止される可能性があります。水域や孤立した地域は通過しません。予想される動作については、[使用法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja) を参照してください。
+分隊は、再編成、ブロックされたメンバー、またはルートを待つことができます。手動注文では、受信者の探索がキャンセルされます。完全に探索したり、アクセスできる目的地が不足したりすると、それが阻止される可能性があります。騎兵は水を渡ることができません。偵察船は、ターゲットの近くに十分な深さのマージンを探索する必要があり、分断された海や湖の間の陸地を横切ることはできません。海軍分隊は、より遅いメンバーを待つこともあります。予想される動作については、[使用法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja) を参照してください。
 
 未開の土地にアクセスでき、手動コマンドがないにもかかわらず、探索が繰り返し停止する場合は、マップ、ゲームと MOD のバージョン、選択したユニット、再現手順、および関連するログを報告してください。すべての停止に同じ原因があるとは考えないでください。
 
 ## アップデーターはリリースをスキップします
 
-保存後にゲームを閉じて、`--check` または `--update` を実行します。接続とゲームの互換性を確認します。 v0.2.0 ホスト アップデーターは、翻訳カタログを受け入れる前に手動で再インストールする必要があります。失敗したアップデートでは、インストールされた MOD が保持されます。 [自動更新](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ja) を参照してください。
+保存後にゲームを閉じて、`--check` または `--update` を実行します。接続とゲームの互換性を確認します。 v0.2.0 ホスト アップデーターは、翻訳カタログを受け入れる前に手動で再インストールする必要があります。失敗したアップデートでは、インストールされた MOD が保持されます。 [自動更新](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ja)を参照してください。
 
 ## マウスの位置またはグラフィックスの問題
 

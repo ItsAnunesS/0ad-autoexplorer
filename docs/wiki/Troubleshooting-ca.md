@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/header.svg?v=41291a81a72c" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg" width="180" alt="Descarregar"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg" width="180" alt="Llegiu la guia"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg" width="180" alt="Informa d&#x27;un problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg" width="180" alt="Contribueix"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg?v=e831eae00f8c" width="180" alt="Descarregar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg?v=2bee14cbb124" width="180" alt="Llegiu la guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg?v=c5c685eb0bcf" width="180" alt="Informa d&#x27;un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg?v=452924283511" width="180" alt="Contribueix"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ct.svg" width="34" height="26" alt="Català" title="Català"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Idiomes">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Traducció automàtica inicial. Encara es necessita una revisió per part de parlants fluids.
-
 # Resolució de problemes
 
 ## Falta el botó AUTO
 
-Comproveu que Auto Explorer estigui habilitat després del joc base, reinicieu i seleccioneu la cavalleria de propietat. Queden exclosos els comerciants a cavall i els que no siguin de cavalleria. Les seleccions mixtes mostren l'ordre quan hi ha cavalleria elegible. La insígnia es pot traduir a l'idioma del vostre joc.
+Comproveu que Auto Explorer estigui habilitat després del joc base, reinicieu i seleccioneu la cavalleria de propietat o un vaixell d'escolta. Queden exclosos altres vaixells, comerciants muntats i unitats terrestres que no siguin de cavalleria. Les seleccions mixtes mostren l'ordre quan hi ha exploradors elegibles. La insígnia es pot traduir a l'idioma del vostre joc.
 
 ## Mod incompatible o que falta
 
@@ -26,7 +24,7 @@ Utilitzeu 0 A.D. 0.28.0. Activa el joc base i Auto Explorer junts. Per a instal�
 
 ## L'escolta s'atura o s'atura
 
-Un equip pot esperar un reagrupament, un membre bloquejat o una ruta. Una comanda manual cancel·la l'exploració per als seus destinataris. L'exploració completa o la manca de destinacions accessibles poden aturar-ho. No es travessa l'aigua i les zones aïllades. Vegeu [Ús](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca) per al comportament esperat.
+Un equip pot esperar un reagrupament, un membre bloquejat o una ruta. Una comanda manual cancel·la l'exploració per als seus destinataris. L'exploració completa o la manca de destinacions accessibles poden aturar-ho. La cavalleria no pot creuar l'aigua. Els vaixells escoltes necessiten aigües prou profundes amb un marge explorat a prop dels seus objectius i no poden creuar terra entre mars o llacs desconnectats. Un equip naval també pot esperar un membre més lent. Vegeu [Ús](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca) per al comportament esperat.
 
 Si l'exploració s'atura repetidament malgrat un terreny inexplorat accessible i sense ordres manuals, informa del mapa, les versions del joc i del mod, les unitats seleccionades, els passos de reproducció i els registres rellevants. No assumeixis que totes les parades tenen la mateixa causa.
 
@@ -40,4 +38,4 @@ Aquest mod no configura l'escala de la pantalla, el mode de finestra, els contro
 
 ## Registres i suport
 
-Al perfil estàndard Linux Flatpak, els registres solen estar sota `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Els camins personalitzats poden variar. Revisa els registres abans de compartir-los i elimina les dades personals. Utilitzeu les [plantilles de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) per obtenir informes reproduïbles.
+Al perfil estàndard de Linux Flatpak, els registres solen estar sota `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Els camins personalitzats poden variar. Revisa els registres abans de compartir-los i elimina les dades personals. Utilitzeu les [plantilles de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) per obtenir informes reproduïbles.

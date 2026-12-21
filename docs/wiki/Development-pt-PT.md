@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/header.svg?v=7150f369210f" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/download.svg" width="180" alt="Descarregar"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/guide.svg" width="180" alt="Ler o guia"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/issues.svg" width="180" alt="Relatar um problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/contribute.svg" width="180" alt="Contribuir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/download.svg?v=5c3754ca04e4" width="180" alt="Descarregar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/guide.svg?v=547eda0e3a9b" width="180" alt="Ler o guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/issues.svg?v=361a47e70797" width="180" alt="Relatar um problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_PT/contribute.svg?v=671e6d7f414b" width="180" alt="Contribuir"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pt.svg" width="34" height="26" alt="Português (Portugal)" title="Português (Portugal)"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Idiomas">🌐</a></p>
@@ -14,20 +14,22 @@
 
 # Desenvolvimento
 
-Use Node.js 24 e Python 3. Prefira Docker para verificações locais reproduzíveis. O mod não tem dependências npm em execução; as ferramentas de release são dependências de desenvolvimento com versões fixadas.
+Utilize o Node.js 24 e o Python 3. Prefira o Docker para verificações locais reproduzíveis. O mod não tem dependências de tempo de execução npm; ferramentas de lançamento são dependências de desenvolvimento fixadas.
 
 ## Arquitetura
 
 | Caminho | Responsabilidade |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Visibilidade do comando, seleção de cavalaria e descrições traduzidas pelo jogo |
-| `mod/simulation/components/zz_local_autoscout.js` | Rotas determinísticas, grupos, cancelamento e consultas de estado da interface |
-| `mod/l10n/` | Catálogos gettext nativos e modelo de tradução |
-| `updater/` | Atualizador externo opcional do launcher Flatpak |
-| `tests/` | Testes unitários, de pacote, atualizador, tradução e Wiki; verificações descartáveis no motor |
-| `docs/wiki/` | Páginas revisadas da Wiki, incluindo traduções |
+| `mod/gui/session/zz_local_autoscout.js` | Visibilidade do comando, seleção de cavalaria elegível e navio de reconhecimento e dicas de ferramentas nativas localizadas |
+| `mod/simulation/components/zz_local_autoscout.js` | Encaminhamento determinístico, grupos, cancelamento e consultas de estado de GUI fiáveis ​​​​ |
+| `mod/l10n/` | Catálogos e modelos gettext nativos |
+| `updater/` | Atualizador externo opcional do iniciador Flatpak |
+| `tests/` | Verificações de unidade, embalagem, atualizador, localização e Wiki; sondas descartáveis ​​para motores |
+| `docs/wiki/` | Fontes de páginas Wiki revistas, incluindo todas as edições de localidade suportadas |
 
-Reutilize as APIs de movimento e formação do jogo. Mantenha rotas determinísticas, estado serializável e processamento limitado. Não consulte terreno oculto, não comande unidades alheias nem execute código externo descarregado.
+Reutilize as APIs de movimento nativas. A cavalaria utiliza formações nativas; os navios utilizam a formação nula e o movimento de grupo distribuído nativo. Divida as seleções mistas em grupos terrestres e navais independentes. Utilizar a autorização de classe de movimento de cada navio e pelo menos um metro de água em amostras de destino conhecidas; nunca inspecione amostras ocultas da costa. O pathfinding nativo valida rotas reais. Mantenha um cronómetro de jogador partilhado e preserve o estado salvo da cavalaria.
+
+ Mantenha o encaminhamento determinístico, serializável por estado e limitado pelo processamento. Não inspecione terrenos ocultos, emita comandos para unidades de outros jogadores ou introduza a execução de código host descarregado.
 
 ## Verificações obrigatórias
 
@@ -38,19 +40,19 @@ npm test
 npm run build
 ```
 
-Alterações de simulação também exigem teste no 0 A.D. 0.28.0 real quando disponível. As verificações descartáveis não podem ir no pacote. Teste no motor quando alterar a integração de tradução. Registre o que passou e o que não pôde ser executado.
+As alterações na simulação também necessitam de um teste 0 A.D. 0.28.0 real, quando disponível. `tests/naval-probe.js` opera três navios de reconhecimento reais em `scenarios/treasure_islands`, verifica alvos aquáticos, coesão, progresso de exploração, separação da cavalaria, ordens de pesca inalteradas e cancelamento manual parcial. Carregue-o após o componente de tempo de execução num mod de teste descartável e utilize um perfil XDG isolado; nunca instale probes no mod de produção. As sondas descartáveis ​​não devem ser enviadas. Execute sondagens de localização ao alterar a integração de localização nativa. Registe o que passou e o que não pôde ser executado.
 
-## Toda alteração de código
+## Cada alteração de código
 
-Adicione testes automatizados relevantes para o comportamento ou contrato alterado, incluindo regressões ao corrigir bugs. Atualize a documentação existente afetada e as páginas em inglês correspondentes da Wiki na mesma alteração. Atualize também as traduções dessas páginas em todos os idiomas suportados. Isso vale para mudanças internas: documente contratos, restrições ou procedimentos de verificação relevantes. A revisão precisa incluir testes, documentação existente e Wiki. O manifesto de idiomas da Wiki deve coincidir com os catálogos do jogo; os testes também conferem exemplos técnicos e navegação por idioma.
+Adicione testes automatizados significativos para o comportamento ou contrato alterado, incluindo cobertura de regressão para correções. Atualize a documentação existente afetada e as páginas Wiki em inglês relevantes na mesma alteração. Atualize também as suas contrapartes traduzidas em todas as localizações suportadas. Este requisito também se aplica a alterações internas: documente contratos, restrições ou procedimentos de verificação relevantes. A revisão do código deve incluir testes, documentação existente e atualizações da Wiki. O manifesto local da Wiki deve corresponder aos catálogos de jogos; os testes também verificam exemplos técnicos e a navegação na língua.
 
-O repositório principal guarda as fontes da Wiki para revisão. Depois que as alterações estáveis chegarem à `master`, um mantenedor publica as páginas no repositório Git separado da Wiki e confere as páginas publicadas. Alterar apenas as fontes não conclui a publicação. O procedimento está em [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+O repositório principal armazena as fontes Wiki para revisão. Assim que as alterações estáveis ​​chegam a `master`, um mantenedor publica estas páginas no repositório Git separado da Wiki e verifica as páginas ativas. Não trate as edições apenas da fonte como uma publicação Wiki completa. O procedimento de publicação está em [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
-## Releases
+## Lançamentos
 
-A `master` é estável e a `dev` é de integração. Permaneça na branch atual sem autorização para trocá-la. Use Conventional Commits. O CI bem-sucedido na `master` usa release-it para determinar a versão, atualizar metadados e changelog, criar uma tag e publicar os ficheiros. Não altere versões ou tags manualmente. Commits somente de documentação não exigem uma release do jogo.
+`master` é estável e `dev` é integração. Permaneça na sua filial atual, a menos que sejam autorizadas alterações de filial. Utilize Conventional Commits. CI bem-sucedido em `master` utiliza release-it para determinar a versão, atualizar metadados e changelog, criar uma etiqueta e publicar ativos. Não altere manualmente as versões ou as tags de lançamento. Os commits apenas de documentação não requerem o lançamento do jogo.
 
-Veja as [instruções do repositório](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e as [diretrizes de contribuição](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+Consulte [instruções do repositório](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e [orientações de contribuição](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
 <!-- documentation-tooling:start -->
 

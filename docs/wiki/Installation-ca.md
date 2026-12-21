@@ -1,18 +1,16 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/header.svg?v=41291a81a72c" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg" width="180" alt="Descarregar"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg" width="180" alt="Llegiu la guia"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg" width="180" alt="Informa d&#x27;un problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg" width="180" alt="Contribueix"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg?v=e831eae00f8c" width="180" alt="Descarregar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg?v=2bee14cbb124" width="180" alt="Llegiu la guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg?v=c5c685eb0bcf" width="180" alt="Informa d&#x27;un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg?v=452924283511" width="180" alt="Contribueix"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ct.svg" width="34" height="26" alt="Català" title="Català"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#installation" aria-label="Idiomes">🌐</a></p>
 
 <!-- presentation:end -->
-
-> Traducció automàtica inicial. Encara es necessita una revisió per part de parlants fluids.
 
 # Instal·lació
 
@@ -22,11 +20,13 @@ Utilitzeu **0 A.D. 0.28.0**. Les versions fixen aquesta dependència exacta del 
 2. Obriu-lo amb 0 A.D. per instal·lar el paquet.
 3. Al gestor de modificacions, activeu **0 A.D. Empires Ascendant** i després **Auto Explorer**.
 4. Desa la configuració i reinicia el joc.
-5. Inicia una partida per a un sol jugador, selecciona la teva cavalleria i cerca l'ordre **AUTO**. L'etiqueta i la informació sobre eines segueixen l'idioma del joc.
+5. Inicieu una partida per a un sol jugador, seleccioneu la cavalleria de propietat o un vaixell d'exploració i cerqueu l'ordre **AUTO**. L'etiqueta i la informació sobre eines segueixen l'idioma del joc.
+
+Els vaixells escoltes estan disponibles des del moll a la fase de poble; els seus noms específics depenen de la civilització. Altres classes de vaixells no reben exploració automàtica.
 
 ## Instal·lació manual
 
-Extraieu el paquet a `local-autoscout` al vostre directori de modificacions d'usuari. Aquesta carpeta ha de contenir `mod.json` directament, sense una altra carpeta imbricada.
+Extraieu el paquet a `local-autoscout` al vostre directori de modificacions d'usuari. Aquesta carpeta ha de contenir directament `mod.json`, sense una altra carpeta imbricada.
 
 | Plataforma | Directori típic |
 | --- | --- |

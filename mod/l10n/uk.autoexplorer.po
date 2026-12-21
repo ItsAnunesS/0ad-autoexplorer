@@ -4,6 +4,14 @@ msgid ""
 msgstr "Project-Id-Version: Auto Explorer\nReport-Msgid-Bugs-To: https://github.com/ItsAnunesS/0ad-autoexplorer/issues\nPO-Revision-Date: 2026-12-21 00:00+0000\nLast-Translator: Auto Explorer contributors\nLanguage-Team: uk\nLanguage: uk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgctxt "Auto Explorer"
+msgid "AUTO"
+msgstr "АВТО"
+
+msgctxt "Auto Explorer"
+msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
+msgstr "Кавалерія досліджує на суші; Розвідувальні кораблі досліджують воду окремими групами. Ручні команди мають пріоритет."
+
+msgctxt "Auto Explorer"
 msgid "Explore automatically"
 msgstr "Автоматична розвідка"
 
@@ -12,17 +20,9 @@ msgid "Explore automatically as a squad"
 msgstr "Автоматична розвідка загоном"
 
 msgctxt "Auto Explorer"
+msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
+msgstr "Досліджується лише вибрана кавалерія та розвідувальні кораблі; інші підрозділи дотримуються своїх наказів."
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Зупинити автоматичну розвідку"
-
-msgctxt "Auto Explorer"
-msgid "Only selected cavalry explores; other units keep their orders."
-msgstr "Розвідку веде лише вибрана кіннота; інші юніти зберігають свої накази."
-
-msgctxt "Auto Explorer"
-msgid "Cavalry moves together. Manual orders cancel exploration for the commanded units."
-msgstr "Кіннота рухається разом. Ручні накази скасовують розвідку для юнітів, які їх отримують."
-
-msgctxt "Auto Explorer"
-msgid "AUTO"
-msgstr "АВТО"

@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/hero.svg?v=6373979891bd" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/download.svg" width="180" alt="Pobieranie"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/guide.svg" width="180" alt="Przeczytaj instrukcję"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/issues.svg" width="180" alt="Zgłoś problem"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/contribute.svg" width="180" alt="Wesprzyj"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/download.svg?v=1702f03767b3" width="180" alt="Pobieranie"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/guide.svg?v=09d65df29852" width="180" alt="Przeczytaj instrukcję"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/issues.svg?v=5e2b93fa02b3" width="180" alt="Zgłoś problem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/contribute.svg?v=3cd8ed12546e" width="180" alt="Wesprzyj"></a>
 </p>
 
 <details><summary>🌐 Języki</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/scout.svg" width="270" alt="Jeden zwiadowca"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/squad.svg" width="270" alt="Poruszajcie się razem"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/control.svg" width="270" alt="Masz kontrolę"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/scout.svg?v=db6c18ca5a39" width="270" alt="Jeden zwiadowca"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/squad.svg?v=b0c476a0e719" width="270" alt="Poruszajcie się razem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/control.svg?v=df6005a40022" width="270" alt="Masz kontrolę"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer dodaje automatyczną eksplorację posiadanej kawalerii w **0 A.D. 0.28.0**. Wyślij jedną jednostkę kawalerii na zwiad lub wyślij kilka razem jako oddział. Jest to niezależny mod społecznościowy, objęty licencją MIT.
+Auto Explorer dodaje automatyczną eksplorację posiadanej kawalerii i statków zwiadowczych w **0 A.D. 0.28.0**. Wyślij jednego zwiadowcę lub wybierz kilku, aby wspólnie zbadać teren. Ten niezależny mod społecznościowy jest objęty licencją MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,30 +63,30 @@ Auto Explorer dodaje automatyczną eksplorację posiadanej kawalerii w **0 A.D. 
 2. Otwórz go za pomocą 0 A.D., aby zainstalować pakiet.
 3. W menedżerze modów włącz **0 A.D. Empires Ascendant**, a następnie **Auto Explorer**.
 4. Zapisz konfigurację i uruchom ponownie grę.
-5. Rozpocznij mecz dla jednego gracza, wybierz swoją kawalerię i poszukaj komendy **AUTO**. Etykieta i podpowiedź są zgodne z językiem gry.
+5. Rozpocznij mecz dla jednego gracza, wybierz posiadaną kawalerię lub statek zwiadowczy i poszukaj komendy **AUTO**. Etykieta i podpowiedź są zgodne z językiem gry.
 
 ## Działanie polecenia
 
 | Wybór | Wynik |
 | --- | --- |
-| Jedna jednostka kawalerii będąca jej własnością | Eksploruje niezależnie. |
-| Kilka posiadanych jednostek kawalerii | Poruszajcie się razem i przegrupujcie. |
-| Kawaleria z innymi jednostkami | Eksploracja odbywa się wyłącznie przez kawalerię; inne polecenia pozostają niezmienione. |
-| Konni handlarze lub jednostki zagraniczne | Nie można aktywować eksploracji. |
+| Jedna posiadana jednostka kawalerii lub statek zwiadowczy | Eksploruje niezależnie. |
+| Kilka posiadanych jednostek kawalerii lub statków zwiadowczych | Poruszajcie się razem i przegrupujcie. |
+| Kwalifikujący się zwiadowcy z innymi jednostkami | Oddziały lądowe i morskie eksplorują oddzielnie; inne jednostki zachowują swoje zadania. |
+| Kupcy, łodzie rybackie, inne okręty wojenne lub jednostki zagraniczne | Nie można aktywować eksploracji. |
 
 ## Zachowanie i ograniczenia
 
-Eksplorację może wykonywać tylko posiadana kawaleria. Handlarze konni są wykluczeni. Mieszane selekcje wysyłają tylko kawalerię; inne jednostki zachowują swoje rozkazy. Członkowie jednej aktywacji poruszają się razem i przegrupowują, jeśli to konieczne. Ręczne rozkazy anulują eksplorację tylko dla jednostek je otrzymujących.
+Eksplorować może tylko posiadana kawaleria i statki klas `Ship` i `ScoutShip`. Wyłączeni są handlarze konni, łodzie rybackie, statki handlowe, inne okręty wojenne i jednostki zagraniczne. Mieszane selekcje tworzą oddzielne drużyny lądowe i morskie i pozostawiają jednostki niekwalifikujące się do ich istniejących zadań. Polecenia ręczne anulują eksplorację tylko dla swoich odbiorców.
 
-Eksploracja podąża za już zbadanymi granicami terenu, bez ujawniania ukrytych informacji. Woda, niedostępny teren i działalność wroga mogą uniemożliwić pełną eksplorację. Tryb wieloosobowy nie został zatwierdzony; uczestnicy potrzebowaliby tego samego moda symulacyjnego.
+Oddziały lądowe korzystają z dostępnej w grze formacji o zamkniętej kolumnie. Oddziały marynarki wojennej dzielą się miejscami docelowymi poprzez ruch rodzimych statków i czekają lub przegrupowują się, aby pozostać razem. Zwiadowcy podążają już zbadanymi granicami terenu, nie ujawniając ukrytych informacji. Statki obierają za cel wody o głębokości co najmniej jednego metra ze zbadanym brzegiem, w tym dostępnymi morzami, rzekami i jeziorami. Natywne wyszukiwanie ścieżek obsługuje trasy i przeszkody; zablokowane miejsca docelowe zostaną ponowione. Tryb wieloosobowy pozostaje niesprawdzony i wymaga pasujących modów.
 
 ## Dokumentacja
 
 | Dokumentacja | Przeznaczenie |
 | --- | --- |
 | [Instalacja](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pl) | zainstaluj mod i włącz jego zależności. |
-| [Wykorzystanie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl) | eksploracja samotna, korzystanie z oddziałów i wznawianie ręcznej kontroli. |
-| [Aktualizacje automatyczne](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pl) | opcjonalna integracja z programem uruchamiającym Linux Flatpak. |
+| [Wykorzystanie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl) | eksploruj samotnie, korzystaj z oddziałów i wznawiaj sterowanie ręczne. |
+| [Aktualizacje automatyczne](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pl) | opcjonalna integracja programu uruchamiającego Linux Flatpak. |
 | [Rozwiązywanie problemów](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pl) | brakujące polecenia, niezgodne mody i przerwana eksploracja. |
 | [Lokalizacja](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pl) | tłumaczenia gier i przetłumaczone strony Wiki. |
 | [Rozwój](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl) | architektura, testowanie, wkłady i wydania. |

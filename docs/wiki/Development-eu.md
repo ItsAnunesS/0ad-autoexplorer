@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/header.svg?v=097ce6afd6d9" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/download.svg" width="180" alt="Deskargatu"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/guide.svg" width="180" alt="Irakurri gida"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/issues.svg" width="180" alt="Eman arazo bat"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/contribute.svg" width="180" alt="Egin ekarpena"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/download.svg?v=31e30a4113a9" width="180" alt="Deskargatu"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/guide.svg?v=f227778f7f18" width="180" alt="Irakurri gida"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/issues.svg?v=89819d315e9d" width="180" alt="Eman arazo bat"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/eu/contribute.svg?v=06adfcb70436" width="180" alt="Egin ekarpena"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-pv.svg" width="34" height="26" alt="Euskara" title="Euskara"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Hizkuntzak">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Hasierako itzulpen automatikoa. Hiztun trebeen berrikuspena behar da oraindik.
-
 # Garapena
 
-Erabili Node.js 24 eta Python 3. Nahiago Docker tokiko egiaztapen erreproduzigarriak egiteko. Modak ez du npm exekuzio-denboraren menpekotasunik; kaleratzeko tresnak garapen-menpekotasun ainguratuak dira.
+Erabili Node.js 24 eta Python 3. Hobestu Docker tokiko egiaztapen erreproduzigarriak egiteko. Modak ez du npm exekuzio-denboraren menpekotasunik; kaleratzeko tresnak garapen-menpekotasun ainguratuak dira.
 
 ## Arkitektura
 
 | Bidea | Erantzukizuna |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Komandoen ikusgarritasuna, zalditeria hautatzea eta bertako lokalizatutako tresna-aholkuak |
+| `mod/gui/session/zz_local_autoscout.js` | Komandoen ikusgarritasuna, zalditeria eta eskautontzien hautaketa eta bertako lokalizatutako tresna-aholkuak |
 | `mod/simulation/components/zz_local_autoscout.js` | Bideratze deterministikoa, koadrilak, baliogabetzea eta GUI egoera-kontsulta fidagarriak |
 | `mod/l10n/` | Gettext katalogo natiboak eta txantiloiak |
 | `updater/` | Aukerako kanpoko Flatpak abiarazlearen eguneratzailea |
 | `tests/` | Unitatea, ontziratzea, eguneratzailea, lokalizazioa eta Wiki egiaztapenak; botatzeko motorraren zundak |
 | `docs/wiki/` | Wiki orrien iturriak berrikusi, onartzen diren tokiko edizio guztiak barne |
 
-Berrerabili jatorrizko mugimendu eta eraketa APIak. Mantendu bideratze determinista, egoera serializagarria eta prozesatzeko mugatuta. Ez ikuskatu ezkutuko lur-eremua, ez eman komandorik atzerriko unitateei edo ez sartu deskargatutako ostalari-kodeen exekuzioa.
+Berrerabili jatorrizko mugimenduaren APIak. Zalditeria bertako formazioak erabiltzen ditu; ontziek eraketa nulua eta jatorrizko talde banatuaren mugimendua erabiltzen dute. Banatu hautapen mistoak lurreko eta itsas talde independenteetan. Erabili ontzien mugimendu-klaseko baimen bakoitza eta gutxienez metro bat ur helmuga ezagutzen diren laginetan; inoiz ezkutuko itsasertzeko laginak ikuskatu. Bertako bideen bilaketak benetako ibilbideak balioztatzen ditu. Mantendu partekatutako jokalarien tenporizadorea eta gorde gordetako zalditeria-egoera.
+
+ Mantendu bideratze determinista, egoera serializagarria eta prozesatzeko mugatuta. Ez ikuskatu ezkutuko lur-eremua, ez eman komandorik atzerriko unitateei edo ez sartu deskargatutako ostalari-kodeen exekuzioa.
 
 ## Beharrezko egiaztapenak
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Simulazio aldaketek benetako 0 A.D. 0.28.0 proba ere behar dute eskuragarri daudenean. Bota eta botatzeko zundak ez dira bidali behar. Exekutatu lokalizazio-zundaketak jatorrizko lokalizazio-integrazioa aldatzean. Grabatu zer pasatu den eta zer ezin izan den exekutatu.
+Simulazio aldaketek benetako 0 A.D. 0.28.0 proba bat ere behar dute eskuragarri daudenean. `tests/naval-probe.js`-k benetako hiru Scout-ontzi exekutatzen ditu `scenarios/treasure_islands`-n, ur-helburuak, kohesioa, esplorazioaren aurrerapena, zalditeriatik bereiztea, aldaketarik gabeko arrantza-aginduak eta eskuzko baliogabetze partziala egiaztatzen ditu. Kargatu exekuzio-denbora osagaiaren ondoren botatzeko proba-modu batean eta erabili XDG profil isolatu bat; inoiz ez instalatu zundak ekoizpen-moduan. Bota eta botatzeko zundak ez dira bidali behar. Exekutatu lokalizazio-zundaketak jatorrizko lokalizazio-integrazioa aldatzean. Grabatu zer pasatu den eta zer ezin izan den exekutatu.
 
 ## Kode aldaketa bakoitza
 
@@ -50,9 +50,9 @@ Biltegi nagusiak Wiki iturriak gordetzen ditu berrikusteko. Aldaketa egonkorrak 
 
 ## Argitalpenak
 
-`master` egonkorra da eta `dev` integrazioa da. Egon zure egungo sukurtsalean sukurtsalen aldaketak baimendu ezean. Erabili ohiko konpromisoak. `master`-n CI arrakastatsuak release-it erabiltzen du bertsioa zehazteko, metadatuak eta aldaketen erregistroa eguneratzeko, etiketa bat sortzeko eta aktiboak argitaratzeko. Ez kolpatu eskuz kaleratzeko bertsioak edo etiketak. Dokumentaziorako soilik konpromisoak ez du jokoaren kaleratzea behar.
+`master` egonkorra da eta `dev` integrazioa da. Egon zure egungo sukurtsalean sukurtsalen aldaketak baimendu ezean. Erabili Conventional Commits. `master`-n CI arrakastatsuak release-it erabiltzen du bertsioa zehazteko, metadatuak eta aldaketa-erregistroa eguneratzeko, etiketa bat sortzeko eta aktiboak argitaratzeko. Ez kolpatu eskuz kaleratzeko bertsioak edo etiketak. Dokumentaziorako soilik konpromisoak ez du jokoaren kaleratzea behar.
 
-Ikusi [biltegiko argibideak](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) eta [ekarpen jarraibideak](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+Ikusi [biltegiaren argibideak](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) eta [ekarpen jarraibideak](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
 <!-- documentation-tooling:start -->
 

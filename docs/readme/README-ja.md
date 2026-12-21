@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/hero.svg?v=a2e2d6a7e380" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/download.svg" width="180" alt="ダウンロード"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/guide.svg" width="180" alt="ガイドを読む"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/issues.svg" width="180" alt="問題を報告"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/contribute.svg" width="180" alt="開発に参加"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/download.svg?v=7e83958140a8" width="180" alt="ダウンロード"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/guide.svg?v=2631a6468143" width="180" alt="ガイドを読む"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/issues.svg?v=2d100cff9d64" width="180" alt="問題を報告"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/contribute.svg?v=08f35e835009" width="180" alt="開発に参加"></a>
 </p>
 
 <details><summary>🌐 言語</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/scout.svg" width="270" alt="1騎で探索"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/squad.svg" width="270" alt="一緒に移動"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/control.svg" width="270" alt="指揮はあなたの手に"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/scout.svg?v=08a69222b9b9" width="270" alt="1騎で探索"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/squad.svg?v=b361233d8b8a" width="270" alt="一緒に移動"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/control.svg?v=7e06c26f8e9c" width="270" alt="指揮はあなたの手に"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer は、**0 A.D. 0.28.0** の所有騎兵の自動探索を追加します。 1 つの騎兵ユニットを偵察に送るか、複数の騎兵ユニットを分隊として一緒に送ります。これは独立したコミュニティ MOD であり、MIT の下でライセンスされています。
+Auto Explorer は、**0 A.D. 0.28.0** で所有する騎兵隊と偵察船の自動探索を追加します。スカウトを 1 人送信するか、複数のスカウトを選択して一緒に探索します。この独立したコミュニティ MOD は MIT の下でライセンスされています。
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -61,35 +61,35 @@ Auto Explorer は、**0 A.D. 0.28.0** の所有騎兵の自動探索を追加し
 
 1. [最新リリース](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) から `.pyromod` パッケージをダウンロードします。
 2. 0 A.D. で開き、パッケージをインストールします。
-3. MOD マネージャーで **0 A.D. Empires Ascendant** を有効にし、次に **Auto Explorer** を有効にします。
+3. MOD マネージャーで、**0 A.D. Empires Ascendant** を有効にし、次に **Auto Explorer** を有効にします。
 4. 設定を保存し、ゲームを再起動します。
-5. シングルプレイヤー マッチを開始し、騎兵を選択し、**自動** コマンドを探します。ラベルとツールチップはゲーム言語に従います。
+5. シングルプレイヤー マッチを開始し、所有する騎兵または偵察船を選択し、**自動** コマンドを探します。ラベルとツールチップはゲーム言語に従います。
 
 ## コマンドの動作
 
 | 選択 | 結果 |
 | --- | --- |
-| 自分の騎兵1ユニット | 単独で探索します。 |
-| 自分の騎兵を複数選択 | 一緒に移動し、必要に応じて集合します。 |
-| 騎兵と他のユニット | 騎兵だけが探索し、他のユニットは命令を続行します。 |
-| 騎乗した交易商や他プレイヤーのユニット | 自動探索は開始できません。 |
+| 所有する騎兵ユニットまたは偵察船 1 つ | 単独で探索します。 |
+| 複数の騎兵ユニットまたは偵察船を所有 | 一緒に移動し、必要に応じて集合します。 |
+| 他のユニットの対象となるスカウト | 陸上部隊と海軍部隊は別々に探索します。他のユニットはタスクを保持します。 |
+| 貿易商、漁船、その他の軍艦、または外国部隊 | 自動探索は開始できません。 |
 
 ## 動作と制限
 
-所有している騎兵のみが探索できます。マウントトレーダーは除外されます。混合選択では騎兵のみを送ります。他のユニットは命令を守ります。 1 つのアクティベーションのメンバーは一緒に移動し、必要に応じて再集合します。手動命令は、それを受け取ったユニットのみの探索をキャンセルします。
+所有する騎兵と、`Ship` クラスと `ScoutShip` クラスの両方の船のみが探索できます。騎馬貿易商、漁船、貿易船、その他の軍艦、および外国部隊は除外されます。混合選択では、別々の陸戦分隊と海軍分隊が作成され、不適格なユニットは既存のタスクに残されます。手動コマンドは、受信者の探索のみをキャンセルします。
 
-探索は、隠された情報を明らかにすることなく、すでに探索された地形の境界をたどります。水、アクセスできない地形、敵の活動により、完全な探索が妨げられることがあります。マルチプレイヤーは検証されていません。参加者には同じシミュレーション MOD が必要になります。
+陸上チームは、ゲームのクローズド コラム フォーメーションを使用します。海軍分隊は母艦の移動を通じて目的地を共有し、待機するか再編成して一緒に留まります。スカウトは、隠された情報を明らかにすることなく、すでに探索された地形の境界をたどります。船は、アクセス可能な海、川、湖など、海岸線の縁を調査して水深 1 メートル以上の水をターゲットにします。ネイティブ パスファインディングはルートと障害物を処理します。ブロックされた宛先は再試行されます。マルチプレイヤーは未検証のままであり、一致する MOD が必要です。
 
 ## ドキュメント
 
 | ドキュメント | 内容 |
 | --- | --- |
 | [インストール](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ja) | MOD をインストールし、その依存関係を有効にします。 |
-| [使用方法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja) | 単独で探索し、分隊を使用し、手動制御を再開します。 |
+| [使用方法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja) | 単独で探索したり、分隊を使用したり、手動制御を再開したりできます。 |
 | [自動アップデート](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ja) | オプションの Linux Flatpak ランチャー統合。 |
-| [トラブルシューティング](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ja) | コマンドの欠落、互換性のない MOD、探索の中断。 |
+| [トラブルシューティング](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ja) | 不足しているコマンド、互換性のない MOD、中断された探索。 |
 | [ローカリゼーション](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ja) | ゲームの翻訳と翻訳された Wiki ページ。 |
-| [開発](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja) | アーキテクチャ、テスト、貢献、およびリリース。 |
+| [開発](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja) | アーキテクチャ、テスト、コントリビューション、リリース。 |
 
 ## 自動更新
 
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## 開発
 
-Node.js 24 および Python 3 を使用します。再現可能なローカル チェックには、Docker を推奨します。この MOD には npm ランタイムの依存関係はありません。リリース ツールは固定された開発依存関係です。
+Node.js 24 と Python 3 を使用します。再現可能なローカル チェックには Docker を推奨します。この MOD には npm ランタイムの依存関係はありません。リリース ツールは固定された開発依存関係です。
 
 ```sh
 npm ci --ignore-scripts

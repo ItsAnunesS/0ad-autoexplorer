@@ -1,26 +1,26 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/hero.svg?v=9392798e1500" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/download.svg" width="180" alt="Download"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/guide.svg" width="180" alt="Read the guide"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/issues.svg" width="180" alt="Report an issue"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/contribute.svg" width="180" alt="Contribute"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/download.svg?v=70ed37d3aeda" width="180" alt="Download"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/guide.svg?v=8dff9cae3ee0" width="180" alt="Read the guide"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/issues.svg?v=7c81a40f1950" width="180" alt="Report an issue"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/contribute.svg?v=d0b42464e15c" width="180" alt="Contribute"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Languages">🌐</a></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/scout.svg" width="270" alt="One scout"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/squad.svg" width="270" alt="Move together"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/control.svg" width="270" alt="You stay in control"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/scout.svg?v=129c7d25c182" width="270" alt="One scout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/squad.svg?v=19e2ff485e03" width="270" alt="Move together"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_US/control.svg?v=2fc40bd3cc7c" width="270" alt="You stay in control"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer Wiki
 
-Auto Explorer adds automatic exploration for owned cavalry in **0 A.D. 0.28.0**. Send one cavalry unit to scout or send several together as a squad. This is an independent community mod, licensed under MIT.
+Auto Explorer adds automatic exploration for owned cavalry and Scout Ships in **0 A.D. 0.28.0**. Send one scout or select several to explore together. This independent community mod is licensed under MIT.
 
 ## Start here
 
@@ -35,9 +35,9 @@ Auto Explorer adds automatic exploration for owned cavalry in **0 A.D. 0.28.0**.
 
 ## Supported behavior
 
-Only owned cavalry can explore. Mounted traders are excluded. Mixed selections send only cavalry; other units keep their orders. Members of one activation move together and regroup when necessary. Manual orders cancel exploration only for the units receiving them.
+Only owned cavalry and ships with both `Ship` and `ScoutShip` classes can explore. Mounted traders, fishing boats, trading ships, other warships, and foreign units are excluded. Mixed selections create separate land and naval squads and leave ineligible units on their existing tasks. Manual commands cancel exploration only for their recipients.
 
-Exploration follows already explored terrain boundaries without revealing hidden information. Water, inaccessible terrain, and enemy activity can prevent complete exploration. Multiplayer has not been validated; participants would need the same simulation mod.
+Land squads use the game's closed-column formation. Naval squads share destinations through native ship movement and wait or regroup to stay together. Scouts follow already explored terrain boundaries without revealing hidden information. Ships target water at least one meter deep with an explored shoreline margin, including accessible seas, rivers, and lakes. Native pathfinding handles routes and obstructions; blocked destinations are retried. Multiplayer remains unvalidated and requires matching mods.
 
 ## Documentation languages
 

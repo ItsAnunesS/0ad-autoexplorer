@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/hero.svg?v=76aa42777573" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/download.svg" width="180" alt="Télécharger"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/guide.svg" width="180" alt="Lire le guide"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/issues.svg" width="180" alt="Signaler un problème"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/contribute.svg" width="180" alt="Contribuer"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/download.svg?v=6b607da3c638" width="180" alt="Télécharger"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/guide.svg?v=03d14cddf402" width="180" alt="Lire le guide"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/issues.svg?v=df71e522806e" width="180" alt="Signaler un problème"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/contribute.svg?v=c10b172b785f" width="180" alt="Contribuer"></a>
 </p>
 
 <details><summary>🌐 Langues</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/scout.svg" width="270" alt="Un éclaireur"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/squad.svg" width="270" alt="Bougez ensemble"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/control.svg" width="270" alt="Vous gardez le contrôle"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/scout.svg?v=bd66a8814375" width="270" alt="Un éclaireur"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/squad.svg?v=3ec91accc9d1" width="270" alt="Bougez ensemble"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/fr/control.svg?v=4ba75789e79e" width="270" alt="Vous gardez le contrôle"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer ajoute l'exploration automatique de la cavalerie possédée dans **0 A.D. 0.28.0**. Envoyez une unité de cavalerie en reconnaissance ou envoyez-en plusieurs ensemble en escouade. Il s'agit d'un mod communautaire indépendant, sous licence MIT.
+Auto Explorer ajoute l'exploration automatique de la cavalerie et des vaisseaux éclaireurs possédés dans **0 A.D. 0.28.0**. Envoyez un éclaireur ou sélectionnez-en plusieurs pour explorer ensemble. Ce mod communautaire indépendant est sous licence MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -61,24 +61,24 @@ Auto Explorer ajoute l'exploration automatique de la cavalerie possédée dans *
 
 1. Téléchargez le package `.pyromod` à partir de la [dernière version](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest).
 2. Ouvrez-le avec 0 A.D. pour installer le package.
-3. Dans le gestionnaire de modules, activez **0 A.D. Empires Ascendant** puis **Auto Explorer**.
+3. Dans le gestionnaire de mods, activez **0 A.D. Empires Ascendant** puis **Auto Explorer**.
 4. Enregistrez la configuration et redémarrez le jeu.
-5. Démarrez un match solo, sélectionnez votre cavalerie et recherchez la commande **AUTO**. L'étiquette et l'info-bulle suivent le langage du jeu.
+5. Démarrez une partie solo, sélectionnez la cavalerie que vous possédez ou un vaisseau éclaireur et recherchez la commande **AUTO**. L'étiquette et l'info-bulle suivent le langage du jeu.
 
 ## Que fait la commande
 
 | Sélection | Résultat |
 | --- | --- |
-| Une unité de cavalerie possédée | Explore indépendamment. |
-| Plusieurs unités de cavalerie possédées | Déplacez-vous ensemble et regroupez-vous. |
-| Cavalerie avec d'autres unités | Seule la cavalerie explore ; les autres commandes restent intactes. |
-| Commerçants montés ou unités étrangères | Impossible d'activer l'exploration. |
+| Une unité de cavalerie ou un vaisseau éclaireur possédé | Explore indépendamment. |
+| Plusieurs unités de cavalerie ou navires de reconnaissance possédés | Déplacez-vous ensemble et regroupez-vous. |
+| Scouts éligibles avec d'autres unités | Les escouades terrestres et navales explorent séparément ; les autres unités conservent leurs tâches. |
+| Commerçants, bateaux de pêche, autres navires de guerre ou unités étrangères | Impossible d'activer l'exploration. |
 
 ## Comportement et limites
 
-Seule la cavalerie possédée peut explorer. Les commerçants montés sont exclus. Les sélections mixtes n'envoient que de la cavalerie ; les autres unités gardent leurs ordres. Les membres d'une activation se déplacent ensemble et se regroupent si nécessaire. Les ordres manuels annulent l'exploration uniquement pour les unités qui les reçoivent.
+Seules la cavalerie possédée et les navires des classes `Ship` et `ScoutShip` peuvent explorer. Les commerçants à cheval, les bateaux de pêche, les navires de commerce, les autres navires de guerre et les unités étrangères sont exclus. Les sélections mixtes créent des escouades terrestres et navales distinctes et laissent les unités inéligibles sur leurs tâches existantes. Les commandes manuelles annulent l'exploration uniquement pour leurs destinataires.
 
-L'exploration suit les limites du terrain déjà exploré sans révéler d'informations cachées. L'eau, les terrains inaccessibles et l'activité ennemie peuvent empêcher une exploration complète. Le multijoueur n'a pas été validé ; les participants auraient besoin du même mod de simulation.
+Les escouades terrestres utilisent la formation en colonnes fermées du jeu. Les escouades navales partagent leurs destinations grâce aux mouvements des navires natifs et attendent ou se regroupent pour rester ensemble. Les éclaireurs suivent les limites du terrain déjà exploré sans révéler d'informations cachées. Les navires ciblent les eaux d’au moins un mètre de profondeur avec une marge littorale explorée, y compris les mers, rivières et lacs accessibles. L'orientation native gère les itinéraires et les obstacles ; les destinations bloquées sont réessayées. Le multijoueur reste non validé et nécessite des mods correspondants.
 
 ## Documentation
 
@@ -86,9 +86,9 @@ L'exploration suit les limites du terrain déjà exploré sans révéler d'infor
 | --- | --- |
 | [Installation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-fr) | installez le mod et activez ses dépendances. |
 | [Utilisation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-fr) | explorez seul, utilisez des escouades et reprenez le contrôle manuel. |
-| [Mises à jour automatiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-fr) | intégration facultative du lanceur Linux Flatpak. |
+| [Mises à jour automatiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-fr) | Intégration facultative du lanceur Linux Flatpak. |
 | [Dépannage](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-fr) | commandes manquantes, mods incompatibles et exploration interrompue. |
-| [Localisation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-fr) | traductions du jeu et pages Wiki traduites. |
+| [Localisation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-fr) | traductions de jeux et pages Wiki traduites. |
 | [Développement](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-fr) | architecture, tests, contributions et versions. |
 
 ## Mises à jour automatiques
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Développement
 
-Utilisez Node.js 24 et Python 3. Préférez Docker pour des contrôles locaux reproductibles. Le mod n'a pas de dépendances d'exécution npm ; les outils de publication sont des dépendances de développement épinglées.
+Utilisez Node.js 24 et Python 3. Préférez Docker pour des vérifications locales reproductibles. Le mod n'a pas de dépendances d'exécution npm ; les outils de publication sont des dépendances de développement épinglées.
 
 ```sh
 npm ci --ignore-scripts

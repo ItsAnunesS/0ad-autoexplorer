@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/hero.svg?v=fe20521bbc29" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/download.svg" width="180" alt="Descarga"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/guide.svg" width="180" alt="Le a guía"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/issues.svg" width="180" alt="Informar dun problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/contribute.svg" width="180" alt="Contribuír"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/download.svg?v=e74f2df87d29" width="180" alt="Descarga"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/guide.svg?v=dedfed507226" width="180" alt="Le a guía"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/issues.svg?v=e599c07bdb68" width="180" alt="Informar dun problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/contribute.svg?v=e6369b6cbbce" width="180" alt="Contribuír"></a>
 </p>
 
 <details><summary>🌐 Idiomas</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/scout.svg" width="270" alt="Un explorador"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/squad.svg" width="270" alt="Moverse xuntos"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/control.svg" width="270" alt="Mantéñase o control"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/scout.svg?v=a2e3d93a2c00" width="270" alt="Un explorador"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/squad.svg?v=55be9d4a90df" width="270" alt="Moverse xuntos"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/control.svg?v=4f1b35137656" width="270" alt="Mantéñase o control"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer engade exploración automática para a cabalería propia en **0 A.D. 0.28.0**. Enviar unha unidade de cabalería para explorar ou enviar varias xuntos como un escuadrón. Este é un mod de comunidade independente, baixo licenza MIT.
+Auto Explorer engade exploración automática para a cabalería propia e os buques exploradores en **0 A.D. 0.28.0**. Envía un explorador ou selecciona varios para explorar xuntos. Este mod da comunidade independente ten licenza MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,22 +63,22 @@ Auto Explorer engade exploración automática para a cabalería propia en **0 A.
 2. Ábreo con 0 A.D. para instalar o paquete.
 3. No xestor de modificacións, activa **0 A.D. Empires Ascendant** e despois **Auto Explorer**.
 4. Garda a configuración e reinicia o xogo.
-5. Inicia unha partida para un só xogador, selecciona a túa cabalería e busca o comando **AUTO**. A etiqueta e a información sobre ferramentas seguen a linguaxe do xogo.
+5. Inicia unha partida para un só xogador, selecciona a cabalería da súa propiedade ou un barco explorador e busca o comando **AUTO**. A etiqueta e a información sobre ferramentas seguen a linguaxe do xogo.
 
 ## Que fai o comando
 
 | Selección | Resultado |
 | --- | --- |
-| Unha unidade de cabalería propia | Explora de forma independente. |
-| Varias unidades de cabalería propias | Moverse xuntos e reagrupar. |
-| Cabalería con outras unidades | Só a cabalería explora; outros comandos permanecen intactos. |
-| Comerciantes montados ou unidades estranxeiras | Non se pode activar a exploración. |
+| Unha unidade de cabalería propia ou un barco de exploración | Explora de forma independente. |
+| Varias unidades de cabalería ou barcos de exploración posuían | Moverse xuntos e reagrupar. |
+| Scouts elixibles con outras unidades | Os escuadróns terrestres e navais exploran por separado; outras unidades manteñen as súas tarefas. |
+| Comerciantes, barcos de pesca, outros buques de guerra ou unidades estranxeiras | Non se pode activar a exploración. |
 
 ## Comportamento e límites
 
-Só a cabalería da súa propiedade pode explorar. Quedan excluídos os comerciantes montados. As seleccións mixtas envían só cabalería; outras unidades manteñen as súas ordes. Os membros dunha activación móvense xuntos e reagrupáronse cando sexa necesario. As ordes manuais cancelan a exploración só para as unidades que as reciben.
+Só se poden explorar a cabalería e os barcos que posúan as clases `Ship` e `ScoutShip`. Quedan excluídos os comerciantes montados, os barcos de pesca, os buques comerciais, outros buques de guerra e as unidades estranxeiras. As seleccións mixtas crean escuadróns terrestres e navais separados e deixan unidades non elixibles nas súas tarefas existentes. Os comandos manuais cancelan a exploración só para os seus destinatarios.
 
-A exploración segue os límites do terreo xa explorados sen revelar información oculta. A auga, o terreo inaccesible e a actividade inimiga poden impedir a exploración completa. O multixogador non foi validado; os participantes necesitarían o mesmo mod de simulación.
+Os escuadróns terrestres usan a formación de columnas pechadas do xogo. Os escuadróns navais comparten destinos a través do movemento de barcos nativos e esperan ou se reagrupan para permanecer xuntos. Os exploradores seguen os límites do terreo xa explorados sen revelar información oculta. Os barcos apuntan a auga de polo menos un metro de profundidade cunha marxe de costa explorada, incluíndo mares, ríos e lagos accesibles. O pathfinding nativo xestiona rutas e obstáculos; téntase de novo os destinos bloqueados. O modo multixogador segue sen ser validado e require modificacións coincidentes.
 
 ## Documentación
 
@@ -86,8 +86,8 @@ A exploración segue os límites do terreo xa explorados sen revelar informació
 | --- | --- |
 | [Instalación](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-gl) | instala o mod e activa as súas dependencias. |
 | [Uso](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl) | explora só, usa escuadróns e retoma o control manual. |
-| [Actualizacións automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-gl) | integración opcional do lanzador Linux Flatpak. |
-| [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-gl) | faltan comandos, modificacións incompatibles e exploración interrompida. |
+| [Actualizacións automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-gl) | integración opcional do lanzador de Linux Flatpak. |
+| [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-gl) | comandos que faltan, modificacións incompatibles e exploración interrompida. |
 | [Localización](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-gl) | traducións de xogos e páxinas Wiki traducidas. |
 | [Desenvolvemento](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl) | arquitectura, probas, contribucións e lanzamentos. |
 

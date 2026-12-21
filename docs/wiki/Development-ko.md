@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/header.svg?v=7ea0b7e10fea" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/download.svg" width="180" alt="다운로드"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/guide.svg" width="180" alt="가이드 읽기"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/issues.svg" width="180" alt="문제 신고"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/contribute.svg" width="180" alt="기여"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/download.svg?v=7f79a67303d5" width="180" alt="다운로드"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/guide.svg?v=2ab33d741d97" width="180" alt="가이드 읽기"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/issues.svg?v=005e69a6db3d" width="180" alt="문제 신고"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/contribute.svg?v=55744c5c0c84" width="180" alt="기여"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/kr.svg" width="34" height="26" alt="한국어" title="한국어"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="언어">🌐</a></p>
 
 <!-- presentation:end -->
 
-> 초기 자동 번역. 유창한 사용자의 검토가 여전히 필요합니다.
-
 # 개발
 
-Node.js 24 및 Python 3를 사용합니다. 재현 가능한 로컬 검사를 위해서는 Docker를 선호합니다. 모드에는 npm 런타임 종속성이 없습니다. 릴리스 도구는 고정된 개발 종속성입니다.
+Node.js 24 및 Python 3을 사용하세요. 재현 가능한 로컬 검사를 위해 Docker를 선호하세요. 모드에는 npm 런타임 종속성이 없습니다. 릴리스 도구는 고정된 개발 종속성입니다.
 
 ## 아키텍처
 
 | 경로 | 책임 |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | 명령 가시성, 기병대 선택 및 현지화된 기본 툴팁 |
+| `mod/gui/session/zz_local_autoscout.js` | 명령 가시성, 적격 기병 및 정찰 선박 선택, 현지화된 기본 툴팁 |
 | `mod/simulation/components/zz_local_autoscout.js` | 결정적 라우팅, 분대, 취소 및 신뢰할 수 있는 GUI 상태 쿼리 |
 | `mod/l10n/` | 기본 gettext 카탈로그 및 템플릿 |
-| `updater/` | 외부 Flatpak 런처 업데이트 옵션(옵션) |
+| `updater/` | 선택적 외부 Flatpak 실행기 업데이트 프로그램 |
 | `tests/` | 유닛, 패키징, 업데이트 프로그램, 현지화 및 Wiki 검사 일회용 엔진 프로브 |
 | `docs/wiki/` | 지원되는 모든 로캘 버전을 포함한 Wiki 페이지 소스 검토 |
 
-기본 이동 및 형성 API를 재사용합니다. 라우팅 결정론적, 상태 직렬화 가능 및 제한된 처리를 유지하세요. 숨겨진 지형을 조사하거나, 외부 유닛에 명령을 내리거나, 다운로드한 호스트 코드 실행을 도입하지 마세요.
+기본 이동 API를 재사용합니다. 기병은 원주민 대형을 사용합니다. 선박은 널 형성과 기본 분산 그룹 이동을 사용합니다. 혼합 선택 항목을 독립적인 육상 및 해군 그룹으로 분할합니다. 각 선박 이동 등급 허가와 알려진 목적지 샘플에서 최소 1미터의 물을 사용하십시오. 숨겨진 해안선 샘플을 검사하지 마십시오. 기본 경로 찾기는 실제 경로를 검증합니다. 하나의 공유 플레이어 타이머를 유지하고 저장된 기병 상태를 유지합니다.
+
+ 라우팅 결정론적, 상태 직렬화 가능 및 제한된 처리를 유지하세요. 숨겨진 지형을 조사하거나, 외부 유닛에 명령을 내리거나, 다운로드한 호스트 코드 실행을 도입하지 마세요.
 
 ## 필수 확인 사항
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-시뮬레이션 변경에는 가능한 경우 실제 0 A.D. 0.28.0 테스트도 필요합니다. 일회용 프로브는 배송되어서는 안 됩니다. 기본 현지화 통합을 변경할 때 현지화 프로브를 실행하세요. 통과한 것과 실행할 수 없는 것을 기록합니다.
+시뮬레이션 변경에는 가능한 경우 실제 0 A.D. 0.28.0 테스트도 필요합니다. `tests/naval-probe.js`는 ​​`scenarios/treasure_islands`에서 실제 정찰선 3척을 운행하고 물 목표, 응집력, 탐사 진행 상황, 기병대 분리, 변경되지 않은 낚시 명령 및 부분 수동 취소를 확인합니다. 일회용 테스트 모드에서 런타임 구성 요소 다음에 로드하고 격리된 XDG 프로필을 사용합니다. 프로덕션 모드에 프로브를 설치하지 마십시오. 일회용 프로브는 배송되어서는 안 됩니다. 기본 현지화 통합을 변경할 때 현지화 프로브를 실행하세요. 통과한 것과 실행할 수 없는 것을 기록합니다.
 
 ## 모든 코드 변경
 
@@ -50,7 +50,7 @@ npm run build
 
 ## 출시
 
-`master`는 안정적이고 `dev`는 통합되어 있습니다. 분기 변경이 승인되지 않는 한 현재 분기를 유지하세요. 기존 커밋을 사용하세요. `master`의 성공적인 CI는 release-it을 사용하여 버전을 확인하고, 메타데이터 및 변경 로그를 업데이트하고, 태그를 생성하고, 자산을 게시합니다. 릴리스 버전이나 태그를 수동으로 범프하지 마십시오. 문서 전용 커밋에는 게임 출시가 필요하지 않습니다.
+`master`는 안정적이고 `dev`는 통합되어 있습니다. 분기 변경이 승인되지 않는 한 현재 분기를 유지하세요. Conventional Commits를 사용하세요. `master`의 성공적인 CI는 release-it을 사용하여 버전을 확인하고, 메타데이터 및 변경 로그를 업데이트하고, 태그를 생성하고, 자산을 게시합니다. 릴리스 버전이나 태그를 수동으로 범프하지 마십시오. 문서 전용 커밋에는 게임 출시가 필요하지 않습니다.
 
 [저장소 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 및 [기여 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)을 참조하세요.
 

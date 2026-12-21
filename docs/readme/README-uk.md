@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/hero.svg?v=5bf1f6f3661d" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/download.svg" width="180" alt="Завантажити"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/guide.svg" width="180" alt="Прочитайте посібник"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/issues.svg" width="180" alt="Повідомити про проблему"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/contribute.svg" width="180" alt="Внести свій внесок"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/download.svg?v=154037bfd18b" width="180" alt="Завантажити"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/guide.svg?v=e1baf9aaba83" width="180" alt="Прочитайте посібник"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/issues.svg?v=05edc1ee8a86" width="180" alt="Повідомити про проблему"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/contribute.svg?v=662b9541ea0b" width="180" alt="Внести свій внесок"></a>
 </p>
 
 <details><summary>🌐 Мови</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/scout.svg" width="270" alt="Один розвідник"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/squad.svg" width="270" alt="Рухайтеся разом"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/control.svg" width="270" alt="Ви залишаєтесь під контролем"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/scout.svg?v=a70ac55dd69b" width="270" alt="Один розвідник"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/squad.svg?v=5a2e283167f7" width="270" alt="Рухайтеся разом"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/control.svg?v=3e2fa48e877c" width="270" alt="Ви залишаєтесь під контролем"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer додає автоматичне дослідження для кавалерії, яка є в **0 A.D. 0.28.0**. Надішліть один кавалерійський загін на розвідку або відправте кілька разом як загін. Це незалежний мод спільноти, ліцензований під MIT.
+Auto Explorer додає автоматичне дослідження кавалерії та розвідувальних кораблів у **0 A.D. 0.28.0**. Надішліть одного розвідника або виберіть кількох, щоб досліджувати разом. Цей незалежний мод спільноти ліцензований MIT.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,32 +63,32 @@ Auto Explorer додає автоматичне дослідження для к
 2. Відкрийте його за допомогою 0 A.D., щоб інсталювати пакет.
 3. У менеджері модів увімкніть **0 A.D. Empires Ascendant**, а потім **Auto Explorer**.
 4. Збережіть конфігурацію та перезапустіть гру.
-5. Розпочніть одиночний матч, виберіть свою кавалерію та знайдіть команду **АВТО**. Мітка та підказка відповідають мові гри.
+5. Розпочніть одиночний матч, виберіть свою кінноту або корабель розвідників і знайдіть команду **АВТО**. Мітка та підказка відповідають мові гри.
 
 ## Що робить команда
 
 | Вибір | Результат |
 | --- | --- |
-| Одна кавалерійська одиниця | Досліджує самостійно. |
-| Кілька володіли кавалерійськими підрозділами | Рухайтеся разом і перегрупуйтеся. |
-| Кавалерія з іншими підрозділами | Досліджує лише кавалерія; інші команди залишаються незмінними. |
-| Кінні трейдери або іноземні підрозділи | Не вдається активувати дослідження. |
+| Одна кавалерійська одиниця або розвідувальний корабель | Досліджує самостійно. |
+| Кілька володіли кавалерійськими підрозділами або розвідувальними кораблями | Рухайтеся разом і перегрупуйтеся. |
+| Відповідні розвідники з іншими підрозділами | Сухопутні та морські загони досліджують окремо; інші підрозділи виконують свої завдання. |
+| Торговці, рибальські човни, інші військові кораблі чи іноземні війська | Не вдається активувати дослідження. |
 
 ## Поведінка та обмеження
 
-Досліджувати може лише кавалерія. Кінні трейдери виключені. Змішаний відбір надсилає лише кавалерію; інші підрозділи дотримуються своїх наказів. Члени однієї активації рухаються разом і перегруповуються, коли це необхідно. Ручні накази скасовують дослідження лише для підрозділів, які їх отримують.
+Досліджувати можна лише власні кавалерію та кораблі з класами `Ship` і `ScoutShip`. Кінні торговці, рибальські човни, торгові кораблі, інші військові кораблі та іноземні підрозділи виключаються. Змішаний вибір створює окремі сухопутні та морські загони та залишає неприйнятні підрозділи на їхніх існуючих завданнях. Ручні команди скасовують дослідження лише для їхніх одержувачів.
 
-Розвідка йде за вже дослідженими межами місцевості, не відкриваючи прихованої інформації. Вода, недоступна місцевість і активність ворога можуть перешкодити повному дослідженню. Багатокористувацька гра не перевірена; учасникам знадобиться той самий мод симуляції.
+Сухопутні загони використовують гру в зімкнуту колону. Морські загони діляться пунктами призначення через рух місцевих кораблів і чекають або перегруповуються, щоб залишатися разом. Розвідники стежать за вже дослідженими кордонами місцевості, не розкриваючи прихованої інформації. Кораблі націлюються на воду глибиною щонайменше один метр із дослідженою береговою лінією, включаючи доступні моря, річки й озера. Нативний пошук шляху обробляє маршрути та перешкоди; заблоковані пункти призначення повторюються. Багатокористувацька гра залишається неперевіреною та вимагає відповідних модів.
 
 ## Документація
 
 | Документація | Призначення |
 | --- | --- |
-| [Встановлення](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-uk) | установіть мод і ввімкніть його залежності. |
+| [Встановлення](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-uk) | встановіть мод і ввімкніть його залежності. |
 | [Використання](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk) | досліджуйте поодинці, використовуйте загони та відновіть ручне керування. |
-| [Автоматичні оновлення](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-uk) | додаткова інтеграція панелі запуску Linux Flatpak. |
-| [Усунення несправностей](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-uk) | відсутні команди, несумісні моди та перерва в дослідженні. |
-| [Локалізація](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-uk) | переклади гри та перекладені сторінки Wiki. |
+| [Автоматичні оновлення](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-uk) | додаткова інтеграція запуску Linux Flatpak. |
+| [Усунення несправностей](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-uk) | відсутні команди, несумісні моди та перерване дослідження. |
+| [Локалізація](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-uk) | переклади ігор і перекладені сторінки Wiki. |
 | [Розробка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk) | архітектура, тестування, внески та випуски. |
 
 ## Автоматичне оновлення
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Розвиток
 
-Використовуйте Node.js 24 і Python 3. Віддайте перевагу Docker для відтворюваних локальних перевірок. Мод не має залежностей середовища виконання npm; Інструменти випуску – це закріплені залежності розробки.
+Використовуйте Node.js 24 і Python 3. Віддавайте перевагу Docker для відтворюваних локальних перевірок. Мод не має залежностей середовища виконання npm; Інструменти випуску – це закріплені залежності розробки.
 
 ```sh
 npm ci --ignore-scripts

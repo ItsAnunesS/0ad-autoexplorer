@@ -4,6 +4,14 @@ msgid ""
 msgstr "Project-Id-Version: Auto Explorer\nReport-Msgid-Bugs-To: https://github.com/ItsAnunesS/0ad-autoexplorer/issues\nPO-Revision-Date: 2026-12-21 00:00+0000\nLast-Translator: Auto Explorer contributors\nLanguage-Team: pt_BR\nLanguage: pt_BR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgctxt "Auto Explorer"
+msgid "AUTO"
+msgstr "AUTO"
+
+msgctxt "Auto Explorer"
+msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
+msgstr "A cavalaria explora em terra; navios de reconhecimento exploram a água em grupos separados. Ordens manuais têm prioridade."
+
+msgctxt "Auto Explorer"
 msgid "Explore automatically"
 msgstr "Explorar automaticamente"
 
@@ -12,17 +20,9 @@ msgid "Explore automatically as a squad"
 msgstr "Explorar automaticamente em grupo"
 
 msgctxt "Auto Explorer"
+msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
+msgstr "Somente a cavalaria e os navios de reconhecimento selecionados exploram; as outras unidades mantêm suas ordens."
+
+msgctxt "Auto Explorer"
 msgid "Stop automatic exploration"
 msgstr "Parar exploração automática"
-
-msgctxt "Auto Explorer"
-msgid "Only selected cavalry explores; other units keep their orders."
-msgstr "Somente a cavalaria selecionada explora; as outras unidades mantêm suas ordens."
-
-msgctxt "Auto Explorer"
-msgid "Cavalry moves together. Manual orders cancel exploration for the commanded units."
-msgstr "A cavalaria se move em grupo. Ordens manuais cancelam a exploração das unidades que as recebem."
-
-msgctxt "Auto Explorer"
-msgid "AUTO"
-msgstr "AUTO"

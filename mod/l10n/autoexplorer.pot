@@ -8,7 +8,7 @@ msgid "AUTO"
 msgstr ""
 
 msgctxt "Auto Explorer"
-msgid "Cavalry moves together. Manual orders cancel exploration for the commanded units."
+msgid "Cavalry explores on land; Scout Ships explore water in separate groups. Manual commands take priority."
 msgstr ""
 
 msgctxt "Auto Explorer"
@@ -20,7 +20,7 @@ msgid "Explore automatically as a squad"
 msgstr ""
 
 msgctxt "Auto Explorer"
-msgid "Only selected cavalry explores; other units keep their orders."
+msgid "Only selected cavalry and Scout Ships explore; other units keep their orders."
 msgstr ""
 
 msgctxt "Auto Explorer"

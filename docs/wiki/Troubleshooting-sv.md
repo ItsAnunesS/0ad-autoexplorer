@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/header.svg?v=6aec27a2baf9" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/download.svg" width="180" alt="Ladda ner"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/guide.svg" width="180" alt="Läs guiden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/issues.svg" width="180" alt="Rapportera ett problem"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/contribute.svg" width="180" alt="Bidra"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/download.svg?v=9ad5b48a76b1" width="180" alt="Ladda ner"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/guide.svg?v=fa7784eedbcb" width="180" alt="Läs guiden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/issues.svg?v=4f8d63a188c4" width="180" alt="Rapportera ett problem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/contribute.svg?v=abccaccf0789" width="180" alt="Bidra"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/se.svg" width="34" height="26" alt="Svenska" title="Svenska"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Språk">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Initial automatisk översättning. Granskning av flytande talare behövs fortfarande.
-
 # Felsökning
 
 ## Knappen AUTO saknas
 
-Kontrollera att Auto Explorer är aktiverat efter basspelet, starta om och välj ägt kavalleri. Beridna handlare och icke-kavalleri är undantagna. Blandade val visar kommandot när berättigat kavalleri är närvarande. Märket kan vara översatt till ditt spelspråk.
+Kontrollera att Auto Explorer är aktiverat efter basspelet, starta om och välj ägt kavalleri eller ett scoutskepp. Andra fartyg, beridna handlare och landenheter som inte är kavalleri är undantagna. Blandade val visar kommandot när kvalificerade scouter är närvarande. Märket kan vara översatt till ditt spelspråk.
 
 ## Inkompatibel eller saknad mod
 
@@ -26,7 +24,7 @@ Använd 0 A.D. 0.28.0. Aktivera basspelet och Auto Explorer tillsammans. För ma
 
 ## Scout pausar eller stannar
 
-En trupp kan vänta på omgruppering, en blockerad medlem eller en rutt. En manuell order avbryter utforskningen för dess mottagare. Fullständig utforskning eller brist på tillgängliga destinationer kan stoppa det. Vatten och isolerade områden korsas inte. Se [Användning](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv) för förväntat beteende.
+En trupp kan vänta på omgruppering, en blockerad medlem eller en rutt. En manuell beställning avbryter utforskningen för dess mottagare. Fullständig utforskning eller brist på tillgängliga destinationer kan stoppa det. Kavalleri kan inte korsa vatten. Scoutfartyg kräver tillräckligt djupt vatten med en utforskad marginal nära sina mål och kan inte korsa land mellan frånkopplade hav eller sjöar. En marin trupp kan också vänta på en långsammare medlem. Se [Användning](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv) för förväntat beteende.
 
 Om utforskningen avbryts upprepade gånger trots tillgänglig outforskad mark och inga manuella kommandon, rapportera kartan, spel- och modversioner, valda enheter, reproduktionssteg och relevanta loggar. Anta inte att varje stopp har samma orsak.
 
@@ -40,4 +38,4 @@ Denna mod konfigurerar inte bildskärmsskalning, fönsterläge, drivrutiner elle
 
 ## Loggar och support
 
-På standardprofilen Linux Flatpak är loggarna vanligtvis under `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Anpassade vägar kan skilja sig åt. Granska loggar innan du delar dem och ta bort personlig information. Använd [problemmallarna](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) för reproducerbara rapporter.
+På standard Linux Flatpak-profilen är loggar vanligtvis under `~/.var/app/com.play0ad.zeroad/.local/state/0ad/log/`. Anpassade vägar kan skilja sig åt. Granska loggar innan du delar dem och ta bort personlig information. Använd [problemmallar](https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose) för reproducerbara rapporter.

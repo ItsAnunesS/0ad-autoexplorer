@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/header.svg?v=3872ac275067" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/download.svg" width="180" alt="Letöltés"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/guide.svg" width="180" alt="Olvassa el az útmutatót"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/issues.svg" width="180" alt="Hiba bejelentése"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/contribute.svg" width="180" alt="Közreműködés"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/download.svg?v=3d9412dd4422" width="180" alt="Letöltés"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/guide.svg?v=25e18372c64f" width="180" alt="Olvassa el az útmutatót"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/issues.svg?v=1b3cba49489a" width="180" alt="Hiba bejelentése"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/contribute.svg?v=27176cfe01f7" width="180" alt="Közreműködés"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/hu.svg" width="34" height="26" alt="Magyar" title="Magyar"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Nyelvek">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Kezdeti automatizált fordítás. Továbbra is szükség van a folyékony beszélők véleményére.
-
 # Fejlődés
 
-Használja a Node.js 24-t és a Python 3-t. A reprodukálható helyi ellenőrzésekhez előnyben részesítse a Docker-t. A modnak nincsenek npm futásidejű függőségei; kiadási eszközök rögzített fejlesztési függőségek.
+Használja a Node.js 24-et és a Python 3-at. A reprodukálható helyi ellenőrzésekhez előnyben részesítse a Dockert. A modnak nincsenek npm futásidejű függőségei; kiadási eszközök rögzített fejlesztési függőségek.
 
 ## Építészet
 
 | Útvonal | Felelősség |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Parancsok láthatósága, lovasság kiválasztása és natív lokalizált eszköztippek |
+| `mod/gui/session/zz_local_autoscout.js` | Parancsok láthatósága, jogosult lovasság és cserkészhajó kiválasztása, valamint natív lokalizált eszköztippek |
 | `mod/simulation/components/zz_local_autoscout.js` | Determinisztikus útválasztás, csoportok, törlés és megbízható grafikus felület állapotlekérdezések |
 | `mod/l10n/` | Natív gettext katalógusok és sablonok |
 | `updater/` | Opcionális külső Flatpak indító frissítő |
 | `tests/` | Egység-, csomagolás-, frissítő-, lokalizációs és Wiki-ellenőrzések; eldobható motorszondák |
 | `docs/wiki/` | Áttekintett Wiki-oldalforrások, beleértve az összes támogatott nyelvi kiadást |
 
-Használja újra a natív mozgási és formációs API-kat. Legyen determinisztikus az útválasztás, az állapot szerializálható és a feldolgozás korlátozott. Ne vizsgálja meg a rejtett terepet, ne adjon ki parancsokat idegen egységeknek, és ne vezesse be a letöltött gazdagép kód végrehajtását.
+Használja újra a natív mozgás API-kat. A lovasság bennszülött alakulatokat használ; a hajók a nullalakítást és a natív elosztott csoportmozgást használják. A vegyes szelekciókat felosztja független szárazföldi és tengeri csoportokra. Használjon minden hajómozgási osztályt és legalább egy méter vizet az ismert rendeltetési mintákon; soha ne vizsgálja meg a rejtett partvonal mintákat. A natív útkeresés érvényesíti a tényleges útvonalakat. Tartson egy megosztott játékos időzítőt, és őrizze meg a mentett lovassági állapotot.
+
+ Legyen determinisztikus az útválasztás, az állapot szerializálható és a feldolgozás korlátozott. Ne vizsgálja meg a rejtett terepet, ne adjon ki parancsokat idegen egységeknek, és ne vezesse be a letöltött gazdagép kód végrehajtását.
 
 ## Kötelező ellenőrzések
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-A szimulációs változtatásokhoz valódi 0 A.D. 0.28.0 tesztre is szükség van, ha elérhető. Az eldobható szondákat nem szabad szállítani. Futtasson lokalizációs vizsgálatokat a natív lokalizációs integráció módosításakor. Jegyezze fel, mi ment át és mi nem futott.
+A szimulációs változtatásokhoz valós 0 A.D. 0.28.0 teszt is szükséges, ha elérhető. A `tests/naval-probe.js` három tényleges felderítőhajót üzemeltet a `scenarios/treasure_islands`-n, ellenőrzi a vízi célokat, a kohéziót, a feltárás előrehaladását, a lovasságtól való elszakadást, a változatlan halászati ​​parancsokat és a részleges kézi törlést. Töltse be a futásidejű összetevő után egy eldobható tesztmódba, és használjon izolált XDG-profilt; soha ne telepítsen szondákat a gyártási módba. Az eldobható szondákat nem szabad szállítani. Futtasson lokalizációs vizsgálatokat a natív lokalizációs integráció módosításakor. Jegyezze fel, mi ment át és mi nem futott.
 
 ## Minden kódváltás
 
@@ -50,7 +50,7 @@ A fő adattár a Wiki-forrásokat tárolja áttekintés céljából. Miután a s
 
 ## Kiadások
 
-A `master` stabil, a `dev` pedig integráció. Maradjon a jelenlegi fiókjában, hacsak nincs engedélyezve a fiókváltás. Használjon hagyományos kötelezettségvállalásokat. A `master` sikeres CI-je a release-it segítségével határozza meg a verziót, frissíti a metaadatokat és a változásnaplót, létrehoz egy címkét, és közzéteszi az eszközöket. Ne érintse meg kézzel a kiadási verziókat vagy címkéket. A csak dokumentációs commitokhoz nem szükséges a játék kiadása.
+A `master` stabil, a `dev` pedig integráció. Maradjon a jelenlegi fiókjában, hacsak nincs engedélyezve a fiókváltás. Használja a Conventional Commits-t. A `master` sikeres CI-je a release-it segítségével határozza meg a verziót, frissíti a metaadatokat és a változásnaplót, létrehoz egy címkét, és közzéteszi az eszközöket. Ne érintse meg kézzel a kiadási verziókat vagy címkéket. A csak dokumentációs commitokhoz nem szükséges a játék kiadása.
 
 Lásd a [tárhelyre vonatkozó utasításokat](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) és a [hozzájárulási irányelveket](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 

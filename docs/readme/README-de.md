@@ -1,11 +1,11 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/hero.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/hero.svg?v=920159e0fb22" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/download.svg" width="180" alt="Herunterladen"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/guide.svg" width="180" alt="Lesen Sie die Anleitung"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/issues.svg" width="180" alt="Ein Problem melden"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/contribute.svg" width="180" alt="Mitmachen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/download.svg?v=37c7535d5336" width="180" alt="Herunterladen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/guide.svg?v=3ce5b512e57d" width="180" alt="Lesen Sie die Anleitung"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/issues.svg?v=b563ccc5799d" width="180" alt="Ein Problem melden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/contribute.svg?v=7e674ad59665" width="180" alt="Mitmachen"></a>
 </p>
 
 <details><summary>🌐 Sprachen</summary>
@@ -44,16 +44,16 @@
 </details>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/scout.svg" width="270" alt="Ein Scout"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/squad.svg" width="270" alt="Gemeinsam bewegen"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/control.svg" width="270" alt="Sie behalten die Kontrolle"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/scout.svg?v=6169275064a8" width="270" alt="Ein Scout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/squad.svg?v=d515dae2001a" width="270" alt="Gemeinsam bewegen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/de/control.svg?v=d4b740e46618" width="270" alt="Sie behalten die Kontrolle"></a>
 </p>
 
 <!-- presentation:end -->
 
 # Auto Explorer
 
-Auto Explorer fügt automatische Erkundung für eigene Kavallerie in **0 A.D. 0.28.0** hinzu. Schicken Sie eine Kavallerieeinheit zur Aufklärung oder schicken Sie mehrere als Trupp zusammen. Dies ist ein unabhängiger Community-Mod, lizenziert unter MIT.
+Auto Explorer fügt in **0 A.D. 0.28.0** die automatische Erkundung für eigene Kavallerie- und Aufklärungsschiffe hinzu. Senden Sie einen Scout oder wählen Sie mehrere aus, um sie gemeinsam zu erkunden. Dieser unabhängige Community-Mod ist unter MIT lizenziert.
 
 [![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
 
@@ -63,30 +63,30 @@ Auto Explorer fügt automatische Erkundung für eigene Kavallerie in **0 A.D. 0.
 2. Öffnen Sie es mit 0 A.D., um das Paket zu installieren.
 3. Aktivieren Sie im Mod-Manager **0 A.D. Empires Ascendant** und dann **Auto Explorer**.
 4. Speichern Sie die Konfiguration und starten Sie das Spiel neu.
-5. Starten Sie ein Einzelspielerspiel, wählen Sie Ihre Kavallerie aus und suchen Sie nach dem Befehl **AUTO**. Die Beschriftung und der Tooltip folgen der Spielsprache.
+5. Starten Sie ein Einzelspielerspiel, wählen Sie eigene Kavallerie oder ein Aufklärungsschiff aus und suchen Sie nach dem Befehl **AUTO**. Die Beschriftung und der Tooltip folgen der Spielsprache.
 
 ## Was der Befehl bewirkt
 
 | Auswahl | Ergebnis |
 | --- | --- |
-| Eine eigene Kavallerieeinheit | Erkundet unabhängig. |
-| Mehrere eigene Kavallerieeinheiten | Zusammenrücken und neu gruppieren. |
-| Kavallerie mit anderen Einheiten | Nur Kavallerie erkundet; andere Befehle bleiben erhalten. |
-| Berittene Händler oder ausländische Einheiten | Die Erkundung kann nicht aktiviert werden. |
+| Eine eigene Kavallerieeinheit oder ein Aufklärungsschiff | Erkundet unabhängig. |
+| Mehrere eigene Kavallerieeinheiten oder Aufklärungsschiffe | Zusammenrücken und neu gruppieren. |
+| Berechtigte Scouts mit anderen Einheiten | Land- und Marinetrupps erkunden getrennt; andere Einheiten behalten ihre Aufgaben. |
+| Händler, Fischerboote, andere Kriegsschiffe oder ausländische Einheiten | Die Erkundung kann nicht aktiviert werden. |
 
 ## Verhalten und Grenzen
 
-Nur eigene Kavallerie kann erkunden. Berittene Händler sind ausgeschlossen. Gemischte Auswahlen schicken nur Kavallerie; Andere Einheiten behalten ihre Befehle. Mitglieder einer Aktivierung bewegen sich zusammen und gruppieren sich bei Bedarf neu. Manuelle Befehle brechen die Erkundung nur für die Einheiten ab, die sie erhalten.
+Nur eigene Kavallerie und Schiffe der Klassen `Ship` und `ScoutShip` können erkunden. Ausgenommen sind berittene Händler, Fischerboote, Handelsschiffe, andere Kriegsschiffe und ausländische Einheiten. Durch gemischte Auswahlen werden getrennte Land- und Marinetrupps gebildet und nicht wählbare Einheiten bleiben bei ihren bestehenden Aufgaben. Manuelle Befehle brechen die Erkundung nur für ihre Empfänger ab.
 
-Die Erkundung folgt bereits erkundeten Geländegrenzen, ohne versteckte Informationen preiszugeben. Wasser, unzugängliches Gelände und feindliche Aktivitäten können eine vollständige Erkundung verhindern. Der Mehrspielermodus wurde nicht validiert. Die Teilnehmer würden den gleichen Simulations-Mod benötigen.
+Landtrupps verwenden die geschlossene Kolonnenformation des Spiels. Marinetrupps teilen Ziele durch einheimische Schiffsbewegungen und warten oder gruppieren sich neu, um zusammen zu bleiben. Scouts folgen bereits erkundeten Geländegrenzen, ohne versteckte Informationen preiszugeben. Schiffe zielen auf Gewässer mit einer Tiefe von mindestens einem Meter und einem erkundeten Küstenstreifen, einschließlich zugänglicher Meere, Flüsse und Seen. Native Pathfinding verarbeitet Routen und Hindernisse; Blockierte Ziele werden erneut versucht. Der Mehrspielermodus bleibt nicht validiert und erfordert passende Mods.
 
 ## Dokumentation
 
 | Dokumentation | Zweck |
 | --- | --- |
 | [Installation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-de) | Installiere den Mod und aktiviere seine Abhängigkeiten. |
-| [Verwendung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de) | Alleine erkunden, Trupps einsetzen und die manuelle Kontrolle wieder aufnehmen. |
-| [Automatische Updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-de) | optionale Linux Flatpak Launcher-Integration. |
+| [Verwendung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-de) | Erkunden Sie alleine, nutzen Sie Trupps und nehmen Sie die manuelle Kontrolle wieder auf. |
+| [Automatische Updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-de) | optionale Linux-Flatpak-Launcher-Integration. |
 | [Fehlerbehebung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-de) | fehlende Befehle, inkompatible Mods und unterbrochene Erkundung. |
 | [Lokalisierung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-de) | Spielübersetzungen und übersetzte Wiki-Seiten. |
 | [Entwicklung](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-de) | Architektur, Tests, Beiträge und Veröffentlichungen. |
@@ -103,7 +103,7 @@ python3 autoexplorer-updater.py --install-launcher
 
 ## Entwicklung
 
-Verwenden Sie Node.js 24 und Python 3. Für reproduzierbare lokale Prüfungen bevorzugen Sie Docker. Der Mod hat keine NPM-Laufzeitabhängigkeiten; Release-Tools sind angeheftete Entwicklungsabhängigkeiten.
+Verwenden Sie Node.js 24 und Python 3. Bevorzugen Sie Docker für reproduzierbare lokale Prüfungen. Der Mod hat keine NPM-Laufzeitabhängigkeiten; Release-Tools sind angeheftete Entwicklungsabhängigkeiten.
 
 ```sh
 npm ci --ignore-scripts

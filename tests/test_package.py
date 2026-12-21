@@ -26,7 +26,8 @@ class PackageTests(unittest.TestCase):
                 self.assertEqual(len([name for name in names if name.startswith("l10n/") and name.endswith(".po")]), 27)
                 self.assertIn("l10n/pt_BR.autoexplorer.po", names)
                 self.assertIn("simulation/components/zz_local_autoscout.js", names)
-                self.assertFalse(any(name.startswith(("tests/", ".github/", "node_modules/")) for name in names))
+                self.assertFalse(any(name.startswith(("tests/", ".github/", "node_modules/", "docs/")) for name in names))
+                self.assertFalse(any("probe" in name.lower() for name in names))
                 metadata = json.loads(package.read("mod.json"))
                 self.assertEqual(metadata["dependencies"], ["0ad=0.28.0"])
 

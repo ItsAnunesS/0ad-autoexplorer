@@ -1,35 +1,35 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/header.svg?v=43bc787100d8" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/download.svg" width="180" alt="Scarica"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/guide.svg" width="180" alt="Leggi la guida"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/issues.svg" width="180" alt="Segnala un problema"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/contribute.svg" width="180" alt="Contribuisci"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/download.svg?v=6027ef7765c5" width="180" alt="Scarica"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/guide.svg?v=4dab5888279c" width="180" alt="Leggi la guida"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/issues.svg?v=e1982647a281" width="180" alt="Segnala un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/it/contribute.svg?v=4a01cd88f05f" width="180" alt="Contribuisci"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/it.svg" width="34" height="26" alt="Italiano" title="Italiano"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Lingue">🌐</a></p>
 
 <!-- presentation:end -->
 
-> Traduzione automatizzata iniziale. È ancora necessaria la revisione da parte di parlanti fluenti.
-
 # Sviluppo
 
-Utilizzare Node.js 24 e Python 3. Preferire Docker per controlli locali riproducibili. La mod non ha dipendenze di runtime npm; gli strumenti di rilascio sono dipendenze di sviluppo bloccate.
+Utilizza Node.js 24 e Python 3. Preferisci Docker per controlli locali riproducibili. La mod non ha dipendenze di runtime npm; gli strumenti di rilascio sono dipendenze di sviluppo bloccate.
 
 ## Architettura
 
 | Percorso | Responsabilità |
 | --- | --- |
-| `mod/gui/session/zz_local_autoscout.js` | Visibilità dei comandi, selezione della cavalleria e descrizioni comandi localizzate native |
+| `mod/gui/session/zz_local_autoscout.js` | Visibilità del comando, selezione della cavalleria idonea e della nave da ricognizione e descrizioni comandi localizzate native |
 | `mod/simulation/components/zz_local_autoscout.js` | Routing deterministico, squadre, cancellazione e query sullo stato della GUI attendibile |
 | `mod/l10n/` | Cataloghi e modelli gettext nativi |
-| `updater/` | Aggiornamento del launcher esterno opzionale Flatpak |
+| `updater/` | Aggiornamento opzionale del launcher Flatpak esterno |
 | `tests/` | Controlli su unità, packaging, aggiornamento, localizzazione e Wiki; sonde motore usa e getta |
 | `docs/wiki/` | Revisione delle origini delle pagine Wiki, incluse tutte le edizioni locali supportate |
 
-Riutilizza le API native di movimento e formazione. Mantieni il routing deterministico, lo stato serializzabile e l'elaborazione limitata. Non ispezionare il terreno nascosto, impartire comandi a unità straniere o introdurre l'esecuzione di codici host scaricati.
+Riutilizza le API di movimento native. La cavalleria utilizza formazioni native; le navi utilizzano la formazione nulla e il movimento di gruppo distribuito nativo. Suddividere le selezioni miste in gruppi terrestri e navali indipendenti. Utilizzare l'autorizzazione alla classe di movimento di ciascuna nave e almeno un metro d'acqua nei campioni di destinazione noti; non ispezionare mai campioni nascosti del litorale. Il pathfinding nativo convalida i percorsi effettivi. Mantieni il timer di un giocatore condiviso e preserva lo stato di cavalleria salvato.
+
+ Mantieni il routing deterministico, lo stato serializzabile e l'elaborazione limitata. Non ispezionare il terreno nascosto, impartire comandi a unità straniere o introdurre l'esecuzione di codici host scaricati.
 
 ## Controlli obbligatori
 
@@ -40,7 +40,7 @@ npm test
 npm run build
 ```
 
-Le modifiche alla simulazione richiedono anche un test 0 A.D. 0.28.0 reale, quando disponibile. Le sonde monouso non devono essere spedite. Esegui sondaggi di localizzazione quando si modifica l'integrazione della localizzazione nativa. Registra cosa è passato e cosa non è stato possibile eseguire.
+Le modifiche alla simulazione richiedono anche un test 0 A.D. 0.28.0 reale, quando disponibile. `tests/naval-probe.js` gestisce tre navi da ricognizione effettive su `scenarios/treasure_islands`, controlla i bersagli acquatici, la coesione, il progresso dell'esplorazione, la separazione dalla cavalleria, gli ordini di pesca invariati e la cancellazione manuale parziale. Caricalo dopo il componente runtime in una modalità di test usa e getta e utilizza un profilo XDG isolato; non installare mai le sonde nel mod di produzione. Le sonde monouso non devono essere spedite. Esegui sondaggi di localizzazione quando si modifica l'integrazione della localizzazione nativa. Registra cosa è passato e cosa non è stato possibile eseguire.
 
 ## Ogni modifica del codice
 
@@ -50,9 +50,9 @@ Il repository principale memorizza le fonti Wiki per la revisione. Dopo che le m
 
 ## Uscite
 
-`master` è stabile e `dev` è l'integrazione. Rimani nella tua filiale attuale a meno che non siano autorizzate modifiche alla filiale. Utilizza commit convenzionali. L'elemento CI di successo su `master` utilizza release-it per determinare la versione, aggiornare i metadati e il registro delle modifiche, creare un tag e pubblicare risorse. Non eseguire manualmente il bumping delle versioni o dei tag di rilascio. I commit di sola documentazione non richiedono il rilascio del gioco.
+`master` è stabile e `dev` è l'integrazione. Rimani nella tua filiale attuale a meno che non siano autorizzate modifiche alla filiale. Utilizzare Conventional Commits. L'elemento CI di successo su `master` utilizza release-it per determinare la versione, aggiornare i metadati e il registro delle modifiche, creare un tag e pubblicare risorse. Non eseguire manualmente il bumping delle versioni o dei tag di rilascio. I commit di sola documentazione non richiedono il rilascio del gioco.
 
-Vedere le [istruzioni sul repository](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e le [linee guida per il contributo](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+Vedi [istruzioni sul repository](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e [linee guida per il contributo](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
 
 <!-- documentation-tooling:start -->
 

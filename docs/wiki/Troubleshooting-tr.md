@@ -1,24 +1,22 @@
 <!-- presentation:start -->
-<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/header.svg" width="1100" alt="Auto Explorer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/header.svg?v=5450b82343af" width="1100" alt="Auto Explorer"></p>
 
 <p align="center">
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg" width="180" alt="İndir"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg" width="180" alt="Kılavuzu okuyun"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg" width="180" alt="Bir sorun bildirin"></a>
-<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg" width="180" alt="Katkıda Bulunun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg?v=36fcd33f28d2" width="180" alt="İndir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg?v=45c9d31b3739" width="180" alt="Kılavuzu okuyun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg?v=f6d6c79a1213" width="180" alt="Bir sorun bildirin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg?v=2d7d7dd87ce2" width="180" alt="Katkıda Bulunun"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tr.svg" width="34" height="26" alt="Türkçe" title="Türkçe"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#troubleshooting" aria-label="Diller">🌐</a></p>
 
 <!-- presentation:end -->
 
-> İlk otomatik çeviri. Akıcı konuşmacıların incelemesine hala ihtiyaç vardır.
-
 # Sorun giderme
 
 ## OTO düğmesi eksik
 
-Temel oyundan sonra Auto Explorer'nin etkinleştirildiğini kontrol edin, yeniden başlatın ve sahip olunan süvarileri seçin. Atlı tüccarlar ve süvari olmayanlar hariçtir. Karışık seçimler, uygun süvariler mevcut olduğunda komutu görüntüler. Rozet oyun dilinize çevrilebilir.
+Temel oyundan sonra Auto Explorer'nin etkinleştirildiğini kontrol edin, yeniden başlatın ve sahip olunan süvarileri veya bir İzci Gemisini seçin. Diğer gemiler, atlı tüccarlar ve süvari olmayan kara birimleri hariçtir. Uygun gözcüler mevcut olduğunda karma seçimler komutu görüntüler. Rozet oyun dilinize çevrilebilir.
 
 ## Uyumsuz veya eksik mod
 
@@ -26,7 +24,7 @@ Temel oyundan sonra Auto Explorer'nin etkinleştirildiğini kontrol edin, yenide
 
 ## Scout duraklar veya durur
 
-Bir takım yeniden gruplanmayı, engellenen bir üyeyi veya bir rotayı bekleyebilir. Manuel emir, alıcıları için keşfi iptal eder. Tam keşif veya erişilebilir varış noktalarının eksikliği bunu durdurabilir. Su ve izole alanlar geçilmez. Beklenen davranış için bkz. [Kullanım](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr).
+Bir takım yeniden gruplanmayı, engellenen bir üyeyi veya bir rotayı bekleyebilir. Manuel sipariş, alıcıları için keşfi iptal eder. Tam keşif veya erişilebilir varış noktalarının eksikliği bunu durdurabilir. Süvariler suyu geçemez. Keşif Gemileri, hedeflerine yakın keşfedilmiş bir kenar boşluğuna sahip, yeterince derin suya ihtiyaç duyar ve bağlantısız denizler veya göller arasında karadan geçemez. Bir deniz ekibi de daha yavaş bir üyeyi bekleyebilir. Beklenen davranış için bkz. [Kullanım](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr).
 
 Erişilebilir keşfedilmemiş araziye ve manuel komut olmamasına rağmen keşif sürekli olarak durursa haritayı, oyun ve mod sürümlerini, seçilen birimleri, çoğaltma adımlarını ve ilgili günlükleri rapor edin. Her durağın aynı nedenden kaynaklandığını varsaymayın.
 

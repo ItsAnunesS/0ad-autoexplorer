@@ -3,17 +3,44 @@ var LocalAutoScout = {
 	"interval": 250,
 	"gridStep": 24,
 	"walkCommand": g_Commands.walk,
-	"isCavalry": function(entity, player)
+	"domain": function(entity, player)
 	{
 		const ownership = Engine.QueryInterface(entity, IID_Ownership);
 		const identity = Engine.QueryInterface(entity, IID_Identity);
 		const position = Engine.QueryInterface(entity, IID_Position);
-		return !!(ownership && ownership.GetOwner() === player && identity &&
-			identity.GetClassesList().includes("Cavalry") &&
-			!identity.GetClassesList().includes("Trader") &&
-			position && position.IsInWorld() && Engine.QueryInterface(entity, IID_UnitAI));
+		if (!ownership || ownership.GetOwner() !== player || !identity || !position?.IsInWorld() ||
+			!Engine.QueryInterface(entity, IID_UnitAI))
+			return undefined;
+		const classes = identity.GetClassesList();
+		if (classes.includes("Trader"))
+			return undefined;
+		if (classes.includes("Cavalry") && !classes.includes("Ship"))
+			return "land";
+		if (classes.includes("Ship") && classes.includes("ScoutShip") && !classes.includes("Cavalry"))
+		{
+			const passability = Engine.QueryInterface(entity, IID_UnitMotion)?.GetPassabilityClassName();
+			if (passability === "ship" || passability === "ship-small")
+				return "water";
+		}
+		return undefined;
 	},
-	"chooseTarget": function(origin, size, circular, visibility, isSafeLand, blocked, reserved)
+	"isCavalry": function(entity, player)
+	{
+		return this.domain(entity, player) === "land";
+	},
+	"safeWater": function(x, z, clearance, visibility, terrain, water)
+	{
+		// Check visibility before every depth sample, including the shoreline margin.
+		// UnitMotion still owns route validation, obstructions, and disconnected water.
+		for (const [dx, dz] of [[0, 0], [clearance, 0], [-clearance, 0], [0, clearance],
+			[0, -clearance], [clearance, clearance], [-clearance, clearance],
+			[clearance, -clearance], [-clearance, -clearance]])
+			if (visibility(x + dx, z + dz) === "hidden" ||
+				water.GetWaterLevel(x + dx, z + dz) - terrain.GetGroundLevel(x + dx, z + dz) < 1)
+				return false;
+		return true;
+	},
+	"chooseTarget": function(origin, size, circular, visibility, isSuitable, blocked, reserved, minimumDistance = 10, frontierMargin = 0)
 	{
 		const step = this.gridStep;
 		const inside = (x, z) => x >= 12 && z >= 12 && x <= size - 12 && z <= size - 12 &&
@@ -26,15 +53,17 @@ var LocalAutoScout = {
 				const key = x + ":" + z;
 				const distance = (x - origin.x) ** 2 + (z - origin.y) ** 2;
 				// Only inspect terrain and ownership after confirming that it is explored.
-				if (!inside(x, z) || blocked[key] || distance < 100 ||
+				if (!inside(x, z) || blocked[key] || distance < minimumDistance ** 2 ||
 					visibility(x, z) === "hidden")
 					continue;
 				let unknown = 0;
-				for (const [dx, dz] of [[step, 0], [-step, 0], [0, step], [0, -step],
-					[step, step], [-step, step], [step, -step], [-step, -step]])
+				// Clearance moves naval targets back from the visibility edge.
+				const frontier = step + frontierMargin;
+				for (const [dx, dz] of [[frontier, 0], [-frontier, 0], [0, frontier], [0, -frontier],
+					[frontier, frontier], [-frontier, frontier], [frontier, -frontier], [-frontier, -frontier]])
 					if (inside(x + dx, z + dz) && visibility(x + dx, z + dz) === "hidden")
 						++unknown;
-				if (!unknown || !isSafeLand(x, z))
+				if (!unknown || !isSuitable(x, z))
 					continue;
 				const score = distance / (1 + unknown * 0.12) + (reserved[key] ? size * size : 0);
 				if (score < bestScore)
@@ -60,8 +89,10 @@ var LocalAutoScout = {
 	},
 	"moveGroup": function(component, entities, target)
 	{
-		// Use the game's own formation movement, which matches the slowest member's speed.
-		const formation = entities.length > 1 ? "special/formations/column_closed" : undefined;
+		// Ships share destinations through native group movement without land formations.
+		const naval = this.domain(entities[0], component.GetPlayerID()) === "water";
+		const formation = naval ? "special/formations/null" :
+			entities.length > 1 ? "special/formations/column_closed" : undefined;
 		this.walkCommand(component.GetPlayerID(), {
 			"entities": entities, "x": target.x, "z": target.z, "queued": false, "formation": formation
 		}, { "entities": entities, "cmpPlayer": component, "controlAllUnits": false, "formation": formation });
@@ -127,7 +158,7 @@ Player.prototype.LocalAutoScoutTick = function()
 	// Older saves may contain individual scouts without group state.
 	for (const entity of Object.keys(this.localAutoScouts || {}))
 	{
-		if (!LocalAutoScout.isCavalry(+entity, player) || this.GetState() !== "active")
+		if (!LocalAutoScout.domain(+entity, player) || this.GetState() !== "active")
 		{
 			LocalAutoScout.stop(this, entity, false);
 			continue;
@@ -153,6 +184,12 @@ Player.prototype.LocalAutoScoutTick = function()
 		if (!entities.length)
 			continue;
 		const group = this.localAutoScoutGroups[groupKey];
+		const naval = LocalAutoScout.domain(entities[0], player) === "water";
+		const clearance = naval ? Math.max(...entities.map(entity => {
+			const motion = Engine.QueryInterface(entity, IID_UnitMotion);
+			const pathfinder = Engine.QueryInterface(SYSTEM_ENTITY, IID_Pathfinder);
+			return pathfinder.GetClearance(pathfinder.GetPassabilityClass(motion.GetPassabilityClassName()));
+		})) : 0;
 		const positions = entities.map(entity => Engine.QueryInterface(entity, IID_Position).GetPosition2D());
 		const position = {
 			"x": positions.reduce((sum, point) => sum + point.x, 0) / positions.length,
@@ -177,7 +214,8 @@ Player.prototype.LocalAutoScoutTick = function()
 		const fastestSpeed = Math.max(...entities.map(entity =>
 			Engine.QueryInterface(entity, IID_UnitMotion)?.GetWalkSpeed() || 0));
 		const radius = Math.max(10, fastestSpeed * lookahead + 2,
-			entities.length > 1 ? 12 + Math.sqrt(entities.length) * 3 : 0);
+			entities.length > 1 ? 12 + Math.sqrt(entities.length) * 3 : 0,
+			naval ? clearance * (1 + Math.sqrt(entities.length)) : 0);
 		const arrived = group.target && positions.every(point =>
 			(point.x - group.target.x) ** 2 + (point.y - group.target.z) ** 2 < radius ** 2);
 		if (group.target && group.needsRefresh)
@@ -210,8 +248,10 @@ Player.prototype.LocalAutoScoutTick = function()
 		const visibility = (x, z) => range.GetLosVisibilityPosition(x, z, player);
 		const target = LocalAutoScout.chooseTarget(position, terrain.GetMapSize(), range.GetLosCircular(),
 			visibility, (x, z) =>
-				terrain.GetGroundLevel(x, z) > water.GetWaterLevel(x, z) &&
-				(territory.GetOwner(x, z) === 0 || !diplomacy.IsEnemy(territory.GetOwner(x, z))), group.blocked, reserved);
+				(naval ? LocalAutoScout.safeWater(x, z, clearance, visibility, terrain, water) :
+					terrain.GetGroundLevel(x, z) > water.GetWaterLevel(x, z)) &&
+				(territory.GetOwner(x, z) === 0 || !diplomacy.IsEnemy(territory.GetOwner(x, z))),
+			group.blocked, reserved, naval ? radius + 4 : 10, clearance);
 		if (!target)
 		{
 			// A failed path is temporary. Retry after blocked destinations expire.
@@ -232,19 +272,21 @@ Player.prototype.LocalAutoScoutTick = function()
 g_Commands["local-auto-scout"] = function(player, command, data)
 {
 	const component = data.cmpPlayer;
-	const entities = [...new Set(data.entities || [])].filter(entity => LocalAutoScout.isCavalry(entity, player));
+	const entities = [...new Set(data.entities || [])].filter(entity => LocalAutoScout.domain(entity, player));
 	if (!entities.length)
 		return;
 	component.localAutoScouts ||= {};
 	const disable = entities.every(entity => component.localAutoScouts[entity]);
-	// A fresh activation defines one squad, including any previously active selected cavalry.
+	// One activation creates independent land and water squads, using the same player timer.
 	for (const entity of entities)
 		LocalAutoScout.stop(component, entity, true);
-	const groupId = disable ? undefined : LocalAutoScout.createGroup(component);
+	const groups = {};
 	for (const entity of entities)
 	{
 		if (!disable)
 		{
+			const domain = LocalAutoScout.domain(entity, player);
+			const groupId = groups[domain] ||= LocalAutoScout.createGroup(component);
 			const unitAI = Engine.QueryInterface(entity, IID_UnitAI);
 			component.localAutoScouts[entity] = {
 				"previousStance": unitAI.GetStanceName(),
@@ -282,6 +324,6 @@ GuiInterface.prototype.GetLocalAutoScoutState = function(player, entities)
 	if (!component || !Array.isArray(entities))
 		return [];
 	return entities.slice(0, 256).filter(entity =>
-		LocalAutoScout.isCavalry(entity, player) && component.localAutoScouts?.[entity]);
+		LocalAutoScout.domain(entity, player) && component.localAutoScouts?.[entity]);
 };
 GuiInterface.prototype.exposedFunctions.GetLocalAutoScoutState = 1;
