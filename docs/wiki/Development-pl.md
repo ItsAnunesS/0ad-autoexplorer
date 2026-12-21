@@ -62,6 +62,14 @@ Zobacz [instrukcje repozytorium](https://github.com/ItsAnunesS/0ad-autoexplorer/
 
 `mod/simulation/components/zz_local_scout_notifications.js` odpytuje pobliskie tożsamości, ale sprawdza rzeczywistą widoczność przed sprawdzeniem metadanych jednostki. Komórki zasobów i limity powiadomień to stan odtwarzacza, który można serializować. Wykrywanie ma charakter informacyjny i nie może sterować routingiem w stanie ukrytym. `tests/recovery.test.cjs` obejmuje odzyskiwanie, wznawianie, ręczne ustalanie priorytetu, sprawdzanie poprawności, serializację, tryby i prywatność wykrywania. `tests/recovery-probe.js` sprawdza odwrót prawdziwego uzdrowiciela, leczenie natywne i automatyczne wznawianie rozkazów na `random/mainland` w izolowanym profilu. Trzymaj sondy z dala od archiwów wydań.
 
+## Objazdy ze skarbami
+
+`mod/simulation/components/zz_local_treasures.js` ponownie wykorzystuje współdzielony licznik czasu zwiadu i natywną kolekcję skarbów. Zapytania przestrzenne zwracają identyfikatory pobliskich skarbów; bieżąca widoczność musi poprzedzać wszystkie odczyty komponentów docelowych. Natywna kompatybilność kolekcjonerów, osiągalność ruchu, neutralna lub własna własność oraz kandydaci ze znanym ograniczeniem terytorialnym. Identyfikatory jednostek deterministycznie przerywają powiązania odległości. Rezerwacje grupowe zapobiegają duplikowaniu własnych zadań bez łączenia oddziałów lądowych i wodnych.
+
+Stan skarbu i ograniczone terminy ponownych prób to zwykłe pola grupowe, które można serializować. Ustaw w kolejce natywny przystanek po zebraniu, aby zapobiec ominięciu zweryfikowanego wyboru przez domyślne łączenie w grze pobliskich skarbów. Anulowanie nie może w żadnym wypadku powstrzymywać ręcznie sterowanego, obcego, gojącego się lub uciekającego kolekcjonera. Pasujące ustawienia GUI to zsynchronizowane polecenia i stare ustawienia bez włączonej flagi skarbów.
+
+`tests/treasures.test.cjs` obejmuje wybór, prywatność, osiągalność, koordynację drużyny, rezerwacje, przerwanie, ponowne próby i zapisany stan. `tests/treasure-probe.js` działa na `scenarios/treasure_islands` w izolowanym profilu, sprawdza dwa statki kawalerii i dwa statki zwiadowcze, zbiera metal, pływający ładunek i wrak, weryfikuje rodzime nagrody i potwierdza wznowienie eksploracji. Nigdy nie wysyłaj sond.
+
 <!-- documentation-tooling:start -->
 
 ## Projekt dokumentacji

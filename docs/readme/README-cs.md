@@ -80,6 +80,8 @@ Prozkoumávat může pouze vlastněná kavalérie a lodě s třídami `Ship` a `
 
 Pozemní čety používají herní formaci s uzavřeným sloupcem. Námořní jednotky sdílejí cíle prostřednictvím původního pohybu lodí a čekají nebo se přeskupují, aby zůstaly pohromadě. Průzkumníci sledují již prozkoumané hranice terénu, aniž by odhalili skryté informace. Lodě míří na vodu hlubokou nejméně jeden metr s prozkoumaným okrajem pobřeží, včetně přístupných moří, řek a jezer. Nativní hledání cest řeší trasy a překážky; zablokované cíle se opakují. Vlastnění léčitelní vojáci a vesničané se mohou automaticky stáhnout k nejbližšímu kompatibilnímu vlastnímu léčiteli se zdravím 30 % a obnovit své předchozí úkoly na 85 %. Limity i funkce jsou konfigurovatelné. Průzkumníci během obnovy pozastaví průzkum a poté se znovu připojí ke své četě. Tři režimy směrování, stav výběru a viditelná upozornění na zjištění pomáhají spravovat vyhledávání. Multiplayer zůstává neověřený a vyžaduje odpovídající mody.
 
+Aktivním průzkumníkům je povoleno automatické sbírání pokladů. Člen jednotky sbírá poblíž viditelné truhly, náklad a poklady z vraků lodí, na které se mohou domorodci dostat, a poté se znovu připojí k průzkumu. Zakázat shromažďování v možnostech AutoExplorer. Dekorativní vraky a běžná ložiska surovin nejsou poklady.
+
 ## Dokumentace
 
 | Dokumentace | Účel |

@@ -114,3 +114,7 @@ Generated SVG URLs include a content digest so GitHub image caches refresh when 
 ## Recovery verification
 
 Run `tests/recovery-probe.js` on `random/mainland` in an isolated 0 A.D. 0.28.0 profile. Verify an injured infantry unit retreats to an actual own healer, receives native healing, and resumes its original order queue at the configured threshold. Keep the probe out of installed mods and release archives. Unit tests must cover critical villagers, healer loss, full-health completion, manual priority, ownership changes, garrisoning, saved state, synchronized settings, exploration modes, and discovery visibility. Replay and multiplayer behavior remain unvalidated until tested in those environments.
+
+## Treasure collection verification
+
+Run `tests/treasure-probe.js` on `scenarios/treasure_islands` in an isolated 0 A.D. 0.28.0 profile. It uses two cavalry and two Scout Ships to collect a metal treasure, floating cargo, and a wreck, verifies native rewards, and checks resumed exploration. Unit tests must cover visibility before metadata, neutral or own ownership, native reachability, squad reservations, manual and healing priority, retries, and saved detours. Never install test probes into a production mod.

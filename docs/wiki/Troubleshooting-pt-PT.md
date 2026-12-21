@@ -47,3 +47,9 @@ Verifique as opções do AutoExplorer, os limites de saúde e se um curandeiro p
 ## Demasiados avisos ou rotas de exploração inesperadas
 
 Desative os avisos de descoberta ou escolha um modo padrão diferente nas opções do AutoExplorer. O comando mode altera um esquadrão ativo; a sua dica mostra as preferências atuais. As rotas de longa distância favorecem fronteiras conhecidas mais distantes e não podem atravessar terrenos proibidos ou revelar informações ocultas.
+
+## Um baú ou um destroço não é recolhido
+
+Ative a recolha automática de tesouros nas opções do AutoExplorer e ative a exploração. Apenas os verdadeiros tesouros nativos se qualificam; um naufrágio decorativo ou um depósito de recursos comuns não podem ser recolhidos desta forma. O alvo deve estar atualmente visível, neutro ou possuído, dentro do raio de busca, fora do território inimigo e acessível pela classe de movimento nativa desse explorador. Um baú sobre a água necessita de um coletor naval acessível; a cavalaria não pode atravessar o mar.
+
+Uma unidade a recuperar saúde ou a fugir do perigo não recolhe. Outro pelotão próprio já pode reservar o alvo. Os percursos paralisados ​​atingem o tempo limite e aguardam sessenta segundos antes de tentarem novamente. Um jogador concorrente pode recolher o mesmo tesouro primeiro; o tratamento nativo das recompensas evita recompensas duplicadas.

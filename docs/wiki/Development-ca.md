@@ -62,6 +62,14 @@ Vegeu [instruccions del repositori](https://github.com/ItsAnunesS/0ad-autoexplor
 
 `mod/simulation/components/zz_local_scout_notifications.js` consulta les identitats properes, però comprova la visibilitat real abans d'inspeccionar les metadades de l'entitat. Les cel·les de recursos i els límits de notificació són estat de reproductor serialitzable. El descobriment és informatiu i no pot impulsar l'encaminament d'estat ocult. `tests/recovery.test.cjs` cobreix la recuperació, la represa, la prioritat manual, la validació, la serialització, els modes i la privadesa de descobriment. `tests/recovery-probe.js` comprova la retirada del curandero real, la curació nativa i la represa automàtica de l'ordre a `random/mainland` en un perfil aïllat. Manteniu les sondes fora dels arxius de llançament.
 
+## Desviaments del tresor
+
+`mod/simulation/components/zz_local_treasures.js` reutilitza el temporitzador d'exploració compartit i la col·lecció de tresors natius. Les consultes espacials retornen identificadors de tresors propers; la visibilitat actual ha de precedir totes les lectures dels components objectiu. La compatibilitat dels col·leccionistes natius, l'accessibilitat al moviment, la propietat neutral o pròpia i el territori conegut restringeixen els candidats. Els ID d'entitat trenquen els llaços de distància de manera determinista. Les reserves per grup eviten les assignacions pròpies duplicades sense fusionar esquadres de terra i aigua.
+
+L'estat del tresor i els terminis de reintent limitats són camps de grup simples que es poden seriar. Posa en cua una parada nativa després de la recollida per evitar que l'encadenament de tresors propers predeterminat del joc passi per alt la selecció validada. La cancel·lació no ha d'aturar mai un col·leccionista controlat manualment, estranger, curatiu o que fugi. Els paràmetres de la GUI coincidents són ordres sincronitzades i configuracions antigues sense una bandera del tresor per mantenir la col·lecció activada.
+
+`tests/treasures.test.cjs` cobreix la selecció, la privadesa, l'accessibilitat, la coordinació de l'equip, les reserves, la interrupció, els reintents i l'estat desat. `tests/treasure-probe.js` funciona amb `scenarios/treasure_islands` en un perfil aïllat, revisa dos vaixells de cavalleria i dos escoltes, recull metall, càrrega flotant i un naufragi, verifica les recompenses natives i confirma la represa de l'exploració. No envieu mai sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Disseny de documentació

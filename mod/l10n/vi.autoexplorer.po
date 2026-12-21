@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Thay đổi chế độ khám phá cho toàn đội"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Thu thập kho báu"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Cấu hình thăm dò và rút lui chữa lành tự động."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Tắt tính năng rút lui của người chữa lành tự động"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Tắt tính năng thu thập kho báu tự động"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Tắt thông báo khám phá"
 
@@ -58,6 +66,10 @@ msgstr "Tự động khám phá"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Tự động khám phá theo đội"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Những người thám hiểm thu thập những kho báu có thể nhìn thấy gần đó, sau đó tiếp tục trinh sát. Một thành viên trong đội thu thập trong khi những người khác chờ đợi. Lệnh thủ công và phục hồi người chữa lành được ưu tiên."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

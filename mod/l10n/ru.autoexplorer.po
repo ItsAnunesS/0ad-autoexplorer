@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Изменить режим исследования для всего отряда"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Сбор сокровищ"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Настройте исследование и автоматическое отступление целителя."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Отключить автоматическое отступление целителя"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Отключить автоматический сбор сокровищ"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Отключить уведомления об обнаружении"
 
@@ -58,6 +66,10 @@ msgstr "Автоматическая разведка"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Автоматическая разведка отрядом"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Исследователи собирают близлежащие видимые сокровища, а затем возобновляют разведку. Один член отряда собирает, пока остальные ждут. Ручные приказы и восстановление целителя имеют приоритет."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

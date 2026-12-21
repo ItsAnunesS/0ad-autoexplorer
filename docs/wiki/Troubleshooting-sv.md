@@ -47,3 +47,9 @@ Kontrollera alternativen för AutoExplorer, hälsotrösklarna och om en egen hea
 ## För många meddelanden eller oväntade utforskningsvägar
 
 Inaktivera upptäcktsmeddelanden eller välj ett annat standardläge i AutoExplorer-alternativen. Modekommandot ändrar en aktiv trupp tillsammans; dess verktygstips visar aktuella inställningar. Långdistansrutt gynnar längre kända gränser och kan inte korsa förbjuden terräng eller avslöja dold information.
+
+## En kista eller vrak samlas inte upp
+
+Aktivera automatisk skattinsamling i AutoExplorer-alternativ och aktivera utforskning. Endast faktiska inhemska skatter kvalificerar sig; ett dekorativt skeppsvrak eller vanlig resursdeposition kan inte samlas in på detta sätt. Målet måste för närvarande vara synligt, neutralt eller ägt, inom sökradien, utanför fiendens territorium och nåbart av den upptäcktsresandes inhemska rörelseklass. En kista över vattnet behöver en nåbar sjösamlare; kavalleri kan inte ta sig över havet.
+
+En enhet som återställer hälsa eller undviker fara samlar inte in. En annan egen trupp kan redan reservera målet. Stannade vägar timeout och vänta sextio sekunder innan du försöker igen. En konkurrerande spelare kan samla samma skatt först; Inbyggd belöningshantering förhindrar dubbletter av belöningar.

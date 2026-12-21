@@ -205,9 +205,13 @@ Player.prototype.LocalAutoScoutTick = function()
 		if (unitAIs.some(unitAI => /FLEE|COMBAT/.test(unitAI.GetCurrentState())))
 		{
 			group.lastProgress = now;
+			if (typeof LocalTreasures !== "undefined")
+				LocalTreasures.cancel(this, group, now);
 			group.status = "evading";
 			continue;
 		}
+		if (typeof LocalTreasures !== "undefined" && LocalTreasures.update(this, group, entities, now))
+			continue;
 		group.status = group.target?.key.startsWith("rally:") ? "regrouping" : "exploring";
 		if (group.lastPosition &&
 			(position.x - group.lastPosition.x) ** 2 + (position.y - group.lastPosition.y) ** 2 > 4)

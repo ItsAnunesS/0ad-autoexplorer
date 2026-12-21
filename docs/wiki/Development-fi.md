@@ -62,6 +62,14 @@ Katso [arkiston ohjeet](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/mast
 
 `mod/simulation/components/zz_local_scout_notifications.js` kyselee lähellä olevia identiteettejä, mutta tarkistaa todellisen näkyvyyden ennen entiteetin metatietojen tarkastelua. Resurssisolut ja ilmoitusrajat ovat sarjoitavissa soittimen tilassa. Discovery on informatiivinen, eikä se voi ohjata piilotilan reititystä. `tests/recovery.test.cjs` kattaa palautuksen, jatkamisen, manuaalisen tärkeysjärjestyksen, validoinnin, serialisoinnin, tilat ja etsinnän yksityisyyden. `tests/recovery-probe.js` tarkistaa todellisen parantajan vetäytymisen, alkuperäisen paranemisen ja automaattisen tilauksen jatkamisen `random/mainland`:ssä eristetyssä profiilissa. Pidä anturit poissa julkaisuarkistoista.
 
+## Treasure kiertoteitä
+
+`mod/simulation/components/zz_local_treasures.js` käyttää uudelleen yhteistä tutkimusajastinta ja alkuperäisiä aarrekokoelmaa. Tilakyselyt palauttavat lähellä olevia aarretunnuksia; nykyisen näkyvyyden tulee edeltää kaikkia kohdekomponenttien lukuja. Natiivikeräilijöiden yhteensopivuus, liikkeen tavoitettavuus, neutraali tai oma omistusoikeus ja tunnettu alue rajoittavat ehdokkaita. Entiteettitunnukset katkaisevat etäisyyssiteet deterministisesti. Ryhmäkohtaiset varaukset estävät omien toimeksiantojen päällekkäisyyden yhdistämättä maa- ja vesiryhmiä.
+
+Treasure-tila ja rajatut uudelleenyritysten määräajat ovat tavallisia sarjoitettavia ryhmäkenttiä. Aseta natiivi pysähdys jonoon keräämisen jälkeen, jotta pelin oletusarvoinen lähellä olevien aarteiden ketjutus ei ohita vahvistettua valintaa. Peruutus ei saa koskaan pysäyttää käsin ohjattua, vierasta, paranevaa tai pakenevaa keräilijää. Vastaavat GUI-asetukset ovat synkronoituja komentoja ja vanhoja asetuksia ilman aarrelippua, pidä keräys käytössä.
+
+`tests/treasures.test.cjs` kattaa valinnan, yksityisyyden, saavutettavuuden, joukkueen koordinoinnin, varaukset, keskeytykset, uudelleenyritykset ja tallennetun tilan. `tests/treasure-probe.js` toimii `scenarios/treasure_islands`:llä eristetyssä profiilissa, tarkastaa kaksi ratsuväkeä ja kaksi partiolaivaa, kerää metallia, kelluvaa lastia ja hylyn, vahvistaa alkuperäiset palkinnot ja vahvistaa tutkimusten jatkamisen. Älä koskaan lähetä antureita.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentaatiosuunnittelu

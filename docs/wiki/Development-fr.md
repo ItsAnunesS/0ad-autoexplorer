@@ -62,6 +62,14 @@ Voir [instructions du référentiel](https://github.com/ItsAnunesS/0ad-autoexplo
 
 `mod/simulation/components/zz_local_scout_notifications.js` interroge les identités à proximité mais vérifie la visibilité réelle avant d'inspecter les métadonnées de l'entité. Les cellules de ressources et les limites de notification sont l'état du joueur sérialisable. La découverte est informative et ne peut pas piloter le routage à état caché. `tests/recovery.test.cjs` couvre la récupération, la reprise, la priorité manuelle, la validation, la sérialisation, les modes et la confidentialité de la découverte. `tests/recovery-probe.js` vérifie le retrait réel des guérisseurs, la guérison native et la reprise automatique des ordres sur `random/mainland` dans un profil isolé. Gardez les sondes hors des archives de versions.
 
+## Détours au trésor
+
+`mod/simulation/components/zz_local_treasures.js` réutilise le minuteur de reconnaissance partagé et la collection de trésors native. Les requêtes spatiales renvoient les identifiants des trésors à proximité ; la visibilité actuelle doit précéder toutes les lectures de composants cibles. La compatibilité des collectionneurs natifs, l'accessibilité des mouvements, la propriété neutre ou propre et le territoire connu limitent les candidats. Les identifiants d’entité rompent les liens de distance de manière déterministe. Les réservations par groupe évitent la duplication de vos propres affectations sans fusionner les escouades terrestres et aquatiques.
+
+L’état du trésor et les délais de nouvelle tentative limités sont des champs de groupe sérialisables simples. Mettez en file d'attente un arrêt natif après la collecte pour empêcher le chaînage par défaut des trésors à proximité du jeu de contourner la sélection validée. L’annulation ne doit jamais arrêter un collecteur contrôlé manuellement, étranger, en guérison ou en fuite. Les paramètres GUI correspondants sont des commandes synchronisées et les anciens paramètres sans indicateur de trésor maintiennent la collecte activée.
+
+`tests/treasures.test.cjs` couvre la sélection, la confidentialité, l'accessibilité, la coordination des équipes, les réservations, les interruptions, les tentatives et l'état enregistré. `tests/treasure-probe.js` fonctionne sur `scenarios/treasure_islands` dans un profil isolé, vérifie deux cavaleries et deux vaisseaux éclaireurs, récupère du métal, des marchandises flottantes et une épave, vérifie les récompenses natives et confirme la reprise de l'exploration. N’expédiez jamais de sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Conception de la documentation

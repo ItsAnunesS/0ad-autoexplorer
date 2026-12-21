@@ -47,3 +47,9 @@ Skontrolujte možnosti AutoExplorer, prahové hodnoty zdravia a či môže túto
 ## Príliš veľa upozornení alebo neočakávané prieskumné trasy
 
 Zakážte upozornenia na zisťovanie alebo vyberte iný predvolený režim v možnostiach AutoExplorer. Príkaz režimu zmení aktívnu čatu spolu; jeho popis zobrazuje aktuálne preferencie. Diaľkové smerovanie uprednostňuje vzdialenejšie známe hranice a nemôže prekročiť zakázaný terén alebo odhaliť skryté informácie.
+
+## Truhlica alebo vrak sa nezbierajú
+
+Povoľte automatické zbieranie pokladov v možnostiach AutoExplorer a aktivujte prieskum. Kvalifikujú sa iba skutočné prírodné poklady; dekoratívny vrak lode alebo obyčajný depozit nie je možné týmto spôsobom získať. Cieľ musí byť momentálne viditeľný, neutrálny alebo vlastnený, v okruhu hľadania, mimo nepriateľského územia a musí byť dosiahnuteľný pôvodnou triedou pohybu tohto prieskumníka. Truhlica cez vodu potrebuje dosiahnuteľný námorný zberač; kavaléria nemôže prejsť cez more.
+
+Jednotka zotavujúca sa zo zdravia alebo vyhýbajúca sa nebezpečenstvu nezbiera. Iný vlastný tím si už môže rezervovať cieľ. Časový limit zastavených ciest vypršal a počkajte šesťdesiat sekúnd, kým to skúste znova. Súťažiaci hráč môže zbierať rovnaký poklad ako prvý; natívne spracovanie odmien zabraňuje duplicitným odmenám.

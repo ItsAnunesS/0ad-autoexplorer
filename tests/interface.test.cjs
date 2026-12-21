@@ -16,7 +16,7 @@ test('native options keep existing categories, add controls with defaults and re
 	const original = world.translateObjectKeys;
 	vm.createContext(world); vm.runInContext(source('options/zz_local_autoexplorer_options.js'), world);
 	world.init();
-	assert.equal(world.g_Options[0].label, 'General'); assert.equal(world.g_Options[1].options.length, 5);
+	assert.equal(world.g_Options[0].label, 'General'); assert.equal(world.g_Options[1].options.length, 6);
 	assert.equal(defaults['autoexplorer.trigger'], '30');
 	assert.equal(defaults['autoexplorer.resume'], '85');
 	assert.equal(defaults['autoexplorer.mode'], 'balanced');
@@ -42,9 +42,9 @@ function session()
 test('preferences sync once, validate health limits and never issue settings during replay', () => {
 	const w = session(); w.update(); w.update(); assert.equal(w.commands.length, 1);
 	assert.equal(w.commands[0].settings.trigger, 30); assert.equal(w.commands[0].settings.resume, 85);
-	w.config['autoexplorer.disableRecovery'] = 'true'; w.config['autoexplorer.trigger'] = '90';
+	w.config['autoexplorer.disableRecovery'] = 'true'; w.config['autoexplorer.disableTreasures'] = 'true'; w.config['autoexplorer.trigger'] = '90';
 	w.config['autoexplorer.resume'] = '10'; w.update();
-	assert.equal(w.commands[1].settings.recovery, false); assert.equal(w.commands[1].settings.trigger, 30);
+	assert.equal(w.commands[1].settings.recovery, false); assert.equal(w.commands[1].settings.treasures, false); assert.equal(w.commands[1].settings.trigger, 30);
 	w.world.g_IsReplay = true; w.config['autoexplorer.mode'] = 'nearby'; w.update(); assert.equal(w.commands.length, 2);
 });
 

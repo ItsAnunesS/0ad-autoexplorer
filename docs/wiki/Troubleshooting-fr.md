@@ -47,3 +47,9 @@ Vérifiez les options de l'AutoExplorer, les seuils de santé et si un propre gu
 ## Trop d'avis ou d'itinéraires d'exploration inattendus
 
 Désactivez les notifications de découverte ou choisissez un autre mode par défaut dans les options d'AutoExplorer. La commande mode modifie une escouade active ensemble ; son info-bulle affiche les préférences actuelles. Les itinéraires longue distance privilégient les frontières connues plus éloignées et ne peuvent pas traverser des terrains interdits ni révéler des informations cachées.
+
+## Un coffre ou une épave n'est pas récupéré
+
+Activez la collecte automatique de trésors dans les options d'AutoExplorer et activez l'exploration. Seuls les véritables trésors indigènes sont admissibles ; une épave décorative ou un dépôt de ressources ordinaires ne peut pas être collecté de cette manière. La cible doit être actuellement visible, neutre ou possédée, dans le rayon de recherche, en dehors du territoire ennemi et accessible par la classe de mouvement native de cet explorateur. Un coffre au-dessus de l'eau a besoin d'un collecteur naval accessible ; la cavalerie ne peut pas traverser la mer.
+
+Une unité qui récupère de la santé ou évite le danger ne récupère pas. Une autre équipe peut déjà réserver la cible. Les chemins bloqués expirent et attendent soixante secondes avant de réessayer. Un joueur concurrent peut collecter le même trésor en premier ; La gestion native des récompenses évite les récompenses en double.

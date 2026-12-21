@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "改变整个小队的探索模式"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "收集宝藏"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "配置探索和自动治疗撤退。"
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "禁用治疗者自动撤退"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "禁用自动宝藏收集"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "禁用发现通知"
 
@@ -58,6 +66,10 @@ msgstr "自动探索"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "编队自动探索"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "探险家收集附近可见的宝藏，然后继续侦察。一名小队成员收集，其他人则等待。手动命令和治疗者恢复优先。"
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

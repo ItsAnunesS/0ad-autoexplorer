@@ -47,3 +47,9 @@ AutoExplorer seçeneklerini, sağlık eşiklerini ve kendi şifacının bu birim
 ## Çok fazla bildirim veya beklenmeyen keşif rotaları
 
 AutoExplorer seçeneklerinde keşif bildirimlerini devre dışı bırakın veya farklı bir varsayılan mod seçin. Mod komutu aktif bir takımı birlikte değiştirir; araç ipucu mevcut tercihleri ​​gösterir. Uzun mesafeli yönlendirme, daha uzak bilinen sınırları tercih eder ve yasaklı araziyi geçemez veya gizli bilgileri açığa çıkaramaz.
+
+## Sandık veya enkaz toplanmadı
+
+AutoExplorer seçeneklerinde otomatik hazine toplamayı etkinleştirin ve keşfi etkinleştirin. Yalnızca gerçek yerel hazineler hak kazanır; dekoratif bir gemi enkazı veya sıradan bir kaynak deposu bu şekilde toplanamaz. Hedefin halihazırda görünür, tarafsız veya sahiplenilmiş, arama yarıçapı içinde, düşman bölgesi dışında ve kaşifin yerel hareket sınıfı tarafından ulaşılabilir olması gerekir. Suyun ötesindeki bir sandığın ulaşılabilir bir deniz koleksiyoncusuna ihtiyacı vardır; süvariler denizi geçemez.
+
+Sağlığına kavuşan veya tehlikeden kaçan bir birim toplama yapmaz. Başka bir takım zaten hedefi rezerve etmiş olabilir. Durdurulan yollar zaman aşımına uğrar ve yeniden denemeden önce altmış saniye bekler. Rakip bir oyuncu aynı hazineyi ilk önce toplayabilir; Yerel ödül yönetimi, mükerrer ödülleri önler.

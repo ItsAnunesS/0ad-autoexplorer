@@ -15,6 +15,13 @@ init = function(...args)
 	trigger.onTextEdit();
 	if (Engine.ConfigDB_GetValue("user", "autoexplorer.trigger") !== "25")
 		throw new Error("OPTIONS_PROBE: native preference change failed");
+	const treasures = Engine.GetGUIObjectByName("option_control_boolean[5]");
+	if (treasures.hidden || treasures.checked)
+		throw new Error("OPTIONS_PROBE: treasure preference is unavailable or has the wrong default");
+	treasures.checked = true;
+	treasures.onPress();
+	if (Engine.ConfigDB_GetValue("user", "autoexplorer.disableTreasures") !== "true")
+		throw new Error("OPTIONS_PROBE: treasure preference change failed");
 	warn("AUTOEXPLORER_OPTIONS_OK");
 	Engine.Exit();
 };

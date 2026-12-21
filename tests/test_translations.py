@@ -16,7 +16,7 @@ class TranslationTests(unittest.TestCase):
     def test_all_shipped_game_locales_have_every_runtime_message(self):
         TRANSLATIONS.validate()
         self.assertEqual(len(TRANSLATIONS.SUPPORTED_LOCALES), 27)
-        self.assertEqual(len(TRANSLATIONS.source_messages()), 37)
+        self.assertEqual(len(TRANSLATIONS.source_messages()), 40)
 
     def test_catalogs_keep_individual_squad_and_stop_actions_separate(self):
         for locale in TRANSLATIONS.SUPPORTED_LOCALES:

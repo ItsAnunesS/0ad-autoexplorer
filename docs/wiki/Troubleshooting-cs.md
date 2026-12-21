@@ -47,3 +47,9 @@ Zkontrolujte možnosti AutoExplorer, prahové hodnoty zdraví a zda vlastní lé
 ## Příliš mnoho upozornění nebo neočekávané průzkumné trasy
 
 V možnostech AutoExplorer zakažte oznámení o zjišťování nebo vyberte jiný výchozí režim. Příkaz mode mění aktivní četu dohromady; jeho popis zobrazuje aktuální preference. Dálkové směrování upřednostňuje vzdálenější známé hranice a nemůže překročit zakázaný terén nebo odhalit skryté informace.
+
+## Truhla nebo vrak se nesbírají
+
+Povolte automatické sbírání pokladů v možnostech AutoExplorer a aktivujte průzkum. Pouze skutečné přírodní poklady se kvalifikují; dekorační vrak lodi nebo obyčejný záloh na suroviny nelze tímto způsobem vybrat. Cíl musí být aktuálně viditelný, neutrální nebo vlastněný v dosahu hledání, mimo nepřátelské území a dosažitelný pro původní třídu pohybu tohoto průzkumníka. Truhla přes vodu potřebuje dosažitelný námořní sběrač; kavalérie nemůže překročit moře.
+
+Jednotka obnovující zdraví nebo vyhýbající se nebezpečí nesbírá. Jiná vlastní četa si již může zarezervovat cíl. Zablokované cesty vypršely a počkejte šedesát sekund, než to zopakují. Soutěžící hráč může sbírat stejný poklad jako první; nativní zpracování odměn zabraňuje duplicitním odměnám.

@@ -62,6 +62,14 @@ Consulte [instruções do repositório](https://github.com/ItsAnunesS/0ad-autoex
 
 `mod/simulation/components/zz_local_scout_notifications.js` consulta identidades próximas, mas verifica a visibilidade real antes de inspecionar os metadados da entidade. As células de recursos e os limites de notificação são estados serializáveis ​​do player. A descoberta é informativa e não pode conduzir o roteamento de estado oculto. `tests/recovery.test.cjs` cobre recuperação, retomada, prioridade manual, validação, serialização, modos e privacidade de descoberta. `tests/recovery-probe.js` verifica a retirada real do curador, a cura nativa e a retomada automática do pedido em `random/mainland` em um perfil isolado. Mantenha as análises fora dos arquivos de lançamento.
 
+## Desvios de tesouro
+
+`mod/simulation/components/zz_local_treasures.js` reutiliza o cronômetro de reconhecimento compartilhado e a coleção de tesouros nativos. Consultas espaciais retornam IDs de tesouros próximos; a visibilidade atual deve preceder todas as leituras do componente de destino. A compatibilidade do coletor nativo, a acessibilidade ao movimento, a propriedade neutra ou própria e o território conhecido restringem os candidatos. Os IDs de entidade quebram os vínculos de distância de forma determinística. As reservas por grupo evitam atribuições duplicadas sem fundir esquadrões terrestres e aquáticos.
+
+O estado do tesouro e os prazos de repetição limitados são campos de grupo serializáveis ​​simples. Coloque uma parada nativa na fila após a coleta para evitar que o encadeamento de tesouro próximo padrão do jogo ignore a seleção validada. O cancelamento nunca deve impedir um coletor controlado manualmente, estrangeiro, curador ou em fuga. As configurações da GUI correspondentes são comandos sincronizados e configurações antigas sem uma bandeira de tesouro para manter a coleção ativada.
+
+`tests/treasures.test.cjs` cobre seleção, privacidade, acessibilidade, coordenação de esquadrão, reservas, interrupção, novas tentativas e estado salvo. `tests/treasure-probe.js` é executado em `scenarios/treasure_islands` em um perfil isolado, verifica duas cavalarias e dois navios de reconhecimento, coleta metal, carga flutuante e um naufrágio, verifica recompensas nativas e confirma a retomada da exploração. Nunca envie sondas.
+
 <!-- documentation-tooling:start -->
 
 ## Design da documentação

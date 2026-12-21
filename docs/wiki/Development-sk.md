@@ -62,6 +62,14 @@ Pozrite si [pokyny k úložisku](https://github.com/ItsAnunesS/0ad-autoexplorer/
 
 `mod/simulation/components/zz_local_scout_notifications.js` sa dotazuje na blízke identity, ale pred kontrolou metadát entity skontroluje skutočnú viditeľnosť. Bunky zdrojov a limity upozornení sú serializovateľné stavy prehrávača. Zisťovanie je informatívne a nemôže riadiť smerovanie v skrytom stave. `tests/recovery.test.cjs` pokrýva obnovu, obnovenie, manuálnu prioritu, overenie, serializáciu, režimy a súkromie zisťovania. `tests/recovery-probe.js` kontroluje skutočný ústup liečiteľa, natívne liečenie a automatické obnovenie objednávky na `random/mainland` v izolovanom profile. Udržujte sondy mimo archívov vydaní.
 
+## Obchádzky za pokladmi
+
+`mod/simulation/components/zz_local_treasures.js` opätovne používa zdieľaný prieskumný časovač a natívnu zbierku pokladov. Priestorové dopyty vracajú ID pokladov v okolí; aktuálna viditeľnosť musí predchádzať všetkým čítaniam cieľových komponentov. Kompatibilita natívneho zberateľa, dostupnosť pohybu, neutrálne alebo vlastné vlastníctvo a známe územie obmedzujú kandidátov. Identifikátory entít deterministicky prerušujú vzdialenosti. Skupinové rezervácie zabraňujú duplicitným vlastným úlohám bez zlučovania pozemných a vodných jednotiek.
+
+Stav pokladu a ohraničené termíny opakovania sú jednoducho serializovateľné skupinové polia. Po zozbieraní zaraďte do frontu natívnu zastávku, aby ste zabránili tomu, aby predvolené reťazenie pokladov v hre obchádzalo overený výber. Zrušenie nikdy nesmie zastaviť ručne ovládaného, ​​cudzieho, liečiaceho sa alebo utekajúceho zberateľa. Zodpovedajúce nastavenia GUI sú synchronizované príkazy a staré nastavenia bez označenia pokladu ponechajú zber povolený.
+
+`tests/treasures.test.cjs` pokrýva výber, súkromie, dosiahnuteľnosť, koordináciu tímu, rezervácie, prerušenie, opakovanie a uložený stav. `tests/treasure-probe.js` beží na `scenarios/treasure_islands` v izolovanom profile, kontroluje dve kavalérie a dve skautské lode, zbiera kov, plávajúci náklad a vrak, overuje domorodé odmeny a potvrdzuje obnovený prieskum. Nikdy neposielajte sondy.
+
 <!-- documentation-tooling:start -->
 
 ## Návrh dokumentácie

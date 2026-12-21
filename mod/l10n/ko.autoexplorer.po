@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "전체 분대에 대한 탐색 모드 변경"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "보물 수집"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "탐색 및 자동 치료사 퇴각을 구성합니다."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "자동 힐러 퇴각 비활성화"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "자동 보물 수집 비활성화"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "검색 알림 비활성화"
 
@@ -58,6 +66,10 @@ msgstr "자동으로 탐험"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "부대로 함께 자동 탐험"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "탐험가들은 근처에 보이는 보물을 수집한 다음 정찰을 재개합니다. 한 분대원이 수집하는 동안 다른 분대원은 기다립니다. 수동 명령과 힐러 회복이 우선입니다."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

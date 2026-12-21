@@ -61,3 +61,13 @@ Modes change destination preference, not movement speed, visibility, or terrain 
 Active explorers can report food, fish, wood, stone, metal, and visible enemy civic centers in local chat, with map coordinates. Disable these notices in AutoExplorer options. Only entities currently visible within an explorer's vision qualify; fogged and hidden entities are not inspected. Notices are local to the player, not messages sent to opponents.
 
 The first scan establishes a baseline. Subsequent scans run every two simulation seconds, merge resources of the same kind within 128-meter grid cells, prioritize enemy centers, and emit at most one notice every fifteen seconds. Discoveries during the cooldown are merged without a delayed flood. The record is capped at 1,024 areas per player. Notices mean first observation by active explorers, not necessarily a resource the player has never seen before.
+
+## Treasure collection
+
+Active explorers automatically collect nearby visible treasures, including resource chests, floating cargo, and collectible shipwrecks. This is enabled by default and can be disabled in AutoExplorer options. Objects must have the native treasure component; decorative wrecks, mines, forests, and ordinary gatherable resources do not qualify.
+
+One eligible member collects while the rest of the squad waits. The closest reachable treasure and collector are selected together, with deterministic entity-ID ties. Cavalry and naval squads keep separate targets and reserve treasures to avoid sending multiple own squads to the same reward. Collection uses the game's native ability, time, and reward. No resources are created directly by the mod.
+
+Only neutral or own treasures currently visible within an explorer's vision, at most 64 meters away, qualify. Enemy territory is excluded. Native movement reachability keeps cavalry on land and ships on navigable water, including collecting from the edge of a large wreck when reachable. Visibility is checked before target metadata. The AUTO tooltip shows collection status.
+
+After collection, a taken or vanished target, or cancellation, the squad resumes scouting and regroups if needed. Manual commands, healer recovery, and native evasion take priority. Disabling collection ends active detours. Searches run once per simulation second per active squad using the existing exploration timer. A stalled detour is abandoned after ten seconds without progress, or thirty seconds overall; failed targets wait sixty seconds before retry, with at most 128 retry entries per squad.

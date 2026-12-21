@@ -80,6 +80,8 @@ Hanya kavaleri dan kapal milik dengan kelas `Ship` dan `ScoutShip` yang dapat me
 
 Pasukan darat menggunakan formasi kolom tertutup dalam permainan. Pasukan angkatan laut berbagi tujuan melalui pergerakan kapal asli dan menunggu atau berkumpul kembali untuk tetap bersama. Pramuka mengikuti batas medan yang sudah dijelajahi tanpa mengungkapkan informasi tersembunyi. Kapal menargetkan perairan dengan kedalaman setidaknya satu meter dengan batas garis pantai yang telah dieksplorasi, termasuk laut, sungai, dan danau yang dapat diakses. Pencarian jalan asli menangani rute dan hambatan; tujuan yang diblokir dicoba lagi. Pasukan dan penduduk desa yang dapat disembuhkan dapat secara otomatis mundur ke penyembuh terdekat yang kompatibel dengan kesehatan 30% dan melanjutkan tugas mereka sebelumnya dengan kesehatan 85%. Batasan dan fiturnya dapat dikonfigurasi. Penjelajah menghentikan sementara eksplorasi selama pemulihan, lalu bergabung kembali dengan pasukannya. Tiga mode perutean, status pemilihan, dan pemberitahuan penemuan yang terlihat membantu mengelola kepanduan. Multipemain tetap tidak divalidasi dan memerlukan mod yang cocok.
 
+Pengumpulan harta karun otomatis diaktifkan untuk penjelajah aktif. Seorang anggota regu mengumpulkan peti, kargo, dan harta karun kapal karam di dekatnya yang dapat dijangkau oleh pergerakan penduduk asli, lalu bergabung kembali dalam penjelajahan. Nonaktifkan koleksi dalam opsi AutoExplorer. Bangkai kapal dekoratif dan simpanan sumber daya biasa bukanlah harta karun.
+
 ## Dokumentasi
 
 | Dokumentasi | Tujuan |

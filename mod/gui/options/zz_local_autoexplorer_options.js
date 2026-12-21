@@ -26,7 +26,10 @@ function localExplorerOptions()
 				] },
 			{ "type": "boolean", "config": "autoexplorer.disableDiscovery",
 				"label": translateWithContext("Auto Explorer", "Disable discovery notifications"),
-				"tooltip": translateWithContext("Auto Explorer", "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise.") }
+				"tooltip": translateWithContext("Auto Explorer", "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise.") },
+			{ "type": "boolean", "config": "autoexplorer.disableTreasures",
+				"label": translateWithContext("Auto Explorer", "Disable automatic treasure collection"),
+				"tooltip": translateWithContext("Auto Explorer", "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority.") }
 		]
 	};
 }

@@ -80,6 +80,8 @@ Nur eigene Kavallerie und Schiffe der Klassen `Ship` und `ScoutShip` können erk
 
 Landtrupps verwenden die geschlossene Kolonnenformation des Spiels. Marinetrupps teilen Ziele durch einheimische Schiffsbewegungen und warten oder gruppieren sich neu, um zusammen zu bleiben. Scouts folgen bereits erkundeten Geländegrenzen, ohne versteckte Informationen preiszugeben. Schiffe zielen auf Gewässer mit einer Tiefe von mindestens einem Meter und einem erkundeten Küstenstreifen, einschließlich zugänglicher Meere, Flüsse und Seen. Native Pathfinding verarbeitet Routen und Hindernisse; Blockierte Ziele werden erneut versucht. Eigene heilbare Truppen und Dorfbewohner können sich bei 30 % Gesundheit automatisch zum nächstgelegenen kompatiblen eigenen Heiler zurückziehen und bei 85 % ihre vorherigen Aufgaben wieder aufnehmen. Sowohl die Grenzwerte als auch die Funktion sind konfigurierbar. Forscher unterbrechen die Erkundung während der Erholung und schließen sich dann wieder ihrem Trupp an. Drei Routing-Modi, Auswahlstatus und sichtbare Entdeckungsbenachrichtigungen helfen bei der Verwaltung des Scoutings. Der Mehrspielermodus bleibt nicht validiert und erfordert passende Mods.
 
+Für aktive Entdecker ist die automatische Schatzsammlung aktiviert. Ein Truppmitglied sammelt in der Nähe sichtbare Truhen, Fracht und Schiffswrackschätze, die die einheimische Bewegung erreichen kann, und begibt sich dann wieder auf die Erkundung. Deaktivieren Sie die Sammlung in den AutoExplorer-Optionen. Dekorative Wracks und gewöhnliche Rohstoffvorkommen sind keine Schätze.
+
 ## Dokumentation
 
 | Dokumentation | Zweck |

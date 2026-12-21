@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Erkundungsmodus für den gesamten Trupp ändern"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Einen Schatz sammeln"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Konfigurieren Sie die Erkundung und den automatischen Heiler-Rückzug."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Deaktivieren Sie den automatischen Heiler-Rückzug"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Deaktivieren Sie die automatische Schatzsammlung"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Erkennungsbenachrichtigungen deaktivieren"
 
@@ -58,6 +66,10 @@ msgstr "Automatisch erkunden"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Als Gruppe automatisch erkunden"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Entdecker sammeln in der Nähe sichtbare Schätze und setzen dann ihre Erkundung fort. Ein Truppmitglied sammelt, während die anderen warten. Manuelle Befehle und die Wiederherstellung des Heilers haben Vorrang."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

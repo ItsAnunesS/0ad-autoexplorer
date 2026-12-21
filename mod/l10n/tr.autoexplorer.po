@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Tüm ekip için keşif modunu değiştirin"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Bir hazine toplamak"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Keşfi ve otomatik şifacı geri çekilmesini yapılandırın."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Otomatik şifacı geri çekilmesini devre dışı bırak"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Otomatik hazine toplamayı devre dışı bırak"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Keşif bildirimlerini devre dışı bırak"
 
@@ -58,6 +66,10 @@ msgstr "Otomatik keşfet"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Birlik olarak otomatik keşfet"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Kaşifler yakındaki görünür hazineleri toplar ve ardından izciliğe devam eder. Ekip üyelerinden biri toplarken diğerleri bekler. Manuel emirler ve şifacı kurtarma önceliklidir."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

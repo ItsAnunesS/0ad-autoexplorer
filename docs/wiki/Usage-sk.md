@@ -61,3 +61,13 @@ Režimy menia preferenciu cieľa, nie rýchlosť pohybu, viditeľnosť alebo vho
 Aktívni prieskumníci môžu hlásiť jedlo, ryby, drevo, kameň, kov a viditeľné nepriateľské občianske centrá v miestnom chate so súradnicami mapy. Zakážte tieto upozornenia v možnostiach AutoExplorer. Kvalifikujú sa iba entity aktuálne viditeľné vo vízii prieskumníka; zahmlené a skryté entity sa nekontrolujú. Oznámenia sú miestne pre hráča, nie správy odoslané súperom.
 
 Prvý sken vytvorí základnú líniu. Následné skenovanie prebieha každé dve simulačné sekundy, spája zdroje rovnakého druhu v rámci 128-metrových mriežkových buniek, uprednostňuje nepriateľské centrá a vydáva maximálne jedno upozornenie každých pätnásť sekúnd. Objavy počas cooldownu sa zlúčia bez oneskorenej záplavy. Rekord je obmedzený na 1 024 oblastí na hráča. Oznámenia znamenajú prvé pozorovanie aktívnymi prieskumníkmi, nie nevyhnutne zdroj, ktorý hráč nikdy predtým nevidel.
+
+## Zbierka pokladov
+
+Aktívni prieskumníci automaticky zbierajú blízke viditeľné poklady, vrátane truhlíc so surovinami, plávajúceho nákladu a zberateľských vrakov lodí. Toto je predvolene povolené a možno ho vypnúť v možnostiach AutoExplorer. Objekty musia mať zložku natívneho pokladu; dekoratívne vraky, bane, lesy a bežné zberné zdroje nespĺňajú podmienky.
+
+Jeden oprávnený člen zbiera, zatiaľ čo zvyšok tímu čaká. Najbližšie dosiahnuteľný poklad a zberateľ sa vyberú spoločne s deterministickými väzbami medzi entitou a ID. Kavaléria a námorné jednotky si držia oddelené ciele a rezervujú si poklady, aby sa vyhli posielaniu viacerých vlastných jednotiek za rovnakú odmenu. Zbierka využíva natívne schopnosti, čas a odmenu hry. Mod nevytvára žiadne zdroje priamo.
+
+Kvalifikujú sa iba neutrálne alebo vlastné poklady, ktoré sú momentálne viditeľné vo výhľade prieskumníka, maximálne 64 metrov ďaleko. Nepriateľské územie je vylúčené. Prirodzená dostupnosť pohybu udržuje kavalériu na súši a lode na splavnej vode, vrátane zberu z okraja veľkého vraku, keď je dosiahnuteľný. Viditeľnosť sa kontroluje pred cieľovými metadátami. Nápoveda AUTO zobrazuje stav zbierky.
+
+Po zhromaždení, získanom alebo zmiznutom cieli, alebo zrušení, jednotka pokračuje v prieskume a v prípade potreby sa preskupuje. Manuálne príkazy, zotavenie liečiteľa a natívny únik majú prednosť. Zakázanie zberu ukončí aktívne obchádzky. Vyhľadávanie prebieha raz za sekundu simulácie na aktívny tím pomocou existujúceho časovača prieskumu. Zablokovaná obchádzka sa ukončí po desiatich sekundách bez postupu alebo celkovo po tridsiatich sekundách; neúspešné ciele čakajú 60 sekúnd pred opakovaným pokusom, s maximálne 128 pokusmi na čatu.

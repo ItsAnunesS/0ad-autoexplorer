@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "チーム全体の探索モードを変更する"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "宝物を集める"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "探索とヒーラーの自動撤退を設定します。"
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "ヒーラーの自動退却を無効にする"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "宝物の自動収集を無効にする"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "検出通知を無効にする"
 
@@ -58,6 +66,10 @@ msgstr "自動探索する"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "部隊で自動探索する"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "探検家は近くに見える宝物を集めてから偵察を再開します。分隊員の 1 人が集合し、他のメンバーが待機します。手動オーダーとヒーラー回復が優先されます。"
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

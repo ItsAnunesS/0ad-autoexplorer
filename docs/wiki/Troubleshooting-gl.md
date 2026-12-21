@@ -47,3 +47,9 @@ Comprobe as opcións de AutoExplorer, os limiares de saúde e se un curador prop
 ## Demasiados avisos ou rutas de exploración inesperadas
 
 Desactive os avisos de descubrimento ou escolle un modo predeterminado diferente nas opcións de AutoExplorer. O comando de modo cambia un escuadrón activo xuntos; a súa información sobre ferramentas mostra as preferencias actuais. As rutas de longa distancia favorecen fronteiras máis afastadas e non poden cruzar terreos prohibidos nin revelar información oculta.
+
+## Non se recolle un cofre nin un pecio
+
+Activa a recollida automática de tesouros nas opcións de AutoExplorer e activa a exploración. Só os tesouros autóctonos reais cualifican; non se pode recoller deste xeito un naufraxio decorativo ou un depósito de recursos ordinarios. O obxectivo debe ser visible actualmente, neutral ou propiedade, dentro do radio de busca, fóra do territorio inimigo e accesible pola clase de movemento nativa dese explorador. Un cofre sobre a auga necesita un colector naval accesible; a cabalería non pode cruzar o mar.
+
+Unha unidade que recupera a saúde ou evita o perigo non recolle. Outro equipo propio xa pode reservar o obxectivo. Os camiños atascados tempo de espera e espera sesenta segundos antes de tentalo de novo. Un xogador competidor pode recoller primeiro o mesmo tesouro; O manexo nativo de recompensas evita recompensas duplicadas.

@@ -61,3 +61,13 @@ Lägen ändrar destinationspreferenser, inte rörelsehastighet, sikt eller terr�
 Aktiva upptäcktsresande kan rapportera mat, fisk, trä, sten, metall och synliga fiendens samhällscentra i lokal chatt, med kartkoordinater. Inaktivera dessa meddelanden i alternativen för AutoExplorer. Endast enheter som för närvarande är synliga i en utforskares vision kvalificerar sig; immiga och dolda enheter inspekteras inte. Meddelanden är lokala för spelaren, inte meddelanden som skickas till motståndare.
 
 Den första skanningen fastställer en baslinje. Efterföljande skanningar körs varannan simuleringssekund, slår samman resurser av samma slag inom 128-meters rutnätsceller, prioriterar fiendens centra och avger högst ett meddelande var femtonde sekund. Upptäckter under nedkylningen slås samman utan en fördröjd översvämning. Rekordet är begränsat till 1 024 områden per spelare. Meddelanden betyder första observation av aktiva utforskare, inte nödvändigtvis en resurs som spelaren aldrig har sett förut.
+
+## Skattsamling
+
+Aktiva upptäcktsresande samlar automatiskt in synliga skatter i närheten, inklusive resurskistor, flytande last och samlarbara skeppsvrak. Detta är aktiverat som standard och kan inaktiveras i AutoExplorer-alternativen. Objekt måste ha den ursprungliga skattkomponenten; dekorativa vrak, gruvor, skogar och vanliga samlarbara resurser kvalificerar inte.
+
+En kvalificerad medlem samlar in medan resten av truppen väntar. Den närmast nåbara skatten och samlaren väljs tillsammans, med deterministiska enhets-ID-kopplingar. Kavalleri- och maringrupper håller separata mål och reserverar skatter för att undvika att skicka flera egna trupper till samma belöning. Samlingen använder spelets inhemska förmåga, tid och belöning. Inga resurser skapas direkt av modden.
+
+Endast neutrala eller egna skatter som för närvarande är synliga i en upptäcktsresandes vision, högst 64 meter bort, kvalificerar sig. Fientligt territorium är uteslutet. Native rörelser nåbarhet håller kavalleri på land och fartyg på farbart vatten, inklusive insamling från kanten av ett stort vrak när det kan nås. Synlighet kontrolleras före målmetadata. AUTO-verktygstipset visar insamlingsstatus.
+
+Efter insamling, ett tagna eller försvunna mål, eller avbokning, återupptar truppen scoutingen och omgrupperar om det behövs. Manuella kommandon, healer-återhämtning och inhemsk flykt har prioritet. Om du inaktiverar samlingen avslutas aktiva omvägar. Sökningar körs en gång per simuleringssekund per aktiv grupp med den befintliga utforskningstimern. En avstängd omväg överges efter tio sekunder utan framsteg, eller trettio sekunder totalt; misslyckade mål väntar sextio sekunder innan ett nytt försök, med högst 128 inträde för nya försök per lag.

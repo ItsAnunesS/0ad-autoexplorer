@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Změňte režim průzkumu pro celý tým"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Sbírání pokladu"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Nakonfigurujte průzkum a automatický ústup léčitele."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Zakázat automatický ústup léčitele"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Zakázat automatické sbírání pokladů"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Zakázat upozornění na zjištění"
 
@@ -58,6 +66,10 @@ msgstr "Automaticky prozkoumávat"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Automaticky prozkoumávat jako skupina"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Průzkumníci shromažďují nedaleké viditelné poklady a poté pokračují ve vyhledávání. Jeden člen družstva sbírá, zatímco ostatní čekají. Manuální příkazy a zotavení léčitele mají přednost."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

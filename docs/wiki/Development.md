@@ -62,6 +62,14 @@ See [repository instructions](https://github.com/ItsAnunesS/0ad-autoexplorer/blo
 
 `mod/simulation/components/zz_local_scout_notifications.js` queries nearby identities but checks actual visibility before inspecting entity metadata. Resource cells and notification limits are serializable player state. Discovery is informational and cannot drive hidden-state routing. `tests/recovery.test.cjs` covers recovery, resumption, manual priority, validation, serialization, modes, and discovery privacy. `tests/recovery-probe.js` checks real healer retreat, native healing, and automatic order resumption on `random/mainland` in an isolated profile. Keep probes out of release archives.
 
+## Treasure detours
+
+`mod/simulation/components/zz_local_treasures.js` reuses the shared scouting timer and native treasure collection. Spatial queries return nearby treasure IDs; current visibility must precede all target component reads. Native collector compatibility, movement reachability, neutral or own ownership, and known territory constrain candidates. Entity IDs break distance ties deterministically. Per-group reservations prevent duplicate own assignments without merging land and water squads.
+
+Treasure state and bounded retry deadlines are plain serializable group fields. Queue a native stop after collection to prevent the game's default nearby-treasure chaining from bypassing validated selection. Cancellation must never stop a manually controlled, foreign, healing, or fleeing collector. Matching GUI settings are synchronized commands and old settings without a treasure flag keep collection enabled.
+
+`tests/treasures.test.cjs` covers selection, privacy, reachability, squad coordination, reservations, interruption, retries, and saved state. `tests/treasure-probe.js` runs on `scenarios/treasure_islands` in an isolated profile, checks two cavalry and two Scout Ships, collects metal, floating cargo, and a wreck, verifies native rewards, and confirms resumed exploration. Never ship probes.
+
 <!-- documentation-tooling:start -->
 
 ## Documentation design

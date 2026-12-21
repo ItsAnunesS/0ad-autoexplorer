@@ -80,6 +80,8 @@ Somente cavalaria própria e navios com as classes `Ship` e `ScoutShip` podem ex
 
 Os times terrestres usam a formação de coluna fechada do jogo. Os esquadrões navais compartilham destinos por meio do movimento de navios nativos e esperam ou se reagrupam para permanecerem juntos. Os batedores seguem os limites do terreno já explorado sem revelar informações ocultas. Os navios visam águas com pelo menos um metro de profundidade com uma margem costeira explorada, incluindo mares, rios e lagos acessíveis. Pathfinding nativo lida com rotas e obstruções; destinos bloqueados são tentados novamente. Tropas e aldeões próprios que possam ser curados podem recuar até o curandeiro próprio compatível mais próximo ao chegar a 30% de vida e retomar suas tarefas com 85%. Os limites e o recurso são configuráveis. Exploradores pausam a exploração durante a cura e depois voltam ao esquadrão. Três modos de exploração, status na seleção e avisos de descobertas visíveis ajudam a acompanhar o reconhecimento. O modo multijogador ainda não foi validado e exige os mesmos mods.
 
+Exploradores ativos podem coletar baús, cargas e naufrágios coletáveis que estejam visíveis e acessíveis. Um integrante faz a coleta e depois o grupo continua a exploração. O recurso pode ser desligado nas opções do AutoExplorer. Destroços decorativos e depósitos de recursos comuns não são tesouros.
+
 ## Documentação
 
 | Documentação | Objetivo |

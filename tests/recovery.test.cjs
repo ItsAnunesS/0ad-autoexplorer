@@ -113,7 +113,7 @@ test('explorers temporarily leave and then rejoin their original squad', () => {
 
 test('validated settings reject invalid percentages and unknown modes without changing preferences', () => {
 	const w = recoveryWorld(); w.settings(); const before = JSON.stringify(w.world.player.localExplorerSettings);
-	for (const settings of [{ trigger: NaN }, { trigger: 76 }, { resume: 20 }, { mode: '__proto__' }, { recovery: 'true' }])
+	for (const settings of [{ trigger: NaN }, { trigger: 76 }, { resume: 20 }, { mode: '__proto__' }, { recovery: 'true' }, { treasures: 'true' }])
 	{
 		w.settings(settings); assert.equal(JSON.stringify(w.world.player.localExplorerSettings), before);
 	}
@@ -198,4 +198,14 @@ test('manual priority records expire and automation does not add state for AI pl
 	w.settings(); w.world.g_Commands.stop(1, {}, { cmpPlayer: w.world.player, entities: [1] });
 	w.advance(11000); w.world.g_Commands.stop(1, {}, { cmpPlayer: w.world.player, entities: [2] });
 	assert.deepEqual(Object.keys(w.world.player.localRecoveryManualUntil), ['2']);
+});
+
+test('healer recovery immediately releases a solo explorers treasure reservation', () => {
+	const w = recoveryWorld(); const unit = w.addUnit(1, 1, ['Cavalry']); w.healer(2); w.settings();
+	w.toggle([1]); w.advance(11000); const group = w.group(1);
+	group.treasure = { collector: 1, target: 99, started: 0 };
+	vm.runInContext(fs.readFileSync(path.join(__dirname, '../mod/simulation/components/zz_local_treasures.js'), 'utf8'), w.world);
+	w.damage(unit, 20); w.tick();
+	assert.equal(group.treasure, undefined);
+	assert.equal(unit.orders[0].type, 'WalkToTarget'); assert.equal(unit.orders[0].data.target, 2);
 });

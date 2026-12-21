@@ -80,6 +80,8 @@ Só se poden explorar a cabalería e os barcos que posúan as clases `Ship` e `S
 
 Os escuadróns terrestres usan a formación de columnas pechadas do xogo. Os escuadróns navais comparten destinos a través do movemento de barcos nativos e esperan ou se reagrupan para permanecer xuntos. Os exploradores seguen os límites do terreo xa explorados sen revelar información oculta. Os barcos apuntan a auga de polo menos un metro de profundidade cunha marxe de costa explorada, incluíndo mares, ríos e lagos accesibles. O pathfinding nativo xestiona rutas e obstáculos; téntase de novo os destinos bloqueados. As tropas curables e os veciños da aldea poden retirarse automaticamente ao propio curandeiro compatible máis próximo cun 30% de saúde e retomar as súas tarefas anteriores ao 85%. Ambos os límites e a función son configurables. Os exploradores pausan a exploración durante a recuperación e, a continuación, únense ao seu escuadrón. Tres modos de enrutamento, estado de selección e avisos de descubrimento visibles axudan a xestionar a exploración. O modo multixogador segue sen ser validado e require modificacións coincidentes.
 
+A recollida automática de tesouros está habilitada para os exploradores activos. Un membro do escuadrón recolle cofres visibles nas proximidades, carga e tesouros de naufraxios aos que pode chegar o movemento nativo e, a continuación, reúnese á exploración. Desactiva a recollida nas opcións de AutoExplorer. Os pecios decorativos e os depósitos de recursos ordinarios non son tesouros.
+
 ## Documentación
 
 | Documentación | Finalidade |

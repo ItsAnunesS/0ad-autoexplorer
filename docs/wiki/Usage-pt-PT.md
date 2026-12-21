@@ -61,3 +61,15 @@ Os modos alteram a preferência do destino, e não a velocidade de movimento, a 
 Os exploradores ativos podem reportar alimentos, peixes, madeira, pedra, metal e centros cívicos inimigos visíveis no chat local, com coordenadas do mapa. Desative estes avisos nas opções do AutoExplorer. Apenas as entidades atualmente visíveis na visão de um explorador se qualificam; entidades na névoa de guerra ou ocultas não são inspecionadas. Os avisos são locais para o jogador, não mensagens enviadas aos adversários.
 
 A primeira varredura estabelece uma linha de base. As varreduras subsequentes são executadas a cada dois segundos de simulação, fundem características do mesmo tipo em células de grelha de 128 metros, priorizam os centros inimigos e emitem no máximo um aviso a cada quinze segundos. As descobertas durante o tempo de espera são fundidas sem atraso na inundação. O recorde está limitado a 1.024 áreas por jogador. Os avisos significam a primeira observação feita por exploradores ativos, não necessariamente uma funcionalidade que o jogador nunca tenha visto antes.
+
+## Recolha de tesouros
+
+Exploradores ativos recolhem automaticamente tesouros visíveis nas proximidades, incluindo baús de recursos, cargas flutuantes e naufrágios que podem ser recolhidos. O recurso vem ativado e pode ser desligado nas opções do AutoExplorer. Destroços decorativos, minas, florestas e recursos comuns não são tesouros.
+
+Um integrante do esquadrão faz a recolha enquanto os outros esperam. A escolha considera a distância e a capacidade de alcançar o alvo. Grupos de cavalaria e navios mantêm alvos separados, e um tesouro reservado por um grupo não é atribuído a outro grupo teu. A habilidade, o tempo de recolha e a recompensa são os do próprio jogo.
+
+O tesouro precisa ser neutro ou teu, estar visível na visão de um explorador, a até 64 metros e fora de território inimigo. A movimentação nativa mantém a cavalaria em terra e os navios em águas navegáveis. Um naufrágio grande também pode ser recolhado pela borda, se a unidade conseguir chegar ao alcance necessário. A dica do botão AUTO mostra o estado da recolha.
+
+Depois da recolha, do desaparecimento do alvo ou do cancelamento, o esquadrão continua a exploração e se reagrupa quando necessário. Ordens manuais, recuo para cura e fuga têm prioridade. Desativar a recolha encerra os desvios em andamento.
+
+A busca ocorre uma vez por segundo de simulação por esquadrão. O desvio termina após dez segundos sem progresso ou trinta segundos no total. Alvos inacessíveis ficam suspensos por sessenta segundos antes de uma nova tentativa, com até 128 registros de espera por esquadrão.

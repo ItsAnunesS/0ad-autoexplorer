@@ -39,6 +39,8 @@ Endast ägt kavalleri och fartyg med både klasserna `Ship` och `ScoutShip` kan 
 
 Landslag använder spelets slutna kolumnformation. Naval squads delar destinationer genom inhemska fartygsrörelser och väntar eller omgrupperar sig för att stanna tillsammans. Scouterna följer redan utforskade terränggränser utan att avslöja dold information. Fartyg riktar sig mot vatten på minst en meter djupt med en utforskad strandlinje, inklusive tillgängliga hav, floder och sjöar. Native pathfinding hanterar rutter och hinder; blockerade destinationer försöks igen. Ägda läkbara trupper och bybor kan automatiskt dra sig tillbaka till närmaste kompatibla egna healer med 30 % hälsa och återuppta sina tidigare uppgifter vid 85 %. Både gränser och funktionen är konfigurerbara. Utforskare pausar utforskningen under återhämtningen och går sedan med i sitt lag igen. Tre ruttlägen, urvalsstatus och synliga upptäcktsmeddelanden hjälper till att hantera scouting. Multiplayer förblir ovaliderad och kräver matchande mods.
 
+Automatisk skattinsamling är aktiverad för aktiva utforskare. En gruppmedlem samlar i närheten synliga kistor, laster och skeppsvrakskatter som inhemska rörelser kan nå, och går sedan med i utforskningen igen. Inaktivera insamling i AutoExplorer-alternativ. Prydnadsvrak och vanliga resursfyndigheter är inga skatter.
+
 ## Dokumentationsspråk
 
 Engelska är standarddokumentationen och kanonisk dokumentation. Språkväljaren tillhandahåller samma sju dokumentationsämnen på amerikansk engelska och alla 27 översättningsspråk som stöds av modden, inklusive brittisk engelska. Wiki-utgåvor använder lokallistan i `docs/wiki-locales.json`, kontrollerad mot de faktiska modkatalogerna. Sidor växlar inte automatiskt baserat på ditt GitHub- eller spelspråk.

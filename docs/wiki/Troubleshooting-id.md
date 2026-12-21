@@ -47,3 +47,9 @@ Periksa opsi AutoExplorer, ambang batas kesehatan, dan apakah penyembuh sendiri 
 ## Terlalu banyak pemberitahuan atau rute eksplorasi yang tidak terduga
 
 Nonaktifkan pemberitahuan penemuan atau pilih mode default lain di opsi AutoExplorer. Perintah mode mengubah skuad aktif bersama-sama; tooltipnya menunjukkan preferensi saat ini. Perutean jarak jauh lebih mengutamakan batas yang diketahui lebih jauh dan tidak dapat melintasi medan terlarang atau mengungkapkan informasi tersembunyi.
+
+## Peti atau bangkai kapal tidak dikumpulkan
+
+Aktifkan pengumpulan harta karun otomatis di opsi AutoExplorer dan aktifkan eksplorasi. Hanya harta asli asli yang memenuhi syarat; bangkai kapal dekoratif atau simpanan sumber daya biasa tidak dapat dikumpulkan dengan cara ini. Target harus terlihat saat ini, netral atau dimiliki, dalam radius pencarian, di luar wilayah musuh, dan dapat dijangkau oleh kelas pergerakan asli penjelajah tersebut. Sebuah peti di seberang air membutuhkan kolektor angkatan laut yang dapat dijangkau; kavaleri tidak bisa menyeberangi laut.
+
+Unit yang memulihkan kesehatan atau menghindari bahaya tidak akan dikumpulkan. Skuad lain mungkin sudah mencadangkan targetnya. Waktu tunggu jalur terhenti dan tunggu enam puluh detik sebelum mencoba lagi. Pemain yang bersaing boleh mengumpulkan harta yang sama terlebih dahulu; penanganan hadiah asli mencegah duplikat hadiah.

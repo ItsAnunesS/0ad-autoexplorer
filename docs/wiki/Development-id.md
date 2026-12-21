@@ -62,6 +62,14 @@ Lihat [petunjuk repositori](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/
 
 `mod/simulation/components/zz_local_scout_notifications.js` menanyakan identitas terdekat tetapi memeriksa visibilitas aktual sebelum memeriksa metadata entitas. Sel sumber daya dan batas notifikasi adalah status pemain yang dapat diserialkan. Penemuan bersifat informatif dan tidak dapat mengarahkan perutean keadaan tersembunyi. `tests/recovery.test.cjs` mencakup pemulihan, dimulainya kembali, prioritas manual, validasi, serialisasi, mode, dan privasi penemuan. `tests/recovery-probe.js` memeriksa retret penyembuh nyata, penyembuhan asli, dan dimulainya kembali pesanan otomatis di `random/mainland` dalam profil terisolasi. Jauhkan probe dari arsip rilis.
 
+## Jalan memutar harta karun
+
+`mod/simulation/components/zz_local_treasures.js` menggunakan kembali pengatur waktu kepanduan bersama dan pengumpulan harta karun asli. Kueri spasial mengembalikan ID harta karun terdekat; visibilitas saat ini harus mendahului semua pembacaan komponen target. Kompatibilitas kolektor asli, jangkauan perpindahan, kepemilikan netral atau milik sendiri, dan wilayah yang diketahui membatasi kandidat. ID Entitas memutuskan hubungan jarak secara deterministik. Reservasi per kelompok mencegah duplikat penugasan sendiri tanpa menggabungkan regu darat dan air.
+
+Batas waktu status harta karun dan percobaan ulang terbatas adalah bidang grup biasa yang dapat diserialkan. Antri perhentian asli setelah pengumpulan untuk mencegah rangkaian harta karun terdekat default game melewati pilihan yang divalidasi. Pembatalan tidak boleh menghentikan kolektor yang dikontrol secara manual, asing, sedang menyembuhkan, atau melarikan diri. Pengaturan GUI yang cocok adalah perintah yang disinkronkan dan pengaturan lama tanpa bendera harta karun tetap mengaktifkan pengumpulan.
+
+`tests/treasures.test.cjs` mencakup seleksi, privasi, jangkauan, koordinasi pasukan, reservasi, interupsi, percobaan ulang, dan status tersimpan. `tests/treasure-probe.js` berjalan di `scenarios/treasure_islands` dalam profil terisolasi, memeriksa dua kavaleri dan dua Kapal Pramuka, mengumpulkan logam, kargo terapung, dan bangkai kapal, memverifikasi hadiah asli, dan mengonfirmasi eksplorasi yang dilanjutkan. Jangan pernah mengirimkan probe.
+
 <!-- documentation-tooling:start -->
 
 ## Desain dokumentasi

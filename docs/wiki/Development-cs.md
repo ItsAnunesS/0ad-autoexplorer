@@ -62,6 +62,14 @@ Viz [pokyny k úložišti](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/m
 
 `mod/simulation/components/zz_local_scout_notifications.js` se dotazuje na blízké identity, ale před kontrolou metadat entity zkontroluje skutečnou viditelnost. Buňky zdrojů a limity oznámení jsou serializovatelný stav přehrávače. Zjišťování je informační a nemůže řídit směrování ve skrytém stavu. `tests/recovery.test.cjs` pokrývá obnovu, obnovení, manuální prioritu, ověřování, serializaci, režimy a soukromí zjišťování. `tests/recovery-probe.js` kontroluje skutečný ústup léčitele, nativní léčení a automatické obnovení objednávky na `random/mainland` v izolovaném profilu. Udržujte sondy mimo archivy vydání.
 
+## Objížďky pokladů
+
+`mod/simulation/components/zz_local_treasures.js` znovu využívá sdílený průzkumný časovač a nativní sbírku pokladů. Prostorové dotazy vracejí ID pokladů v okolí; aktuální viditelnost musí předcházet všem čtením cílové komponenty. Nativní kompatibilita sběratelů, dosažitelnost pohybu, neutrální nebo vlastní vlastnictví a známé území omezují kandidáty. ID entit deterministicky přerušují vzdálenosti. Rezervace pro jednotlivé skupiny zabraňují duplicitě vlastních úkolů bez slučování pozemních a vodních čet.
+
+Stav pokladu a omezené termíny opakování jsou obyčejná serializovatelná skupinová pole. Po shromáždění zařaďte do fronty nativní zastávku, abyste zabránili tomu, aby výchozí řetězení pokladů v okolí obešlo ověřený výběr. Zrušení nesmí nikdy zastavit ručně ovládaného, ​​cizího, uzdravujícího se nebo prchajícího sběratele. Odpovídající nastavení GUI jsou synchronizované příkazy a stará nastavení bez příznaku pokladu ponechávají kolekci povolenou.
+
+`tests/treasures.test.cjs` pokrývá výběr, soukromí, dosažitelnost, koordinaci týmu, rezervace, přerušení, opakování a uložený stav. `tests/treasure-probe.js` běží na `scenarios/treasure_islands` v izolovaném profilu, kontroluje dvě kavalérie a dvě průzkumné lodě, sbírá kov, plovoucí náklad a vrak, ověřuje domorodé odměny a potvrzuje obnovený průzkum. Nikdy neposílejte sondy.
+
 <!-- documentation-tooling:start -->
 
 ## Návrh dokumentace

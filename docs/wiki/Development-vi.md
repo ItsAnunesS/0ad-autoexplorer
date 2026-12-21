@@ -62,6 +62,14 @@ Xem [hướng dẫn kho lưu trữ](https://github.com/ItsAnunesS/0ad-autoexplor
 
 `mod/simulation/components/zz_local_scout_notifications.js` truy vấn danh tính lân cận nhưng kiểm tra khả năng hiển thị thực tế trước khi kiểm tra siêu dữ liệu thực thể. Các ô tài nguyên và giới hạn thông báo là trạng thái trình phát có thể tuần tự hóa. Khám phá mang tính thông tin và không thể điều khiển việc định tuyến trạng thái ẩn. `tests/recovery.test.cjs` bao gồm khôi phục, nối lại, ưu tiên thủ công, xác thực, tuần tự hóa, chế độ và quyền riêng tư khám phá. `tests/recovery-probe.js` kiểm tra sự rút lui của người chữa lành thực sự, sự chữa lành tự nhiên và việc khôi phục trật tự tự động trên `random/mainland` trong một hồ sơ biệt lập. Giữ các đầu dò ra khỏi kho lưu trữ phát hành.
 
+## Đường vòng kho báu
+
+`mod/simulation/components/zz_local_treasures.js` sử dụng lại bộ đếm thời gian trinh sát chung và bộ sưu tập kho báu bản địa. Truy vấn không gian trả về ID kho báu gần đó; khả năng hiển thị hiện tại phải đi trước tất cả các lần đọc thành phần đích. Khả năng tương thích của người thu thập bản địa, khả năng tiếp cận di chuyển, quyền sở hữu trung lập hoặc sở hữu và lãnh thổ đã biết sẽ hạn chế các ứng viên. ID thực thể phá vỡ mối quan hệ khoảng cách một cách xác định. Việc đặt trước cho mỗi nhóm ngăn chặn các nhiệm vụ trùng lặp mà không cần hợp nhất các đội đất và nước.
+
+Trạng thái kho báu và thời hạn thử lại có giới hạn là các trường nhóm có thể tuần tự hóa đơn giản. Xếp hàng một điểm dừng gốc sau khi thu thập để ngăn chuỗi kho báu lân cận mặc định của trò chơi bỏ qua lựa chọn đã xác thực. Việc hủy bỏ không bao giờ được ngăn cản người thu thập được điều khiển thủ công, người nước ngoài, người đang chữa lành hoặc đang chạy trốn. Cài đặt GUI phù hợp là các lệnh được đồng bộ hóa và cài đặt cũ mà không bật bộ sưu tập cờ kho báu.
+
+`tests/treasures.test.cjs` bao gồm lựa chọn, quyền riêng tư, khả năng tiếp cận, điều phối đội, đặt chỗ, gián đoạn, thử lại và trạng thái đã lưu. `tests/treasure-probe.js` chạy trên `scenarios/treasure_islands` ở chế độ biệt lập, kiểm tra hai kỵ binh và hai Tàu trinh sát, thu thập kim loại, hàng hóa nổi và xác tàu, xác minh phần thưởng bản địa và xác nhận việc tiếp tục khám phá. Không bao giờ gửi đầu dò.
+
 <!-- documentation-tooling:start -->
 
 ## Tài liệu thiết kế

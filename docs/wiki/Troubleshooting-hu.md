@@ -47,3 +47,9 @@ Ellenőrizze az AutoExplorer beállításait, az egészségügyi küszöbérték
 ## Túl sok észrevétel vagy váratlan felfedezési útvonal
 
 Tiltsa le a felderítési értesítéseket, vagy válasszon másik alapértelmezett módot az AutoExplorer beállításainál. A mód parancs együtt váltja az aktív osztagot; elemleírása mutatja az aktuális beállításokat. A távolsági útvonalak a távolabbi ismert határokat részesítik előnyben, és nem léphetnek át tiltott terepen, és nem tárhatnak fel rejtett információkat.
+
+## A ládát vagy a roncsot nem gyűjtik össze
+
+Engedélyezze az automatikus kincsgyűjtést az AutoExplorer beállításaiban, és aktiválja a felfedezést. Csak a tényleges őshonos kincsek minősülnek; díszhajóroncs vagy közönséges nyersanyaglelet így nem gyűjthető. A célpontnak jelenleg láthatónak, semlegesnek vagy birtokoltnak kell lennie, a keresési sugáron belül, az ellenséges területen kívül, és elérhetőnek kell lennie a felfedező natív mozgásosztálya számára. A vízen átívelő ládához elérhető haditengerészeti gyűjtőre van szükség; lovasság nem kelhet át a tengeren.
+
+Az egészségét helyreállító vagy a veszélyt elkerülő egység nem gyűjt. Egy másik saját osztag már lefoglalhatja a célpontot. Az elakadt útvonalak időtúllépése, és várjon hatvan másodpercet, mielőtt újra próbálkozna. Egy versenyző játékos először összegyűjtheti ugyanazt a kincset; a natív jutalomkezelés megakadályozza a duplikált jutalmakat.

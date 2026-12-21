@@ -47,3 +47,9 @@ Egiaztatu AutoExplorer aukerak, osasun atalaseak eta sendatzaile batek unitate h
 ## Jakinarazpen gehiegi edo ustekabeko esplorazio-bide
 
 Desgaitu aurkikuntza-oharrak edo aukeratu beste modu lehenetsi bat AutoExplorer aukeretan. Modu komandoak talde aktibo bat elkarrekin aldatzen du; bere tresna-informazioa uneko hobespenak erakusten ditu. Distantzia luzeko bideratzeak urrunago dauden mugak hobesten ditu eta ezin du debekatutako lurrik zeharkatu edo ezkutuko informazioa agerian utzi.
+
+## Kutxa edo hondarra ez da biltzen
+
+Gaitu altxor bilketa automatikoa AutoExplorer aukeretan eta aktibatu esplorazioa. Benetako jatorrizko altxorrak bakarrik sailkatzen dira; apaingarrizko naufragioa edo baliabide arrunten gordailua ezin da horrela bildu. Helburuak une honetan ikusgai egon behar du, neutrala edo jabetzakoa, bilaketa-erradioaren barruan, etsaien lurraldetik kanpo eta esploratzaile horren jatorrizko mugimendu-klasearen eskura egon behar du. Ur gaineko kutxa batek itsas-biltzaile irisgarri bat behar du; zalditeria ezin da itsasoa zeharkatu.
+
+Osasuna berreskuratzen edo arriskua saihesten duen unitate batek ez du biltzen. Beste talde batek dagoeneko erreserbatu dezake helburua. Gelditu diren bideek denbora iraungi eta hirurogei segundo itxaron berriro saiatu aurretik. Lehiatzen ari den jokalari batek altxor bera bil dezake lehenik; Sarien jatorrizko kudeaketak sari bikoiztuak saihesten ditu.

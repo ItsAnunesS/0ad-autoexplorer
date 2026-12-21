@@ -62,6 +62,14 @@ Ikusi [biltegiaren argibideak](https://github.com/ItsAnunesS/0ad-autoexplorer/bl
 
 `mod/simulation/components/zz_local_scout_notifications.js`-k inguruko identitateak galdetzen ditu, baina benetako ikusgarritasuna egiaztatzen du entitatearen metadatuak ikuskatu aurretik. Baliabide-gelaxkak eta jakinarazpen-mugak jokalari serializagarriak dira. Aurkikuntza informatiboa da eta ezin du ezkutuko egoera-bideraketa gidatu. `tests/recovery.test.cjs`-k berreskuratzea, berrerabiltzea, eskuzko lehentasuna, baliozkotzea, serializazioa, moduak eta aurkikuntzaren pribatutasuna hartzen ditu. `tests/recovery-probe.js`-k egiaztatzen ditu sendatzaileen benetako erretiroa, jatorrizko sendaketa eta eskaera automatikoa berrezartzea `random/mainland`-n profil isolatu batean. Mantendu zundak kaleratze artxiboetatik kanpo.
 
+## Altxorraren saihesbideak
+
+`mod/simulation/components/zz_local_treasures.js` partekatutako bilaketa-tenporizadorea eta jatorrizko altxor bilduma berrerabiltzen ditu. Kontsulta espazialek inguruko altxor IDak itzultzen dituzte; uneko ikusgarritasunak helburuko osagaien irakurketa guztien aurretik behar du. Jatorrizko bildumagileen bateragarritasuna, mugimenduaren irisgarritasuna, jabetza neutroa edo propioa eta lurralde ezagunak mugatzen dituzte hautagaiak. Entitate IDek distantzia-loturak hausten dituzte modu deterministikoan. Talde bakoitzeko erreserbak esleipen propioak bikoiztuak saihesten ditu lur- eta ur-taldeak batu gabe.
+
+Altxorraren egoera eta mugatutako berrien saiakera-epeak serializa daitezkeen talde-eremu arruntak dira. Jarri ilaran jatorrizko geldialdi bat bildu ondoren, jokoaren inguruko altxorraren kate lehenetsiak baliozkotutako hautaketa saihesteko. Baliogabetzeak ez du inoiz eskuz kontrolatutako, atzerriko, sendatzen edo ihes egiten duen biltzaile bat gelditu behar. Bat datozen GUI ezarpenak komando sinkronizatuak eta altxor banderarik gabeko ezarpen zaharrak dira bilketa gaituta.
+
+`tests/treasures.test.cjs` aukeraketa, pribatutasuna, irisgarritasuna, taldeen koordinazioa, erreserbak, etenak, berriro saiakera eta gordetako egoera hartzen ditu. `tests/treasure-probe.js` `scenarios/treasure_islands` profil isolatu batean exekutatzen da, bi zalditeria eta bi Scout-ontzi egiaztatzen ditu, metala, flotatzen duten zama eta naufragio bat biltzen ditu, bertako sariak egiaztatzen ditu eta esplorazioa berriro hasi dela berresten du. Inoiz ez bidali zundak.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentazio diseinua

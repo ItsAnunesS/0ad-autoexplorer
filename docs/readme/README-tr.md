@@ -80,6 +80,8 @@ Yalnızca sahip olunan süvariler ve hem `Ship` hem de `ScoutShip` sınıfların
 
 Kara ekipleri oyunun kapalı sütun dizilişini kullanır. Donanma ekipleri, yerel gemi hareketi aracılığıyla varış noktalarını paylaşır ve birlikte kalmak için bekler veya yeniden toplanır. İzciler, gizli bilgileri açığa çıkarmadan halihazırda keşfedilmiş arazi sınırlarını takip eder. Gemiler, erişilebilir denizler, nehirler ve göller de dahil olmak üzere keşfedilen kıyı şeridi sınırıyla en az bir metre derinliğindeki suyu hedef alır. Yerel yol bulma, rotaları ve engelleri ele alır; engellenen hedefler yeniden denenir. Sahip olunan iyileştirilebilir birlikler ve köylüler, %30 sağlıkla en yakındaki uyumlu şifacıya otomatik olarak geri çekilebilirler ve %85 sağlıkla önceki görevlerine devam edebilirler. Hem sınırlar hem de özellik yapılandırılabilir. Kaşifler iyileşme sırasında keşfi duraklatır ve ardından ekiplerine yeniden katılır. Üç yönlendirme modu, seçim durumu ve görünür keşif bildirimleri, keşif yönetiminin yönetilmesine yardımcı olur. Çok oyunculu oyun doğrulanmadı ve eşleşen modlar gerektiriyor.
 
+Aktif kaşifler için otomatik hazine toplama etkinleştirildi. Bir ekip üyesi yakındaki görünür sandıkları, kargoları ve yerli hareketin ulaşabileceği gemi enkazı hazinelerini toplar ve ardından keşfe yeniden katılır. AutoExplorer seçeneklerinde toplamayı devre dışı bırakın. Dekoratif enkazlar ve sıradan kaynak yatakları hazine değildir.
+
 ## Belgeleri
 
 | Belgeleri | Amaç |

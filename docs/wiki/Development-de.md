@@ -62,6 +62,14 @@ Siehe [Repository-Anweisungen](https://github.com/ItsAnunesS/0ad-autoexplorer/bl
 
 `mod/simulation/components/zz_local_scout_notifications.js` fragt Identitäten in der Nähe ab, überprüft jedoch die tatsächliche Sichtbarkeit, bevor die Entitätsmetadaten überprüft werden. Ressourcenzellen und Benachrichtigungsgrenzen sind serialisierbare Player-Zustände. Die Erkennung dient der Information und kann kein Hidden-State-Routing steuern. `tests/recovery.test.cjs` deckt Wiederherstellung, Wiederaufnahme, manuelle Priorität, Validierung, Serialisierung, Modi und Erkennungsschutz ab. `tests/recovery-probe.js` prüft den echten Heiler-Rückzug, die native Heilung und die automatische Wiederaufnahme der Ordnung auf `random/mainland` in einem isolierten Profil. Halten Sie Probes von Release-Archiven fern.
 
+## Schatzumwege
+
+`mod/simulation/components/zz_local_treasures.js` verwendet den gemeinsamen Scouting-Timer und die einheimische Schatzsammlung wieder. Bei räumlichen Abfragen werden Schatz-IDs in der Nähe angezeigt. Die aktuelle Sichtbarkeit muss allen Lesevorgängen der Zielkomponente vorausgehen. Kompatibilität mit nativen Sammlern, Bewegungserreichbarkeit, neutraler oder eigener Besitz und bekannte Kandidaten für Gebietseinschränkungen. Entitäts-IDs unterbrechen Distanzbindungen deterministisch. Reservierungen pro Gruppe verhindern doppelte eigene Einsätze, ohne dass Land- und Wassertrupps zusammengelegt werden müssen.
+
+Der Schatzstatus und die begrenzten Wiederholungsfristen sind einfache serialisierbare Gruppenfelder. Stellen Sie nach der Sammlung einen nativen Stopp in die Warteschlange, um zu verhindern, dass die standardmäßige Verkettung von Schätzen in der Nähe des Spiels die validierte Auswahl umgeht. Eine Stornierung darf niemals einen manuell kontrollierten, fremden, heilenden oder flüchtenden Sammler stoppen. Passende GUI-Einstellungen sind synchronisierte Befehle und alte Einstellungen ohne aktivierte Schatzflaggensammlung.
+
+`tests/treasures.test.cjs` deckt Auswahl, Datenschutz, Erreichbarkeit, Squad-Koordination, Reservierungen, Unterbrechung, Wiederholungsversuche und gespeicherten Status ab. `tests/treasure-probe.js` läuft auf `scenarios/treasure_islands` in einem isolierten Profil, überprüft zwei Kavallerie- und zwei Aufklärungsschiffe, sammelt Metall, schwimmende Fracht und ein Wrack, überprüft einheimische Belohnungen und bestätigt die Wiederaufnahme der Erkundung. Versenden Sie niemals Sonden.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

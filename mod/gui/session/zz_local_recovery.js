@@ -14,7 +14,7 @@ registerSimulationUpdateHandler(() => {
 	}
 	const mode = get("mode");
 	const settings = { "recovery": get("disableRecovery") !== "true",
-		"discovery": get("disableDiscovery") !== "true", "trigger": trigger, "resume": resume,
+		"discovery": get("disableDiscovery") !== "true", "treasures": get("disableTreasures") !== "true", "trigger": trigger, "resume": resume,
 		"mode": ["balanced", "nearby", "distant"].includes(mode) ? mode : "balanced" };
 	const serialized = JSON.stringify({ "player": Engine.GetPlayerID(), "settings": settings });
 	if (serialized !== g_LocalExplorerSettings)
@@ -28,6 +28,7 @@ function localExplorerStatus(status)
 {
 	const labels = {
 		"inactive": () => translateWithContext("Auto Explorer", "Inactive"),
+		"collecting": () => translateWithContext("Auto Explorer", "Collecting a treasure"),
 		"exploring": () => translateWithContext("Auto Explorer", "Exploring"),
 		"regrouping": () => translateWithContext("Auto Explorer", "Regrouping"),
 		"blocked": () => translateWithContext("Auto Explorer", "Waiting for another route"),

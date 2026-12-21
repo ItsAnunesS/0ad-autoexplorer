@@ -62,6 +62,14 @@ npm run build
 
 `mod/simulation/components/zz_local_scout_notifications.js` 查询附近的身份，但在检查实体元数据之前检查实际可见性。资源单元和通知限制是可序列化的玩家状态。发现是提供信息的，不能驱动隐藏状态路由。 `tests/recovery.test.cjs` 涵盖恢复、恢复、手动优先级、验证、序列化、模式和发现隐私。 `tests/recovery-probe.js` 在隔离的配置文件中检查 `random/mainland` 上的真实治疗者撤退、本地治疗和自动订单恢复。让探针远离发布档案。
 
+## 宝藏绕路
+
+`mod/simulation/components/zz_local_treasures.js` 重复使用共享侦察计时器和本地宝藏集合。空间查询返回附近的宝藏ID；当前可见性必须先于所有目标组件读取。本地收集器兼容性、移动可达性、中立或自有所有权以及已知领土限制了候选者。实体 ID 确定性地打破了距离联系。每组预留可防止重复分配自己的任务，而无需合并陆地和水上小队。
+
+宝藏状态和有界重试期限是普通的可序列化组字段。收集后对本地停止进行排队，以防止游戏默认的附近宝藏链接绕过经过验证的选择。取消绝不能阻止手动控制的、外来的、愈合的或逃跑的收集器。匹配的 GUI 设置是同步命令和旧设置，没有宝藏标志，保持收集启用。
+
+`tests/treasures.test.cjs` 涵盖选择、隐私、可达性、小队协调、保留、中断、重试和保存状态。 `tests/treasure-probe.js` 在 `scenarios/treasure_islands` 上以隔离配置文件运行，检查两艘骑兵和两艘侦察船，收集金属、漂浮货物和沉船，验证本地奖励，并确认恢复探索。切勿运送探针。
+
 <!-- documentation-tooling:start -->
 
 ## 文档设计

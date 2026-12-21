@@ -47,3 +47,9 @@ Kiểm tra các tùy chọn của AutoExplorer, ngưỡng sức khỏe và liệ
 ## Quá nhiều thông báo hoặc lộ trình khám phá bất ngờ
 
 Tắt thông báo khám phá hoặc chọn chế độ mặc định khác trong tùy chọn AutoExplorer. Lệnh chế độ thay đổi một đội đang hoạt động cùng nhau; chú giải công cụ của nó hiển thị các tùy chọn hiện tại. Định tuyến đường dài ưu tiên các biên giới được biết đến xa hơn và không thể vượt qua các địa hình bị cấm hoặc tiết lộ thông tin ẩn.
+
+## Rương hoặc xác tàu không được thu thập
+
+Bật tính năng thu thập kho báu tự động trong tùy chọn AutoExplorer và kích hoạt khám phá. Chỉ những kho báu bản địa thực sự mới đủ điều kiện; không thể thu thập một con tàu đắm trang trí hoặc mỏ tài nguyên thông thường theo cách này. Mục tiêu hiện phải hiển thị, trung lập hoặc thuộc sở hữu, trong bán kính tìm kiếm, bên ngoài lãnh thổ của kẻ thù và có thể tiếp cận được bởi lớp di chuyển bản địa của nhà thám hiểm đó. Một chiếc rương trên mặt nước cần một bộ sưu tập hải quân có thể tiếp cận được; kỵ binh không thể vượt biển.
+
+Đơn vị đang hồi phục sức khỏe hoặc trốn tránh nguy hiểm sẽ không được thu thập. Một đội khác có thể đã dự trữ mục tiêu. Đường dẫn bị dừng hết thời gian chờ và đợi 60 giây trước khi thử lại. Người chơi cạnh tranh có thể thu thập cùng một kho báu trước; Việc xử lý phần thưởng gốc sẽ ngăn chặn phần thưởng trùng lặp.

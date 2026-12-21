@@ -62,6 +62,14 @@ Se [förvarsinstruktioner](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/m
 
 `mod/simulation/components/zz_local_scout_notifications.js` frågar efter närliggande identiteter men kontrollerar faktisk synlighet innan enhetens metadata inspekteras. Resursceller och meddelandegränser är serialiserbara spelartillstånd. Upptäckt är informativt och kan inte köra routing i dold tillstånd. `tests/recovery.test.cjs` täcker återställning, återupptagande, manuell prioritet, validering, serialisering, lägen och sekretess för upptäckt. `tests/recovery-probe.js` kontrollerar verklig healerretreat, infödd healing och automatiskt återupptagande av order på `random/mainland` i en isolerad profil. Håll undersökningar borta från utgivningsarkiv.
 
+## Skattomvägar
+
+`mod/simulation/components/zz_local_treasures.js` återanvänder den delade scoutingtimern och inhemska skattsamlingen. Rumsliga frågor returnerar närliggande skatt-ID; aktuell synlighet måste föregå alla målkomponentavläsningar. Inbyggd samlarkompatibilitet, rörelsenärbarhet, neutralt eller eget ägande och känt territorium begränsar kandidater. Entitets-ID:n bryter avståndsband deterministiskt. Reservationer per grupp förhindrar dubbletter av egna uppdrag utan att slå samman land- och vattenlag.
+
+Skatttillstånd och begränsade återförsöksdeadlines är vanliga gruppfält som kan serialiseras. Ställ ett inbyggt stopp i kö efter insamling för att förhindra att spelets standardkedjning av närliggande skatter kringgår validerat urval. Avbokning får aldrig stoppa en manuellt styrd, främmande, helande eller flyende samlare. Matchande GUI-inställningar är synkroniserade kommandon och gamla inställningar utan en skattflagga håller samlingen aktiverad.
+
+`tests/treasures.test.cjs` täcker urval, integritet, nåbarhet, truppkoordination, reservationer, avbrott, omförsök och sparat tillstånd. `tests/treasure-probe.js` körs på `scenarios/treasure_islands` i en isolerad profil, kontrollerar två kavalleri- och två scoutfartyg, samlar metall, flytande last och ett vrak, verifierar inhemska belöningar och bekräftar återupptagen utforskning. Skicka aldrig sonder.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

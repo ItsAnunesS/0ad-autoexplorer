@@ -80,6 +80,8 @@ Eksplorować może tylko posiadana kawaleria i statki klas `Ship` i `ScoutShip`.
 
 Oddziały lądowe korzystają z dostępnej w grze formacji o zamkniętej kolumnie. Oddziały marynarki wojennej dzielą się miejscami docelowymi poprzez ruch rodzimych statków i czekają lub przegrupowują się, aby pozostać razem. Zwiadowcy podążają już zbadanymi granicami terenu, nie ujawniając ukrytych informacji. Statki obierają za cel wody o głębokości co najmniej jednego metra ze zbadanym brzegiem, w tym dostępnymi morzami, rzekami i jeziorami. Natywne wyszukiwanie ścieżek obsługuje trasy i przeszkody; zablokowane miejsca docelowe zostaną ponowione. Posiadane, nadające się do leczenia oddziały i wieśniacy mogą automatycznie wycofać się do najbliższego zgodnego własnego uzdrowiciela, mając 30% zdrowia i wznowić swoje poprzednie zadania przy 85%. Zarówno limity, jak i tę funkcję można konfigurować. Odkrywcy wstrzymują eksplorację podczas odzyskiwania, a następnie ponownie dołączają do swojej drużyny. Trzy tryby routingu, status wyboru i widoczne powiadomienia o odkryciu pomagają zarządzać zwiadem. Tryb wieloosobowy pozostaje niesprawdzony i wymaga pasujących modów.
 
+Automatyczne zbieranie skarbów jest włączone dla aktywnych odkrywców. Członek drużyny zbiera pobliskie widoczne skrzynie, ładunek i skarby z wraków statków, do których może dotrzeć ruch tubylców, a następnie ponownie przyłącza się do eksploracji. Wyłącz zbieranie w opcjach AutoExplorera. Dekoracyjne wraki i zwykłe złoża surowców nie są skarbami.
+
 ## Dokumentacja
 
 | Dokumentacja | Przeznaczenie |

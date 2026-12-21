@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Muuta koko joukkueen tutkimustilaa"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Aarteen kerääminen"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Määritä etsintä ja automaattinen parantajan perääntyminen."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Poista automaattinen parantajan perääntyminen käytöstä"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Poista automaattinen aarrekeräys käytöstä"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Poista löytöilmoitukset käytöstä"
 
@@ -58,6 +66,10 @@ msgstr "Tutki automaattisesti"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Tutki automaattisesti ryhmänä"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Tutkijat keräävät lähellä olevia näkyviä aarteita ja jatkavat sitten tutkimusta. Yksi ryhmän jäsen kerää, kun muut odottavat. Manuaaliset tilaukset ja parantajan palautus ovat etusijalla."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

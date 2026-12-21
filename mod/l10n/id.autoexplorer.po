@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Ubah mode eksplorasi untuk seluruh pasukan"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Mengumpulkan harta karun"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Konfigurasikan eksplorasi dan retret penyembuh otomatis."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Nonaktifkan retret penyembuh otomatis"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Nonaktifkan pengumpulan harta karun otomatis"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Nonaktifkan pemberitahuan penemuan"
 
@@ -58,6 +66,10 @@ msgstr "Jelajahi secara otomatis"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Jelajahi secara otomatis sebagai regu"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Penjelajah mengumpulkan harta karun yang terlihat di dekatnya, lalu melanjutkan pengintaian. Satu anggota regu mengumpulkan sementara yang lain menunggu. Perintah manual dan pemulihan penyembuh menjadi prioritas."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

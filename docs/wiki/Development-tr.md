@@ -62,6 +62,14 @@ Bkz. [depo talimatları](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/mas
 
 `mod/simulation/components/zz_local_scout_notifications.js` yakındaki kimlikleri sorgular ancak varlık meta verilerini incelemeden önce gerçek görünürlüğü kontrol eder. Kaynak hücreleri ve bildirim sınırları serileştirilebilir oynatıcı durumudur. Bulma bilgi amaçlıdır ve gizli durum yönlendirmesini yönlendiremez. `tests/recovery.test.cjs`, kurtarma, devam ettirme, manuel öncelik, doğrulama, serileştirme, modlar ve keşif gizliliğini kapsar. `tests/recovery-probe.js`, izole bir profilde `random/mainland`'de gerçek şifacı inzivasını, yerel iyileştirmeyi ve otomatik sipariş yeniden başlatılmasını kontrol eder. Probları sürüm arşivlerinin dışında tutun.
 
+## Hazine dolambaçlı yolları
+
+`mod/simulation/components/zz_local_treasures.js`, paylaşılan keşif zamanlayıcısını ve yerel hazine koleksiyonunu yeniden kullanır. Uzamsal sorgular yakındaki hazine kimliklerini döndürür; geçerli görünürlük, tüm hedef bileşen okumalarından önce gelmelidir. Yerel koleksiyoncu uyumluluğu, hareketin ulaşılabilirliği, tarafsız veya kendi mülkiyeti ve bilinen bölge adayları kısıtlamaktadır. Varlık kimlikleri mesafe bağlarını belirleyici bir şekilde koparır. Grup başına rezervasyonlar, kara ve su ekiplerini birleştirmeden kendi görevlerinin yinelenmesini önler.
+
+Hazine durumu ve sınırlı yeniden deneme son tarihleri, düz serileştirilebilir grup alanlarıdır. Oyunun varsayılan yakındaki hazine zincirlemesinin doğrulanmış seçimi atlamasını önlemek için toplama sonrasında yerel bir durağı sıraya koyun. İptal, elle kontrol edilen, yabancı, iyileşen veya kaçan bir toplayıcıyı asla durdurmamalıdır. Eşleşen GUI ayarları, senkronize edilmiş komutlardır ve hazine bayrağı olmayan eski ayarlar, koleksiyonun etkin olmasını sağlar.
+
+`tests/treasures.test.cjs`; seçim, gizlilik, erişilebilirlik, ekip koordinasyonu, rezervasyonlar, kesinti, yeniden denemeler ve kayıtlı durumu kapsar. `tests/treasure-probe.js`, izole bir profilde `scenarios/treasure_islands` üzerinde çalışır, iki süvariyi ve iki Keşif Gemisini kontrol eder, metal, yüzen kargo ve bir enkaz toplar, yerel ödülleri doğrular ve keşiflerin sürdürüldüğünü onaylar. Probları asla göndermeyin.
+
 <!-- documentation-tooling:start -->
 
 ## Dokümantasyon tasarımı

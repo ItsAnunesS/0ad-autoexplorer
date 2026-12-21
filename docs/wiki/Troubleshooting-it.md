@@ -47,3 +47,9 @@ Controlla le opzioni di AutoExplorer, le soglie di salute e se un proprio guarit
 ## Troppi avvisi o percorsi di esplorazione inaspettati
 
 Disabilita gli avvisi di rilevamento o scegli una modalità predefinita diversa nelle opzioni di AutoExplorer. Il comando modalità cambia insieme una squadra attiva; il suo tooltip mostra le preferenze attuali. Le rotte a lunga distanza favoriscono le frontiere conosciute più lontane e non possono attraversare terreni proibiti o rivelare informazioni nascoste.
+
+## Un baule o un relitto non vengono raccolti
+
+Abilita la raccolta automatica del tesoro nelle opzioni di AutoExplorer e attiva l'esplorazione. Si qualificano solo i veri tesori nativi; un relitto decorativo o un deposito di risorse ordinarie non possono essere raccolti in questo modo. Il bersaglio deve essere attualmente visibile, neutrale o posseduto, all'interno del raggio di ricerca, fuori dal territorio nemico e raggiungibile dalla classe di movimento nativa di quell'esploratore. Una cassa sull'acqua ha bisogno di un raccoglitore navale raggiungibile; la cavalleria non può attraversare il mare.
+
+Un'unità che recupera salute o evita il pericolo non raccoglie. Un'altra squadra potrebbe già riservare il bersaglio. I percorsi in stallo scadono e attendono sessanta secondi prima di riprovare. Un giocatore concorrente può raccogliere per primo lo stesso tesoro; la gestione nativa delle ricompense previene la duplicazione delle ricompense.

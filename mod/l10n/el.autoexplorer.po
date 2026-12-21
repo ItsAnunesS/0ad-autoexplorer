@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Αλλάξτε τη λειτουργία εξερεύνησης για ολόκληρη την ομάδα"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Συλλογή θησαυρού"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Διαμορφώστε την εξερεύνηση και την αυτόματη υποχώρηση του θεραπευτή."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Απενεργοποιήστε την αυτόματη υποχώρηση του θεραπευτή"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Απενεργοποιήστε την αυτόματη συλλογή θησαυρού"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Απενεργοποιήστε τις ειδοποιήσεις εύρεσης"
 
@@ -58,6 +66,10 @@ msgstr "Αυτόματη εξερεύνηση"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Αυτόματη εξερεύνηση ως ομάδα"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "Οι εξερευνητές συλλέγουν κοντινούς ορατούς θησαυρούς και μετά συνεχίζουν τον εντοπισμό. Ένα μέλος της ομάδας συλλέγει ενώ οι άλλοι περιμένουν. Οι χειροκίνητες εντολές και η ανάκτηση του θεραπευτή έχουν προτεραιότητα."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

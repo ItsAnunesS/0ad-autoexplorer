@@ -62,6 +62,14 @@ Zie [repository-instructies](https://github.com/ItsAnunesS/0ad-autoexplorer/blob
 
 `mod/simulation/components/zz_local_scout_notifications.js` voert zoekopdrachten uit naar nabijgelegen identiteiten, maar controleert de werkelijke zichtbaarheid voordat de metagegevens van de entiteit worden geïnspecteerd. Broncellen en meldingslimieten zijn serialiseerbare spelersstatussen. Discovery is informatief en kan geen routing met verborgen status aansturen. `tests/recovery.test.cjs` omvat herstel, hervatting, handmatige prioriteit, validatie, serialisatie, modi en ontdekkingsprivacy. `tests/recovery-probe.js` controleert retraite voor echte genezers, inheemse genezing en automatische hervatting van bestellingen op `random/mainland` in een geïsoleerd profiel. Houd sondes uit de release-archieven.
 
+## Schatomwegen
+
+`mod/simulation/components/zz_local_treasures.js` hergebruikt de gedeelde scoutingtimer en eigen schatverzameling. Ruimtelijke zoekopdrachten retourneren schat-ID's in de buurt; huidige zichtbaarheid moet voorafgaan aan alle doelcomponentlezingen. Compatibiliteit met inheemse verzamelaars, bereikbaarheid van bewegingen, neutraal of eigen eigendom en bekend territorium beperken de kandidaten. Entiteits-ID's verbreken de afstandsbanden op deterministische wijze. Reserveringen per groep voorkomen dubbele eigen opdrachten zonder land- en watersquadrons samen te voegen.
+
+Schatstatus en begrensde deadlines voor nieuwe pogingen zijn eenvoudige serialiseerbare groepsvelden. Zet een native stop in de rij na het verzamelen om te voorkomen dat de standaard-schatketen van de game de gevalideerde selectie omzeilt. Annulering mag nooit een handmatig gecontroleerde, buitenlandse, genezende of vluchtende verzamelaar tegenhouden. Overeenkomende GUI-instellingen zijn gesynchroniseerde opdrachten en oude instellingen zonder dat de verzameling van schatvlaggen is ingeschakeld.
+
+`tests/treasures.test.cjs` omvat selectie, privacy, bereikbaarheid, teamcoördinatie, reserveringen, onderbreking, nieuwe pogingen en opgeslagen status. `tests/treasure-probe.js` draait op `scenarios/treasure_islands` in een geïsoleerd profiel, controleert twee cavalerie- en twee verkenningsschepen, verzamelt metaal, drijvende lading en een wrak, verifieert inheemse beloningen en bevestigt de hervatte verkenning. Verzend nooit sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Documentatieontwerp

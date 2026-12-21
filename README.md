@@ -80,6 +80,8 @@ Only owned cavalry and ships with both `Ship` and `ScoutShip` classes can explor
 
 Land squads use the game's closed-column formation. Naval squads share destinations through native ship movement and wait or regroup to stay together. Scouts follow already explored terrain boundaries without revealing hidden information. Ships target water at least one meter deep with an explored shoreline margin, including accessible seas, rivers, and lakes. Native pathfinding handles routes and obstructions; blocked destinations are retried. Owned healable troops and villagers can automatically retreat to the nearest compatible own healer at 30% health and resume their previous tasks at 85%. Both limits and the feature are configurable. Explorers pause exploration during recovery, then rejoin their squad. Three routing modes, selection status, and visible discovery notices help manage scouting. Multiplayer remains unvalidated and requires matching mods.
 
+Automatic treasure collection is enabled for active explorers. A squad member collects nearby visible chests, cargo, and shipwreck treasures that native movement can reach, then rejoins exploration. Disable collection in AutoExplorer options. Decorative wrecks and ordinary resource deposits are not treasures.
+
 ## Documentation
 
 | Documentation | Purpose |

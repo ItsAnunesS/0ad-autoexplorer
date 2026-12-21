@@ -122,7 +122,13 @@ Player.prototype.LocalRecoveryTick = function()
 			"stance": ai.GetStanceName(), "exploring": !!this.localAutoScouts?.[entity]
 		};
 		if (this.localAutoScouts?.[entity])
-			this.localAutoScouts[entity].recovering = true;
+		{
+			const scout = this.localAutoScouts[entity];
+			scout.recovering = true;
+			const group = this.localAutoScoutGroups?.[scout.groupId];
+			if (group?.treasure?.collector === entity && typeof LocalTreasures !== "undefined")
+				LocalTreasures.cancel(this, group, Engine.QueryInterface(SYSTEM_ENTITY, IID_Timer).GetTime());
+		}
 		ai.LeaveFormation(false);
 		ai.Stop(false);
 		ai.SwitchToStance("passive");
@@ -207,7 +213,8 @@ for (const type of Object.keys(g_Commands))
 g_Commands["local-auto-scout-settings"] = function(player, command, data)
 {
 	const settings = command.settings;
-	if (!settings || typeof settings.recovery !== "boolean" || typeof settings.discovery !== "boolean" ||
+	if (!settings || (settings.treasures !== undefined && typeof settings.treasures !== "boolean") ||
+		typeof settings.recovery !== "boolean" || typeof settings.discovery !== "boolean" ||
 		!Number.isInteger(settings.trigger) || !Number.isInteger(settings.resume) ||
 		settings.trigger < 5 || settings.trigger > 75 || settings.resume <= settings.trigger || settings.resume > 100 ||
 		!["balanced", "nearby", "distant"].includes(settings.mode))
@@ -215,7 +222,7 @@ g_Commands["local-auto-scout-settings"] = function(player, command, data)
 	const component = data.cmpPlayer;
 	const first = !component.localExplorerSettings;
 	component.localExplorerSettings = {
-		"recovery": settings.recovery, "discovery": settings.discovery,
+		"recovery": settings.recovery, "discovery": settings.discovery, "treasures": settings.treasures !== false,
 		"trigger": settings.trigger, "resume": settings.resume, "mode": settings.mode
 	};
 	if (!settings.recovery)

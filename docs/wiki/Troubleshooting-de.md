@@ -47,3 +47,9 @@ Im Standard-Linux-Flatpak-Profil befinden sich Protokolle normalerweise unter `~
 ## Zu viele Hinweise oder unerwartete Erkundungsrouten
 
 Deaktivieren Sie Erkennungsbenachrichtigungen oder wählen Sie in den AutoExplorer-Optionen einen anderen Standardmodus. Der Modusbefehl ändert einen aktiven Trupp zusammen; Der Tooltip zeigt die aktuellen Einstellungen an. Die Fernroute bevorzugt weiter bekannte Grenzen und kann kein verbotenes Gelände durchqueren oder versteckte Informationen preisgeben.
+
+## Eine Truhe oder ein Wrack wird nicht eingesammelt
+
+Aktivieren Sie die automatische Schatzsammlung in den AutoExplorer-Optionen und aktivieren Sie die Erkundung. Es qualifizieren sich nur echte einheimische Schätze; Ein dekoratives Schiffswrack oder eine gewöhnliche Rohstofflagerstätte kann auf diese Weise nicht eingesammelt werden. Das Ziel muss derzeit sichtbar, neutral oder im Besitz sein, innerhalb des Suchradius, außerhalb des feindlichen Territoriums und für die native Bewegungsklasse dieses Entdeckers erreichbar. Eine Truhe auf der anderen Seite des Wassers braucht einen erreichbaren Marinesammler; Kavallerie kann das Meer nicht überqueren.
+
+Eine Einheit, die ihre Gesundheit wiederherstellt oder einer Gefahr ausweicht, erhält keine Punkte. Möglicherweise reserviert bereits ein anderer eigener Trupp das Ziel. Bei blockierten Pfaden tritt eine Zeitüberschreitung ein und Sie müssen 60 Sekunden warten, bevor Sie es erneut versuchen. Ein konkurrierender Spieler darf zuerst denselben Schatz sammeln; Die native Belohnungsverarbeitung verhindert doppelte Belohnungen.

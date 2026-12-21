@@ -47,3 +47,9 @@ Controleer de AutoExplorer-opties, de gezondheidsdrempels en of een eigen geneze
 ## Te veel mededelingen of onverwachte verkenningsroutes
 
 Schakel ontdekkingsmeldingen uit of kies een andere standaardmodus in de AutoExplorer-opties. Het moduscommando verandert een actief team samen; de tooltip toont de huidige voorkeuren. Langeafstandsroutes bevoordelen verder bekende grenzen en kunnen geen verboden terrein overschrijden of verborgen informatie onthullen.
+
+## Een kist of wrak wordt niet verzameld
+
+Schakel het automatisch verzamelen van schatten in de AutoExplorer-opties in en activeer verkenning. Alleen echte inheemse schatten komen in aanmerking; een decoratief scheepswrak of een gewone grondstoffenafzetting kan niet op deze manier worden verzameld. Het doel moet momenteel zichtbaar, neutraal of in eigendom zijn, binnen de zoekradius, buiten vijandelijk gebied, en bereikbaar zijn voor de eigen bewegingsklasse van die ontdekkingsreiziger. Een kist aan de overkant van het water heeft een bereikbare marineverzamelaar nodig; cavalerie kan de zee niet oversteken.
+
+Een eenheid die gezondheid herstelt of gevaar ontwijkt, verzamelt niet. Een ander eigen team kan het doel al reserveren. Vastgelopen paden krijgen een time-out en wachten zestig seconden voordat ze het opnieuw proberen. Een concurrerende speler mag eerst dezelfde schat verzamelen; native beloningsafhandeling voorkomt dubbele beloningen.

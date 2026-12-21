@@ -62,6 +62,14 @@ Vedi [istruzioni sul repository](https://github.com/ItsAnunesS/0ad-autoexplorer/
 
 `mod/simulation/components/zz_local_scout_notifications.js` interroga le identità vicine ma controlla la visibilità effettiva prima di ispezionare i metadati dell'entità. Le celle delle risorse e i limiti di notifica sono stati del giocatore serializzabili. L'individuazione è informativa e non può guidare il routing a stato nascosto. `tests/recovery.test.cjs` copre ripristino, ripresa, priorità manuale, convalida, serializzazione, modalità e privacy di rilevamento. `tests/recovery-probe.js` controlla la ritirata del guaritore reale, la guarigione nativa e la ripresa automatica degli ordini su `random/mainland` in un profilo isolato. Mantenere le sonde fuori dagli archivi delle versioni.
 
+## Deviazioni del tesoro
+
+`mod/simulation/components/zz_local_treasures.js` riutilizza il timer di esplorazione condiviso e la raccolta di tesori nativa. Le query spaziali restituiscono gli ID dei tesori vicini; la visibilità corrente deve precedere tutte le letture del componente di destinazione. La compatibilità dei collezionisti nativi, la raggiungibilità dei movimenti, la proprietà neutrale o propria e il territorio conosciuto vincolano i candidati. Gli ID entità interrompono i legami di distanza in modo deterministico. Le prenotazioni per gruppo impediscono la duplicazione dei propri incarichi senza unire le squadre di terra e d'acqua.
+
+Lo stato del tesoro e le scadenze per i tentativi limitati sono semplici campi di gruppo serializzabili. Metti in coda una fermata nativa dopo la raccolta per evitare che il concatenamento predefinito di tesori nelle vicinanze del gioco ignori la selezione convalidata. La cancellazione non deve mai fermare un collezionista controllato manualmente, straniero, in guarigione o in fuga. Le impostazioni della GUI corrispondenti sono comandi sincronizzati e le vecchie impostazioni senza flag del tesoro mantengono abilitata la raccolta.
+
+`tests/treasures.test.cjs` copre selezione, privacy, raggiungibilità, coordinamento della squadra, prenotazioni, interruzione, nuovi tentativi e stato salvato. `tests/treasure-probe.js` funziona su `scenarios/treasure_islands` in un profilo isolato, controlla due navi di cavalleria e due navi da ricognizione, raccoglie metallo, carico galleggiante e un relitto, verifica le ricompense native e conferma la ripresa dell'esplorazione. Non spedire mai le sonde.
+
 <!-- documentation-tooling:start -->
 
 ## Progettazione della documentazione

@@ -47,3 +47,9 @@ Tarkista AutoExplorerin asetukset, terveyskynnykset ja voiko oma parantaja paran
 ## Liikaa ilmoituksia tai odottamattomia tutkimusreittejä
 
 Poista etsintäilmoitukset käytöstä tai valitse jokin muu oletustila AutoExplorerin asetuksista. Mode-komento muuttaa aktiivisen ryhmän yhdessä; sen työkaluvihje näyttää nykyiset asetukset. Pitkän matkan reititys suosii kauempana tunnettuja rajoja, eikä se voi ylittää kiellettyä maastoa tai paljastaa piilotettua tietoa.
+
+## Arkkua tai hylkyä ei kerätä
+
+Ota automaattinen aarrekeräys käyttöön AutoExplorerin asetuksissa ja aktivoi tutkiminen. Vain todelliset alkuperäiset aarteet kelpaavat; koristehaaksirikkoa tai tavallista luonnonvaravarastoa ei voida kerätä tällä tavalla. Kohteen on oltava tällä hetkellä näkyvissä, neutraali tai omistettu, hakusäteellä, vihollisen alueen ulkopuolella ja kyseisen tutkimusmatkailijan alkuperäisen liikeluokan tavoitettavissa. Veden poikki kulkeva arkku tarvitsee tavoitettavissa olevan merivoimien keräilijän; ratsuväki ei voi ylittää merta.
+
+Terveyttä toipuva tai vaaraa välttävä yksikkö ei kerää. Toinen oma joukkue voi jo varata kohteen. Pysähtyneiden polkujen aikakatkaisu ja odota kuusikymmentä sekuntia ennen kuin yrität uudelleen. Kilpaileva pelaaja voi kerätä saman aarteen ensin; natiivi palkkioiden käsittely estää päällekkäiset palkinnot.

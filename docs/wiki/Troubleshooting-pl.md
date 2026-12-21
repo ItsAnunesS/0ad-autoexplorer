@@ -47,3 +47,9 @@ Sprawdź opcje AutoExplorera, progi zdrowia i czy własny uzdrowiciel może lecz
 ## Zbyt wiele powiadomień lub nieoczekiwanych tras eksploracji
 
 Wyłącz powiadomienia o wykryciu lub wybierz inny tryb domyślny w opcjach AutoExplorera. Komenda trybu zmienia razem aktywny oddział; jego podpowiedź pokazuje aktualne preferencje. Trasy długodystansowe faworyzują bardziej znane granice i nie mogą przekraczać zakazanego terenu ani ujawniać ukrytych informacji.
+
+## Skrzynia lub wrak nie są zbierane
+
+Włącz automatyczne zbieranie skarbów w opcjach AutoExplorera i aktywuj eksplorację. Kwalifikują się tylko rzeczywiste skarby tubylców; w ten sposób nie można zebrać dekoracyjnego wraku statku ani zwykłego złoża zasobów. Cel musi być aktualnie widoczny, neutralny lub posiadany, w promieniu poszukiwań, poza terytorium wroga i osiągalny dla rodzimej klasy ruchu tego odkrywcy. Skrzynia za wodą wymaga dostępnego kolektora morskiego; kawaleria nie może przepłynąć morza.
+
+Jednostka odzyskująca zdrowie lub unikająca niebezpieczeństwa nie zbiera. Inny własny oddział może już zarezerwować cel. Upłynął limit czasu zablokowanych ścieżek i należy odczekać sześćdziesiąt sekund przed ponowną próbą. Rywalizujący gracz może jako pierwszy zebrać ten sam skarb; natywna obsługa nagród zapobiega duplikowaniu nagród.

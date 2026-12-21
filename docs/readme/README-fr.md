@@ -80,6 +80,8 @@ Seules la cavalerie possédée et les navires des classes `Ship` et `ScoutShip` 
 
 Les escouades terrestres utilisent la formation en colonnes fermées du jeu. Les escouades navales partagent leurs destinations grâce aux mouvements des navires natifs et attendent ou se regroupent pour rester ensemble. Les éclaireurs suivent les limites du terrain déjà exploré sans révéler d'informations cachées. Les navires ciblent les eaux d’au moins un mètre de profondeur avec une marge littorale explorée, y compris les mers, rivières et lacs accessibles. L'orientation native gère les itinéraires et les obstacles ; les destinations bloquées sont réessayées. Les troupes guérissables possédées et les villageois peuvent automatiquement se retirer vers le propre guérisseur compatible le plus proche avec 30 % de santé et reprendre leurs tâches précédentes à 85 %. Les limites et la fonctionnalité sont configurables. Les explorateurs interrompent l'exploration pendant leur récupération, puis rejoignent leur équipe. Trois modes de routage, l'état de sélection et des avis de découverte visibles facilitent la gestion du repérage. Le multijoueur reste non validé et nécessite des mods correspondants.
 
+La collecte automatique de trésors est activée pour les explorateurs actifs. Un membre de l'escouade récupère les coffres visibles, les marchandises et les trésors d'épaves à proximité que les mouvements indigènes peuvent atteindre, puis rejoint l'exploration. Désactivez la collection dans les options de l'AutoExplorer. Les épaves décoratives et les gisements de ressources ordinaires ne sont pas des trésors.
+
 ## Documentation
 
 | Documentation | Objectif |

@@ -80,6 +80,8 @@ Només poden explorar la cavalleria i els vaixells de propietat amb les classes 
 
 Els equips terrestres utilitzen la formació de columna tancada del joc. Els esquadrons navals comparteixen destinacions mitjançant el moviment dels vaixells natius i esperen o reagrupen per mantenir-se junts. Els escoltes segueixen els límits del terreny ja explorats sense revelar informació oculta. Els vaixells apunten a l'aigua d'almenys un metre de profunditat amb un marge de costa explorat, inclosos mars, rius i llacs accessibles. La cerca nativa gestiona rutes i obstruccions; les destinacions bloquejades es tornen a intentar. Les tropes curables de propietat i els vilatans poden retirar-se automàticament al curandero compatible més proper amb un 30% de salut i reprendre les seves tasques anteriors al 85%. Tant els límits com la funció són configurables. Els exploradors posen en pausa l'exploració durant la recuperació i després es tornen a unir al seu equip. Tres modes d'encaminament, estat de selecció i avisos de descobriment visibles ajuden a gestionar l'exploració. El multijugador continua sense validar i requereix modificacions coincidents.
 
+La recollida automàtica de tresors està activada per als exploradors actius. Un membre de l'esquadra recull cofres visibles a prop, càrrega i tresors de naufragi als quals el moviment natiu pot arribar, i després torna a l'exploració. Desactiva la recollida a les opcions de l'Explorer automàtic. Les restes decoratives i els dipòsits de recursos ordinaris no són tresors.
+
 ## Documentació
 
 | Documentació | Finalitat |

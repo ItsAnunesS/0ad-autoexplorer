@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr "Változtasd meg az egész osztag felfedezési módját"
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr "Kincs gyűjtése"
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr "Konfigurálja a felfedezést és az automatikus gyógyító visszavonulást."
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr "Az automatikus gyógyító visszavonulás letiltása"
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr "Az automatikus kincsgyűjtés letiltása"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Felfedezési értesítések letiltása"
 
@@ -58,6 +66,10 @@ msgstr "Automatikus felderítés"
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
 msgstr "Automatikus felderítés csapatként"
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
+msgstr "A felfedezők összegyűjtik a közelben látható kincseket, majd folytatják a felderítést. Az osztag egyik tagja gyűjt, míg a többiek várnak. A kézi rendelések és a gyógyító helyreállítása elsőbbséget élvez."
 
 msgctxt "Auto Explorer"
 msgid "Explorers found fish near (%(x)s, %(z)s)."

@@ -62,6 +62,14 @@ A `mod/gui/options/zz_local_autoexplorer_options.js` hozzáfűz egy kategóriát
 
 A `mod/simulation/components/zz_local_scout_notifications.js` lekérdezi a közeli identitásokat, de az entitás metaadatainak vizsgálata előtt ellenőrzi a tényleges láthatóságot. Az erőforráscellák és az értesítési korlátok sorosozható lejátszóállapotok. A felfedezés tájékoztató jellegű, és nem képes a rejtett állapotú útválasztást előidézni. A `tests/recovery.test.cjs` magában foglalja a helyreállítást, az újraindítást, a kézi prioritást, az érvényesítést, a sorosítást, a módokat és a felderítési adatvédelmet. A `tests/recovery-probe.js` ellenőrzi a valódi gyógyító visszavonulását, a natív gyógyulást és az automatikus rendelés-újraindítást a `random/mainland`-n egy elszigetelt profilban. Tartsa távol a szondákat a kiadási archívumoktól.
 
+## Kincses kitérők
+
+A `mod/simulation/components/zz_local_treasures.js` újrafelhasználja a megosztott felderítési időzítőt és a natív kincsgyűjteményt. A térbeli lekérdezések közeli kincsazonosítókat adnak vissza; Az aktuális láthatóságnak meg kell előznie minden célkomponens olvasását. A natív gyűjtők kompatibilitása, a mozgás elérhetősége, a semleges vagy saját tulajdonjog és az ismert terület korlátozza a jelölteket. Az entitásazonosítók determinisztikusan megszakítják a távolsági kapcsolatokat. A csoportonkénti foglalások megakadályozzák a saját feladatok megkettőzését a szárazföldi és vízi osztagok összevonása nélkül.
+
+A kincses állapot és a korlátozott újrapróbálkozási határidők sima sorozható csoportmezők. Gyűjtés után állítson sorba egy natív megállót, hogy megakadályozza, hogy a játék alapértelmezett közeli kincsek láncolása megkerülje az érvényesített kijelölést. A törlés soha nem állíthatja meg a kézi vezérlésű, idegen, gyógyuló vagy menekülő gyűjtőt. Az egyező grafikus felhasználói felület beállításai szinkronizált parancsok és régi beállítások kincsjelző nélkül, a gyűjtés engedélyezve marad.
+
+A `tests/treasures.test.cjs` kiterjed a kiválasztásra, a magánéletre, az elérhetőségre, a csapatkoordinációra, a foglalásokra, a megszakításokra, az újrapróbálkozásokra és a mentett állapotra. A `tests/treasure-probe.js` a `scenarios/treasure_islands`-n elszigetelt profilban fut, két lovasságot és két felderítőhajót ellenőrzi, fémet, lebegő rakományt és egy roncsot gyűjt össze, ellenőrzi a natív jutalmakat, és megerősíti a feltárás folytatását. Soha ne szállítson szondákat.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentációs tervezés

@@ -47,3 +47,9 @@ Comproveu les opcions de l'Explorer automàtic, els llindars de salut i si un cu
 ## Massa avisos o rutes d'exploració inesperades
 
 Desactiveu els avisos de descobriment o trieu un mode predeterminat diferent a les opcions d'Explorer automàtic. L'ordre mode canvia un equip actiu junts; la seva descripció eina mostra les preferències actuals. Les rutes de llarga distància afavoreixen les fronteres conegudes més llunyanes i no poden travessar terrenys prohibits ni revelar informació oculta.
+
+## No es recull un cofre o un naufragi
+
+Activeu la recollida automàtica de tresors a les opcions de l'Explorer automàtic i activeu l'exploració. Només calen els tresors autòctons reals; un naufragi decoratiu o un dipòsit de recursos ordinaris no es poden recollir d'aquesta manera. L'objectiu ha de ser visible actualment, neutral o propietat, dins del radi de cerca, fora del territori enemic i accessible per la classe de moviment nativa d'aquest explorador. Un cofre sobre l'aigua necessita un col·lector naval accessible; la cavalleria no pot creuar el mar.
+
+Una unitat que recuperi la salut o que evadi el perill no recull. Un altre equip propi ja pot reservar l'objectiu. Els camins aturats s'esgoten i espereu seixanta segons abans de tornar-ho a provar. Un jugador competidor pot recollir primer el mateix tresor; La gestió nativa de recompenses evita les recompenses duplicades.

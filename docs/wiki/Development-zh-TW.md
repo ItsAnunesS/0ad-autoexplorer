@@ -62,6 +62,14 @@ npm run build
 
 `mod/simulation/components/zz_local_scout_notifications.js` 查詢附近的身份，但在檢查實體元資料之前檢查實際可見性。資源單元和通知限制是可序列化的玩家狀態。發現是提供資訊的，不能驅動隱藏狀態路由。 `tests/recovery.test.cjs` 涵蓋復原、復原、手動優先權、驗證、序列化、模式和發現隱私。 `tests/recovery-probe.js` 在隔離的配置檔案中檢查 `random/mainland` 上的真實治療者撤退、本地治療和自動訂單恢復。讓探針遠離發布檔案。
 
+## 寶藏繞路
+
+`mod/simulation/components/zz_local_treasures.js` 重複使用共用偵察計時器和本機寶藏集合。空間查詢返回附近的寶藏ID；目前可見性必須先於所有目標組件讀取。本地收集器相容性、行動可及性、中立或自有所有權以及已知領土限制了候選者。實體 ID 確定性地打破了距離聯繫。每組預留可防止重複分配自己的任務，而無需合併陸地和水上小隊。
+
+寶藏狀態和有界重試期限是普通的可序列化群組欄位。收集後對本地停止進行排隊，以防止遊戲預設的附近寶藏連結繞過經過驗證的選擇。取消絕不能阻止手動控制的、外來的、癒合的或逃跑的收集器。匹配的 GUI 設定是同步命令和舊設置，沒有寶藏標誌，保持收集啟用。
+
+`tests/treasures.test.cjs` 涵蓋選擇、隱私、可及性、小隊協調、保留、中斷、重試和保存狀態。 `tests/treasure-probe.js` 在 `scenarios/treasure_islands` 上以隔離配置檔案運行，檢查兩艘騎兵和兩艘偵察船，收集金屬、漂浮貨物和沈船，驗證本地獎勵，並確認恢復探索。切勿運送探針。
+
 <!-- documentation-tooling:start -->
 
 ## 文件設計

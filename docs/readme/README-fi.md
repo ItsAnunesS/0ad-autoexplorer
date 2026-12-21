@@ -80,6 +80,8 @@ Vain omistama ratsuväki ja alukset, joilla on sekä `Ship`- että `ScoutShip`-l
 
 Maajoukkueet käyttävät pelin suljetun sarakkeen kokoonpanoa. Merivoimien joukot jakavat määränpäät alkuperäisten alusten liikkeen kautta ja odottavat tai ryhmittyvät uudelleen pysyäkseen yhdessä. Partiolaiset seuraavat jo tutkittuja maastorajoja paljastamatta piilotettua tietoa. Laivat kohdistavat veteen vähintään metrin syvyyteen tutkitulla rantamarginaalilla, mukaan lukien saavutettavat meret, joet ja järvet. Alkuperäinen polunhaku käsittelee reittejä ja esteitä; estettyjä kohteita yritetään uudelleen. Omat parannettavat joukot ja kyläläiset voivat automaattisesti vetäytyä lähimmän yhteensopivan oman parantajan luokse 30 % terveydellä ja jatkaa aiempia tehtäviään 85 %:lla. Sekä rajat että ominaisuus ovat konfiguroitavissa. Tutkijat keskeyttävät tutkimisen toipumisen aikana ja liittyvät sitten takaisin joukkoonsa. Kolme reititystilaa, valinnan tila ja näkyvät etsintäilmoitukset auttavat hallitsemaan etsintää. Moninpeli pysyy validoimattomana ja vaatii vastaavat modit.
 
+Automaattinen aarteenkeruu on käytössä aktiivisille tutkimusmatkailijoille. Ryhmän jäsen kerää lähellä olevia näkyviä arkkuja, lastia ja haaksirikkoutuneita aarteita, jotka syntyperäiset liikkeet voivat saavuttaa, ja liittyy sitten uudelleen etsintään. Poista kerääminen käytöstä AutoExplorerin asetuksista. Koristehylkyt ja tavalliset luonnonvaraesiintymät eivät ole aarteita.
+
 ## Dokumentaatio
 
 | Dokumentaatio | Tarkoitus |

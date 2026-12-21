@@ -47,3 +47,9 @@ Check AutoExplorer options, the health thresholds, and whether an own healer can
 ## Too many notices or unexpected exploration routes
 
 Disable discovery notices or choose a different default mode in AutoExplorer options. The mode command changes an active squad together; its tooltip shows current preferences. Long-distance routing favors farther known frontiers and cannot cross forbidden terrain or reveal hidden information.
+
+## A chest or wreck is not collected
+
+Enable automatic treasure collection in AutoExplorer options and activate exploration. Only actual native treasures qualify; a decorative shipwreck or ordinary resource deposit cannot be collected this way. The target must be currently visible, neutral or owned, within the search radius, outside enemy territory, and reachable by that explorer's native movement class. A chest across water needs a reachable naval collector; cavalry cannot cross the sea.
+
+A unit recovering health or evading danger does not collect. Another own squad may already reserve the target. Stalled paths time out and wait sixty seconds before retry. A competing player may collect the same treasure first; native reward handling prevents duplicate rewards.

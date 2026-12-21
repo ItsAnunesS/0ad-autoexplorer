@@ -24,6 +24,10 @@ msgid "Change exploration mode for the entire squad"
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Collecting a treasure"
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Configure exploration and automatic healer retreat."
 msgstr ""
 
@@ -44,6 +48,10 @@ msgid "Disable automatic healer retreat"
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Disable automatic treasure collection"
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr ""
 
@@ -57,6 +65,10 @@ msgstr ""
 
 msgctxt "Auto Explorer"
 msgid "Explore automatically as a squad"
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority."
 msgstr ""
 
 msgctxt "Auto Explorer"

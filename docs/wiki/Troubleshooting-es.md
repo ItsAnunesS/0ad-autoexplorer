@@ -47,3 +47,9 @@ Verifica las opciones del AutoExplorer, los umbrales de salud y si un sanador pr
 ## Demasiados avisos o rutas de exploración inesperadas
 
 Deshabilite los avisos de descubrimiento o elija un modo predeterminado diferente en las opciones de AutoExplorer. El comando de modo cambia un escuadrón activo en conjunto; su información sobre herramientas muestra las preferencias actuales. Las rutas de larga distancia favorecen fronteras conocidas más lejanas y no pueden cruzar terrenos prohibidos ni revelar información oculta.
+
+## No se recoge un cofre o un naufragio
+
+Habilite la recolección automática de tesoros en las opciones de AutoExplorer y active la exploración. Sólo califican los tesoros nativos reales; De esta manera no se puede recolectar un naufragio decorativo o un depósito de recursos ordinarios. El objetivo debe ser actualmente visible, neutral o propio, dentro del radio de búsqueda, fuera del territorio enemigo y accesible para la clase de movimiento nativa de ese explorador. Un cofre a través del agua necesita un recolector naval accesible; La caballería no puede cruzar el mar.
+
+Una unidad que recupera salud o evade un peligro no recolecta. Es posible que otro equipo propio ya reserve el objetivo. Las rutas detenidas expiran y esperan sesenta segundos antes de volver a intentarlo. Un jugador competidor puede recoger primero el mismo tesoro; El manejo nativo de recompensas evita recompensas duplicadas.
