@@ -1,0 +1,10 @@
+{
+  "name": "local-autoscout",
+  "version": "0.0.0-development",
+  "label": "Auto Explorer",
+  "description": "Automatic scouting for owned cavalry, individually or together as a squad. Mixed selections send only cavalry. Manual orders cancel scouting for the commanded units.",
+  "dependencies": [
+    "0ad=0.28.0"
+  ],
+  "url": "https://github.com/ItsAnunesS/0ad-autoexplorer"
+}

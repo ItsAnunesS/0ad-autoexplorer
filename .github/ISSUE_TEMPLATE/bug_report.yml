@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible problem with Auto Explorer.
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Game and mod versions
+      placeholder: 0 A.D. 0.28.0, Auto Explorer 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and installation method
+      placeholder: Fedora, Flatpak
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the map, civilization, selected unit types, and other enabled mods.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove personal information before sharing mainlog.html or interestinglog.html.

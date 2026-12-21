@@ -1,0 +1,99 @@
+# Auto Explorer for 0 A.D.
+
+[![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Automatic exploration for owned cavalry in **0 A.D. 0.28.0**. Send one horse to scout, or select several cavalry units to explore together as a squad.
+
+## Features
+
+- Cavalry-only activation, enforced in both the interface and simulation.
+- Mixed selections send only cavalry. Infantry, civilians, and traders keep their orders.
+- Squad members share destinations and use the game's native closed-column formation.
+- Widely separated cavalry regroup before exploring, and squads wait for their members.
+- Manual orders cancel exploration only for the commanded units. The rest of the squad continues.
+- Scouts use a passive stance while exploring. Their previous stance is restored when scouting stops.
+- Destinations follow the frontier of already explored terrain. The mod does not reveal the map or inspect hidden terrain and enemy ownership.
+- Temporary failures cause the squad to try a different destination.
+
+## Install
+
+1. Download the `.pyromod` asset from the [latest release](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest).
+2. Open it with 0 A.D. The game installs the package and opens the mod manager.
+3. Enable **0 A.D. Empires Ascendant** and **Auto Explorer**, in that order, then save and restart.
+
+For a manual installation, extract the package contents into a folder named `local-autoscout` under your user mods directory:
+
+| Platform | Typical directory |
+| --- | --- |
+| Linux | `~/.local/share/0ad/mods/local-autoscout/` |
+| Linux Flatpak | `~/.var/app/com.play0ad.zeroad/data/0ad/mods/local-autoscout/` |
+| Windows | `%USERPROFILE%\Documents\My Games\0ad\mods\local-autoscout\` |
+| macOS | `~/Library/Application Support/0ad/mods/local-autoscout/` |
+
+Custom XDG paths and portable installations may use different directories. The extracted folder must contain `mod.json` directly. No changes to the game's installed files are required.
+
+## Use
+
+1. Start a match and select cavalry, optionally alongside other owned units.
+2. Click the **AUTO** command, whose tooltip is **Explore automatically** or **Explore automatically as a squad**.
+3. The selected cavalry explores together. Other selected units stay on their existing tasks.
+4. Click **AUTO** again to stop, or issue a normal order to take control of individual squad members.
+
+One cavalry unit works independently. Separate activations create separate squads. Traders are excluded even when mounted.
+
+## Compatibility and limitations
+
+- Targets exactly **0 A.D. 0.28.0**. Other versions require compatibility testing.
+- Integration testing covers single-player matches. Multiplayer requires every participant to load the same simulation mod and is not yet validated.
+- The algorithm explores accessible land. It does not embark units, cross water, or guarantee that every pocket of terrain can be reached.
+- Hostile territory is avoided when it is already known, but scouting is not a guarantee of survival.
+- Incompatible mods that replace the same command or component APIs may require adaptation.
+- Game saves and replays using this mod should be opened with a compatible mod version enabled.
+
+## Development
+
+Requires Node.js 24 and Python 3. No third-party Python packages are needed. Release tooling is a development dependency; the installed mod has no npm runtime dependencies.
+
+```sh
+npm ci --ignore-scripts
+npm run check
+npm test
+npm run build
+```
+
+Build output is written to `dist/`, including a reproducible `.pyromod` archive and `SHA256SUMS`.
+
+Unit tests can also run without npm dependencies:
+
+```sh
+node --test tests/*.test.cjs
+python3 -m unittest discover -s tests -p 'test_*.py'
+```
+
+Use the installed game's APIs for integration checks. `tests/engine-probe.js` is a test-only script that creates extra cavalry and checks actual movement, formation cohesion, mixed-selection filtering, and partial manual cancellation. Never ship this script in the mod package.
+
+## Branches and automatic releases
+
+- `master`: stable code and the only release branch.
+- `dev`: integration branch for normal development.
+- `feat/*`, `fix/*`, and `docs/*`: short-lived branches normally merged into `dev`.
+
+Pull requests into `master` and `dev` run validation, unit tests, and package checks. On pushes to `master`, a successful verification job runs release-it. Conventional Commits determine the next version:
+
+| Commit | Release |
+| --- | --- |
+| `fix: keep a scout with its squad` | Patch |
+| `feat: add squad exploration` | Minor |
+| `feat!: change saved-state format` or a `BREAKING CHANGE:` footer | Major |
+| `docs:`, `test:`, `chore:` without a release-worthy change | No release |
+
+The initial feature release starts at `0.1.0`. The workflow updates `mod.json`, package metadata, and the changelog; creates a `vX.Y.Z` tag; and publishes a GitHub Release with the mod and checksums. **Do not create release tags or edit release versions manually.** No npm publication or personal access token is required. After a release, merge `master` back into `dev` to keep generated metadata synchronized.
+
+## Contributing and support
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md). Use the repository issue templates for bugs and feature requests.
+
+## License and attribution
+
+Original Auto Explorer code is licensed under the [MIT License](LICENSE). 0 A.D., its engine, and its assets remain the work of [Wildfire Games](https://play0ad.com/) and their contributors under their respective licenses. This package does not redistribute the game's code or artwork; its command icons are supplied by the installed game. Auto Explorer is an independent community mod, not an official Wildfire Games product.

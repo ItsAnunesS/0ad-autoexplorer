@@ -1,0 +1,50 @@
+# Repository instructions
+
+## Scope and language
+
+These instructions apply only to this repository. Use English for all code, comments, commands, UI messages, documentation, commits, issues, and pull requests.
+
+## Architecture
+
+- `mod/mod.json`: game metadata; dependency is pinned to `0ad=0.28.0`.
+- `mod/simulation/components/zz_local_autoscout.js`: deterministic simulation logic, command filtering, squad state, routing, and the trusted GUI query.
+- `mod/gui/session/zz_local_autoscout.js`: command button and selection filtering.
+- `tests/`: Node unit tests, archive tests, and a real-engine probe that must never ship.
+- `scripts/`: validation, reproducible packaging, and release metadata preparation.
+
+The `zz_` prefix is intentional: extensions load after the game components and session commands they extend. Reuse the game's native movement and formation APIs. Do not copy or replace large upstream components.
+
+## Invariants
+
+Only owned cavalry can activate exploration; exclude mounted traders. Mixed selections must not change non-cavalry orders. Squads use common destinations and regroup before continuing. Manual orders always take precedence for the commanded units. Never inspect hidden terrain or reveal the map. Use simulation time, deterministic iteration, serializable state, and a shared player timer.
+
+Keep older saved scouting state readable when practical. Unit ownership changes, death, garrisoning, blocked paths, and partial squad cancellation must not permit control of invalid or foreign entities.
+
+## Branches and commits
+
+- `master` is the stable release branch.
+- `dev` is the integration branch.
+- Feature/fix/docs branches normally target `dev`; promote releases from `dev` to `master`.
+- Stay on the current branch unless the user authorizes switching or creating a branch.
+- Use Conventional Commits. Never add co-author attribution unless requested.
+
+## Verification
+
+Prefer Docker when available. Run all of:
+
+```sh
+npm ci --ignore-scripts
+npm run check
+npm test
+npm run build
+```
+
+Simulation changes also require a real 0 A.D. 0.28.0 integration test when the game is available. Report unavailable checks honestly. Preserve unrelated user changes and do not modify graphical or desktop settings as part of mod development.
+
+## Release workflow
+
+`.github/workflows/ci.yml` verifies changes on pushes and pull requests. Only a successful push to `master` runs release-it. Conventional Commits automatically determine the version, tag, changelog, and GitHub Release. Do not manually create tags, bump versions, or publish releases to bypass CI.
+
+`.release-it.json` defines the release steps. Generated version updates must keep `mod/mod.json`, `package.json`, and `package-lock.json` synchronized. The package contains only runtime mod files and the MIT License. Keep test probes out of installed production mods and release assets. Use least-privilege workflow permissions and pin external Actions to full commit SHAs.
+
+After CI creates a release commit, fetch it and synchronize `dev` with `master` without rewriting history. Do not weaken tests or introduce credentials to force publication.

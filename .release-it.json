@@ -1,0 +1,30 @@
+{
+  "git": {
+    "requireBranch": "master",
+    "requireCleanWorkingDir": true,
+    "requireCommits": true,
+    "commitMessage": "chore(release): ${version} [skip ci]",
+    "tagName": "v${version}",
+    "tagAnnotation": "Release ${version}"
+  },
+  "npm": {
+    "publish": false,
+    "skipChecks": true
+  },
+  "github": {
+    "release": true,
+    "releaseName": "v${version}",
+    "assets": ["dist/*.pyromod", "dist/SHA256SUMS"],
+    "comments": {"submit": false}
+  },
+  "hooks": {
+    "after:bump": "node scripts/prepare-release.mjs ${version}",
+    "before:release": "npm run check && npm test && npm run build"
+  },
+  "plugins": {
+    "@release-it/conventional-changelog": {
+      "preset": {"name": "conventionalcommits"},
+      "infile": "CHANGELOG.md"
+    }
+  }
+}

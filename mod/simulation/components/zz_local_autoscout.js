@@ -1,0 +1,271 @@
+/** Automatic exploration for 0 A.D. 0.28. All decisions run in the simulation. */
+var LocalAutoScout = {
+	"interval": 1000,
+	"gridStep": 24,
+	"walkCommand": g_Commands.walk,
+	"isCavalry": function(entity, player)
+	{
+		const ownership = Engine.QueryInterface(entity, IID_Ownership);
+		const identity = Engine.QueryInterface(entity, IID_Identity);
+		const position = Engine.QueryInterface(entity, IID_Position);
+		return !!(ownership && ownership.GetOwner() === player && identity &&
+			identity.GetClassesList().includes("Cavalry") &&
+			!identity.GetClassesList().includes("Trader") &&
+			position && position.IsInWorld() && Engine.QueryInterface(entity, IID_UnitAI));
+	},
+	"chooseTarget": function(origin, size, circular, visibility, isSafeLand, blocked, reserved)
+	{
+		const step = this.gridStep;
+		const inside = (x, z) => x >= 12 && z >= 12 && x <= size - 12 && z <= size - 12 &&
+			(!circular || (x - size / 2) ** 2 + (z - size / 2) ** 2 < (size / 2 - 12) ** 2);
+		let best;
+		let bestScore = Infinity;
+		for (let x = 12; x < size - 12; x += step)
+			for (let z = 12; z < size - 12; z += step)
+			{
+				const key = x + ":" + z;
+				const distance = (x - origin.x) ** 2 + (z - origin.y) ** 2;
+				// Only inspect terrain and ownership after confirming that it is explored.
+				if (!inside(x, z) || blocked[key] || distance < 100 ||
+					visibility(x, z) === "hidden")
+					continue;
+				let unknown = 0;
+				for (const [dx, dz] of [[step, 0], [-step, 0], [0, step], [0, -step],
+					[step, step], [-step, step], [step, -step], [-step, -step]])
+					if (inside(x + dx, z + dz) && visibility(x + dx, z + dz) === "hidden")
+						++unknown;
+				if (!unknown || !isSafeLand(x, z))
+					continue;
+				const score = distance / (1 + unknown * 0.12) + (reserved[key] ? size * size : 0);
+				if (score < bestScore)
+				{
+					best = { "x": x, "z": z, "key": key };
+					bestScore = score;
+				}
+			}
+		return best;
+	},
+	"createGroup": function(component, state = {})
+	{
+		component.localAutoScoutGroups ||= {};
+		const id = (component.localAutoScoutGroupSequence || 0) + 1;
+		component.localAutoScoutGroupSequence = id;
+		component.localAutoScoutGroups[id] = Object.assign({ "blocked": {}, "lastProgress": 0 }, state);
+		return id;
+	},
+	"members": function(component, groupId)
+	{
+		return Object.keys(component.localAutoScouts || {}).map(Number).filter(entity =>
+			component.localAutoScouts[entity].groupId === groupId);
+	},
+	"moveGroup": function(component, entities, target)
+	{
+		// Use the game's own formation movement, which matches the slowest member's speed.
+		const formation = entities.length > 1 ? "special/formations/column_closed" : undefined;
+		this.walkCommand(component.GetPlayerID(), {
+			"entities": entities, "x": target.x, "z": target.z, "queued": false, "formation": formation
+		}, { "entities": entities, "cmpPlayer": component, "controlAllUnits": false, "formation": formation });
+		for (const entity of entities)
+		{
+			const controller = Engine.QueryInterface(entity, IID_UnitAI).GetFormationController();
+			if (controller)
+				Engine.QueryInterface(controller, IID_UnitAI)?.SwitchToStance("passive");
+		}
+	},
+	"stop": function(playerComponent, entity, stopMovement)
+	{
+		const scout = playerComponent.localAutoScouts?.[entity];
+		if (!scout)
+			return;
+		delete playerComponent.localAutoScouts[entity];
+		// Ownership may have changed since activation. Do not command another player's unit.
+		const owner = Engine.QueryInterface(+entity, IID_Ownership);
+		const unitAI = Engine.QueryInterface(+entity, IID_UnitAI);
+		if (unitAI && owner?.GetOwner() === playerComponent.GetPlayerID())
+		{
+			unitAI.LeaveFormation(false);
+			if (stopMovement)
+				unitAI.Stop(false);
+			if (unitAI.GetStanceName() === "passive")
+				unitAI.SwitchToStance(scout.previousStance);
+		}
+		const group = playerComponent.localAutoScoutGroups?.[scout.groupId];
+		if (group)
+		{
+			if (!this.members(playerComponent, scout.groupId).length)
+				delete playerComponent.localAutoScoutGroups[scout.groupId];
+			else
+				group.needsRefresh = true;
+		}
+		if (!Object.keys(playerComponent.localAutoScouts).length && playerComponent.localAutoScoutTimer)
+		{
+			Engine.QueryInterface(SYSTEM_ENTITY, IID_Timer).CancelTimer(playerComponent.localAutoScoutTimer);
+			delete playerComponent.localAutoScoutTimer;
+		}
+	}
+};
+
+Engine.RegisterGlobal("LocalAutoScout", LocalAutoScout);
+
+Player.prototype.LocalAutoScoutTick = function()
+{
+	const player = this.GetPlayerID();
+	const timer = Engine.QueryInterface(SYSTEM_ENTITY, IID_Timer);
+	const now = timer.GetTime();
+	const range = Engine.QueryInterface(SYSTEM_ENTITY, IID_RangeManager);
+	const terrain = Engine.QueryInterface(SYSTEM_ENTITY, IID_Terrain);
+	const water = Engine.QueryInterface(SYSTEM_ENTITY, IID_WaterManager);
+	const territory = Engine.QueryInterface(SYSTEM_ENTITY, IID_TerritoryManager);
+	const diplomacy = QueryPlayerIDInterface(player, IID_Diplomacy);
+	// Older saves may contain individual scouts without group state.
+	for (const entity of Object.keys(this.localAutoScouts || {}))
+	{
+		if (!LocalAutoScout.isCavalry(+entity, player) || this.GetState() !== "active")
+		{
+			LocalAutoScout.stop(this, entity, false);
+			continue;
+		}
+		const scout = this.localAutoScouts[entity];
+		if (!this.localAutoScoutGroups?.[scout.groupId])
+		{
+			const groupId = LocalAutoScout.createGroup(this, {
+				"blocked": scout.blocked || {}, "target": scout.target,
+				"lastProgress": scout.lastProgress || now, "lastPosition": scout.lastPosition
+			});
+			this.localAutoScouts[entity] = { "previousStance": scout.previousStance, "groupId": groupId };
+		}
+	}
+	const reserved = {};
+	for (const group of Object.values(this.localAutoScoutGroups || {}))
+		if (group.target)
+			reserved[group.target.key] = true;
+
+	for (const groupKey of Object.keys(this.localAutoScoutGroups || {}))
+	{
+		const entities = LocalAutoScout.members(this, +groupKey);
+		if (!entities.length)
+			continue;
+		const group = this.localAutoScoutGroups[groupKey];
+		const positions = entities.map(entity => Engine.QueryInterface(entity, IID_Position).GetPosition2D());
+		const position = {
+			"x": positions.reduce((sum, point) => sum + point.x, 0) / positions.length,
+			"y": positions.reduce((sum, point) => sum + point.y, 0) / positions.length
+		};
+		const unitAIs = entities.map(entity => Engine.QueryInterface(entity, IID_UnitAI));
+		// Let the existing passive stance handle fleeing instead of repeatedly overriding it.
+		if (unitAIs.some(unitAI => /FLEE|COMBAT/.test(unitAI.GetCurrentState())))
+		{
+			group.lastProgress = now;
+			continue;
+		}
+		if (group.lastPosition &&
+			(position.x - group.lastPosition.x) ** 2 + (position.y - group.lastPosition.y) ** 2 > 4)
+		{
+			group.lastPosition = position;
+			group.lastProgress = now;
+		}
+		const radius = entities.length > 1 ? 12 + Math.sqrt(entities.length) * 3 : 8;
+		const arrived = group.target && positions.every(point =>
+			(point.x - group.target.x) ** 2 + (point.y - group.target.z) ** 2 < radius ** 2);
+		if (group.target && group.needsRefresh)
+		{
+			LocalAutoScout.moveGroup(this, entities, group.target);
+			group.needsRefresh = false;
+			group.lastProgress = now;
+		}
+		if (group.target && !arrived && !unitAIs.every(unitAI => unitAI.IsIdle()) &&
+			now - group.lastProgress < 10000)
+			continue;
+		if (group.target)
+		{
+			group.blocked[group.target.key] = now + 60000;
+			delete reserved[group.target.key];
+		}
+		for (const key of Object.keys(group.blocked))
+			if (group.blocked[key] <= now)
+				delete group.blocked[key];
+		// Regroup widely separated selections before choosing an exploration destination.
+		const anchor = positions[0];
+		if (positions.some(point => (point.x - anchor.x) ** 2 + (point.y - anchor.y) ** 2 > 45 ** 2))
+		{
+			group.target = { "x": anchor.x, "z": anchor.y, "key": "rally:" + groupKey };
+			group.lastProgress = now;
+			group.lastPosition = position;
+			LocalAutoScout.moveGroup(this, entities, group.target);
+			continue;
+		}
+		const visibility = (x, z) => range.GetLosVisibilityPosition(x, z, player);
+		const target = LocalAutoScout.chooseTarget(position, terrain.GetMapSize(), range.GetLosCircular(),
+			visibility, (x, z) =>
+				terrain.GetGroundLevel(x, z) > water.GetWaterLevel(x, z) &&
+				(territory.GetOwner(x, z) === 0 || !diplomacy.IsEnemy(territory.GetOwner(x, z))), group.blocked, reserved);
+		if (!target)
+		{
+			// A failed path is temporary. Retry after blocked destinations expire.
+			if (!Object.keys(group.blocked).length)
+				for (const entity of entities)
+					LocalAutoScout.stop(this, entity, true);
+			group.target = undefined;
+			continue;
+		}
+		group.target = target;
+		group.lastPosition = position;
+		group.lastProgress = now;
+		reserved[target.key] = true;
+		LocalAutoScout.moveGroup(this, entities, target);
+	}
+};
+
+g_Commands["local-auto-scout"] = function(player, command, data)
+{
+	const component = data.cmpPlayer;
+	const entities = [...new Set(data.entities || [])].filter(entity => LocalAutoScout.isCavalry(entity, player));
+	if (!entities.length)
+		return;
+	component.localAutoScouts ||= {};
+	const disable = entities.every(entity => component.localAutoScouts[entity]);
+	// A fresh activation defines one squad, including any previously active selected cavalry.
+	for (const entity of entities)
+		LocalAutoScout.stop(component, entity, true);
+	const groupId = disable ? undefined : LocalAutoScout.createGroup(component);
+	for (const entity of entities)
+	{
+		if (!disable)
+		{
+			const unitAI = Engine.QueryInterface(entity, IID_UnitAI);
+			component.localAutoScouts[entity] = {
+				"previousStance": unitAI.GetStanceName(),
+				"groupId": groupId
+			};
+			unitAI.LeaveFormation(false);
+			unitAI.Stop(false);
+			unitAI.SwitchToStance("passive");
+		}
+	}
+	if (Object.keys(component.localAutoScouts).length && !component.localAutoScoutTimer)
+		component.localAutoScoutTimer = Engine.QueryInterface(SYSTEM_ENTITY, IID_Timer).SetInterval(
+			component.entity, IID_Player, "LocalAutoScoutTick", 250, LocalAutoScout.interval, null);
+};
+
+// Every manual entity order takes precedence, including queued orders and the Stop button.
+for (const type of Object.keys(g_Commands))
+	if (type !== "local-auto-scout")
+	{
+		const original = g_Commands[type];
+		g_Commands[type] = function(player, command, data)
+		{
+			for (const entity of data.entities || [])
+				LocalAutoScout.stop(data.cmpPlayer, entity, false);
+			return original(player, command, data);
+		};
+	}
+
+GuiInterface.prototype.GetLocalAutoScoutState = function(player, entities)
+{
+	const component = QueryPlayerIDInterface(player);
+	if (!component || !Array.isArray(entities))
+		return [];
+	return entities.slice(0, 256).filter(entity =>
+		LocalAutoScout.isCavalry(entity, player) && component.localAutoScouts?.[entity]);
+};
+GuiInterface.prototype.exposedFunctions.GetLocalAutoScoutState = 1;
