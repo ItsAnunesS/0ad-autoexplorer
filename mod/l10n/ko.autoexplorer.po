@@ -1,0 +1,28 @@
+# Auto Explorer translations. Distributed under the MIT License.
+# Initial translations require review by fluent speakers.
+msgid ""
+msgstr "Project-Id-Version: Auto Explorer\nReport-Msgid-Bugs-To: https://github.com/ItsAnunesS/0ad-autoexplorer/issues\nPO-Revision-Date: 2026-12-21 00:00+0000\nLast-Translator: Auto Explorer contributors\nLanguage-Team: ko\nLanguage: ko\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgctxt "Auto Explorer"
+msgid "Explore automatically"
+msgstr "자동으로 탐험"
+
+msgctxt "Auto Explorer"
+msgid "Explore automatically as a squad"
+msgstr "부대로 함께 자동 탐험"
+
+msgctxt "Auto Explorer"
+msgid "Stop automatic exploration"
+msgstr "자동 탐험 중지"
+
+msgctxt "Auto Explorer"
+msgid "Only selected cavalry explores; other units keep their orders."
+msgstr "선택한 기병만 탐험하며, 다른 유닛은 기존 명령을 유지합니다."
+
+msgctxt "Auto Explorer"
+msgid "Cavalry moves together. Manual orders cancel exploration for the commanded units."
+msgstr "기병은 함께 이동합니다. 수동 명령을 받은 유닛은 탐험을 중단합니다."
+
+msgctxt "Auto Explorer"
+msgid "AUTO"
+msgstr "자동"

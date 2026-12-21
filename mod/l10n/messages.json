@@ -1,0 +1,29 @@
+[
+  {
+    "output": "autoexplorer.pot",
+    "inputRoot": "..",
+    "project": "Auto Explorer",
+    "copyrightHolder": "Auto Explorer contributors",
+    "rules": [
+      {
+        "extractor": "javascript",
+        "filemasks": [
+          "gui/**.js"
+        ],
+        "options": {
+          "keywords": {
+            "translateWithContext": [
+              [
+                1
+              ],
+              2
+            ]
+          },
+          "commentTags": [
+            "Translation:"
+          ]
+        }
+      }
+    ]
+  }
+]

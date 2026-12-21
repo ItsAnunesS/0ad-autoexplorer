@@ -23,12 +23,17 @@ g_EntityCommands = Object.assign({
 			const active = Engine.GuiInterfaceCall("GetLocalAutoScoutState", cavalry.map(state => state.id));
 			const enabled = active.length === cavalry.length;
 			return {
-				"tooltip": (enabled ? "Stop automatic exploration" :
-					"Explore automatically" + (cavalry.length > 1 ? " as a squad" : "")) +
-					"\nOnly selected cavalry explores; other units keep their orders." +
-					"\nCavalry moves together. Manual orders cancel exploration for the commanded units.",
+				"tooltip": [
+					enabled ? translateWithContext("Auto Explorer", "Stop automatic exploration") :
+						cavalry.length > 1 ?
+							translateWithContext("Auto Explorer", "Explore automatically as a squad") :
+							translateWithContext("Auto Explorer", "Explore automatically"),
+					translateWithContext("Auto Explorer", "Only selected cavalry explores; other units keep their orders."),
+					translateWithContext("Auto Explorer", "Cavalry moves together. Manual orders cancel exploration for the commanded units.")
+				].join("\n"),
 				"icon": enabled ? "stop.png" : "patrol.png",
-				"count": "AUTO",
+				// Translation: Short label displayed over the exploration command icon.
+				"count": translateWithContext("Auto Explorer", "AUTO"),
 				"enabled": true
 			};
 		},

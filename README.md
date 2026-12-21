@@ -43,6 +43,14 @@ Custom XDG paths and portable installations may use different directories. The e
 
 One cavalry unit works independently. Separate activations create separate squads. Traders are excluded even when mounted.
 
+## Languages
+
+The exploration button and its help follow the game's selected language through the [native 0 A.D. localization API](https://docs.wildfiregames.com/pyrogenesis/classL10n.html). No separate mod language setting is needed. Complete contextual messages cover individual exploration, squad exploration, stopping, help, and the short command badge. Unavailable translations fall back to the original English through the engine.
+
+Catalogs cover all 27 translation locales distributed with the supported 0 A.D. 0.28.0 build: Catalan, Czech, German, Greek, British English, Spanish, Basque, Finnish, French, Galician, Hungarian, Indonesian, Italian, Japanese, Korean, Dutch, Polish, Brazilian Portuguese, European Portuguese, Russian, Slovak, Swedish, Turkish, Ukrainian, Vietnamese, Simplified Chinese, and Traditional Chinese. US English is the source language. This coverage refers to the supported release, not every partial translation available upstream.
+
+Initial translations need review by fluent speakers; automated checks verify coverage and integration, not linguistic quality. To contribute, edit `mod/l10n/<locale>.autoexplorer.po` and run the checks described in [CONTRIBUTING.md](CONTRIBUTING.md). Source message changes also require `npm run translations:extract` and updates to every catalog. The proper name Auto Explorer and the mod-selector metadata remain in English; 0 A.D. displays mod metadata verbatim. External updater commands and project documentation are also English.
+
 ## Compatibility and limitations
 
 - Targets exactly **0 A.D. 0.28.0**. Other versions require compatibility testing.
@@ -67,6 +75,8 @@ python3 autoexplorer-updater.py --install-launcher
 The regular **0 A.D.** desktop entry then checks for updates before opening the game. It preserves the icon and editor action, uses a reversible per-user launcher override, and leaves the Flatpak package and graphics settings untouched. Direct `flatpak run` commands bypass the updater.
 
 The updater verifies the release checksum, validates archive paths and mod metadata, and checks compatibility with the actual installed game version. It keeps a backup before replacing the mod and restores the old directory if activation fails. Updates are postponed while any 0 A.D. instance is running, including if the game starts during a download. Network failures keep the existing version and still launch the game. It does not downgrade versions, install prereleases, change a development checkout, or update itself automatically.
+
+**Upgrading the v0.2.0 updater:** download the current `autoexplorer-updater.py` and run `--install-launcher` again. The older updater rejects packages containing the newly supported `l10n/` directory and keeps the existing mod intact. Updater code is intentionally never replaced automatically.
 
 Manual checks and updates:
 
@@ -108,6 +118,8 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 Use the installed game's APIs for integration checks. `tests/engine-probe.js` is a test-only script that creates extra cavalry and checks actual movement, formation cohesion, mixed-selection filtering, and partial manual cancellation. Never ship this script in the mod package.
 
 `tests/continuity-probe.js` measures a single scout for five simulated minutes, including stationary time, idle samples, and explored area. Load each probe separately in a disposable test mod after the runtime component. The `-autostart-nonvisual` option can accelerate controlled simulation tests without affecting the graphical settings. Stop the test process after its result is logged. Test probes are excluded from release archives.
+
+`tests/i18n-probe.js` verifies all catalog entries through the actual GUI localization API, including English fallback. Load it in a disposable GUI page whose `init` function runs the probe, after `gui/common/l10n.js`, with `gui/i18n-expected.json` mapping each locale to its source/translation pairs. Include `en_US` with source strings as expected values. The probe changes only process-local locale configuration, never saves it, and exits with an `AUTOEXPLORER_I18N_OK` log marker. Keep it out of production mods. Automated catalog validation cannot replace review by fluent speakers.
 
 ## Branches and automatic releases
 

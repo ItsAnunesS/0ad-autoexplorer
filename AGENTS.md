@@ -2,7 +2,7 @@
 
 ## Scope and language
 
-These instructions apply only to this repository. Use English for all code, comments, commands, UI messages, documentation, commits, issues, and pull requests.
+These instructions apply only to this repository. Target-language gettext catalogs are the exception to the English language rule. Use English for all code, comments, commands, source UI messages, documentation, commits, issues, and pull requests.
 
 ## Architecture
 
@@ -51,3 +51,7 @@ Simulation changes also require a real 0 A.D. 0.28.0 integration test when the g
 `.release-it.json` defines the release steps. Generated version updates must keep `mod/mod.json`, `package.json`, and `package-lock.json` synchronized. The package contains only runtime mod files and the MIT License. Keep test probes out of installed production mods and release assets. Use least-privilege workflow permissions and pin external Actions to full commit SHAs.
 
 After CI creates a release commit, fetch it and synchronize `dev` with `master` without rewriting history. Do not weaken tests or introduce credentials to force publication.
+
+## Localization
+
+Use native contextual translation for every runtime UI message. Keep source messages in English and translations in target-language PO catalogs. Do not concatenate grammatical fragments or add localization to deterministic simulation code. Follow the localization workflow and release-specific locale baseline documented in [CONTRIBUTING.md](CONTRIBUTING.md). New or changed messages must update the template and all catalogs, and pass the coverage checks. Never ship localization test probes.

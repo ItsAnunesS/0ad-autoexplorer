@@ -159,6 +159,10 @@ test('GUI button appears only for owned cavalry and sends the standard simulatio
 	w.world.Engine.GetPlayerID = () => 1;
 	w.world.Engine.PostNetworkCommand = command => posted.push(command);
 	w.world.Engine.GuiInterfaceCall = () => [];
+	w.world.translateWithContext = (context, message) => {
+		assert.equal(context, 'Auto Explorer');
+		return message;
+	};
 	vm.runInContext(fs.readFileSync(path.join(__dirname,
 		'../mod/gui/session/zz_local_autoscout.js'), 'utf8'), w.world);
 	const states = [
@@ -287,4 +291,31 @@ test('saved scouting timers adopt the new interval only once', () => {
 	w.world.player.LocalAutoScoutTick();
 	w.advance(250); w.world.player.LocalAutoScoutTick();
 	assert.deepEqual(w.timerUpdates, [{ id: 1, interval: 250 }]);
+});
+
+
+test('GUI delegates complete action labels and help to native contextual localization', () => {
+	const requests = [];
+	const context = vm.createContext({
+		g_EntityCommands: {},
+		Engine: { GetPlayerID: () => 1, GuiInterfaceCall: () => [] },
+		translateWithContext: (domain, message) => {
+			assert.equal(domain, 'Auto Explorer');
+			requests.push(message);
+			return `localized:${message}`;
+		}
+	});
+	vm.runInContext(fs.readFileSync(path.join(__dirname,
+		'../mod/gui/session/zz_local_autoscout.js'), 'utf8'), context);
+	const cavalry = id => ({ id, player: 1, identity: { classes: ['Cavalry'] }, unitAI: {} });
+	const button = context.g_EntityCommands['local-auto-scout'];
+	assert.equal(button.getInfo([cavalry(1)]).tooltip.split('\n')[0], 'localized:Explore automatically');
+	assert.equal(button.getInfo([cavalry(1), cavalry(2)]).tooltip.split('\n')[0],
+		'localized:Explore automatically as a squad');
+	context.Engine.GuiInterfaceCall = () => [1, 2];
+	const active = button.getInfo([cavalry(1), cavalry(2)]);
+	assert.equal(active.tooltip.split('\n')[0], 'localized:Stop automatic exploration');
+	assert.equal(active.count, 'localized:AUTO');
+	assert.equal(new Set(requests).size, 6);
+	assert.ok(active.tooltip.split('\n').every(line => line.startsWith('localized:')));
 });

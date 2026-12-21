@@ -67,6 +67,17 @@ class UpdaterTests(unittest.TestCase):
         self.assertEqual((backups[0] / "original.txt").read_text(), "preserve in backup")
         self.assertFalse(any(self.target.parent.glob(".autoexplorer-update-*")))
 
+    def test_native_translation_catalogs_are_installed(self):
+        self.content = archive_bytes(extra={"l10n/pt_BR.autoexplorer.po": b"translation catalog"})
+        self.update()
+        self.assertEqual((self.target / "l10n/pt_BR.autoexplorer.po").read_bytes(), b"translation catalog")
+
+    def test_host_code_directory_is_still_rejected(self):
+        self.content = archive_bytes(extra={"updater/execute.py": b"host code"})
+        with self.assertRaisesRegex(UPDATER.UpdateError, "non-runtime"):
+            self.update()
+        self.assertTrue((self.target / "original.txt").exists())
+
     def test_check_only_does_not_download_or_replace_package(self):
         self.assertIn("Update available", self.update(check_only=True))
         self.assertEqual(self.calls, [UPDATER.API_URL])

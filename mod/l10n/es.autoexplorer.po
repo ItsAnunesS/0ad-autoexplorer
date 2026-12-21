@@ -1,0 +1,28 @@
+# Auto Explorer translations. Distributed under the MIT License.
+# Initial translations require review by fluent speakers.
+msgid ""
+msgstr "Project-Id-Version: Auto Explorer\nReport-Msgid-Bugs-To: https://github.com/ItsAnunesS/0ad-autoexplorer/issues\nPO-Revision-Date: 2026-12-21 00:00+0000\nLast-Translator: Auto Explorer contributors\nLanguage-Team: es\nLanguage: es\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgctxt "Auto Explorer"
+msgid "Explore automatically"
+msgstr "Explorar automáticamente"
+
+msgctxt "Auto Explorer"
+msgid "Explore automatically as a squad"
+msgstr "Explorar automáticamente en grupo"
+
+msgctxt "Auto Explorer"
+msgid "Stop automatic exploration"
+msgstr "Detener la exploración automática"
+
+msgctxt "Auto Explorer"
+msgid "Only selected cavalry explores; other units keep their orders."
+msgstr "Solo explora la caballería seleccionada; las demás unidades mantienen sus órdenes."
+
+msgctxt "Auto Explorer"
+msgid "Cavalry moves together. Manual orders cancel exploration for the commanded units."
+msgstr "La caballería se mueve en grupo. Las órdenes manuales cancelan la exploración de las unidades que las reciben."
+
+msgctxt "Auto Explorer"
+msgid "AUTO"
+msgstr "AUTO"

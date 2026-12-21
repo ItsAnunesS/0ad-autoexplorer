@@ -113,7 +113,7 @@ def validated_files(content, expected_version, game_version):
                     name != path.as_posix() or name in files or entry.is_dir() or
                     stat.S_ISLNK(entry.external_attr >> 16) or entry.flag_bits & 1):
                 raise UpdateError("Package contains an unsafe archive entry")
-            if name not in {"mod.json", "LICENSE"} and path.parts[0] not in {"gui", "simulation", "art"}:
+            if name not in {"mod.json", "LICENSE"} and path.parts[0] not in {"gui", "simulation", "art", "l10n"}:
                 raise UpdateError("Package contains a non-runtime file")
             files[name] = archive.read(entry)
     if not CORE_FILES.issubset(files):

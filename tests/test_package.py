@@ -23,6 +23,8 @@ class PackageTests(unittest.TestCase):
                 names = package.namelist()
                 self.assertIn("mod.json", names)
                 self.assertIn("LICENSE", names)
+                self.assertEqual(len([name for name in names if name.startswith("l10n/") and name.endswith(".po")]), 27)
+                self.assertIn("l10n/pt_BR.autoexplorer.po", names)
                 self.assertIn("simulation/components/zz_local_autoscout.js", names)
                 self.assertFalse(any(name.startswith(("tests/", ".github/", "node_modules/")) for name in names))
                 metadata = json.loads(package.read("mod.json"))
