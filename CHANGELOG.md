@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.7.0...v0.8.0) (2026-12-21)
+
+### Features
+
+* coordinate complementary exploration routes ([d39bc8b](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/d39bc8b09d84eb91a9837d5178f02f89e8f1546e))
+
 ## [0.7.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.6.0...v0.7.0) (2026-12-21)
 
 ### Features
