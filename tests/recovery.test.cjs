@@ -113,7 +113,8 @@ test('explorers temporarily leave and then rejoin their original squad', () => {
 
 test('validated settings reject invalid percentages and unknown modes without changing preferences', () => {
 	const w = recoveryWorld(); w.settings(); const before = JSON.stringify(w.world.player.localExplorerSettings);
-	for (const settings of [{ trigger: NaN }, { trigger: 76 }, { resume: 20 }, { mode: '__proto__' }, { recovery: 'true' }, { treasures: 'true' }])
+	for (const settings of [{ trigger: NaN }, { trigger: 76 }, { resume: 20 }, { mode: '__proto__' }, { recovery: 'true' }, { treasures: 'true' }, { dangerMemory: 'true' }, { riskAvoidance: 0 }, { dangerSeconds: 0 },
+		{ dangerSeconds: NaN }, { dangerRadius: 129 }, { riskMargin: 7 }])
 	{
 		w.settings(settings); assert.equal(JSON.stringify(w.world.player.localExplorerSettings), before);
 	}
@@ -208,4 +209,14 @@ test('healer recovery immediately releases a solo explorers treasure reservation
 	w.damage(unit, 20); w.tick();
 	assert.equal(group.treasure, undefined);
 	assert.equal(unit.orders[0].type, 'WalkToTarget'); assert.equal(unit.orders[0].data.target, 2);
+});
+
+test('disabling danger controls clears remembered and visible risk state', () => {
+	const w = recoveryWorld(); w.settings();
+	w.world.player.localScoutDangerMemory = { test: { x: 2, z: 3, expires: 10000 } };
+	w.world.player.localScoutVisibleRisk = { land: [{ x: 2, z: 3, radius: 4 }] };
+	w.settings({ dangerMemory: false, riskAvoidance: false });
+	assert.equal(w.world.player.localScoutDangerMemory, undefined);
+	assert.equal(w.world.player.localScoutVisibleRisk, undefined);
+	assert.equal(w.world.player.localExplorerSettings.dangerSeconds, 120);
 });

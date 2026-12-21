@@ -70,6 +70,16 @@ Batas waktu status harta karun dan percobaan ulang terbatas adalah bidang grup b
 
 `tests/treasures.test.cjs` mencakup seleksi, privasi, jangkauan, koordinasi pasukan, reservasi, interupsi, percobaan ulang, dan status tersimpan. `tests/treasure-probe.js` berjalan di `scenarios/treasure_islands` dalam profil terisolasi, memeriksa dua kavaleri dan dua Kapal Pramuka, mengumpulkan logam, kargo terapung, dan bangkai kapal, memverifikasi hadiah asli, dan mengonfirmasi eksplorasi yang dilanjutkan. Jangan pernah mengirimkan probe.
 
+## Mengamati bahaya dan penilaian rute
+
+`mod/simulation/components/zz_local_scout_risk.js` menggabungkan perubahan kesehatan asli tanpa membaca entitas penyerang. Hanya penjelajah yang dimiliki secara aktif yang mencatat posisi kerusakannya sendiri. Catatan pemain biasa menggunakan sel 32 meter khusus domain, waktu kedaluwarsa simulasi, batas 64 catatan, dan penggusuran deterministik. Pengaturan adalah perintah tersinkronisasi yang divalidasi; pengaturan lama tanpa bidang risiko menerima default yang terdokumentasi.
+
+Pengatur waktu eksplorasi bersama menyegarkan cuplikan ancaman yang terlihat satu kali per detik. Kueri spasial asli mencakup 192 meter di sekitar penjelajah aktif; visibilitas aktual harus mendahului semua pembacaan komponen musuh. Kepemilikan musuh, kesehatan, serangan merusak yang didukung, kompatibilitas serangan asli, jangkauan, dan jejak kaki menentukan maksimal 64 lingkaran per domain. Jangan menanyakan posisi penyerang yang tersembunyi atau mengikuti musuh yang berkabut. Snapshot dan memori risiko harus bertahan dalam serialisasi.
+
+Tes lingkaran dan segmen murni memvalidasi koridor lurus yang diusulkan setiap anggota regu. Pelarian keluar diperbolehkan ketika sudah berada di dalam lingkaran; tujuan yang tidak aman tetap dikecualikan. Skuad yang terekspos dapat memilih titik pelarian perantara yang telah dijelajahi tanpa memerlukan perbatasan. Pasukan yang diblokir mempertahankan otomatisasi dan mencoba lagi satu kali per detik. Pemilihan harta karun, pengumpulan aktif, dan pengelompokan ulang harus menggunakan pemeriksaan rute yang sama dengan tetap menjaga prioritas manual, penyembuhan, dan penghindaran asli. Pencarian jalan secara asli mungkin membelok di sekitar rintangan; ini adalah pemfilteran titik jalan, bukan pencari jalur pengganti.
+
+`tests/risk.test.cjs` mencakup batas visibilitas, kepemilikan, kompatibilitas serangan, jejak kaki, penyeberangan rute, pelarian, menunggu, kedaluwarsa, batas negara, serialisasi, dan gangguan harta karun. `tests/risk-probe.js` berjalan pada `random/mainland` dalam profil 0 A.D. 0.28.0 yang terisolasi. Ia menggunakan dua kavaleri dan menara pertahanan musuh yang sebenarnya, memeriksa deteksi asli, tujuan pasukan yang aman atau menunggu, merusak memori, kedaluwarsa, dan pembatalan manual sebagian. Jangan pernah mengirimkan probe.
+
 <!-- documentation-tooling:start -->
 
 ## Desain dokumentasi

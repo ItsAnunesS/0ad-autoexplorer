@@ -82,6 +82,8 @@ A szárazföldi osztagok a játék zárt oszlopos formációját használják. A
 
 Az automatikus kincsgyűjtés engedélyezve van az aktív felfedezők számára. Az osztag tagja összegyűjti a közelben látható ládákat, rakományokat és hajóroncs-kincseket, amelyeket a bennszülött mozgás elérhet, majd újra csatlakozik a felfedezéshez. A gyűjtés letiltása az AutoExplorer beállításaiban. A dekoratív roncsok és a közönséges nyersanyaglerakódások nem kincsek.
 
+A sérülésmemória és a látható ellenséges kockázat felmérése segít a felfedezőknek elkerülni a veszélyes területeket és a kincses kitérőket. Mindkettő konfigurálható az AutoExplorer beállításaiban. Ha nincs ismert biztonságos úti cél, az osztag vár, és újra próbálkozik, ahelyett, hogy befejezné a felfedezést.
+
 ## Dokumentáció
 
 | Dokumentáció | Cél |

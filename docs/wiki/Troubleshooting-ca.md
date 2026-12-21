@@ -53,3 +53,9 @@ Desactiveu els avisos de descobriment o trieu un mode predeterminat diferent a l
 Activeu la recollida automàtica de tresors a les opcions de l'Explorer automàtic i activeu l'exploració. Només calen els tresors autòctons reals; un naufragi decoratiu o un dipòsit de recursos ordinaris no es poden recollir d'aquesta manera. L'objectiu ha de ser visible actualment, neutral o propietat, dins del radi de cerca, fora del territori enemic i accessible per la classe de moviment nativa d'aquest explorador. Un cofre sobre l'aigua necessita un col·lector naval accessible; la cavalleria no pot creuar el mar.
 
 Una unitat que recuperi la salut o que evadi el perill no recull. Un altre equip propi ja pot reservar l'objectiu. Els camins aturats s'esgoten i espereu seixanta segons abans de tornar-ho a provar. Un jugador competidor pot recollir primer el mateix tresor; La gestió nativa de recompenses evita les recompenses duplicades.
+
+## Els exploradors estan esperant una ruta més segura
+
+Comproveu si hi ha enemics armats visibles a prop o danys recents a l'explorador. L'equip es manté activat mentre espera i torna a intentar-ho després que una amenaça es mogui, s'amagui o caduqui una àrea recordada. Es pot accedir a un cofre però rebutjat perquè el seu recorregut creua perill. Les ordres manuals natives sempre prenen el control immediatament.
+
+Les opcions d'Explorer automàtic desactiven de manera independent la memòria de danys i l'evitació visible de l'enemic. La memòria per defecte és de 120 segons i 48 metres; els enemics visibles aconsegueixen un marge de 24 metres més enllà de l'abast de l'arma més l'espai lliure de la petjada. Baixeu aquests valors per a passatges estrets si voleu. La desactivació de la memòria esborra els seus registres. La recuperació a un curandero té prioritat i no es redirigeix ​​per aquestes garanties d'exploració.

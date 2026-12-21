@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Áp dụng cho các đội mới được kích hoạt. Thay đổi một đội đang hoạt động bằng nút chế độ của nó."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Tránh những kẻ thù có thể nhìn thấy có thể gây sát thương cho nhà thám hiểm đã chọn, bao gồm cả các tòa nhà vũ trang. Vị trí ẩn của kẻ thù không bao giờ được theo dõi."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Cân bằng"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Cấu hình thăm dò và rút lui chữa lành tự động."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Thời lượng bộ nhớ nguy hiểm tính bằng giây"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Chế độ khám phá mặc định"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Mặc định: 120 giây. Sát thương mới làm mới khu vực đã ghi nhớ mà không cần xác định vị trí của kẻ tấn công ẩn nấp."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Mặc định: ngoài phạm vi tấn công quan sát được 24 mét. Nếu không tồn tại tuyến đường an toàn đã biết, quá trình khám phá sẽ chờ và thử lại."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Mặc định: 30%. Nếu không có người chữa bệnh tương thích, đơn vị sẽ giữ nguyên mệnh lệnh hiện tại."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Mặc định: 48 mét xung quanh vị trí thiệt hại được quan sát của nhà thám hiểm."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Tắt tính năng thu thập kho báu tự động"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Vô hiệu hóa bộ nhớ nguy hiểm"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Tắt thông báo khám phá"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Vô hiệu hóa khả năng tránh rủi ro của kẻ thù có thể nhìn thấy"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Biên độ an toàn phạm vi tấn công của kẻ thù tính bằng mét"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Tập hợp lại"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Hãy nhớ nơi những người khám phá đang hoạt động chịu sát thương và tạm thời tránh những khu vực đó. Vô hiệu hóa sẽ xóa nguy hiểm đã ghi nhớ."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Bán kính nguy hiểm được ghi nhớ tính bằng mét"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Báo cáo các khu vực tài nguyên có thể nhìn thấy và các trung tâm dân sự của kẻ thù được phát hiện bởi các nhà thám hiểm đang hoạt động. Các thông báo được nhóm lại để hạn chế tiếng ồn khi trò chuyện."
 
@@ -158,6 +198,10 @@ msgstr "Dừng tự động khám phá"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Chờ đợi một người chữa lành tương thích"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Chờ một tuyến đường an toàn hơn"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

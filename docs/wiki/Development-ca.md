@@ -70,6 +70,16 @@ L'estat del tresor i els terminis de reintent limitats són camps de grup simple
 
 `tests/treasures.test.cjs` cobreix la selecció, la privadesa, l'accessibilitat, la coordinació de l'equip, les reserves, la interrupció, els reintents i l'estat desat. `tests/treasure-probe.js` funciona amb `scenarios/treasure_islands` en un perfil aïllat, revisa dos vaixells de cavalleria i dos escoltes, recull metall, càrrega flotant i un naufragi, verifica les recompenses natives i confirma la represa de l'exploració. No envieu mai sondes.
 
+## Avaluació del perill observat i de la ruta
+
+`mod/simulation/components/zz_local_scout_risk.js` embolcalla els canvis de salut natius sense llegir les entitats atacants. Només els exploradors actius registren la seva pròpia posició de dany. Els registres de reproductor senzills utilitzen cel·les de 32 metres específiques del domini, temps de caducitat de simulació, un límit de 64 registres i desallotjament determinista. Els paràmetres són ordres sincronitzades validades; la configuració antiga sense camps de risc reben els valors predeterminats documentats.
+
+El temporitzador d'exploració compartit actualitza les instantànies de les amenaces visibles una vegada per segon. Les consultes espacials natives cobreixen 192 metres al voltant d'exploradors actius; la visibilitat real ha de precedir totes les lectures dels components enemics. La propietat de l'enemic, la salut, els atacs danyosos compatibles, la compatibilitat d'atacs natius, l'abast i les petjades defineixen com a màxim 64 cercles per domini. No consulteu les posicions ocultes de l'atacant ni seguiu els enemics enfosquits. Les instantànies de risc i la memòria han de sobreviure a la serialització.
+
+Les proves de cercle i segment purs validen el passadís recte proposat per cada membre de l'esquadra. Es permet l'escapada cap a l'exterior quan ja està dins d'un cercle; les destinacions insegures romanen excloses. Un equip exposat pot triar un punt d'escapada intermedi explorat sense requerir una frontera. Els equips bloquejats conserven l'automatització i tornen a intentar-ho una vegada per segon. La selecció de tresors, la recollida activa i el reagrupament han d'utilitzar les mateixes comprovacions de ruta alhora que es conserven la prioritat d'evasió manual, curativa i nativa. La recerca nativa pot girar al voltant dels obstacles; això és un filtratge de waypoints en lloc d'un buscador de ruta de substitució.
+
+`tests/risk.test.cjs` cobreix els límits de visibilitat, la propietat, la compatibilitat d'atac, les petjades, els encreuaments de rutes, l'escapada, l'espera, la caducitat, els límits d'estat, la serialització i la interrupció del tresor. `tests/risk-probe.js` s'executa amb `random/mainland` en un perfil aïllat 0 A.D. 0.28.0. Utilitza dues cavalleries i una torre de defensa enemiga real, comprova la detecció nativa, les destinacions segures de l'esquadra o l'espera, danya la memòria, la caducitat i la cancel·lació manual parcial. No envieu mai sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Disseny de documentació

@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Az újonnan aktivált osztagokra vonatkozik. Változtass meg egy aktív osztagot a mód gombjával."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Kerülje el a látható ellenségeket, amelyek megsérthetik a kiválasztott felfedezőt, beleértve a fegyveres épületeket is. A rejtett ellenséges pozíciókat soha nem követik nyomon."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Kiegyensúlyozott"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Konfigurálja a felfedezést és az automatikus gyógyító visszavonulást."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "A veszélymemória időtartama másodpercben"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Alapértelmezett felfedezési mód"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Alapértelmezett: 120 másodperc. Az új sebzés felfrissíti az emlékezett területet anélkül, hogy rejtett támadókat találna."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Alapértelmezés: 24 méterrel a megfigyelt támadási tartományon kívül. Ha nem létezik biztonságos ismert útvonal, a feltárás vár, és újra próbálkozik."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Alapértelmezett: 30%. Kompatibilis gyógyító nélkül az egység megtartja jelenlegi rendeléseit."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Alapértelmezés: 48 méterrel a felfedező észlelt sérülés helye körül."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Az automatikus kincsgyűjtés letiltása"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "A veszélymemória letiltása"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Felfedezési értesítések letiltása"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Letiltja a látható ellenséges kockázat elkerülését"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Az ellenséges támadás hatótávolságának biztonsági határa méterben"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Átcsoportosítás"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Ne feledje, hol vesznek kárt az aktív felfedezők, és átmenetileg kerülje el ezeket a területeket. A letiltással megszűnik az emlékezett veszély."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Emlékezett veszély sugár méterben"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Jelentse az aktív felfedezők által felfedezett látható forrásterületeket és ellenséges polgári központokat. Az értesítések a csevegési zaj korlátozása érdekében csoportosítva vannak."
 
@@ -158,6 +198,10 @@ msgstr "Automatikus felderítés leállítása"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Várja a kompatibilis gyógyítót"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Várakozás a biztonságosabb útvonalra"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

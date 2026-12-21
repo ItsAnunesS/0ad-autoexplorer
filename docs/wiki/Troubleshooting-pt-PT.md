@@ -53,3 +53,9 @@ Desative os avisos de descoberta ou escolha um modo padrão diferente nas opçõ
 Ative a recolha automática de tesouros nas opções do AutoExplorer e ative a exploração. Apenas os verdadeiros tesouros nativos se qualificam; um naufrágio decorativo ou um depósito de recursos comuns não podem ser recolhidos desta forma. O alvo deve estar atualmente visível, neutro ou possuído, dentro do raio de busca, fora do território inimigo e acessível pela classe de movimento nativa desse explorador. Um baú sobre a água necessita de um coletor naval acessível; a cavalaria não pode atravessar o mar.
 
 Uma unidade a recuperar saúde ou a fugir do perigo não recolhe. Outro pelotão próprio já pode reservar o alvo. Os percursos paralisados ​​atingem o tempo limite e aguardam sessenta segundos antes de tentarem novamente. Um jogador concorrente pode recolher o mesmo tesouro primeiro; o tratamento nativo das recompensas evita recompensas duplicadas.
+
+## Exploradores estão à espera de uma rota mais segura
+
+Verifique se existem inimigos armados visíveis nas proximidades ou danos recentes no explorador. O esquadrão permanece ativado enquanto espera e tenta novamente após uma ameaça se mover, ficar oculta ou uma área recordada expirar. Um baú pode ser acessível, mas rejeitado porque a sua rota atravessa o perigo. Os comandos manuais nativos assumem sempre o controlo imediatamente.
+
+As opções do AutoExplorer desativam independentemente a memória de danos e a prevenção visível do inimigo. A memória padrão é de 120 segundos e 48 metros; os inimigos visíveis obtêm uma margem de 24 metros para além do alcance da arma, bem como espaço para pegada. Reduza estes valores para passagens estreitas, se desejar. Desativar a memória limpa os seus registos. A recuperação para um curador mantém prioridade e não é redirecionada por estas salvaguardas de exploração.

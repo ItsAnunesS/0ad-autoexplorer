@@ -82,6 +82,8 @@ Oddziały lądowe korzystają z dostępnej w grze formacji o zamkniętej kolumni
 
 Automatyczne zbieranie skarbów jest włączone dla aktywnych odkrywców. Członek drużyny zbiera pobliskie widoczne skrzynie, ładunek i skarby z wraków statków, do których może dotrzeć ruch tubylców, a następnie ponownie przyłącza się do eksploracji. Wyłącz zbieranie w opcjach AutoExplorera. Dekoracyjne wraki i zwykłe złoża surowców nie są skarbami.
 
+Pamięć o zniszczeniach i widoczna ocena ryzyka wroga pomagają odkrywcom unikać niebezpiecznych obszarów i objazdów ze skarbami. Obydwa można konfigurować w opcjach AutoExplorera. Jeśli nie istnieje żadne bezpieczne miejsce docelowe, drużyna czeka i podejmuje ponowną próbę, zamiast kończyć eksplorację.
+
 ## Dokumentacja
 
 | Dokumentacja | Przeznaczenie |

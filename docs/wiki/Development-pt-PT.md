@@ -70,6 +70,16 @@ O estado do tesouro e os prazos de repetição limitados são campos de grupo se
 
 `tests/treasures.test.cjs` cobre a seleção, privacidade, acessibilidade, coordenação de esquadrões, reservas, interrupção, novas tentativas e estado guardado. `tests/treasure-probe.js` é executado em `scenarios/treasure_islands` num perfil isolado, verifica duas cavalarias e dois navios de reconhecimento, recolhe metal, carga flutuante e um naufrágio, verifica recompensas nativas e confirma a retoma da exploração. Nunca envie sondas.
 
+## Perigo observado e avaliação da rota
+
+`mod/simulation/components/zz_local_scout_risk.js` agrupa alterações de integridade nativas sem ler entidades invasoras. Apenas os exploradores ativos registam a sua própria posição de dano. Os registos simples do jogador utilizam células de 32 metros específicas do domínio, tempos de expiração da simulação, um limite de 64 registos e despejo determinístico. As definições são comandos sincronizados validados; configurações antigas sem campos de risco recebem os padrões documentados.
+
+O temporizador de exploração partilhado atualiza instantâneos de ameaças visíveis uma vez por segundo. As consultas espaciais nativas cobrem 192 metros em torno de exploradores ativos; a visibilidade real deve preceder todas as leituras dos componentes inimigos. A propriedade do inimigo, a saúde, os ataques prejudiciais suportados, a compatibilidade de ataques nativos, o alcance e as pegadas definem um máximo de 64 círculos por domínio. Não consulte posições ocultas do atacante nem siga inimigos nebulosos. Os instantâneos e a memória de risco devem sobreviver à serialização.
+
+Os testes de círculo puro e de segmento validam o corredor reto proposto por cada membro do esquadrão. A fuga para o exterior é permitida quando já se encontra dentro de um círculo; os destinos inseguros continuam excluídos. Um esquadrão exposto pode escolher um ponto de fuga intermédio explorado sem precisar de uma fronteira. Os esquadrões bloqueados mantêm a automatização e tentam novamente uma vez por segundo. A seleção de tesouros, a recolha ativa e o reagrupamento devem utilizar as mesmas verificações de percurso, preservando a prioridade manual, de cura e de evasão nativa. A descoberta de caminhos nativos pode contornar obstáculos; esta é uma filtragem de pontos de passagem em vez de um pathfinder substituto.
+
+`tests/risk.test.cjs` cobre limites de visibilidade, propriedade, compatibilidade de ataques, pegadas, cruzamentos de rotas, fuga, espera, expiração, limites de estado, serialização e interrupção de tesouro. `tests/risk-probe.js` é executado em `random/mainland` num perfil isolado 0 A.D. 0.28.0. Utiliza duas cavalarias e uma torre de defesa inimiga real, verifica a deteção nativa, destinos seguros ou espera de esquadrões, memória de danos, expiração e cancelamento manual parcial. Nunca envie sondas.
+
 <!-- documentation-tooling:start -->
 
 ## Design da documentação

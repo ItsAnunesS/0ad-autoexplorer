@@ -53,3 +53,9 @@ Tắt thông báo khám phá hoặc chọn chế độ mặc định khác trong
 Bật tính năng thu thập kho báu tự động trong tùy chọn AutoExplorer và kích hoạt khám phá. Chỉ những kho báu bản địa thực sự mới đủ điều kiện; không thể thu thập một con tàu đắm trang trí hoặc mỏ tài nguyên thông thường theo cách này. Mục tiêu hiện phải hiển thị, trung lập hoặc thuộc sở hữu, trong bán kính tìm kiếm, bên ngoài lãnh thổ của kẻ thù và có thể tiếp cận được bởi lớp di chuyển bản địa của nhà thám hiểm đó. Một chiếc rương trên mặt nước cần một bộ sưu tập hải quân có thể tiếp cận được; kỵ binh không thể vượt biển.
 
 Đơn vị đang hồi phục sức khỏe hoặc trốn tránh nguy hiểm sẽ không được thu thập. Một đội khác có thể đã dự trữ mục tiêu. Đường dẫn bị dừng hết thời gian chờ và đợi 60 giây trước khi thử lại. Người chơi cạnh tranh có thể thu thập cùng một kho báu trước; Việc xử lý phần thưởng gốc sẽ ngăn chặn phần thưởng trùng lặp.
+
+## Những người thám hiểm đang chờ một con đường an toàn hơn
+
+Kiểm tra kẻ thù có vũ trang có thể nhìn thấy gần đó hoặc thiệt hại của nhà thám hiểm gần đây. Đội vẫn được kích hoạt trong khi chờ đợi và thử lại sau khi mối đe dọa di chuyển, bị ẩn hoặc khu vực được ghi nhớ hết hạn. Một chiếc rương có thể tiếp cận được nhưng bị từ chối vì lộ trình của nó vượt qua nguy hiểm. Các lệnh thủ công gốc luôn nắm quyền kiểm soát ngay lập tức.
+
+Các tùy chọn của AutoExplorer sẽ vô hiệu hóa bộ nhớ sát thương và khả năng tránh kẻ thù một cách độc lập. Bộ nhớ mặc định là 120 giây và 48 mét; kẻ thù có thể nhìn thấy được có khoảng cách 24 mét ngoài phạm vi vũ khí cộng với khoảng trống dấu chân. Hạ thấp các giá trị này cho các lối đi hẹp nếu muốn. Vô hiệu hóa bộ nhớ sẽ xóa hồ sơ của nó. Việc phục hồi cho người chữa bệnh được ưu tiên và không bị định tuyến lại bởi các biện pháp bảo vệ thăm dò này.

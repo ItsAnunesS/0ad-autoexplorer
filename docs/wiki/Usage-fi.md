@@ -71,3 +71,21 @@ Yksi kelvollinen jäsen kerää, kun muu joukkue odottaa. Lähin tavoitettavissa
 Vain neutraalit tai omat aarteet, jotka tällä hetkellä näkyvät tutkimusmatkailijan näkyvissä, enintään 64 metrin päässä, kelpaavat. Vihollisen alue on suljettu pois. Alkuperäisen liikkeen saavutettavuus pitää ratsuväen maalla ja laivat purjehduskelpoisella vedellä, mukaan lukien kerääminen suuren hylyn reunalta saavutettaessa. Näkyvyys tarkistetaan ennen kohteen metatietoja. AUTO-työkaluvihje näyttää keräyksen tilan.
 
 Keräyksen, otetun tai kadonneen kohteen tai peruutuksen jälkeen ryhmä jatkaa etsimistä ja ryhmittyy tarvittaessa uudelleen. Manuaaliset komennot, parantajan palautus ja natiivi kierto ovat etusijalla. Keräyksen poistaminen käytöstä lopettaa aktiiviset kiertoreitit. Haut suoritetaan kerran simulaatiosekunnissa aktiivista ryhmää kohden käyttämällä olemassa olevaa tutkimusajastinta. Pysähtynyt kiertotie hylätään, kun 10 sekuntia ei ole edistytty, tai yhteensä 30 sekuntia; epäonnistuneet kohteet odottavat kuusikymmentä sekuntia ennen kuin yrittävät uudelleen, enintään 128 uudelleenyritystä ryhmää kohden.
+
+## Vaaramuisti ja näkyvät uhat
+
+Avaa AutoExplorerin asetukset määrittääksesi kaksi itsenäistä suojausta. Molemmat ovat oletusarvoisesti käytössä. Vahinkomuisti tallentaa, missä aktiivinen tutkimusmatkailija loukkaantui, vaikka hyökkääjä olisi piilotettu; se ei koskaan löydä hyökkääjää. Muistot maasta ja vedestä ovat erillisiä. Uudet vauriot virkistävät aluetta. Muistin poistaminen käytöstä tyhjentää sen tietueet.
+
+| Asetus | Oletus | Sallitut arvot |
+| --- | --- | --- |
+| Vahinkomuistin kesto | 120 sekuntia | 15-600 sekuntia |
+| Vahinkoalueen säde | 48 metriä | 16-128 metriä |
+| Ylimääräinen vihollisen hyökkäysetäisyysmarginaali | 24 metriä | 8-64 metriä |
+
+Näkyvä riskiarviointi ottaa huomioon vihollisen yksiköt ja aseistetut rakenteet, jotka voivat vahingoittaa tutkimusmatkailijaa, mukaan lukien yksittäiset sotilaat, ryhmät, tornit ja linnoitukset. Vain sieppaus- ja teurastuskykyjä ei lasketa. Vältyssäde sisältää aseiden kantaman, yksikkö- ja rakennekoot sekä määritellyn marginaalin. Liikkuvat tai hiljattain piilotetut uhat arvioidaan uudelleen joka simulaatiosekunti; piilotettuja vihollisasemia ei koskaan seurata.
+
+Tutkijat hylkäävät määränpäät ja suorat reittipistesegmentit, jotka ylittävät vaarallisia ympyröitä. Jos se on jo paljastunut, joukkue etsii ensin ulospäin suuntautuvaa reittiä tutkittuun maastoon. Jos turvallista tunnettua reittiä ei ole saatavilla, AUTO-työkaluvihje ilmoittaa odottavansa turvallisempaa reittiä. Tutkimus pysyy käytössä ja yrittää uudelleen kerran sekunnissa, kun uhat liikkuvat tai muistit vanhenevat. Aarrekiertotiet ja uudelleenryhmittely käyttävät samoja riskitarkistuksia.
+
+Manuaaliset komennot ja parantajan palautus säilyttävät prioriteetin ja alkuperäisen liikekäyttäytymisensä. Suojatoimenpiteet koskevat tutkimusta, eivät manuaalisia käskyjä tai parantajan vetäytymisreittiä. Muuta kynnysarvoja tai poista jompikumpi suojauksesta, jos kapea käytävä jää tukkoon. Muistin keston muuttaminen vaikuttaa uusiin vauriotietueisiin; säde koskee myös olemassa olevia tietueita.
+
+Riskitarkistukset käyttävät tällä hetkellä näkyviä vihollisia 192 metrin säteellä aktiivisista tutkijoista, jopa 64 uhka-aluetta liikealuetta kohden ja enintään 64 muistettua vahinkoaluetta pelaajaa kohden. Vahinkopaikat on yhdistetty 32 metrin soluihin. Tarkistukset ovat konservatiivisia heuristiikkaa reittipisteiden valinnassa. Alkuperäinen polun etsintä käsittelee edelleen maastoa ja esteitä ja voi taivuttaa reittiä; nämä tarkastukset eivät takaa selviytymistä tai ennakoi näkymättömiä vahvistuksia.

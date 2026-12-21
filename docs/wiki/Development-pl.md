@@ -70,6 +70,16 @@ Stan skarbu i ograniczone terminy ponownych prób to zwykłe pola grupowe, któr
 
 `tests/treasures.test.cjs` obejmuje wybór, prywatność, osiągalność, koordynację drużyny, rezerwacje, przerwanie, ponowne próby i zapisany stan. `tests/treasure-probe.js` działa na `scenarios/treasure_islands` w izolowanym profilu, sprawdza dwa statki kawalerii i dwa statki zwiadowcze, zbiera metal, pływający ładunek i wrak, weryfikuje rodzime nagrody i potwierdza wznowienie eksploracji. Nigdy nie wysyłaj sond.
 
+## Zaobserwowane zagrożenie i ocena trasy
+
+`mod/simulation/components/zz_local_scout_risk.js` otacza natywne zmiany stanu bez odczytywania jednostek atakujących. Tylko aktywni odkrywcy rejestrują swoje własne położenie uszkodzeń. Zwykłe rekordy graczy korzystają z 32-metrowych komórek specyficznych dla domeny, czasów wygaśnięcia symulacji, limitu 64 rekordów i deterministycznej eksmisji. Ustawienia to sprawdzone, zsynchronizowane polecenia; stare ustawienia bez pól ryzyka otrzymują udokumentowane wartości domyślne.
+
+Współużytkowany licznik eksploracji odświeża migawki widocznych zagrożeń raz na sekundę. Natywne zapytania przestrzenne obejmują 192 metry wokół aktywnych odkrywców; rzeczywista widoczność musi poprzedzać wszystkie odczyty komponentów wroga. Własność wroga, zdrowie, obsługiwane szkodliwe ataki, natywna zgodność ataków, zasięg i ślady definiują maksymalnie 64 kręgi na domenę. Nie sprawdzaj ukrytych pozycji napastników ani nie podążaj za zamglonymi wrogami. Migawki ryzyka i pamięć muszą przetrwać serializację.
+
+Testy czystego okręgu i segmentu weryfikują prosty korytarz zaproponowany przez każdego członka drużyny. Ucieczka na zewnątrz jest dozwolona, ​​gdy znajduje się już w okręgu; niebezpieczne miejsca docelowe pozostają wykluczone. Odsłonięty oddział może wybrać zbadany pośredni punkt ucieczki bez konieczności wyznaczania granicy. Zablokowane drużyny zachowują automatyzację i ponawiają próbę raz na sekundę. Wybór skarbów, aktywne zbieranie i przegrupowywanie muszą korzystać z tych samych kontroli trasy, zachowując jednocześnie priorytet ręcznego, leczenia i natywnego unikania. Natywne wyszukiwanie ścieżki może zakrzywiać się wokół przeszkód; jest to filtrowanie punktów orientacyjnych, a nie zastępczy wyszukiwarka ścieżek.
+
+`tests/risk.test.cjs` obejmuje granice widoczności, własność, zgodność ataków, ślady, przekroczenia tras, ucieczkę, oczekiwanie, wygaśnięcie, limity stanu, serializację i zakłócanie skarbów. `tests/risk-probe.js` działa na `random/mainland` w izolowanym profilu 0 A.D. 0.28.0. Wykorzystuje dwie kawalerie i rzeczywistą wieżę obronną wroga, sprawdza natywne wykrywanie, bezpieczne miejsca docelowe drużyny lub oczekiwanie, pamięć obrażeń, wygaśnięcie i częściowe ręczne anulowanie. Nigdy nie wysyłaj sond.
+
 <!-- documentation-tooling:start -->
 
 ## Projekt dokumentacji

@@ -12,10 +12,17 @@ registerSimulationUpdateHandler(() => {
 		trigger = 30;
 		resume = 85;
 	}
+	const bounded = (key, fallback, min, max) => {
+		const value = +(get(key) || fallback);
+		return Number.isInteger(value) && value >= min && value <= max ? value : fallback;
+	};
 	const mode = get("mode");
 	const settings = { "recovery": get("disableRecovery") !== "true",
 		"discovery": get("disableDiscovery") !== "true", "treasures": get("disableTreasures") !== "true", "trigger": trigger, "resume": resume,
-		"mode": ["balanced", "nearby", "distant"].includes(mode) ? mode : "balanced" };
+		"mode": ["balanced", "nearby", "distant"].includes(mode) ? mode : "balanced",
+		"dangerMemory": get("disableDangerMemory") !== "true", "riskAvoidance": get("disableRiskAvoidance") !== "true",
+		"dangerSeconds": bounded("dangerSeconds", 120, 15, 600), "dangerRadius": bounded("dangerRadius", 48, 16, 128),
+		"riskMargin": bounded("riskMargin", 24, 8, 64) };
 	const serialized = JSON.stringify({ "player": Engine.GetPlayerID(), "settings": settings });
 	if (serialized !== g_LocalExplorerSettings)
 	{
@@ -31,6 +38,7 @@ function localExplorerStatus(status)
 		"collecting": () => translateWithContext("Auto Explorer", "Collecting a treasure"),
 		"exploring": () => translateWithContext("Auto Explorer", "Exploring"),
 		"regrouping": () => translateWithContext("Auto Explorer", "Regrouping"),
+		"risk-blocked": () => translateWithContext("Auto Explorer", "Waiting for a safer route"),
 		"blocked": () => translateWithContext("Auto Explorer", "Waiting for another route"),
 		"evading": () => translateWithContext("Auto Explorer", "Evading danger"),
 		"complete": () => translateWithContext("Auto Explorer", "No reachable unexplored frontier"),

@@ -53,3 +53,9 @@ Deshabilite los avisos de descubrimiento o elija un modo predeterminado diferent
 Habilite la recolección automática de tesoros en las opciones de AutoExplorer y active la exploración. Sólo califican los tesoros nativos reales; De esta manera no se puede recolectar un naufragio decorativo o un depósito de recursos ordinarios. El objetivo debe ser actualmente visible, neutral o propio, dentro del radio de búsqueda, fuera del territorio enemigo y accesible para la clase de movimiento nativa de ese explorador. Un cofre a través del agua necesita un recolector naval accesible; La caballería no puede cruzar el mar.
 
 Una unidad que recupera salud o evade un peligro no recolecta. Es posible que otro equipo propio ya reserve el objetivo. Las rutas detenidas expiran y esperan sesenta segundos antes de volver a intentarlo. Un jugador competidor puede recoger primero el mismo tesoro; El manejo nativo de recompensas evita recompensas duplicadas.
+
+## Los exploradores esperan una ruta más segura
+
+Comprueba si hay enemigos armados visibles cercanos o daños recientes del explorador. El escuadrón permanece habilitado mientras espera y vuelve a intentarlo después de que una amenaza se mueve, se oculta o un área recordada expira. Se puede acceder a un cofre pero rechazarlo porque su ruta cruza peligro. Los comandos manuales nativos siempre toman el control de inmediato.
+
+Las opciones de AutoExplorer desactivan de forma independiente la memoria de daños y la evitación visible de enemigos. La memoria tiene por defecto 120 segundos y 48 metros; Los enemigos visibles obtienen un margen de 24 metros más allá del alcance del arma más el espacio libre para pisar. Si lo desea, reduzca estos valores para pasajes estrechos. Al desactivar la memoria se borran sus registros. La recuperación a un sanador mantiene la prioridad y estas salvaguardas de exploración no la desvían.

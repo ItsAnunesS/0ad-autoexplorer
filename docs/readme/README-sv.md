@@ -82,6 +82,8 @@ Landslag använder spelets slutna kolumnformation. Naval squads delar destinatio
 
 Automatisk skattinsamling är aktiverad för aktiva utforskare. En gruppmedlem samlar i närheten synliga kistor, laster och skeppsvrakskatter som inhemska rörelser kan nå, och går sedan med i utforskningen igen. Inaktivera insamling i AutoExplorer-alternativ. Prydnadsvrak och vanliga resursfyndigheter är inga skatter.
 
+Skademinne och synlig fienderiskbedömning hjälper upptäcktsresande att undvika farliga områden och skattomvägar. Båda är konfigurerbara i AutoExplorer-alternativ. Om ingen säker känd destination finns, väntar truppen och försöker igen istället för att avsluta utforskningen.
+
 ## Dokumentation
 
 | Dokumentation | Syfte |

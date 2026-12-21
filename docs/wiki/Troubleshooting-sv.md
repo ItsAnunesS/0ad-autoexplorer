@@ -53,3 +53,9 @@ Inaktivera upptäcktsmeddelanden eller välj ett annat standardläge i AutoExplo
 Aktivera automatisk skattinsamling i AutoExplorer-alternativ och aktivera utforskning. Endast faktiska inhemska skatter kvalificerar sig; ett dekorativt skeppsvrak eller vanlig resursdeposition kan inte samlas in på detta sätt. Målet måste för närvarande vara synligt, neutralt eller ägt, inom sökradien, utanför fiendens territorium och nåbart av den upptäcktsresandes inhemska rörelseklass. En kista över vattnet behöver en nåbar sjösamlare; kavalleri kan inte ta sig över havet.
 
 En enhet som återställer hälsa eller undviker fara samlar inte in. En annan egen trupp kan redan reservera målet. Stannade vägar timeout och vänta sextio sekunder innan du försöker igen. En konkurrerande spelare kan samla samma skatt först; Inbyggd belöningshantering förhindrar dubbletter av belöningar.
+
+## Utforskare väntar på en säkrare rutt
+
+Kontrollera om det finns synliga beväpnade fiender i närheten eller nya upptäcktsskador. Truppen förblir aktiverad medan den väntar och försöker igen efter att ett hot har flyttats, blivit dolt eller ett minnesvärt område upphör. En kista kan nås men avvisas eftersom dess väg korsar fara. Inbyggda manuella kommandon tar alltid kontroll omedelbart.
+
+AutoExplorer-alternativ inaktiverar självständigt skademinne och synligt fiendeundvikande. Minnet är som standard 120 sekunder och 48 meter; synliga fiender får en marginal på 24 meter bortom vapenräckvidden plus fotavtryck. Sänk dessa värden för smala passager om så önskas. Om du inaktiverar minnet rensas dess poster. Återhämtning till en healer behåller prioritet och omdirigeras inte av dessa utforskningsskydd.

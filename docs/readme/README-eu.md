@@ -82,6 +82,8 @@ Lurreko taldeek jokoaren zutabe itxien eraketa erabiltzen dute. Itsas kuadrillek
 
 Altxor bilketa automatikoa gaituta dago esploratzaile aktiboentzat. Taldekide batek hurbileko kutxak, zama eta naufragioen altxorrak biltzen ditu bertako mugimenduak irits ditzaketen eta, ondoren, esplorazioarekin bat egiten du. Desgaitu bilketa AutoExplorer aukeretan. Dekorazio-hondakinak eta baliabide arrunten gordailuak ez dira altxorrak.
 
+Kalteen memoriak eta ikusgai dagoen etsaien arriskuen ebaluazioak esploratzaileei eremu arriskutsuak eta altxorraren saihesbideak saihesten laguntzen die. Biak konfigura daitezke AutoExplorer aukeretan. Ez bada helmuga segururik ezagutzen, taldea itxaron eta berriro saiatuko da esplorazioa amaitu beharrean.
+
 ## Dokumentazioa
 
 | Dokumentazioa | Xedea |

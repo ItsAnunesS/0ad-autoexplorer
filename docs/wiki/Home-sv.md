@@ -41,6 +41,8 @@ Landslag använder spelets slutna kolumnformation. Naval squads delar destinatio
 
 Automatisk skattinsamling är aktiverad för aktiva utforskare. En gruppmedlem samlar i närheten synliga kistor, laster och skeppsvrakskatter som inhemska rörelser kan nå, och går sedan med i utforskningen igen. Inaktivera insamling i AutoExplorer-alternativ. Prydnadsvrak och vanliga resursfyndigheter är inga skatter.
 
+Skademinne och synlig fienderiskbedömning hjälper upptäcktsresande att undvika farliga områden och skattomvägar. Båda är konfigurerbara i AutoExplorer-alternativ. Om ingen säker känd destination finns, väntar truppen och försöker igen istället för att avsluta utforskningen.
+
 ## Dokumentationsspråk
 
 Engelska är standarddokumentationen och kanonisk dokumentation. Språkväljaren tillhandahåller samma sju dokumentationsämnen på amerikansk engelska och alla 27 översättningsspråk som stöds av modden, inklusive brittisk engelska. Wiki-utgåvor använder lokallistan i `docs/wiki-locales.json`, kontrollerad mot de faktiska modkatalogerna. Sidor växlar inte automatiskt baserat på ditt GitHub- eller spelspråk.

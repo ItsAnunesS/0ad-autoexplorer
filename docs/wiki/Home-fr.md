@@ -41,6 +41,8 @@ Les escouades terrestres utilisent la formation en colonnes fermées du jeu. Les
 
 La collecte automatique de trésors est activée pour les explorateurs actifs. Un membre de l'escouade récupère les coffres visibles, les marchandises et les trésors d'épaves à proximité que les mouvements indigènes peuvent atteindre, puis rejoint l'exploration. Désactivez la collection dans les options de l'AutoExplorer. Les épaves décoratives et les gisements de ressources ordinaires ne sont pas des trésors.
 
+La mémoire des dégâts et l'évaluation des risques visibles de l'ennemi aident les explorateurs à éviter les zones dangereuses et les détours au trésor. Les deux sont configurables dans les options d’AutoExplorer. S'il n'existe aucune destination sûre connue, l'équipe attend et réessaye au lieu de mettre fin à l'exploration.
+
 ## Langages de documentation
 
 L'anglais est la documentation par défaut et canonique. Le sélecteur de langue fournit les sept mêmes sujets de documentation en anglais américain et les 27 langues de traduction prises en charge par le mod, y compris l'anglais britannique. Les éditions Wiki utilisent la liste de paramètres régionaux dans `docs/wiki-locales.json`, vérifiée par rapport aux catalogues de mods réels. Les pages ne changent pas automatiquement en fonction de votre GitHub ou de la langue du jeu.

@@ -71,3 +71,21 @@ Jeden uprawniony członek zbiera, podczas gdy reszta drużyny czeka. Najbliższy
 Kwalifikują się tylko skarby neutralne lub własne, które są aktualnie widoczne w polu widzenia odkrywcy, w odległości maksymalnie 64 metrów. Terytorium wroga jest wykluczone. Wbudowana dostępność ruchu utrzymuje kawalerię na lądzie, a statki na żeglownych wodach, łącznie z zbieraniem ładunków z krawędzi dużego wraku, jeśli jest to możliwe. Widoczność jest sprawdzana przed docelowymi metadanymi. Podpowiedź AUTO pokazuje stan kolekcji.
 
 Po odebraniu, zajęciu lub zaginięciu celu lub anulowaniu oddział wznawia rozpoznanie i w razie potrzeby przegrupowuje się. Polecenia ręczne, przywracanie uzdrowicieli i natywne uniki mają pierwszeństwo. Wyłączenie zbierania kończy aktywne objazdy. Wyszukiwania uruchamiane są raz na sekundę symulacji na aktywną drużynę, przy użyciu istniejącego licznika czasu eksploracji. Zablokowany objazd zostaje porzucony po dziesięciu sekundach bez postępu lub ogólnie po trzydziestu sekundach; cele, którym się nie powiodło, czekają sześćdziesiąt sekund przed ponowną próbą, przy czym na drużynę przypada maksymalnie 128 ponownych prób.
+
+## Pamięć o niebezpieczeństwach i widoczne zagrożenia
+
+Otwórz opcje AutoExplorera, aby skonfigurować dwa niezależne zabezpieczenia. Obydwa są domyślnie włączone. Zapisy pamięci uszkodzeń, w których aktywny odkrywca został ranny, nawet jeśli atakujący był ukryty; nigdy nie lokalizuje napastnika. Pamięci lądowe i wodne są oddzielne. Nowe obrażenia odświeżają obszar. Wyłączenie pamięci kasuje jej zapisy.
+
+| Ustawienie | Domyślne | Dozwolone wartości |
+| --- | --- | --- |
+| Czas trwania pamięci obrażeń | 120 sekund | 15 do 600 sekund |
+| Promień obszaru obrażeń | 48 metrów | 16 do 128 metrów |
+| Dodatkowy margines zasięgu ataku wroga | 24 metry | 8 do 64 metrów |
+
+Widoczna ocena ryzyka uwzględnia jednostki wroga i struktury zbrojne, które mogą uszkodzić odkrywcę, w tym pojedynczych żołnierzy, grupy, wieże i fortece. Zdolności służące wyłącznie do chwytania i zabijania nie liczą się. Promień unikania obejmuje zasięg broni, rozmiary jednostek i struktur oraz skonfigurowany margines. Poruszające się lub nowo ukryte zagrożenia są poddawane ponownej ocenie co sekundę w symulacji; ukryte pozycje wroga nigdy nie są śledzone.
+
+Odkrywcy odrzucają cele i proste segmenty punktów trasy, które przecinają niebezpieczne kręgi. Jeśli został już odsłonięty, oddział najpierw szuka zewnętrznej drogi do zbadanego terenu. Jeśli nie jest dostępna żadna bezpieczna znana trasa, podpowiedź AUTO informuje, że urządzenie oczekuje na bezpieczniejszą trasę. Eksploracja pozostaje włączona i ponawia próbę raz na sekundę w miarę przemieszczania się zagrożeń lub wygaśnięcia pamięci. Objazdy i przegrupowania skarbów korzystają z tych samych kontroli ryzyka.
+
+Polecenia ręczne i przywracanie uzdrowiciela zachowują priorytet i natywne zachowanie ruchu. Zabezpieczenia dotyczą eksploracji, a nie rozkazów wydawanych ręcznie lub trasy odwrotu uzdrowicieli. Zmień progi lub wyłącz którekolwiek zabezpieczenie, jeśli wąskie przejście pozostaje zablokowane. Zmiana czasu trwania pamięci wpływa na nowe zapisy obrażeń; promień dotyczy również istniejących rekordów.
+
+Kontrole ryzyka wykorzystują aktualnie widocznych wrogów w promieniu 192 metrów od aktywnych odkrywców, do 64 obszarów zagrożenia na domenę ruchu i maksymalnie 64 zapamiętane obszary obrażeń na gracza. Lokalizacje uszkodzeń są łączone w 32-metrowe komórki. Kontrole opierają się na konserwatywnej heurystyce wyboru punktu trasy. Natywne wyszukiwanie ścieżki nadal uwzględnia teren i przeszkody i może zakrzywiać trasę; kontrole te nie gwarantują przetrwania ani nie przewidują niewidzialnych posiłków.

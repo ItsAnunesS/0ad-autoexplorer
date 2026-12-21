@@ -70,6 +70,16 @@ Der Schatzstatus und die begrenzten Wiederholungsfristen sind einfache serialisi
 
 `tests/treasures.test.cjs` deckt Auswahl, Datenschutz, Erreichbarkeit, Squad-Koordination, Reservierungen, Unterbrechung, Wiederholungsversuche und gespeicherten Status ab. `tests/treasure-probe.js` läuft auf `scenarios/treasure_islands` in einem isolierten Profil, überprüft zwei Kavallerie- und zwei Aufklärungsschiffe, sammelt Metall, schwimmende Fracht und ein Wrack, überprüft einheimische Belohnungen und bestätigt die Wiederaufnahme der Erkundung. Versenden Sie niemals Sonden.
 
+## Beobachtete Gefahr und Routenbewertung
+
+`mod/simulation/components/zz_local_scout_risk.js` umschließt native Gesundheitsänderungen, ohne Angreiferentitäten zu lesen. Nur aktive Entdecker zeichnen ihre eigene Schadensposition auf. Einfache Spielerdatensätze verwenden domänenspezifische 32-Meter-Zellen, Simulationsablaufzeiten, ein Limit von 64 Datensätzen und deterministische Räumung. Einstellungen sind validierte synchronisierte Befehle; Alte Einstellungen ohne Risikofelder erhalten die dokumentierten Standardwerte.
+
+Der gemeinsame Erkundungs-Timer aktualisiert sichtbare Bedrohungs-Snapshots einmal pro Sekunde. Native räumliche Abfragen decken 192 Meter um aktive Entdecker ab; Die tatsächliche Sichtbarkeit muss allen Lesevorgängen feindlicher Komponenten vorausgehen. Feindbesitz, Gesundheit, unterstützte schädliche Angriffe, native Angriffskompatibilität, Reichweite und Fußabdrücke definieren höchstens 64 Kreise pro Domäne. Fragen Sie nicht nach versteckten Angreiferpositionen und folgen Sie nicht verschleierten Feinden. Risiko-Snapshots und Speicher müssen die Serialisierung überstehen.
+
+Reine Kreis- und Segmenttests validieren den von jedem Squad-Mitglied vorgeschlagenen geraden Korridor. Eine Flucht nach außen ist erlaubt, wenn man sich bereits innerhalb eines Kreises befindet; unsichere Reiseziele bleiben ausgeschlossen. Ein exponierter Trupp kann einen erkundeten Zwischenfluchtpunkt wählen, ohne dass eine Grenze erforderlich ist. Blockierte Trupps behalten die Automatisierung bei und versuchen es einmal pro Sekunde erneut. Bei der Schatzauswahl, der aktiven Sammlung und der Umgruppierung müssen dieselben Routenprüfungen durchgeführt werden, während die manuelle, Heilungs- und Eingeborenen-Ausweichpriorität erhalten bleibt. Die natürliche Wegfindung kann Hindernisse umgehen; Hierbei handelt es sich eher um eine Wegpunktfilterung als um einen Ersatz-Pfadfinder.
+
+`tests/risk.test.cjs` deckt Sichtbarkeitsgrenzen, Besitz, Angriffskompatibilität, Footprints, Routenkreuzungen, Flucht, Warten, Ablauf, Zustandsgrenzen, Serialisierung und Schatzunterbrechung ab. `tests/risk-probe.js` läuft auf `random/mainland` in einem isolierten 0 A.D. 0.28.0-Profil. Es verwendet zwei Kavalleristen und einen tatsächlichen feindlichen Verteidigungsturm, prüft die einheimische Erkennung, sichere Truppziele oder das Warten, den Schadensspeicher, den Ablauf und die teilweise manuelle Aufhebung. Versenden Sie niemals Sonden.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

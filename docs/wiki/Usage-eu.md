@@ -71,3 +71,21 @@ Kide hautagarri batek biltzen du gainerako taldeek itxaroten duten bitartean. Hu
 Une honetan esploratzaile baten ikusmenaren barruan ikusten diren altxor neutroak edo propioak bakarrik, gehienez 64 metrora, sailkatuko dira. Etsaiaren lurraldea baztertuta dago. Natiboen mugimenduaren irisgarritasunak zalditeria lehorrean eta ontziak ur nabigagarrietan mantentzen ditu, hondamendi handi baten ertzetik biltzea barne. Ikusgarritasuna xede metadatuen aurretik egiaztatzen da. AUTO tresna-informazioak bildumaren egoera erakusten du.
 
 Bildu, hartutako edo desagertutako helbururen bat edo bertan behera utzi ondoren, taldea berriro ibiltzeari ekingo dio eta behar izanez gero elkartzen da. Eskuzko komandoek, sendatzaileen berreskurapena eta jatorrizko ihesak lehentasuna dute. Bilketa desgaitzeak saihesbide aktiboei amaiera ematen die. Bilaketak behin egiten dira simulazio segundoko talde aktibo bakoitzeko, lehendik dagoen esplorazio-tenporizadorea erabiliz. Gelditutako saihesbide bat abandonatzen da hamar segundo aurrera egin gabe, edo hogeita hamar segundo, oro har; huts egin duten helburuak hirurogei segundo itxaron berriro saiatu baino lehen, gehienez 128 berriro saiakera sartze talde bakoitzeko.
+
+## Arriskuen memoria eta ikusgai dauden mehatxuak
+
+Ireki AutoExplorer aukerak bi babes independenteak konfiguratzeko. Biak lehenespenez gaituta daude. Kalteen memoriak esploratzaile aktibo bat zauritu den erregistratzen du, nahiz eta erasotzailea ezkutatuta egon; ez du inoiz erasotzaile hori kokatzen. Lurraren eta uraren oroitzapenak bereizita daude. Kalte berriak ingurua freskatzen du. Memoria desgaitzeak bere erregistroak garbitzen ditu.
+
+| Ezarpena | Lehenetsia | Baimendutako balioak |
+| --- | --- | --- |
+| Kalteen memoriaren iraupena | 120 segundo | 15 eta 600 segundo artean |
+| Kalte-eremuaren erradioa | 48 metro | 16tik 128 metrora |
+| Etsaien erasoaren barrutiaren marjina gehigarria | 24 metro | 8 eta 64 metrora |
+
+Ikusgai dauden arriskuen ebaluazioak esploratzaile horri kalte egin diezaiokeen etsaien unitateak eta egitura armatuak hartzen ditu kontuan, soldadu indibidualak, taldeak, dorreak eta gotorlekuak barne. Harrapatzeko eta hiltzeko soilik diren gaitasunek ez dute balio. Saihesteko erradioak armen barrutia, unitate eta egitura tamainak eta konfiguratutako marjina barne hartzen ditu. Mugitzen diren edo ezkutatu berri diren mehatxuak simulazio segundo bakoitzean berrikusten dira; ezkutuko etsaien posizioak ez dira inoiz jarraitzen.
+
+Esploratzaileek arrisku-zirkuluak zeharkatzen dituzten helmugak eta bide-puntuen segmentu zuzenak baztertzen dituzte. Dagoeneko agerian egonez gero, taldeak lehenik eta behin esploratutako lurretarako kanporako bide bat bilatzen du. Bide ezagunik segururik ez badago erabilgarri, AUTO tresna-informazioak bide seguruago baten zain dagoela jakinaraziko du. Esplorazioa gaituta geratzen da eta segundoan behin berriro saiatzen da mehatxuak mugitzen diren heinean edo oroitzapenak iraungitzen diren heinean. Altxorraren saihesbideak eta birtaldetzeak arrisku-kontrol berberak erabiltzen dituzte.
+
+Eskuzko komandoek eta sendatzaileen berreskuratzeak lehentasuna mantentzen dute eta beren jatorrizko mugimenduaren jokabidea. Bermeak esplorazioari aplikatzen zaizkio, ez eskuz ematen dituzun aginduei edo sendagileen erretiro-ibilbideari. Aldatu atalaseak edo desgaitu edozein babesteko pasabide estu bat blokeatuta geratzen bada. Memoriaren iraupena aldatzeak kalte-erregistro berriei eragiten die; erradioa lehendik dauden erregistroei ere aplikatzen zaie.
+
+Arrisku-egiaztapenek esploratzaile aktiboetatik 192 metrora dauden unean ikusgai dauden etsaiak erabiltzen dituzte, mugimendu-domeinu bakoitzeko 64 mehatxu-eremuraino eta jokalari bakoitzeko gogoratutako 64 kalte-eremu gehienez. Kalteen kokapenak 32 metroko gelaxketan batzen dira. Egiaztapenak bide-puntuak aukeratzeko heuristika kontserbadoreak dira. Native pathfinding-ek oraindik lurra eta oztopoak maneiatzen ditu eta ibilbide bat okertu dezake; egiaztapen horiek ez dute biziraupena bermatzen edo ikusten ez diren errefortzurik aurreikusten.

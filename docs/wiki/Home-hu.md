@@ -41,6 +41,8 @@ A szárazföldi osztagok a játék zárt oszlopos formációját használják. A
 
 Az automatikus kincsgyűjtés engedélyezve van az aktív felfedezők számára. Az osztag tagja összegyűjti a közelben látható ládákat, rakományokat és hajóroncs-kincseket, amelyeket a bennszülött mozgás elérhet, majd újra csatlakozik a felfedezéshez. A gyűjtés letiltása az AutoExplorer beállításaiban. A dekoratív roncsok és a közönséges nyersanyaglerakódások nem kincsek.
 
+A sérülésmemória és a látható ellenséges kockázat felmérése segít a felfedezőknek elkerülni a veszélyes területeket és a kincses kitérőket. Mindkettő konfigurálható az AutoExplorer beállításaiban. Ha nincs ismert biztonságos úti cél, az osztag vár, és újra próbálkozik, ahelyett, hogy befejezné a felfedezést.
+
 ## Dokumentációs nyelvek
 
 Az angol az alapértelmezett és kanonikus dokumentáció. A nyelvválasztó ugyanazt a hét dokumentációs témát kínálja az amerikai angol nyelven, és a mod által támogatott mind a 27 fordítási területet, beleértve a brit angolt is. A Wiki-kiadások a `docs/wiki-locales.json` nyelvterület-listát használják, összevetve a tényleges modkatalógusokkal. Az oldalak nem váltanak automatikusan a GitHub vagy a játék nyelve alapján.

@@ -70,6 +70,16 @@ Stav pokladu a omezené termíny opakování jsou obyčejná serializovatelná s
 
 `tests/treasures.test.cjs` pokrývá výběr, soukromí, dosažitelnost, koordinaci týmu, rezervace, přerušení, opakování a uložený stav. `tests/treasure-probe.js` běží na `scenarios/treasure_islands` v izolovaném profilu, kontroluje dvě kavalérie a dvě průzkumné lodě, sbírá kov, plovoucí náklad a vrak, ověřuje domorodé odměny a potvrzuje obnovený průzkum. Nikdy neposílejte sondy.
 
+## Pozorované nebezpečí a vyhodnocení trasy
+
+`mod/simulation/components/zz_local_scout_risk.js` zabalí nativní změny stavu bez čtení entit útočníka. Pouze aktivní průzkumníci zaznamenávají své vlastní poškození. Záznamy prostého hráče používají 32metrové buňky specifické pro doménu, dobu platnosti simulace, limit 64 záznamů a deterministické vystěhování. Nastavení jsou ověřené synchronizované příkazy; stará nastavení bez rizikových polí obdrží dokumentované výchozí hodnoty.
+
+Časovač sdíleného průzkumu aktualizuje viditelné snímky hrozeb jednou za sekundu. Nativní prostorové dotazy pokrývají 192 metrů kolem aktivních průzkumníků; skutečná viditelnost musí předcházet všem čtením nepřátelských komponent. Vlastnictví nepřátel, zdraví, podporované škodlivé útoky, kompatibilita nativních útoků, dosah a stopy definují maximálně 64 kruhů na doménu. Neptejte se na skryté pozice útočníka ani nesledujte zamlžené nepřátele. Rizikové snímky a paměť musí přežít serializaci.
+
+Čisté kruhové a segmentové testy ověřují přímý koridor navržený každým členem družstva. Útěk ven je povolen, když je již uvnitř kruhu; nebezpečné destinace zůstávají vyloučeny. Odkrytá četa si může vybrat prozkoumaný přechodný únikový bod, aniž by vyžadovala hranici. Blokované jednotky si zachovají automatizaci a opakují to jednou za sekundu. Výběr pokladu, aktivní shromažďování a přeskupování musí používat stejné kontroly trasy při zachování priority manuální, léčení a nativního úniku. Přirozené hledání cesty se může ohýbat kolem překážek; jedná se spíše o filtrování navigačních bodů než o náhradní hledání cesty.
+
+`tests/risk.test.cjs` pokrývá hranice viditelnosti, vlastnictví, kompatibilitu s útoky, stopy, překročení trasy, útěk, čekání, vypršení platnosti, omezení stavu, serializaci a přerušení pokladu. `tests/risk-probe.js` běží na `random/mainland` v izolovaném profilu 0 AD 0.28.0. Využívá dvě kavalérie a skutečnou nepřátelskou obrannou věž, kontroluje nativní detekci, bezpečné cíle čety nebo čekání, paměť poškození, expiraci a částečné manuální zrušení. Nikdy neposílejte sondy.
+
 <!-- documentation-tooling:start -->
 
 ## Návrh dokumentace

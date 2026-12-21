@@ -70,6 +70,16 @@ Trạng thái kho báu và thời hạn thử lại có giới hạn là các tr
 
 `tests/treasures.test.cjs` bao gồm lựa chọn, quyền riêng tư, khả năng tiếp cận, điều phối đội, đặt chỗ, gián đoạn, thử lại và trạng thái đã lưu. `tests/treasure-probe.js` chạy trên `scenarios/treasure_islands` ở chế độ biệt lập, kiểm tra hai kỵ binh và hai Tàu trinh sát, thu thập kim loại, hàng hóa nổi và xác tàu, xác minh phần thưởng bản địa và xác nhận việc tiếp tục khám phá. Không bao giờ gửi đầu dò.
 
+## Mối nguy hiểm được quan sát và đánh giá tuyến đường
+
+`mod/simulation/components/zz_local_scout_risk.js` bao bọc các thay đổi về sức khỏe bản địa mà không cần đọc các thực thể kẻ tấn công. Chỉ những nhà thám hiểm thuộc sở hữu đang hoạt động mới ghi lại vị trí thiệt hại của riêng họ. Bản ghi trình phát đơn giản sử dụng các ô 32 mét dành riêng cho miền, thời gian hết hạn mô phỏng, giới hạn 64 bản ghi và trục xuất xác định. Cài đặt được xác thực các lệnh đồng bộ; cài đặt cũ không có trường rủi ro sẽ nhận được các giá trị mặc định được ghi lại.
+
+Bộ hẹn giờ khám phá được chia sẻ làm mới ảnh chụp nhanh về mối đe dọa có thể nhìn thấy mỗi giây một lần. Truy vấn không gian gốc bao phủ 192 mét xung quanh những người khám phá đang hoạt động; khả năng hiển thị thực tế phải đi trước tất cả các lần đọc thành phần của đối phương. Quyền sở hữu, sức khỏe của kẻ thù, các cuộc tấn công gây sát thương được hỗ trợ, khả năng tương thích tấn công gốc, phạm vi và dấu chân xác định tối đa 64 vòng tròn trên mỗi miền. Không truy vấn vị trí kẻ tấn công ẩn hoặc theo dõi kẻ thù bị sương mù. Ảnh chụp nhanh rủi ro và bộ nhớ phải tồn tại trong quá trình tuần tự hóa.
+
+Các bài kiểm tra vòng tròn và đoạn thuần túy xác nhận hành lang thẳng được đề xuất của mọi thành viên trong nhóm. Được phép thoát ra bên ngoài khi đã ở trong vòng tròn; các điểm đến không an toàn vẫn bị loại trừ. Một đội tiếp xúc có thể chọn một điểm thoát trung gian đã được khám phá mà không yêu cầu biên giới. Các đội bị chặn giữ nguyên tính năng tự động hóa và thử lại một lần mỗi giây. Lựa chọn kho báu, thu thập hoạt động và tập hợp lại phải sử dụng các biện pháp kiểm tra tuyến đường giống nhau trong khi vẫn duy trì mức độ ưu tiên thủ công, chữa lành và trốn tránh bản địa. Khả năng tìm đường bản địa có thể vòng quanh các chướng ngại vật; đây là tính năng lọc điểm tham chiếu chứ không phải là một công cụ tìm đường thay thế.
+
+`tests/risk.test.cjs` bao gồm các ranh giới hiển thị, quyền sở hữu, khả năng tương thích tấn công, dấu chân, giao cắt tuyến đường, thoát, chờ đợi, hết hạn, giới hạn trạng thái, tuần tự hóa và gián đoạn kho báu. `tests/risk-probe.js` chạy trên `random/mainland` ở cấu hình 0 A.D. 0,28.0 bị cô lập. Nó sử dụng hai kỵ binh và một tháp phòng thủ thực sự của kẻ thù, kiểm tra khả năng phát hiện bản địa, điểm đến hoặc chờ đợi của đội an toàn, làm hỏng bộ nhớ, hết hạn và hủy một phần thủ công. Không bao giờ gửi đầu dò.
+
 <!-- documentation-tooling:start -->
 
 ## Tài liệu thiết kế

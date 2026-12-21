@@ -53,3 +53,9 @@ Zakážte upozornenia na zisťovanie alebo vyberte iný predvolený režim v mo�
 Povoľte automatické zbieranie pokladov v možnostiach AutoExplorer a aktivujte prieskum. Kvalifikujú sa iba skutočné prírodné poklady; dekoratívny vrak lode alebo obyčajný depozit nie je možné týmto spôsobom získať. Cieľ musí byť momentálne viditeľný, neutrálny alebo vlastnený, v okruhu hľadania, mimo nepriateľského územia a musí byť dosiahnuteľný pôvodnou triedou pohybu tohto prieskumníka. Truhlica cez vodu potrebuje dosiahnuteľný námorný zberač; kavaléria nemôže prejsť cez more.
 
 Jednotka zotavujúca sa zo zdravia alebo vyhýbajúca sa nebezpečenstvu nezbiera. Iný vlastný tím si už môže rezervovať cieľ. Časový limit zastavených ciest vypršal a počkajte šesťdesiat sekúnd, kým to skúste znova. Súťažiaci hráč môže zbierať rovnaký poklad ako prvý; natívne spracovanie odmien zabraňuje duplicitným odmenám.
+
+## Prieskumníci čakajú na bezpečnejšiu cestu
+
+Skontrolujte, či v blízkosti nie sú viditeľní ozbrojení nepriatelia alebo nedávne poškodenie prieskumníka. Jednotka zostane aktívna počas čakania a zopakuje to, keď sa hrozba pohne, skryje sa alebo vyprší platnosť zapamätanej oblasti. Truhlica môže byť dosiahnuteľná, ale odmietnutá, pretože jej cesta prechádza nebezpečenstvom. Natívne manuálne príkazy vždy okamžite prevezmú kontrolu.
+
+Možnosti AutoExplorer nezávisle deaktivujú pamäť poškodenia a viditeľné vyhýbanie sa nepriateľom. Predvolená hodnota pamäte je 120 sekúnd a 48 metrov; viditeľní nepriatelia získajú 24-metrovú rezervu za dostrel zbraní a navyše vyčistia stopy. Ak chcete, znížte tieto hodnoty pre úzke priechody. Vypnutím pamäte sa vymažú jej záznamy. Obnova k liečiteľovi má prioritu a tieto záruky prieskumu ju nepresmerujú.

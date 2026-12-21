@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Gäller nyaktiverade trupper. Ändra en aktiv trupp med dess lägesknapp."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Undvik synliga fiender som kan skada den valda utforskaren, inklusive beväpnade byggnader. Dolda fiendens positioner spåras aldrig."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Balanserad"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Konfigurera utforskning och automatisk healerretreat."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Varaktighet för faraminnet i sekunder"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Standardutforskningsläge"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Standard: 120 sekunder. Ny skada fräschar upp det ihågkomna området utan att hitta dolda angripare."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Standard: 24 meter bortom observerad attackräckvidd. Om det inte finns någon säker känd rutt, väntar utforskningen och försöker igen."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Standard: 30 %. Utan en kompatibel healer behåller enheten sina nuvarande order."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Standard: 48 meter runt upptäcktsresandens observerade skadeplats."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Inaktivera automatisk skattinsamling"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Inaktivera riskminne"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Inaktivera upptäcktsmeddelanden"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Inaktivera synligt undvikande av fiendens risker"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Fiendens attackräckvidd säkerhetsmarginal i meter"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Omgruppering"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Kom ihåg var aktiva upptäcktsresande tar skada och tillfälligt undvik dessa områden. Inaktivering rensar ihågkommen fara."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Kom ihåg fareradius i meter"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Rapportera synliga resursområden och fientliga medborgarcentra som upptäckts av aktiva upptäcktsresande. Meddelanden är grupperade för att begränsa chattbrus."
 
@@ -158,6 +198,10 @@ msgstr "Avsluta automatisk utforskning"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Väntar på en kompatibel healer"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Väntar på en säkrare väg"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

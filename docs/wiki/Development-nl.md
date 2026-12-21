@@ -70,6 +70,16 @@ Schatstatus en begrensde deadlines voor nieuwe pogingen zijn eenvoudige serialis
 
 `tests/treasures.test.cjs` omvat selectie, privacy, bereikbaarheid, teamcoördinatie, reserveringen, onderbreking, nieuwe pogingen en opgeslagen status. `tests/treasure-probe.js` draait op `scenarios/treasure_islands` in een geïsoleerd profiel, controleert twee cavalerie- en twee verkenningsschepen, verzamelt metaal, drijvende lading en een wrak, verifieert inheemse beloningen en bevestigt de hervatte verkenning. Verzend nooit sondes.
 
+## Waargenomen gevaar en routebeoordeling
+
+`mod/simulation/components/zz_local_scout_risk.js` verwerkt systeemeigen gezondheidswijzigingen zonder entiteiten van aanvallers te lezen. Alleen actieve ontdekkingsreizigers registreren hun eigen schadepositie. Normale spelerrecords maken gebruik van domeinspecifieke cellen van 32 meter, vervaltijden van simulaties, een limiet van 64 records en deterministische uitzetting. Instellingen zijn gevalideerde gesynchroniseerde opdrachten; oude instellingen zonder risicovelden krijgen de gedocumenteerde standaardwaarden.
+
+De gedeelde verkenningstimer vernieuwt zichtbare momentopnamen van bedreigingen één keer per seconde. Native ruimtelijke zoekopdrachten bestrijken 192 meter rond actieve ontdekkingsreizigers; daadwerkelijke zichtbaarheid moet voorafgaan aan alle vijandelijke componentlezingen. Vijandelijk eigendom, gezondheid, ondersteunde schadelijke aanvallen, compatibiliteit met native aanvallen, bereik en voetafdrukken definiëren maximaal 64 cirkels per domein. Onderzoek geen verborgen aanvallerposities en volg geen mistige vijanden. Risico-snapshots en geheugen moeten serialisatie overleven.
+
+Pure cirkel- en segmenttests valideren de voorgestelde rechte gang van elk teamlid. Naar buiten vluchten is toegestaan ​​als je al in een cirkel bent; onveilige bestemmingen blijven uitgesloten. Een blootgestelde ploeg mag een verkend tussenliggend ontsnappingspunt kiezen zonder dat er een grens nodig is. Geblokkeerde squadrons behouden de automatisering en proberen het één keer per seconde opnieuw. Het selecteren van schatten, het actief verzamelen en hergroeperen moeten dezelfde routecontroles gebruiken, terwijl de prioriteit voor handmatig, genezen en inheemse ontwijking behouden blijft. Native pathfinding kan zich om obstakels heen buigen; dit is waypoint-filtering in plaats van een vervangende pathfinder.
+
+`tests/risk.test.cjs` omvat zichtbaarheidsgrenzen, eigendom, aanvalscompatibiliteit, voetafdrukken, routeoverschrijdingen, ontsnapping, wachten, vervaldatum, staatslimieten, serialisatie en onderbreking van schatten. `tests/risk-probe.js` draait op `random/mainland` in een geïsoleerd 0 A.D. 0.28.0-profiel. Het maakt gebruik van twee cavalerie en een daadwerkelijke vijandelijke verdedigingstoren, controleert inheemse detectie, veilige squadronbestemmingen of wachten, beschadiging van het geheugen, vervaldatum en gedeeltelijke handmatige annulering. Verzend nooit sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Documentatieontwerp

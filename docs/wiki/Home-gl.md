@@ -41,6 +41,8 @@ Os escuadróns terrestres usan a formación de columnas pechadas do xogo. Os esc
 
 A recollida automática de tesouros está habilitada para os exploradores activos. Un membro do escuadrón recolle cofres visibles nas proximidades, carga e tesouros de naufraxios aos que pode chegar o movemento nativo e, a continuación, reúnese á exploración. Desactiva a recollida nas opcións de AutoExplorer. Os pecios decorativos e os depósitos de recursos ordinarios non son tesouros.
 
+A memoria de danos e a avaliación do risco visible dos inimigos axudan aos exploradores a evitar zonas perigosas e desvíos do tesouro. Ambos son configurables nas opcións de AutoExplorer. Se non existe un destino seguro coñecido, o escuadrón espera e reinténtao en lugar de finalizar a exploración.
+
 ## Idiomas de documentación
 
 O inglés é a documentación predeterminada e canónica. O selector de idiomas ofrece os mesmos sete temas de documentación en inglés dos Estados Unidos e as 27 locais de tradución admitidas polo mod, incluído o inglés británico. As edicións do wiki usan a lista de configuración reais en `docs/wiki-locales.json`, contrastada cos catálogos de modificacións reais. As páxinas non cambian automaticamente segundo o idioma do teu xogo ou GitHub.

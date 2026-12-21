@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Platí pre novo aktivované jednotky. Zmeňte aktívny tím pomocou jeho tlačidla režimu."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Vyhnite sa viditeľným nepriateľom schopným poškodiť vybraného prieskumníka, vrátane ozbrojených budov. Skryté pozície nepriateľa sa nikdy nesledujú."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Vyvážený"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Nakonfigurujte prieskum a automatický ústup liečiteľa."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Trvanie pamäte nebezpečenstva v sekundách"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Predvolený režim prieskumu"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Predvolené: 120 sekúnd. Nové poškodenie obnoví zapamätanú oblasť bez nájdenia skrytých útočníkov."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Predvolená hodnota: 24 metrov za pozorovaným dosahom útoku. Ak neexistuje žiadna bezpečná známa trasa, prieskum počká a zopakuje sa."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Predvolená hodnota: 30 %. Bez kompatibilného liečiteľa si jednotka zachováva svoje aktuálne rozkazy."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Predvolené: 48 metrov okolo miesta poškodenia pozorovaného prieskumníkom."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Zakázať automatické zbieranie pokladov"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Zakázať pamäť nebezpečenstva"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Zakázať upozornenia na objavenie"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Vypnite viditeľné vyhýbanie sa riziku nepriateľa"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Bezpečnostná rezerva dosahu nepriateľského útoku v metroch"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Preskupovanie"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Pamätajte si, kde dochádza k poškodeniu aktívnych prieskumníkov a dočasne sa týmto oblastiam vyhýbajte. Vypnutím sa vymaže zapamätané nebezpečenstvo."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Zapamätaný okruh nebezpečenstva v metroch"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Oznámte viditeľné oblasti zdrojov a nepriateľské občianske centrá objavené aktívnymi prieskumníkmi. Oznámenia sú zoskupené, aby sa obmedzil hluk chatu."
 
@@ -158,6 +198,10 @@ msgstr "Zastaviť automatický prieskum"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Čaká sa na kompatibilného liečiteľa"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Čakanie na bezpečnejšiu cestu"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

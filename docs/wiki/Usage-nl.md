@@ -71,3 +71,21 @@ Eén in aanmerking komend lid verzamelt terwijl de rest van het team wacht. De d
 Alleen neutrale of eigen schatten die momenteel zichtbaar zijn in het gezichtsveld van een ontdekkingsreiziger, op maximaal 64 meter afstand, komen in aanmerking. Vijandelijk gebied is uitgesloten. De bereikbaarheid van inheemse bewegingen houdt cavalerie op het land en schepen op bevaarbaar water, inclusief het verzamelen vanaf de rand van een groot wrak wanneer dit bereikbaar is. De zichtbaarheid wordt gecontroleerd vóór de doelmetagegevens. De AUTO-tooltip toont de verzamelstatus.
 
 Na het verzamelen, een ingenomen of verdwenen doelwit, of annulering, hervat de ploeg het scouten en hergroepeert ze zich indien nodig. Handmatige commando's, herstel van genezers en inheemse ontwijking hebben prioriteit. Als u het verzamelen uitschakelt, worden actieve omwegen beëindigd. Zoekopdrachten worden één keer per simulatieseconde per actieve ploeg uitgevoerd met behulp van de bestaande verkenningstimer. Een vastgelopen omweg wordt verlaten na tien seconden zonder voortgang, of dertig seconden in totaal; mislukte doelen wachten zestig seconden voordat ze het opnieuw proberen, met maximaal 128 nieuwe pogingen per squadron.
+
+## Gevarengeheugen en zichtbare bedreigingen
+
+Open AutoExplorer-opties om de twee onafhankelijke beveiligingen te configureren. Beide zijn standaard ingeschakeld. Beschadig geheugenrecords waarin een actieve ontdekkingsreiziger gewond raakte, zelfs als de aanvaller verborgen was; het lokaliseert die aanvaller nooit. Land- en waterherinneringen zijn gescheiden. Nieuwe schade verfrist het gebied. Als u het geheugen uitschakelt, worden de records gewist.
+
+| Instelling | Standaard | Toegestane waarden |
+| --- | --- | --- |
+| Duur schadegeheugen | 120 seconden | 15 tot 600 seconden |
+| Straal schadegebied | 48 meter | 16 tot 128 meter |
+| Extra vijandelijke aanvalsmarge | 24 meter | 8 tot 64 meter |
+
+Bij de zichtbare risicobeoordeling wordt rekening gehouden met vijandelijke eenheden en gewapende structuren die de ontdekkingsreiziger kunnen beschadigen, inclusief individuele soldaten, groepen, torens en forten. Alleen-vangst- en slacht-alleen-vaardigheden tellen niet mee. De ontwijkingsradius omvat het wapenbereik, de eenheids- en structuurgroottes en de geconfigureerde marge. Bewegende of nieuw verborgen bedreigingen worden elke simulatieseconde opnieuw beoordeeld; verborgen vijandelijke posities worden nooit gevolgd.
+
+Ontdekkingsreizigers wijzen bestemmingen en rechte routepuntsegmenten af ​​die gevaarcirkels overschrijden. Als het team al zichtbaar is, zoekt het team eerst naar een buitenroute naar verkend terrein. Als er geen veilige bekende route beschikbaar is, meldt de AUTO-tooltip dat er op een veiligere route wordt gewacht. Verkenning blijft ingeschakeld en probeert één keer per seconde opnieuw als bedreigingen bewegen of herinneringen vervallen. Bij het omleiden van schatten en het hergroeperen worden dezelfde risicocontroles gebruikt.
+
+Handmatige commando's en herstel van de genezer behouden de prioriteit en hun oorspronkelijke bewegingsgedrag. De waarborgen zijn van toepassing op verkenning, niet op opdrachten die u handmatig geeft of op de terugtrekkingsroute van de genezer. Wijzig de drempels of schakel een van beide beveiligingen uit als een smalle doorgang geblokkeerd blijft. Het wijzigen van de geheugenduur heeft invloed op nieuwe schaderecords; de straal geldt ook voor bestaande records.
+
+Bij risicocontroles wordt gebruik gemaakt van momenteel zichtbare vijanden binnen een straal van 192 meter van actieve verkenners, tot 64 dreigingsgebieden per bewegingsdomein en maximaal 64 herinnerde schadegebieden per speler. Schadelocaties worden samengevoegd in cellen van 32 meter. De controles zijn conservatieve heuristieken voor de selectie van waypoints. Native pathfinding houdt nog steeds rekening met terrein en obstakels en kan een route ombuigen; deze controles garanderen geen overleving en voorspellen geen onzichtbare versterkingen.

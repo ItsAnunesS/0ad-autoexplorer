@@ -70,6 +70,16 @@ Treasure state and bounded retry deadlines are plain serializable group fields. 
 
 `tests/treasures.test.cjs` covers selection, privacy, reachability, squad coordination, reservations, interruption, retries, and saved state. `tests/treasure-probe.js` runs on `scenarios/treasure_islands` in an isolated profile, checks two cavalry and two Scout Ships, collects metal, floating cargo, and a wreck, verifies native rewards, and confirms resumed exploration. Never ship probes.
 
+## Observed danger and route assessment
+
+`mod/simulation/components/zz_local_scout_risk.js` wraps native health changes without reading attacker entities. Only active owned explorers record their own damage position. Plain player records use domain-specific 32-meter cells, simulation expiry times, a 64-record limit, and deterministic eviction. Settings are validated synchronized commands; old settings without risk fields receive the documented defaults.
+
+The shared exploration timer refreshes visible threat snapshots once per second. Native spatial queries cover 192 meters around active explorers; actual visibility must precede all enemy component reads. Enemy ownership, health, supported damaging attacks, native attack compatibility, range, and footprints define at most 64 circles per domain. Do not query hidden attacker positions or follow fogged enemies. Risk snapshots and memory must survive serialization.
+
+Pure circle and segment tests validate every squad member's proposed straight corridor. Outward escape is allowed when already inside a circle; unsafe destinations remain excluded. An exposed squad may choose an explored intermediate escape point without requiring a frontier. Blocked squads retain automation and retry once per second. Treasure selection, active collection, and regrouping must use the same route checks while preserving manual, healing, and native evasion priority. Native pathfinding may curve around obstacles; this is waypoint filtering rather than a replacement pathfinder.
+
+`tests/risk.test.cjs` covers visibility boundaries, ownership, attack compatibility, footprints, route crossings, escape, waiting, expiry, state limits, serialization, and treasure interruption. `tests/risk-probe.js` runs on `random/mainland` in an isolated 0 A.D. 0.28.0 profile. It uses two cavalry and an actual enemy defense tower, checks native detection, safe squad destinations or waiting, damage memory, expiry, and partial manual cancellation. Never ship probes.
+
 <!-- documentation-tooling:start -->
 
 ## Documentation design

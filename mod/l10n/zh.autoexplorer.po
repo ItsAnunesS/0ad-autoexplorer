@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "适用于新激活的小队。使用模式按钮更改活跃小队。"
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "避开能够损坏所选探险家的可见敌人，包括武装建筑物。隐藏的敌人位置永远不会被追踪。"
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "均衡"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "配置探索和自动治疗撤退。"
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "危险记忆持续时间（秒）"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "默认探索模式"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "默认值：120 秒。新的伤害会刷新记住的区域，而不会找到隐藏的攻击者。"
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "默认值：超出观察到的攻击范围 24 米。如果不存在安全的已知路线，探索将等待并重试。"
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "默认：30%。如果没有兼容的治疗者，该单位将保持当前的命令。"
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "默认值：探索者观察到的损坏位置周围 48 米。"
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "禁用自动宝藏收集"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "禁用危险记忆"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "禁用发现通知"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "禁用可见敌人风险规避"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "敌人攻击范围安全裕度（米）"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "重组"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "记住活跃的探险者在哪里受到伤害并暂时避开这些区域。禁用可清除记住的危险。"
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "记住的危险半径（以米为单位）"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "报告活跃探险者发现的可见资源区域和敌方市政中心。通知被分组以限制聊天噪音。"
 
@@ -158,6 +198,10 @@ msgstr "停止自动探索"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "等待合适的治疗师"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "等待更安全的路线"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

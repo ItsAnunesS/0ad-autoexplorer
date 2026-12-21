@@ -71,3 +71,21 @@ Un membre elegible recull mentre la resta de l'equip espera. El tresor i el col�
 Només els tresors neutres o propis visibles actualment dins la visió d'un explorador, com a màxim a 64 metres de distància, es classifiquen. El territori enemic està exclòs. L'accessibilitat dels moviments natius manté la cavalleria a terra i els vaixells en aigües navegables, inclosa la recollida des de la vora d'un gran naufragi quan es pot arribar. La visibilitat es comprova abans de les metadades de destinació. La descripció d'eina AUTO mostra l'estat de la col·lecció.
 
 Després de la recollida, un objectiu pres o desaparegut, o la cancel·lació, l'equip reprèn l'exploració i es reagrupa si cal. Les ordres manuals, la recuperació del sanador i l'evasió nativa tenen prioritat. La desactivació de la recollida finalitza els desviaments actius. Les cerques s'executen una vegada per segon de simulació per equip actiu mitjançant el temporitzador d'exploració existent. Un desviament aturat s'abandona després de deu segons sense progressar, o trenta segons en total; Els objectius fallits esperen seixanta segons abans de tornar a intentar-ho, amb un màxim de 128 entrades de reintent per equip.
+
+## Memòria de perill i amenaces visibles
+
+Obriu les opcions de l'Explorer automàtic per configurar les dues garanties independents. Tots dos estan activats per defecte. La memòria de danys registra on es va ferir un explorador actiu, fins i tot si l'atacant estava amagat; mai localitza aquest atacant. Els records de la terra i de l'aigua estan separats. Nous danys refresquen la zona. La desactivació de la memòria esborra els seus registres.
+
+| Configuració | Per defecte | Valors permesos |
+| --- | --- | --- |
+| Durada de la memòria de danys | 120 segons | 15 a 600 segons |
+| Radi de l'àrea de dany | 48 metres | 16 a 128 metres |
+| Marge de rang d'atac extra enemic | 24 metres | 8 a 64 metres |
+
+L'avaluació del risc visible té en compte les unitats enemigues i les estructures armades que poden danyar aquest explorador, inclosos soldats, grups, torres i fortaleses individuals. Les habilitats només de captura i només de matança no compten. El radi d'evitació inclou l'abast de l'arma, les mides d'unitat i estructura i el marge configurat. Les amenaces en moviment o recentment ocultes es reavaluen cada segon de simulació; mai se segueixen les posicions de l'enemic ocult.
+
+Els exploradors rebutgen les destinacions i els segments de waypoint rectes que creuen cercles perillosos. Si ja està exposat, l'equip busca primer una ruta cap a l'exterior al terreny explorat. Si no hi ha cap ruta segura coneguda disponible, la informació sobre eines AUTO informa que està esperant una ruta més segura. L'exploració es manté activada i es torna a intentar una vegada per segon a mesura que les amenaces es mouen o els records caduquen. Els desviaments del tresor i el reagrupament utilitzen els mateixos controls de risc.
+
+Les ordres manuals i la recuperació del curandero conserven la prioritat i el seu comportament de moviment natiu. Les garanties s'apliquen a l'exploració, no a les ordres que doneu manualment o a la ruta de retirada del curandero. Canvieu els llindars o desactiveu qualsevol salvaguarda si un pas estret roman bloquejat. Canviar la durada de la memòria afecta nous registres de danys; el radi també s'aplica als registres existents.
+
+Les comprovacions de risc utilitzen enemics visibles actualment a 192 metres dels exploradors actius, fins a 64 àrees d'amenaça per domini de moviment i com a màxim 64 àrees de dany recordades per jugador. Les ubicacions dels danys es fusionen en cel·les de 32 metres. Les comprovacions són heurístiques conservadores per a la selecció de waypoints. La recerca nativa encara gestiona el terreny i els obstacles i pot doblegar una ruta; aquests controls no garanteixen la supervivència ni prediuen reforços invisibles.

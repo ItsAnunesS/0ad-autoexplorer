@@ -71,3 +71,21 @@ Un miembro elegible recoge mientras el resto del equipo espera. El tesoro y el c
 Solo califican los tesoros neutrales o propios actualmente visibles dentro de la visión de un explorador, a una distancia máxima de 64 metros. El territorio enemigo está excluido. La accesibilidad del movimiento nativo mantiene a la caballería en tierra y a los barcos en aguas navegables, incluida la recolección desde el borde de un gran naufragio cuando sea accesible. La visibilidad se comprueba antes que los metadatos de destino. La información sobre herramientas AUTO muestra el estado de la colección.
 
 Después de la recolección, de un objetivo capturado o desaparecido, o de la cancelación, el escuadrón reanuda la exploración y se reagrupa si es necesario. Los comandos manuales, la recuperación del sanador y la evasión nativa tienen prioridad. La desactivación de la recogida finaliza los desvíos activos. Las búsquedas se ejecutan una vez por segundo de simulación por escuadrón activo utilizando el temporizador de exploración existente. Un desvío estancado se abandona después de diez segundos sin avance, o treinta segundos en total; Los objetivos fallidos esperan sesenta segundos antes de volver a intentarlo, con un máximo de 128 reintentos por escuadrón.
+
+## Memoria de peligros y amenazas visibles.
+
+Abra las opciones de AutoExplorer para configurar las dos protecciones independientes. Ambos están habilitados de forma predeterminada. La memoria de daños registra dónde resultó herido un explorador activo, incluso si el atacante estaba oculto; nunca localiza a ese atacante. Los recuerdos de la tierra y del agua están separados. Nuevos daños refrescan el área. Al desactivar la memoria se borran sus registros.
+
+| Configuración | Predeterminado | Valores permitidos |
+| --- | --- | --- |
+| Duración de la memoria de daños | 120 segundos | 15 a 600 segundos |
+| Radio del área de daño | 48 metros | 16 a 128 metros |
+| Margen de rango de ataque enemigo adicional | 24 metros | 8 a 64 metros |
+
+La evaluación de riesgos visibles considera unidades enemigas y estructuras armadas que pueden dañar a ese explorador, incluidos soldados, grupos, torres y fortalezas individuales. Las habilidades de solo captura y de solo matanza no cuentan. El radio de evitación incluye el alcance del arma, el tamaño de las unidades y estructuras, y el margen configurado. Las amenazas en movimiento o recientemente ocultas se reevalúan cada segundo de simulación; Nunca se siguen las posiciones enemigas ocultas.
+
+Los exploradores rechazan destinos y segmentos de puntos de referencia rectos que cruzan círculos peligrosos. Si ya está expuesto, el escuadrón primero busca una ruta de ida hacia el terreno explorado. Si no hay una ruta conocida segura disponible, la información sobre herramientas AUTO informa que está esperando una ruta más segura. La exploración permanece habilitada y se reintenta una vez por segundo a medida que las amenazas se mueven o los recuerdos caducan. Los desvíos del tesoro y la reagrupación utilizan los mismos controles de riesgo.
+
+Los comandos manuales y la recuperación del sanador conservan la prioridad y su comportamiento de movimiento nativo. Las salvaguardas se aplican a la exploración, no a las órdenes que das manualmente ni a la ruta de retirada del sanador. Cambie los umbrales o desactive cualquiera de las salvaguardas si un pasaje estrecho permanece bloqueado. Cambiar la duración de la memoria afecta los nuevos registros de daño; el radio también se aplica a los registros existentes.
+
+Las comprobaciones de riesgo utilizan enemigos actualmente visibles dentro de 192 metros de los exploradores activos, hasta 64 áreas de amenaza por dominio de movimiento y como máximo 64 áreas de daño recordadas por jugador. Los lugares de daño se fusionan en celdas de 32 metros. Las comprobaciones son heurísticas conservadoras para la selección de puntos de referencia. La búsqueda de caminos nativa todavía maneja el terreno y los obstáculos y puede doblar una ruta; Estos controles no garantizan la supervivencia ni predicen refuerzos invisibles.

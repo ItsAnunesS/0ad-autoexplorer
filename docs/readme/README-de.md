@@ -82,6 +82,8 @@ Landtrupps verwenden die geschlossene Kolonnenformation des Spiels. Marinetrupps
 
 Für aktive Entdecker ist die automatische Schatzsammlung aktiviert. Ein Truppmitglied sammelt in der Nähe sichtbare Truhen, Fracht und Schiffswrackschätze, die die einheimische Bewegung erreichen kann, und begibt sich dann wieder auf die Erkundung. Deaktivieren Sie die Sammlung in den AutoExplorer-Optionen. Dekorative Wracks und gewöhnliche Rohstoffvorkommen sind keine Schätze.
 
+Schadensspeicher und sichtbare Risikobewertung des Feindes helfen Entdeckern, gefährliche Gebiete und Schatzumwege zu vermeiden. Beide sind in den AutoExplorer-Optionen konfigurierbar. Wenn kein sicheres bekanntes Ziel vorhanden ist, wartet die Truppe und versucht es erneut, anstatt die Erkundung zu beenden.
+
 ## Dokumentation
 
 | Dokumentation | Zweck |

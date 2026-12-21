@@ -40,7 +40,7 @@ var LocalAutoScout = {
 				return false;
 		return true;
 	},
-	"chooseTarget": function(origin, size, circular, visibility, isSuitable, blocked, reserved, minimumDistance = 10, frontierMargin = 0, mode = "balanced")
+	"chooseTarget": function(origin, size, circular, visibility, isSuitable, blocked, reserved, minimumDistance = 10, frontierMargin = 0, mode = "balanced", frontierRequired = true)
 	{
 		const step = this.gridStep;
 		const inside = (x, z) => x >= 12 && z >= 12 && x <= size - 12 && z <= size - 12 &&
@@ -63,7 +63,7 @@ var LocalAutoScout = {
 					[frontier, frontier], [-frontier, frontier], [frontier, -frontier], [-frontier, -frontier]])
 					if (inside(x + dx, z + dz) && visibility(x + dx, z + dz) === "hidden")
 						++unknown;
-				if (!unknown || !isSuitable(x, z))
+				if (frontierRequired && !unknown || !isSuitable(x, z))
 					continue;
 				const travel = mode === "distant" ? 2 * size * size - distance : distance;
 				const score = travel / (1 + unknown * (mode === "nearby" ? 0 : 0.12)) +
@@ -178,6 +178,8 @@ Player.prototype.LocalAutoScoutTick = function()
 			this.localAutoScouts[entity] = { "previousStance": scout.previousStance, "groupId": groupId };
 		}
 	}
+	if (typeof LocalScoutRisk !== "undefined")
+		LocalScoutRisk.scan(this, now);
 	const reserved = {};
 	for (const group of Object.values(this.localAutoScoutGroups || {}))
 		if (group.target)
@@ -210,9 +212,26 @@ Player.prototype.LocalAutoScoutTick = function()
 			group.status = "evading";
 			continue;
 		}
-		if (typeof LocalTreasures !== "undefined" && LocalTreasures.update(this, group, entities, now))
+		if (group.riskRetryAt > now)
 			continue;
-		group.status = group.target?.key.startsWith("rally:") ? "regrouping" : "exploring";
+		const risk = typeof LocalScoutRisk !== "undefined" ? LocalScoutRisk.context(this, entities, now) : undefined;
+		const exposed = risk && LocalScoutRisk.exposed(risk);
+		if (risk && (group.target && !LocalScoutRisk.routeSafe(risk, group.target.x, group.target.z) ||
+			exposed && !group.riskEscape))
+		{
+			if (typeof LocalTreasures !== "undefined")
+				LocalTreasures.cancel(this, group, now);
+			for (const ai of unitAIs)
+			{
+				ai.LeaveFormation(false);
+				ai.Stop(false);
+			}
+			delete group.target;
+			group.needsRefresh = false;
+		}
+		if (!exposed && typeof LocalTreasures !== "undefined" && LocalTreasures.update(this, group, entities, now))
+			continue;
+		group.status = group.riskEscape ? "evading" : group.target?.key.startsWith("rally:") ? "regrouping" : "exploring";
 		if (group.lastPosition &&
 			(position.x - group.lastPosition.x) ** 2 + (position.y - group.lastPosition.y) ** 2 > 4)
 		{
@@ -248,7 +267,8 @@ Player.prototype.LocalAutoScoutTick = function()
 				delete group.blocked[key];
 		// Regroup widely separated selections before choosing an exploration destination.
 		const anchor = positions[0];
-		if (positions.some(point => (point.x - anchor.x) ** 2 + (point.y - anchor.y) ** 2 > 45 ** 2))
+		if (!exposed && (!risk || LocalScoutRisk.routeSafe(risk, anchor.x, anchor.y)) &&
+			positions.some(point => (point.x - anchor.x) ** 2 + (point.y - anchor.y) ** 2 > 45 ** 2))
 		{
 			group.status = "regrouping";
 			group.target = { "x": anchor.x, "z": anchor.y, "key": "rally:" + groupKey };
@@ -262,22 +282,31 @@ Player.prototype.LocalAutoScoutTick = function()
 			visibility, (x, z) =>
 				(naval ? LocalAutoScout.safeWater(x, z, clearance, visibility, terrain, water) :
 					terrain.GetGroundLevel(x, z) > water.GetWaterLevel(x, z)) &&
-				(territory.GetOwner(x, z) === 0 || !diplomacy.IsEnemy(territory.GetOwner(x, z))),
-			group.blocked, reserved, naval ? radius + 4 : 10, clearance, group.mode || "balanced");
+				(territory.GetOwner(x, z) === 0 || !diplomacy.IsEnemy(territory.GetOwner(x, z))) &&
+				(!risk || LocalScoutRisk.routeSafe(risk, x, z)),
+			group.blocked, reserved, naval ? radius + 4 : 10, clearance, exposed ? "nearby" : group.mode || "balanced", !exposed);
 		if (!target)
 		{
-			// A failed path is temporary. Retry after blocked destinations expire.
-			if (!Object.keys(group.blocked).length)
+			// Danger may expire or move. Retain automation while no safe route is known.
+			if (risk?.zones.length)
+			{
+				group.status = "risk-blocked";
+				group.riskRetryAt = now + 1000;
+			}
+			else if (!Object.keys(group.blocked).length)
 				for (const entity of entities)
 					{
 						LocalAutoScout.stop(this, entity, true);
 						this.localAutoScoutCompleted ||= {};
 						this.localAutoScoutCompleted[entity] = true;
 					}
-			group.status = "blocked";
+			if (group.status !== "risk-blocked")
+				group.status = "blocked";
 			group.target = undefined;
 			continue;
 		}
+		group.riskEscape = !!exposed;
+		group.status = exposed ? "evading" : "exploring";
 		group.target = target;
 		group.lastPosition = position;
 		group.lastProgress = now;

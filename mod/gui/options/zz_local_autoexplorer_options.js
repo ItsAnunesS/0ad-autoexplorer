@@ -1,7 +1,8 @@
 /** Extend the native options page before it freezes its data, without replacing upstream files. */
 function localExplorerOptions()
 {
-	for (const [key, value] of [["trigger", "30"], ["resume", "85"], ["mode", "balanced"]])
+	for (const [key, value] of [["trigger", "30"], ["resume", "85"], ["mode", "balanced"],
+		["dangerSeconds", "120"], ["dangerRadius", "48"], ["riskMargin", "24"]])
 		Engine.ConfigDB_CreateValue("default", "autoexplorer." + key, value);
 	return {
 		"label": "AutoExplorer",
@@ -29,7 +30,22 @@ function localExplorerOptions()
 				"tooltip": translateWithContext("Auto Explorer", "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise.") },
 			{ "type": "boolean", "config": "autoexplorer.disableTreasures",
 				"label": translateWithContext("Auto Explorer", "Disable automatic treasure collection"),
-				"tooltip": translateWithContext("Auto Explorer", "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority.") }
+				"tooltip": translateWithContext("Auto Explorer", "Explorers collect nearby visible treasures, then resume scouting. One squad member collects while the others wait. Manual orders and healer recovery take priority.") },
+			{ "type": "boolean", "config": "autoexplorer.disableDangerMemory",
+				"label": translateWithContext("Auto Explorer", "Disable danger memory"),
+				"tooltip": translateWithContext("Auto Explorer", "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger.") },
+			{ "type": "number", "config": "autoexplorer.dangerSeconds", "min": 15, "max": 600,
+				"label": translateWithContext("Auto Explorer", "Danger memory duration in seconds"),
+				"tooltip": translateWithContext("Auto Explorer", "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers.") },
+			{ "type": "number", "config": "autoexplorer.dangerRadius", "min": 16, "max": 128,
+				"label": translateWithContext("Auto Explorer", "Remembered danger radius in meters"),
+				"tooltip": translateWithContext("Auto Explorer", "Default: 48 meters around the explorer's observed damage location.") },
+			{ "type": "boolean", "config": "autoexplorer.disableRiskAvoidance",
+				"label": translateWithContext("Auto Explorer", "Disable visible enemy risk avoidance"),
+				"tooltip": translateWithContext("Auto Explorer", "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked.") },
+			{ "type": "number", "config": "autoexplorer.riskMargin", "min": 8, "max": 64,
+				"label": translateWithContext("Auto Explorer", "Enemy attack range safety margin in meters"),
+				"tooltip": translateWithContext("Auto Explorer", "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries.") }
 		]
 	};
 }

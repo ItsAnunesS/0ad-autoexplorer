@@ -82,6 +82,8 @@ Os times terrestres usam a formação de coluna fechada do jogo. Os esquadrões 
 
 Exploradores ativos podem coletar baús, cargas e naufrágios coletáveis que estejam visíveis e acessíveis. Um integrante faz a coleta e depois o grupo continua a exploração. O recurso pode ser desligado nas opções do AutoExplorer. Destroços decorativos e depósitos de recursos comuns não são tesouros.
 
+A memória de danos e a avaliação de risco do inimigo visível ajudam os exploradores a evitar áreas perigosas e desvios de tesouros. Ambos são configuráveis ​​nas opções do AutoExplorer. Se não existir nenhum destino seguro conhecido, o esquadrão espera e tenta novamente em vez de encerrar a exploração.
+
 ## Documentação
 
 | Documentação | Objetivo |

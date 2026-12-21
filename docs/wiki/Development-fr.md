@@ -70,6 +70,16 @@ L’état du trésor et les délais de nouvelle tentative limités sont des cham
 
 `tests/treasures.test.cjs` couvre la sélection, la confidentialité, l'accessibilité, la coordination des équipes, les réservations, les interruptions, les tentatives et l'état enregistré. `tests/treasure-probe.js` fonctionne sur `scenarios/treasure_islands` dans un profil isolé, vérifie deux cavaleries et deux vaisseaux éclaireurs, récupère du métal, des marchandises flottantes et une épave, vérifie les récompenses natives et confirme la reprise de l'exploration. N’expédiez jamais de sondes.
 
+## Danger observé et évaluation de l'itinéraire
+
+`mod/simulation/components/zz_local_scout_risk.js` encapsule les modifications d’intégrité natives sans lire les entités de l’attaquant. Seuls les explorateurs actifs enregistrent leur propre position de dégâts. Les enregistrements de joueurs simples utilisent des cellules de 32 mètres spécifiques au domaine, des délais d'expiration de simulation, une limite de 64 enregistrements et une expulsion déterministe. Les paramètres sont des commandes synchronisées validées ; les anciens paramètres sans champs de risque reçoivent les valeurs par défaut documentées.
+
+Le minuteur d’exploration partagé actualise les instantanés des menaces visibles une fois par seconde. Les requêtes spatiales natives couvrent 192 mètres autour des explorateurs actifs ; la visibilité réelle doit précéder toutes les lectures de composants ennemis. La propriété ennemie, la santé, les attaques dommageables prises en charge, la compatibilité native des attaques, la portée et les empreintes définissent au maximum 64 cercles par domaine. N'interrogez pas les positions cachées des attaquants et ne suivez pas les ennemis embués. Les instantanés de risque et la mémoire doivent survivre à la sérialisation.
+
+Les tests de cercle pur et de segment valident le couloir droit proposé par chaque membre de l'équipe. La fuite vers l'extérieur est autorisée lorsqu'elle est déjà à l'intérieur d'un cercle ; les destinations dangereuses restent exclues. Une escouade exposée peut choisir un point de fuite intermédiaire exploré sans avoir besoin de frontière. Les escouades bloquées conservent l'automatisation et réessayent une fois par seconde. La sélection de trésors, la collecte active et le regroupement doivent utiliser les mêmes contrôles d'itinéraire tout en préservant la priorité d'évasion manuelle, de guérison et native. L'orientation native peut contourner les obstacles ; il s'agit d'un filtrage de points de cheminement plutôt que d'un éclaireur de remplacement.
+
+`tests/risk.test.cjs` couvre les limites de visibilité, la propriété, la compatibilité des attaques, les empreintes, les croisements d'itinéraires, l'évasion, l'attente, l'expiration, les limites d'état, la sérialisation et l'interruption du trésor. `tests/risk-probe.js` s'exécute sur `random/mainland` dans un profil isolé 0 A.D. 0.28.0. Il utilise deux cavaleries et une véritable tour de défense ennemie, vérifie la détection native, les destinations ou l'attente sûres des escouades, la mémoire des dommages, l'expiration et l'annulation manuelle partielle. N’expédiez jamais de sondes.
+
 <!-- documentation-tooling:start -->
 
 ## Conception de la documentation

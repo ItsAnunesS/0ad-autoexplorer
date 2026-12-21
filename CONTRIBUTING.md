@@ -118,3 +118,7 @@ Run `tests/recovery-probe.js` on `random/mainland` in an isolated 0 A.D. 0.28.0 
 ## Treasure collection verification
 
 Run `tests/treasure-probe.js` on `scenarios/treasure_islands` in an isolated 0 A.D. 0.28.0 profile. It uses two cavalry and two Scout Ships to collect a metal treasure, floating cargo, and a wreck, verifies native rewards, and checks resumed exploration. Unit tests must cover visibility before metadata, neutral or own ownership, native reachability, squad reservations, manual and healing priority, retries, and saved detours. Never install test probes into a production mod.
+
+## Risk assessment verification
+
+Run `tests/risk-probe.js` on `random/mainland` in an isolated 0 A.D. 0.28.0 profile. Verify an actual enemy tower is detected, two cavalry use safe known destinations or wait, damage creates expiring memory, and manual commands cancel only their recipients. Unit tests must cover hidden and fogged entity privacy, ownership, damaging attack compatibility, footprint clearance, route crossings, outward escape, bounded state, expiry, serialization, treasure interruption, and synchronized settings. Native pathfinding remains responsible for actual movement around obstacles. Never ship probes.

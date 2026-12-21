@@ -70,6 +70,16 @@ A kincses állapot és a korlátozott újrapróbálkozási határidők sima soro
 
 A `tests/treasures.test.cjs` kiterjed a kiválasztásra, a magánéletre, az elérhetőségre, a csapatkoordinációra, a foglalásokra, a megszakításokra, az újrapróbálkozásokra és a mentett állapotra. A `tests/treasure-probe.js` a `scenarios/treasure_islands`-n elszigetelt profilban fut, két lovasságot és két felderítőhajót ellenőrzi, fémet, lebegő rakományt és egy roncsot gyűjt össze, ellenőrzi a natív jutalmakat, és megerősíti a feltárás folytatását. Soha ne szállítson szondákat.
 
+## Megfigyelt veszély és útvonal felmérése
+
+A `mod/simulation/components/zz_local_scout_risk.js` a natív állapotváltozásokat a támadó entitások beolvasása nélkül csomagolja. Csak az aktív felfedezők rögzítik saját sebzési pozíciójukat. A sima játékos rekordok tartományspecifikus 32 méteres cellákat, szimulációs lejárati időt, 64 rekordos korlátot és determinisztikus kilakoltatást használnak. A beállítások érvényesített szinkronizált parancsok; a kockázati mezők nélküli régi beállítások megkapják a dokumentált alapértelmezett értékeket.
+
+A megosztott feltárási időzítő másodpercenként egyszer frissíti a látható fenyegetés-pillanatképeket. A natív térbeli lekérdezések 192 métert fednek le az aktív felfedezők körül; a tényleges láthatóságnak meg kell előznie minden ellenséges komponens olvasását. Az ellenség tulajdonjoga, állapota, támogatott károsító támadások, natív támadáskompatibilitás, hatótávolság és lábnyomok domainenként legfeljebb 64 kört határoznak meg. Ne kérdezzen le rejtett támadói pozíciókat, és ne kövessen elködösített ellenségeket. A kockázati pillanatképeknek és a memóriának túl kell élnie a sorozatosítást.
+
+A tiszta kör- és szakasztesztek minden osztagtag által javasolt egyenes folyosót igazolják. Kifelé menekülés megengedett, ha már egy körön belül van; a nem biztonságos úticélok továbbra is kizártak. Egy kitett osztag választhat egy feltárt köztes menekülési pontot anélkül, hogy határra lenne szüksége. A blokkolt osztagok megtartják az automatizálást, és másodpercenként egyszer próbálkoznak újra. A kincsek kiválasztásának, az aktív gyűjtésnek és az újracsoportosításnak ugyanazt az útvonal-ellenőrzést kell használnia, miközben megőrzi a kézi, gyógyító és natív kijátszási prioritást. A natív útkeresés az akadályok körül görbülhet; ez inkább útpont szűrés, mint csereútkereső.
+
+A `tests/risk.test.cjs` lefedi a láthatósági határokat, a tulajdonjogot, a támadásokkal való kompatibilitást, a lábnyomokat, az útvonalkeresztezéseket, a menekülést, a várakozást, a lejáratot, az állapotkorlátokat, a sorozatosítást és a kincsek megszakítását. A `tests/risk-probe.js` a `random/mainland`-n fut, elszigetelt 0 A.D. 0.28.0 profilban. Két lovasságot és egy tényleges ellenséges védelmi tornyot használ, ellenőrzi a natív észlelést, a biztonságos osztag célpontjait vagy a várakozást, a memória sérülését, a lejáratot és a részleges kézi törlést. Soha ne szállítson szondákat.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentációs tervezés

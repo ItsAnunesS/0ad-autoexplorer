@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Aktibatu berri diren taldeei aplikatzen zaie. Aldatu talde aktibo bat bere moduaren botoiarekin."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Saihestu hautatutako esploratzailea kaltetzeko gai diren etsai ikusgaiak, eraikin armatuak barne. Ezkutuko etsaien posizioak ez dira inoiz jarraitzen."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Orekatua"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Konfiguratu esplorazioa eta sendatzaileen erretiro automatikoa."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Arriskuaren memoriaren iraupena segundotan"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Esplorazio modu lehenetsia"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Lehenetsia: 120 segundo. Kalte berriek gogoratutako eremua freskatzen dute ezkutuko erasotzaileak aurkitu gabe."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Lehenetsia: ikusitako eraso-eremutik haratago 24 metro. Bide ezagunik ez badago, esplorazioa itxaron eta berriro saiatuko da."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Lehenetsia: % 30. Sendatzaile bateragarririk gabe, unitateak uneko aginduak mantentzen ditu."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Lehenetsia: esploratzaileak ikusitako kalte-kokapenetik 48 metrora."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Desgaitu altxor bilketa automatikoa"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Desgaitu arriskuen memoria"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Desgaitu aurkikuntzaren jakinarazpenak"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Desgaitu ikusgai dagoen etsaiaren arriskua saihestea"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Etsaiaren erasoaren barrutiaren segurtasun-marjina metrotan"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Birtaldekatzea"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Gogoratu esploratzaile aktiboak non hartzen dituzten kalteak eta saihestu aldi baterako eremu horiek. Desgaitzeak gogoratutako arriskua garbitzen du."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Arrisku-erradioa metrotan gogoratua"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Eman esploratzaile aktiboek aurkitutako baliabide-eremu ikusgai eta etsaien zentro zibikoen berri. Oharrak taldekatzen dira txataren zarata mugatzeko."
 
@@ -158,6 +198,10 @@ msgstr "Gelditu esplorazio automatikoa"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Sendatzaile bateragarri baten zain"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Ibilbide seguruago baten zain"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

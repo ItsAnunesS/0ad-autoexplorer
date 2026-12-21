@@ -53,3 +53,9 @@ Désactivez les notifications de découverte ou choisissez un autre mode par dé
 Activez la collecte automatique de trésors dans les options d'AutoExplorer et activez l'exploration. Seuls les véritables trésors indigènes sont admissibles ; une épave décorative ou un dépôt de ressources ordinaires ne peut pas être collecté de cette manière. La cible doit être actuellement visible, neutre ou possédée, dans le rayon de recherche, en dehors du territoire ennemi et accessible par la classe de mouvement native de cet explorateur. Un coffre au-dessus de l'eau a besoin d'un collecteur naval accessible ; la cavalerie ne peut pas traverser la mer.
 
 Une unité qui récupère de la santé ou évite le danger ne récupère pas. Une autre équipe peut déjà réserver la cible. Les chemins bloqués expirent et attendent soixante secondes avant de réessayer. Un joueur concurrent peut collecter le même trésor en premier ; La gestion native des récompenses évite les récompenses en double.
+
+## Les explorateurs attendent un itinéraire plus sûr
+
+Recherchez les ennemis armés visibles à proximité ou les dégâts récents de l'explorateur. L'escouade reste activée pendant l'attente et réessaye après qu'une menace se déplace, soit cachée ou qu'une zone mémorisée expire. Un coffre peut être atteignable mais rejeté car son parcours traverse un danger. Les commandes manuelles natives prennent toujours le contrôle immédiatement.
+
+Les options de l'AutoExplorer désactivent indépendamment la mémoire des dégâts et l'évitement visible des ennemis. La mémoire par défaut est de 120 secondes et 48 mètres ; les ennemis visibles bénéficient d'une marge de 24 mètres au-delà de la portée de l'arme ainsi que d'un dégagement d'empreinte de pas. Réduisez ces valeurs pour les passages étroits si vous le souhaitez. La désactivation de la mémoire efface ses enregistrements. La récupération vers un guérisseur reste prioritaire et n'est pas redirigée par ces garanties d'exploration.

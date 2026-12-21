@@ -71,3 +71,21 @@ Un membro idoneo ritira mentre il resto della squadra aspetta. Il tesoro e il co
 Sono idonei solo i tesori neutrali o personali attualmente visibili nel campo visivo dell'esploratore, a una distanza massima di 64 metri. Il territorio nemico è escluso. La raggiungibilità del movimento nativo mantiene la cavalleria a terra e le navi in ​​acque navigabili, inclusa la raccolta dal bordo di un grande relitto quando raggiungibile. La visibilità viene controllata prima dei metadati di destinazione. La descrizione comando AUTO mostra lo stato della raccolta.
 
 Dopo la raccolta, un bersaglio catturato o scomparso o una cancellazione, la squadra riprende l'esplorazione e si raggruppa se necessario. I comandi manuali, il recupero del guaritore e l'evasione nativa hanno la priorità. La disabilitazione della raccolta termina le deviazioni attive. Le ricerche vengono eseguite una volta al secondo di simulazione per squadra attiva utilizzando il timer di esplorazione esistente. Una deviazione bloccata viene abbandonata dopo dieci secondi senza progressi, o trenta secondi in totale; i bersagli falliti aspettano sessanta secondi prima di riprovare, con un massimo di 128 tentativi per squadra.
+
+## Memoria di pericoli e minacce visibili
+
+Aprire le opzioni di AutoExplorer per configurare le due protezioni indipendenti. Entrambi sono abilitati per impostazione predefinita. La memoria dei danni registra il punto in cui un esploratore attivo è stato ferito, anche se l'attaccante era nascosto; non individua mai l'aggressore. Le memorie della terra e dell'acqua sono separate. Nuovi danni rinfrescano l'area. La disabilitazione della memoria cancella i suoi record.
+
+| Impostazione | Predefinito | Valori consentiti |
+| --- | --- | --- |
+| Durata della memoria del danno | 120 secondi | Da 15 a 600 secondi |
+| Raggio dell'area danneggiata | 48 metri | da 16 a 128 metri |
+| Margine extra del raggio di attacco nemico | 24 metri | da 8 a 64 metri |
+
+La valutazione del rischio visibile prende in considerazione le unità nemiche e le strutture armate che possono danneggiare l'esploratore, inclusi singoli soldati, gruppi, torri e fortezze. Le abilità di sola cattura e di solo massacro non contano. Il raggio di evitamento include la portata dell'arma, le dimensioni delle unità e delle strutture e il margine configurato. Le minacce in movimento o appena nascoste vengono rivalutate ogni secondo della simulazione; le posizioni nemiche nascoste non vengono mai seguite.
+
+Gli esploratori rifiutano destinazioni e segmenti di waypoint diritti che attraversano cerchi di pericolo. Se già esposto, la squadra cerca prima una via d'uscita verso il terreno esplorato. Se non è disponibile alcun percorso sicuro noto, la descrizione comando AUTO segnala che è in attesa di un percorso più sicuro. L'esplorazione rimane abilitata e riprova una volta al secondo quando le minacce si spostano o i ricordi scadono. Le deviazioni del tesoro e il raggruppamento utilizzano gli stessi controlli di rischio.
+
+I comandi manuali e il recupero del guaritore mantengono la priorità e il loro comportamento di movimento nativo. Le tutele si applicano all'esplorazione, non agli ordini impartiti manualmente o al percorso di ritirata del guaritore. Modificare le soglie o disattivare una delle protezioni se un passaggio stretto rimane bloccato. La modifica della durata della memoria influisce sui nuovi record di danni; il raggio si applica anche ai record esistenti.
+
+I controlli del rischio utilizzano i nemici attualmente visibili entro 192 metri dagli esploratori attivi, fino a 64 aree di minaccia per dominio di movimento e al massimo 64 aree di danno ricordate per giocatore. Le posizioni dei danni vengono unite in celle di 32 metri. I controlli sono euristici conservativi per la selezione del waypoint. Il pathfinding nativo gestisce ancora il terreno e gli ostacoli e può piegare un percorso; questi controlli non garantiscono la sopravvivenza né prevedono rinforzi invisibili.

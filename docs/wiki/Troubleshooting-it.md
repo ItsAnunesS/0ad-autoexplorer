@@ -53,3 +53,9 @@ Disabilita gli avvisi di rilevamento o scegli una modalità predefinita diversa 
 Abilita la raccolta automatica del tesoro nelle opzioni di AutoExplorer e attiva l'esplorazione. Si qualificano solo i veri tesori nativi; un relitto decorativo o un deposito di risorse ordinarie non possono essere raccolti in questo modo. Il bersaglio deve essere attualmente visibile, neutrale o posseduto, all'interno del raggio di ricerca, fuori dal territorio nemico e raggiungibile dalla classe di movimento nativa di quell'esploratore. Una cassa sull'acqua ha bisogno di un raccoglitore navale raggiungibile; la cavalleria non può attraversare il mare.
 
 Un'unità che recupera salute o evita il pericolo non raccoglie. Un'altra squadra potrebbe già riservare il bersaglio. I percorsi in stallo scadono e attendono sessanta secondi prima di riprovare. Un giocatore concorrente può raccogliere per primo lo stesso tesoro; la gestione nativa delle ricompense previene la duplicazione delle ricompense.
+
+## Gli esploratori aspettano una rotta più sicura
+
+Controlla la presenza di nemici armati visibili nelle vicinanze o di danni recenti all'esploratore. La squadra rimane abilitata durante l'attesa e riprova dopo che una minaccia si sposta, viene nascosta o un'area ricordata scade. Un forziere può essere raggiungibile ma rifiutato perché il suo percorso attraversa un pericolo. I comandi manuali nativi prendono sempre il controllo immediatamente.
+
+Le opzioni di AutoExplorer disabilitano in modo indipendente la memoria dei danni e l'evitamento visibile dei nemici. La memoria predefinita è 120 secondi e 48 metri; i nemici visibili ottengono un margine di 24 metri oltre la portata dell'arma più spazio per l'impronta. Se lo si desidera, abbassare questi valori per passaggi stretti. La disabilitazione della memoria cancella i suoi record. Il recupero presso un guaritore mantiene la priorità e non viene reindirizzato da queste misure di salvaguardia dell'esplorazione.

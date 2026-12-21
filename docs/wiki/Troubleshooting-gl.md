@@ -53,3 +53,9 @@ Desactive os avisos de descubrimento ou escolle un modo predeterminado diferente
 Activa a recollida automática de tesouros nas opcións de AutoExplorer e activa a exploración. Só os tesouros autóctonos reais cualifican; non se pode recoller deste xeito un naufraxio decorativo ou un depósito de recursos ordinarios. O obxectivo debe ser visible actualmente, neutral ou propiedade, dentro do radio de busca, fóra do territorio inimigo e accesible pola clase de movemento nativa dese explorador. Un cofre sobre a auga necesita un colector naval accesible; a cabalería non pode cruzar o mar.
 
 Unha unidade que recupera a saúde ou evita o perigo non recolle. Outro equipo propio xa pode reservar o obxectivo. Os camiños atascados tempo de espera e espera sesenta segundos antes de tentalo de novo. Un xogador competidor pode recoller primeiro o mesmo tesouro; O manexo nativo de recompensas evita recompensas duplicadas.
+
+## Os exploradores están á espera dunha ruta máis segura
+
+Busca inimigos armados visibles nas proximidades ou danos recentes ao explorador. O escuadrón permanece activado mentres espera e reinténtao despois de que unha ameaza se mova, se oculte ou caduque unha área lembrada. Pódese acceder a un cofre pero rexeitado porque o seu percorrido atravesa perigo. Os comandos manuais nativos sempre toman o control inmediatamente.
+
+As opcións de AutoExplorer desactivan de forma independente a memoria de danos e a evitación visible dos inimigos. A memoria predeterminada é de 120 segundos e 48 metros; os inimigos visibles obteñen unha marxe de 24 metros máis aló do alcance das armas máis o espazo libre de pegada. Baixa estes valores para pasaxes estreitas se o desexa. Ao desactivar a memoria borra os seus rexistros. A recuperación para un curandeiro mantén a prioridade e non se desvía por estas garantías de exploración.

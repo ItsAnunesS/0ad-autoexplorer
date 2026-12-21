@@ -53,3 +53,9 @@ Desgaitu aurkikuntza-oharrak edo aukeratu beste modu lehenetsi bat AutoExplorer 
 Gaitu altxor bilketa automatikoa AutoExplorer aukeretan eta aktibatu esplorazioa. Benetako jatorrizko altxorrak bakarrik sailkatzen dira; apaingarrizko naufragioa edo baliabide arrunten gordailua ezin da horrela bildu. Helburuak une honetan ikusgai egon behar du, neutrala edo jabetzakoa, bilaketa-erradioaren barruan, etsaien lurraldetik kanpo eta esploratzaile horren jatorrizko mugimendu-klasearen eskura egon behar du. Ur gaineko kutxa batek itsas-biltzaile irisgarri bat behar du; zalditeria ezin da itsasoa zeharkatu.
 
 Osasuna berreskuratzen edo arriskua saihesten duen unitate batek ez du biltzen. Beste talde batek dagoeneko erreserbatu dezake helburua. Gelditu diren bideek denbora iraungi eta hirurogei segundo itxaron berriro saiatu aurretik. Lehiatzen ari den jokalari batek altxor bera bil dezake lehenik; Sarien jatorrizko kudeaketak sari bikoiztuak saihesten ditu.
+
+## Esploratzaileak ibilbide seguruago baten zain daude
+
+Begiratu gertuko etsai armatuak ikusgai dauden edo azken esploratzaileen kalteak. Taldea gaituta egongo da zain dagoen bitartean eta berriro saiatzen da mehatxu bat mugitzen denean, ezkutatu egin denean edo gogoratutako eremu bat iraungi ondoren. Kutxa bat eskura daiteke baina baztertu egin daiteke bere ibilbideak arriskua zeharkatzen duelako. Eskuzko komando natiboek beti hartzen dute kontrola berehala.
+
+AutoExplorer aukerak modu independentean desgaitzen ditu kalteen memoria eta etsaien saihestea ikusgai. Memoria lehenetsia 120 segundo eta 48 metrokoa da; ikusgai dauden etsaiek 24 metroko marjina lortzen dute arma-eremutik haratago, baita aztarnaren sakea ere. Jaitsi balio hauek pasabide estuetarako, nahi izanez gero. Memoria desgaitzeak bere erregistroak garbitzen ditu. Sendatzaile batengana berreskuratzeak lehentasuna izaten du eta esplorazio-berme hauek ez dute desbideratzen.

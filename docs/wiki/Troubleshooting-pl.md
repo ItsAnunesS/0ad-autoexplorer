@@ -53,3 +53,9 @@ Wyłącz powiadomienia o wykryciu lub wybierz inny tryb domyślny w opcjach Auto
 Włącz automatyczne zbieranie skarbów w opcjach AutoExplorera i aktywuj eksplorację. Kwalifikują się tylko rzeczywiste skarby tubylców; w ten sposób nie można zebrać dekoracyjnego wraku statku ani zwykłego złoża zasobów. Cel musi być aktualnie widoczny, neutralny lub posiadany, w promieniu poszukiwań, poza terytorium wroga i osiągalny dla rodzimej klasy ruchu tego odkrywcy. Skrzynia za wodą wymaga dostępnego kolektora morskiego; kawaleria nie może przepłynąć morza.
 
 Jednostka odzyskująca zdrowie lub unikająca niebezpieczeństwa nie zbiera. Inny własny oddział może już zarezerwować cel. Upłynął limit czasu zablokowanych ścieżek i należy odczekać sześćdziesiąt sekund przed ponowną próbą. Rywalizujący gracz może jako pierwszy zebrać ten sam skarb; natywna obsługa nagród zapobiega duplikowaniu nagród.
+
+## Odkrywcy czekają na bezpieczniejszą trasę
+
+Sprawdź, czy w pobliżu nie ma widocznych uzbrojonych wrogów lub niedawne obrażenia odkrywców. Oddział pozostaje włączony podczas oczekiwania i próbuje ponownie, gdy zagrożenie się przesunie, ukryje się lub wygaśnie zapamiętany obszar. Można dotrzeć do skrzyni, ale można ją odrzucić, ponieważ jej trasa przekracza niebezpieczeństwo. Natywne polecenia ręczne zawsze natychmiast przejmują kontrolę.
+
+Opcje AutoExplorera niezależnie wyłączają pamięć obrażeń i widoczne unikanie wroga. Pamięć domyślnie wynosi 120 sekund i 48 metrów; widoczni wrogowie mają 24-metrowy margines poza zasięgiem broni plus prześwit. W razie potrzeby obniż te wartości dla wąskich przejść. Wyłączenie pamięci kasuje jej zapisy. Powrót do uzdrowiciela ma priorytet i nie jest przekierowywany przez te zabezpieczenia eksploracji.

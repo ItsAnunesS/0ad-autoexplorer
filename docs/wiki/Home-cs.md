@@ -41,6 +41,8 @@ Pozemní čety používají herní formaci s uzavřeným sloupcem. Námořní je
 
 Aktivním průzkumníkům je povoleno automatické sbírání pokladů. Člen jednotky sbírá poblíž viditelné truhly, náklad a poklady z vraků lodí, na které se mohou domorodci dostat, a poté se znovu připojí k průzkumu. Zakázat shromažďování v možnostech AutoExplorer. Dekorativní vraky a běžná ložiska surovin nejsou poklady.
 
+Paměť poškození a viditelné hodnocení nepřátelského rizika pomáhají průzkumníkům vyhnout se nebezpečným oblastem a objížďkám pokladů. Oba jsou konfigurovatelné v možnostech AutoExplorer. Pokud neexistuje žádný bezpečný známý cíl, tým místo ukončení průzkumu čeká a zkusí to znovu.
+
 ## Jazyky dokumentace
 
 Angličtina je výchozí a kanonická dokumentace. Volič jazyka poskytuje stejných sedm témat dokumentace v americké angličtině a všech 27 překladových lokalit podporovaných modem, včetně britské angličtiny. Edice Wiki používají seznam lokalit v `docs/wiki-locales.json`, porovnaný se skutečnými katalogy modů. Stránky se automaticky nepřepínají podle vašeho GitHubu nebo jazyka hry.

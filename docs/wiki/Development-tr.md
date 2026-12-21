@@ -70,6 +70,16 @@ Hazine durumu ve sınırlı yeniden deneme son tarihleri, düz serileştirilebil
 
 `tests/treasures.test.cjs`; seçim, gizlilik, erişilebilirlik, ekip koordinasyonu, rezervasyonlar, kesinti, yeniden denemeler ve kayıtlı durumu kapsar. `tests/treasure-probe.js`, izole bir profilde `scenarios/treasure_islands` üzerinde çalışır, iki süvariyi ve iki Keşif Gemisini kontrol eder, metal, yüzen kargo ve bir enkaz toplar, yerel ödülleri doğrular ve keşiflerin sürdürüldüğünü onaylar. Probları asla göndermeyin.
 
+## Gözlemlenen tehlike ve rota değerlendirmesi
+
+`mod/simulation/components/zz_local_scout_risk.js`, saldırgan varlıkları okumadan yerel sistem durumu değişikliklerini sarar. Yalnızca aktif olarak sahip olunan kaşifler kendi hasar konumlarını kaydeder. Düz oynatıcı kayıtları, alana özgü 32 metrelik hücreleri, simülasyonun sona erme sürelerini, 64 kayıt limitini ve deterministik tahliyeyi kullanır. Ayarlar doğrulanmış senkronize komutlardır; risk alanları olmayan eski ayarlar belgelenen varsayılanları alır.
+
+Paylaşılan keşif zamanlayıcısı, görünür tehdit anlık görüntülerini saniyede bir yeniler. Yerel mekansal sorgular aktif kaşiflerin etrafındaki 192 metrelik alanı kapsar; gerçek görünürlük, tüm düşman bileşeni okumalarından önce gelmelidir. Düşman sahipliği, sağlık, desteklenen hasar verici saldırılar, yerel saldırı uyumluluğu, menzil ve ayak izleri, alan başına en fazla 64 daire tanımlar. Gizli saldırgan konumlarını sorgulamayın veya sisli düşmanları takip etmeyin. Risk anlık görüntüleri ve belleğin serileştirmeden sağ çıkması gerekir.
+
+Saf daire ve segment testleri, her ekip üyesinin önerdiği düz koridoru doğrular. Zaten bir dairenin içindeyken dışarıya doğru kaçışa izin verilir; güvenli olmayan yerler hariç tutulmuştur. Açığa çıkan bir ekip, sınır gerektirmeden keşfedilmiş bir ara kaçış noktası seçebilir. Engellenen ekipler otomasyonu korur ve saniyede bir kez yeniden dener. Hazine seçimi, aktif toplama ve yeniden gruplama, manuel, iyileştirme ve doğal kaçınma önceliğini korurken aynı rota kontrollerini kullanmalıdır. Yerel yol bulma, engellerin etrafından kıvrılabilir; bu, yedek yol bulucudan ziyade ara nokta filtrelemesidir.
+
+`tests/risk.test.cjs` görünürlük sınırlarını, mülkiyeti, saldırı uyumluluğunu, ayak izlerini, rota geçişlerini, kaçışı, beklemeyi, sona ermeyi, durum sınırlarını, serileştirmeyi ve hazine kesintisini kapsar. `tests/risk-probe.js`, yalıtılmış bir MS 0 0.28.0 profilinde `random/mainland` üzerinde çalışır. İki süvari ve gerçek bir düşman savunma kulesi kullanır, yerel tespit, güvenli ekip hedefleri veya bekleme, hasar hafızası, süre sonu ve kısmi manuel iptali kontrol eder. Probları asla göndermeyin.
+
 <!-- documentation-tooling:start -->
 
 ## Dokümantasyon tasarımı

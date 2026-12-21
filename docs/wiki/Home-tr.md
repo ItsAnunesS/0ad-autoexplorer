@@ -41,6 +41,8 @@ Kara ekipleri oyunun kapalı sütun dizilişini kullanır. Donanma ekipleri, yer
 
 Aktif kaşifler için otomatik hazine toplama etkinleştirildi. Bir ekip üyesi yakındaki görünür sandıkları, kargoları ve yerli hareketin ulaşabileceği gemi enkazı hazinelerini toplar ve ardından keşfe yeniden katılır. AutoExplorer seçeneklerinde toplamayı devre dışı bırakın. Dekoratif enkazlar ve sıradan kaynak yatakları hazine değildir.
 
+Hasar hafızası ve görünür düşman risk değerlendirmesi, kaşiflerin tehlikeli alanlardan ve hazine yollarından kaçınmasına yardımcı olur. Her ikisi de AutoExplorer seçeneklerinde yapılandırılabilir. Bilinen güvenli bir varış noktası yoksa ekip, keşfi bitirmek yerine bekler ve yeniden dener.
+
 ## Belgeleme dilleri
 
 İngilizce, varsayılan ve kanonik belgelerdir. Dil seçici, aynı yedi belge konusunu ABD İngilizcesinde ve İngiliz İngilizcesi de dahil olmak üzere mod tarafından desteklenen 27 çeviri yerel ayarının tümünde sağlar. Wiki sürümleri, gerçek mod kataloglarıyla karşılaştırılarak kontrol edilen `docs/wiki-locales.json`'deki yerel ayar listesini kullanır. Sayfalar GitHub'unuza veya oyun dilinize göre otomatik olarak değişmez.

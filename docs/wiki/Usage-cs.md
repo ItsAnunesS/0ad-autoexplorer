@@ -71,3 +71,21 @@ Jeden způsobilý člen sbírá, zatímco zbytek týmu čeká. Nejblíže dosaž
 Kvalifikují se pouze neutrální nebo vlastní poklady, které jsou aktuálně viditelné v průzkumníkově vidění, maximálně 64 metrů daleko. Nepřátelské území je vyloučeno. Přirozená dosažitelnost pohybu udržuje kavalérii na souši a lodě na splavné vodě, včetně sběru z okraje velkého vraku, když je dosažitelný. Viditelnost se kontroluje před cílovými metadaty. Nápověda AUTO zobrazuje stav sbírky.
 
 Po shromáždění, zabraném nebo zmizelém cíli nebo zrušení jednotka pokračuje ve vyhledávání a v případě potřeby se přeskupí. Prioritu mají manuální příkazy, zotavení léčitele a nativní únik. Zakázání sběru ukončí aktivní objížďky. Vyhledávání probíhá jednou za sekundu simulace na aktivní tým pomocí stávajícího časovače průzkumu. Zablokovaná objížďka je opuštěna po deseti sekundách bez postupu nebo po třiceti sekundách celkově; neúspěšné cíle čekají šedesát sekund, než se pokusí znovu, s maximálně 128 pokusy na četu.
+
+## Nebezpečná paměť a viditelné hrozby
+
+Otevřete možnosti AutoExplorer pro konfiguraci dvou nezávislých zabezpečení. Obojí je ve výchozím nastavení povoleno. Paměť poškození zaznamenává, kde byl zraněn aktivní průzkumník, i když byl útočník skrytý; nikdy toho útočníka nenajde. Paměť země a vody jsou oddělené. Nové poškození oblast osvěží. Zakázání paměti vymaže její záznamy.
+
+| Nastavení | Výchozí | Povolené hodnoty |
+| --- | --- | --- |
+| Doba trvání paměti poškození | 120 sekund | 15 až 600 sekund |
+| Poloměr oblasti poškození | 48 metrů | 16 až 128 metrů |
+| Extra rozsah nepřátelského útoku | 24 metrů | 8 až 64 metrů |
+
+Hodnocení viditelného rizika bere v úvahu nepřátelské jednotky a ozbrojené struktury, které mohou poškodit tohoto průzkumníka, včetně jednotlivých vojáků, skupin, věží a pevností. Schopnosti pouze zajmout a zabít se nepočítají. Poloměr vyhýbání zahrnuje dostřel zbraně, velikost jednotek a struktury a nakonfigurovaný okraj. Pohybující se nebo nově skryté hrozby jsou přehodnocovány každou sekundu simulace; skryté nepřátelské pozice nejsou nikdy sledovány.
+
+Průzkumníci odmítají cíle a přímé úseky navigačních bodů, které překračují nebezpečné kruhy. Pokud je již odkryt, tým nejprve hledá vnější cestu do prozkoumaného terénu. Pokud není k dispozici žádná bezpečná známá trasa, nápověda AUTO ohlásí, že čeká na bezpečnější trasu. Průzkum zůstává zapnutý a opakuje se jednou za sekundu, když se hrozby přesunou nebo vyprší platnost vzpomínek. Objížďky pokladů a přeskupování využívají stejné kontroly rizika.
+
+Manuální příkazy a zotavení léčitele si zachovávají prioritu a své přirozené pohybové chování. Ochrany se vztahují na průzkum, nikoli na příkazy, které dáváte ručně, nebo na cestu k ústupu léčitelů. Změňte prahové hodnoty nebo deaktivujte kteroukoli ochranu, pokud úzký průchod zůstane zablokován. Změna doby trvání paměti ovlivní nové záznamy o poškození; poloměr platí i pro existující záznamy.
+
+Kontroly rizika využívají aktuálně viditelné nepřátele do 192 metrů od aktivních průzkumníků, až 64 oblastí ohrožení na doménu pohybu a maximálně 64 zapamatovaných oblastí poškození na hráče. Místa poškození jsou sloučena do 32metrových cel. Kontroly jsou konzervativní heuristiky pro výběr navigačních bodů. Nativní hledání cest stále zvládá terén a překážky a může ohýbat trasu; tyto kontroly nezaručují přežití ani nepředpovídají neviditelné posily.

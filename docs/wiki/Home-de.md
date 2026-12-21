@@ -41,6 +41,8 @@ Landtrupps verwenden die geschlossene Kolonnenformation des Spiels. Marinetrupps
 
 Für aktive Entdecker ist die automatische Schatzsammlung aktiviert. Ein Truppmitglied sammelt in der Nähe sichtbare Truhen, Fracht und Schiffswrackschätze, die die einheimische Bewegung erreichen kann, und begibt sich dann wieder auf die Erkundung. Deaktivieren Sie die Sammlung in den AutoExplorer-Optionen. Dekorative Wracks und gewöhnliche Rohstoffvorkommen sind keine Schätze.
 
+Schadensspeicher und sichtbare Risikobewertung des Feindes helfen Entdeckern, gefährliche Gebiete und Schatzumwege zu vermeiden. Beide sind in den AutoExplorer-Optionen konfigurierbar. Wenn kein sicheres bekanntes Ziel vorhanden ist, wartet die Truppe und versucht es erneut, anstatt die Erkundung zu beenden.
+
 ## Dokumentationssprachen
 
 Englisch ist die Standard- und kanonische Dokumentation. Die Sprachauswahl bietet dieselben sieben Dokumentationsthemen in US-Englisch und alle 27 von der Mod unterstützten Übersetzungsgebietsschemas, einschließlich britischem Englisch. Wiki-Editionen verwenden die Gebietsschemaliste in `docs/wiki-locales.json`, die mit den tatsächlichen Mod-Katalogen verglichen wird. Die Seiten wechseln nicht automatisch basierend auf Ihrem GitHub oder Ihrer Spielsprache.

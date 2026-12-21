@@ -41,6 +41,8 @@ Land squads use the game's closed-column formation. Naval squads share destinati
 
 Automatic treasure collection is enabled for active explorers. A squad member collects nearby visible chests, cargo, and shipwreck treasures that native movement can reach, then rejoins exploration. Disable collection in AutoExplorer options. Decorative wrecks and ordinary resource deposits are not treasures.
 
+Damage memory and visible enemy risk assessment help explorers avoid dangerous areas and treasure detours. Both are configurable in AutoExplorer options. If no safe known destination exists, the squad waits and retries instead of ending exploration.
+
 ## Documentation languages
 
 English is the default and canonical documentation. The language selector provides the same seven documentation topics in US English and all 27 translation locales supported by the mod, including British English. Wiki editions use the locale list in `docs/wiki-locales.json`, checked against the actual mod catalogs. Pages do not automatically switch based on your GitHub or game language.

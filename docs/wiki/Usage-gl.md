@@ -71,3 +71,21 @@ Un membro elixible recolle mentres o resto do equipo espera. O tesouro e o colec
 Só os tesouros neutros ou propios visibles actualmente dentro da visión dun explorador, como máximo a 64 metros de distancia, cualifican. Exclúese o territorio inimigo. A accesibilidade do movemento nativo mantén a cabalería en terra e os barcos en augas navegables, incluíndo a recollida do bordo dun gran pecio cando se pode alcanzar. A visibilidade compróbase antes dos metadatos de destino. A información sobre ferramentas AUTO mostra o estado da colección.
 
 Despois da recollida, un obxectivo tomado ou desaparecido ou a cancelación, o escuadrón retoma a exploración e reagrupa-se se é necesario. Os comandos manuais, a recuperación do curador e a evasión nativa teñen prioridade. A desactivación da recollida pon fin aos desvíos activos. As buscas realízanse unha vez por segundo de simulación por escuadrón activo utilizando o temporizador de exploración existente. Un desvío atascado abórdase despois de dez segundos sen avance, ou trinta segundos en total; os obxectivos errados esperan sesenta segundos antes de reintento, con como máximo 128 entradas de reintento por escuadrón.
+
+## Memoria de perigo e ameazas visibles
+
+Abre as opcións de AutoExplorer para configurar as dúas salvagardas independentes. Ambos están activados por defecto. A memoria de danos rexistra onde un explorador activo resultou ferido, aínda que o atacante estivese oculto; nunca localiza ese atacante. Os recordos da terra e da auga están separados. Novos danos refresca a zona. Ao desactivar a memoria borra os seus rexistros.
+
+| Configuración | Predeterminado | Valores permitidos |
+| --- | --- | --- |
+| Duración da memoria de danos | 120 segundos | 15 a 600 segundos |
+| Raio da área de danos | 48 metros | 16 a 128 metros |
+| Marxe de alcance de ataque extra do inimigo | 24 metros | 8 a 64 metros |
+
+A avaliación do risco visible considera as unidades inimigas e as estruturas armadas que poden danar a ese explorador, incluídos soldados individuais, grupos, torres e fortalezas. As habilidades de só captura e de matanza non contan. O raio de evitación inclúe o alcance das armas, os tamaños das unidades e estruturas e a marxe configurada. As ameazas en movemento ou recentemente ocultas revalorízanse cada segundo de simulación; As posicións inimigas ocultas nunca son seguidas.
+
+Os exploradores rexeitan destinos e segmentos de waypoint rectos que atravesan círculos perigosos. Se xa está exposto, o equipo busca primeiro unha ruta cara ao terreo explorado. Se non hai ningunha ruta segura dispoñible dispoñible, a información sobre ferramentas AUTO indica que está á espera dunha ruta máis segura. A exploración permanece activada e téntao de novo unha vez por segundo mentres se moven as ameazas ou caducan os recordos. Os desvíos do tesouro e o reagrupamento utilizan as mesmas comprobacións de risco.
+
+Os comandos manuais e a recuperación do cura conservan a prioridade e o seu comportamento de movemento nativo. As garantías aplícanse á exploración, non ás ordes que dás manualmente nin á ruta de retirada do curador. Cambia os limiares ou desactiva calquera salvagarda se un paso estreito permanece bloqueado. Cambiar a duración da memoria afecta aos novos rexistros de danos; o raio tamén se aplica aos rexistros existentes.
+
+As comprobacións de risco usan inimigos visibles actualmente a menos de 192 metros dos exploradores activos, ata 64 áreas de ameaza por dominio de movemento e, como máximo, 64 áreas de dano recordadas por xogador. As localizacións de danos únense en celas de 32 metros. As comprobacións son heurísticas conservadoras para a selección de waypoints. O buscador nativo aínda manexa o terreo e os obstáculos e pode dobrar unha ruta; estas comprobacións non garanten a supervivencia nin prevén reforzos invisibles.

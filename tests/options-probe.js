@@ -22,6 +22,16 @@ init = function(...args)
 	treasures.onPress();
 	if (Engine.ConfigDB_GetValue("user", "autoexplorer.disableTreasures") !== "true")
 		throw new Error("OPTIONS_PROBE: treasure preference change failed");
+	for (const [index, value] of [[7, "120"], [8, "48"], [10, "24"]])
+		if (Engine.GetGUIObjectByName("option_control_number[" + index + "]").caption !== value)
+			throw new Error("OPTIONS_PROBE: risk defaults unavailable");
+	const memory = Engine.GetGUIObjectByName("option_control_boolean[6]");
+	if (memory.hidden || memory.checked || Engine.GetGUIObjectByName("option_control_boolean[9]").checked)
+		throw new Error("OPTIONS_PROBE: independent risk toggles unavailable");
+	memory.checked = true;
+	memory.onPress();
+	if (Engine.ConfigDB_GetValue("user", "autoexplorer.disableDangerMemory") !== "true")
+		throw new Error("OPTIONS_PROBE: memory preference change failed");
 	warn("AUTOEXPLORER_OPTIONS_OK");
 	Engine.Exit();
 };

@@ -82,6 +82,8 @@ Los escuadrones terrestres utilizan la formación de columnas cerradas del juego
 
 La recolección automática de tesoros está habilitada para exploradores activos. Un miembro del escuadrón recolecta cofres, cargamentos y tesoros de naufragios visibles cercanos a los que el movimiento nativo puede llegar y luego se reincorpora a la exploración. Deshabilite la recopilación en las opciones de AutoExplorer. Los restos decorativos y los depósitos de recursos ordinarios no son tesoros.
 
+La memoria de daños y la evaluación visible del riesgo del enemigo ayudan a los exploradores a evitar áreas peligrosas y desvíos del tesoro. Ambos son configurables en las opciones de AutoExplorer. Si no existe un destino seguro conocido, el escuadrón espera y vuelve a intentarlo en lugar de finalizar la exploración.
+
 ## Documentación
 
 | Documentación | Propósito |

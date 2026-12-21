@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "새로 활성화된 분대에 적용됩니다. 모드 버튼으로 활성 분대를 변경하세요."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "무장 건물을 포함하여 선택한 탐험가에게 피해를 줄 수 있는 눈에 보이는 적을 피하세요. 숨겨진 적 위치는 추적되지 않습니다."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "균형 잡힌"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "탐색 및 자동 치료사 퇴각을 구성합니다."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "위험 메모리 기간(초)"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "기본 탐색 모드"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "기본값: 120초. 새로운 피해는 숨겨진 공격자를 찾지 않고도 기억된 영역을 새로 고칩니다."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "기본값: 관찰된 공격 범위를 넘어 24미터. 안전한 알려진 경로가 존재하지 않으면 탐색이 기다렸다가 재시도됩니다."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "기본값: 30%. 호환되는 힐러가 없으면 유닛은 현재 명령을 유지합니다."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "기본값: 탐험가가 관찰한 피해 위치 주변 48미터."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "자동 보물 수집 비활성화"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "위험 메모리 비활성화"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "검색 알림 비활성화"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "눈에 보이는 적 위험 회피 비활성화"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "적의 공격 범위 안전 여유(미터)"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "재편성"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "활동적인 탐험가가 피해를 입는 곳을 기억하고 일시적으로 해당 지역을 피하세요. 비활성화하면 기억된 위험이 지워집니다."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "기억된 위험 반경(미터)"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "활동적인 탐험가가 발견한 눈에 보이는 자원 지역과 적 시민 센터를 보고합니다. 채팅 소음을 제한하기 위해 알림이 그룹화됩니다."
 
@@ -158,6 +198,10 @@ msgstr "자동 탐험 중지"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "호환되는 힐러를 기다리고 있습니다"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "더 안전한 길을 기다리며"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

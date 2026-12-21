@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Ισχύει για ομάδες που ενεργοποιήθηκαν πρόσφατα. Αλλάξτε μια ενεργή ομάδα με το κουμπί λειτουργίας της."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Αποφύγετε τους ορατούς εχθρούς που μπορούν να βλάψουν τον επιλεγμένο εξερευνητή, συμπεριλαμβανομένων των οπλισμένων κτιρίων. Οι κρυμμένες θέσεις του εχθρού δεν παρακολουθούνται ποτέ."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Ισορροπημένο"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Διαμορφώστε την εξερεύνηση και την αυτόματη υποχώρηση του θεραπευτή."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Διάρκεια μνήμης κινδύνου σε δευτερόλεπτα"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Προεπιλεγμένη λειτουργία εξερεύνησης"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Προεπιλογή: 120 δευτερόλεπτα. Νέα ζημιά ανανεώνει την απομνημονευμένη περιοχή χωρίς να εντοπίσει κρυφούς επιτιθέμενους."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Προεπιλογή: 24 μέτρα πέρα ​​από το παρατηρούμενο εύρος επίθεσης. Εάν δεν υπάρχει ασφαλής γνωστή διαδρομή, η εξερεύνηση περιμένει και προσπαθεί ξανά."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Προεπιλογή: 30%. Χωρίς συμβατό θεραπευτή, η μονάδα τηρεί τις τρέχουσες παραγγελίες της."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Προεπιλογή: 48 μέτρα γύρω από την παρατηρούμενη θέση ζημιάς του εξερευνητή."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Απενεργοποιήστε την αυτόματη συλλογή θησαυρού"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Απενεργοποιήστε τη μνήμη κινδύνου"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Απενεργοποιήστε τις ειδοποιήσεις εύρεσης"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Απενεργοποιήστε την αποφυγή ορατού κινδύνου εχθρού"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Περιθώριο ασφαλείας εμβέλειας εχθρικής επίθεσης σε μέτρα"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Ανασύνταξη"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Θυμηθείτε πού προκαλούν ζημιές οι ενεργοί εξερευνητές και αποφύγετε προσωρινά αυτές τις περιοχές. Η απενεργοποίηση εκκαθαρίζει τον απομνημονευμένο κίνδυνο."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Θυμήθηκε την ακτίνα κινδύνου σε μέτρα"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Αναφέρετε ορατές περιοχές πόρων και εχθρικά αστικά κέντρα που ανακαλύφθηκαν από ενεργούς εξερευνητές. Οι ειδοποιήσεις ομαδοποιούνται για τον περιορισμό του θορύβου συνομιλίας."
 
@@ -158,6 +198,10 @@ msgstr "Διακοπή αυτόματης εξερεύνησης"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Αναμονή για έναν συμβατό θεραπευτή"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Αναμονή για ασφαλέστερη διαδρομή"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

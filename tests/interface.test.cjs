@@ -16,7 +16,7 @@ test('native options keep existing categories, add controls with defaults and re
 	const original = world.translateObjectKeys;
 	vm.createContext(world); vm.runInContext(source('options/zz_local_autoexplorer_options.js'), world);
 	world.init();
-	assert.equal(world.g_Options[0].label, 'General'); assert.equal(world.g_Options[1].options.length, 6);
+	assert.equal(world.g_Options[0].label, 'General'); assert.equal(world.g_Options[1].options.length, 11);
 	assert.equal(defaults['autoexplorer.trigger'], '30');
 	assert.equal(defaults['autoexplorer.resume'], '85');
 	assert.equal(defaults['autoexplorer.mode'], 'balanced');
@@ -64,4 +64,14 @@ test('discovery notices remain local and interpolate named coordinate arguments'
 	assert.equal(w.messages[0].text, 'Explorers found fish near (100, 42).');
 	notify({ kind: '__proto__', x: 0, z: 0 }, 1);
 	assert.equal(w.messages.length, 1);
+});
+
+test('risk preferences validate numeric bounds, support independent toggles and show waiting status', () => {
+	const w = session(); w.config['autoexplorer.disableDangerMemory'] = 'true';
+	w.config['autoexplorer.riskMargin'] = '999'; w.config['autoexplorer.dangerSeconds'] = '60';
+	w.config['autoexplorer.dangerRadius'] = '32'; w.update();
+	assert.equal(w.commands[0].settings.dangerMemory, false); assert.equal(w.commands[0].settings.riskAvoidance, true);
+	assert.equal(w.commands[0].settings.riskMargin, 24); assert.equal(w.commands[0].settings.dangerSeconds, 60);
+	assert.equal(w.commands[0].settings.dangerRadius, 32);
+	assert.equal(w.world.localExplorerStatus('risk-blocked'), 'Waiting for a safer route');
 });

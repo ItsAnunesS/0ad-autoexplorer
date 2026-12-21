@@ -41,6 +41,8 @@ Pozemné čaty používajú hernú zostavu s uzavretými stĺpcami. Námorné č
 
 Pre aktívnych prieskumníkov je povolené automatické zbieranie pokladov. Člen jednotky zbiera neďaleko viditeľné truhlice, náklad a poklady vrakov lodí, ku ktorým sa môžu dostať domorodci, a potom sa znova pripojí k prieskumu. Zakázať zhromažďovanie v možnostiach AutoExplorer. Ozdobné vraky a obyčajné ložiská surovín nie sú poklady.
 
+Pamäť poškodenia a viditeľné hodnotenie rizika nepriateľa pomáhajú prieskumníkom vyhnúť sa nebezpečným oblastiam a obchádzkam pokladov. Obe sú konfigurovateľné v možnostiach AutoExplorer. Ak neexistuje žiadny bezpečný známy cieľ, jednotka počká a zopakuje pokus namiesto ukončenia prieskumu.
+
 ## Jazyky dokumentácie
 
 Angličtina je predvolená a kanonická dokumentácia. Selektor jazyka poskytuje rovnakých sedem tém dokumentácie v americkej angličtine a všetkých 27 prekladových jazykov podporovaných modom, vrátane britskej angličtiny. Edície Wiki používajú zoznam miestnych nastavení v `docs/wiki-locales.json`, porovnaný so skutočnými katalógmi modov. Stránky sa neprepínajú automaticky na základe vášho GitHubu alebo jazyka hry.

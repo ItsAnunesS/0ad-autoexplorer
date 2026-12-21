@@ -71,3 +71,21 @@ Satu anggota yang memenuhi syarat mengumpulkan sementara anggota regu lainnya me
 Hanya harta karun netral atau milik sendiri yang saat ini terlihat dalam penglihatan penjelajah, paling jauh 64 meter, yang memenuhi syarat. Wilayah musuh tidak termasuk. Keterjangkauan pergerakan asli membuat kavaleri tetap berada di darat dan kapal tetap berada di perairan yang dapat dilayari, termasuk mengumpulkan dari tepi bangkai kapal besar jika dapat dijangkau. Visibilitas diperiksa sebelum metadata target. Tooltip AUTO menunjukkan status pengumpulan.
 
 Setelah pengumpulan, target diambil atau dihilangkan, atau pembatalan, regu melanjutkan pengintaian dan berkumpul kembali jika diperlukan. Perintah manual, pemulihan penyembuh, dan penghindaran asli menjadi prioritas. Menonaktifkan pengumpulan mengakhiri jalan memutar aktif. Pencarian dijalankan satu kali per detik simulasi per regu aktif menggunakan pengatur waktu eksplorasi yang ada. Jalan memutar yang terhenti akan ditinggalkan setelah sepuluh detik tanpa kemajuan, atau tiga puluh detik secara keseluruhan; target yang gagal menunggu enam puluh detik sebelum mencoba lagi, dengan paling banyak 128 entri percobaan ulang per regu.
+
+## Memori bahaya dan ancaman yang terlihat
+
+Buka opsi AutoExplorer untuk mengonfigurasi dua perlindungan independen. Keduanya diaktifkan secara default. Catatan memori kerusakan di mana penjelajah aktif terluka, meskipun penyerang bersembunyi; itu tidak pernah menemukan penyerang itu. Kenangan darat dan air terpisah. Kerusakan baru menyegarkan area tersebut. Menonaktifkan memori akan menghapus catatannya.
+
+| Pengaturan | Bawaan | Nilai yang diperbolehkan |
+| --- | --- | --- |
+| Durasi memori kerusakan | 120 detik | 15 hingga 600 detik |
+| Radius area kerusakan | 48 meter | 16 hingga 128 meter |
+| Margin jangkauan serangan musuh ekstra | 24 meter | 8 hingga 64 meter |
+
+Penilaian risiko yang terlihat mempertimbangkan unit musuh dan struktur bersenjata yang dapat merusak penjelajah tersebut, termasuk prajurit individu, kelompok, menara, dan benteng. Kemampuan hanya menangkap dan menyembelih tidak dihitung. Radius penghindaran mencakup jangkauan senjata, ukuran unit dan struktur, serta margin yang dikonfigurasi. Ancaman yang berpindah atau yang baru disembunyikan dinilai ulang setiap detik simulasi; posisi musuh yang tersembunyi tidak pernah diikuti.
+
+Penjelajah menolak tujuan dan segmen titik jalan lurus yang melintasi lingkaran bahaya. Jika sudah terekspos, regu terlebih dahulu mencari rute luar menuju medan yang dijelajahi. Jika tidak ada rute aman yang diketahui tersedia, tooltip AUTO melaporkan bahwa rute tersebut sedang menunggu rute yang lebih aman. Eksplorasi tetap aktif dan mencoba lagi satu kali per detik saat ancaman berpindah atau memori habis masa berlakunya. Jalan memutar harta karun dan pengelompokan kembali menggunakan pemeriksaan risiko yang sama.
+
+Perintah manual dan pemulihan penyembuh tetap mempertahankan prioritas dan perilaku gerakan aslinya. Perlindungan ini berlaku pada eksplorasi, bukan pada perintah yang Anda berikan secara manual atau pada rute retret penyembuh. Ubah ambang batas atau nonaktifkan salah satu pengamanan jika jalur sempit tetap diblokir. Mengubah durasi memori mempengaruhi catatan kerusakan baru; radius juga berlaku untuk catatan yang ada.
+
+Pemeriksaan risiko menggunakan musuh yang terlihat saat ini dalam jarak 192 meter dari penjelajah aktif, hingga 64 area ancaman per domain pergerakan, dan paling banyak 64 area kerusakan yang diingat per pemain. Lokasi kerusakan digabungkan dalam sel sepanjang 32 meter. Pemeriksaan tersebut merupakan heuristik konservatif untuk pemilihan titik jalan. Pencarian jalan secara asli masih menangani medan dan rintangan serta mungkin membengkokkan rute; pemeriksaan ini tidak menjamin kelangsungan hidup atau memprediksi penguatan yang tidak terlihat.

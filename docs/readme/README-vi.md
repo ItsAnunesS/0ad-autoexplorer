@@ -82,6 +82,8 @@ Các đội trên bộ sử dụng đội hình cột kín của trò chơi. Cá
 
 Bộ sưu tập kho báu tự động được kích hoạt cho những người khám phá đang hoạt động. Một thành viên trong đội thu thập các rương, hàng hóa và kho báu từ vụ đắm tàu ​​​​có thể nhìn thấy gần đó mà phong trào bản địa có thể tiếp cận, sau đó tham gia khám phá lại. Tắt bộ sưu tập trong tùy chọn AutoExplorer. Xác tàu trang trí và các mỏ tài nguyên thông thường không phải là kho báu.
 
+Bộ nhớ thiệt hại và đánh giá rủi ro rõ ràng của kẻ thù giúp các nhà thám hiểm tránh được các khu vực nguy hiểm và đường vòng kho báu. Cả hai đều có thể cấu hình trong tùy chọn AutoExplorer. Nếu không có điểm đến an toàn nào được biết đến, nhóm sẽ đợi và thử lại thay vì kết thúc quá trình khám phá.
+
 ## Tài liệu
 
 | Tài liệu | Mục đích của |

@@ -70,6 +70,16 @@ Lo stato del tesoro e le scadenze per i tentativi limitati sono semplici campi d
 
 `tests/treasures.test.cjs` copre selezione, privacy, raggiungibilità, coordinamento della squadra, prenotazioni, interruzione, nuovi tentativi e stato salvato. `tests/treasure-probe.js` funziona su `scenarios/treasure_islands` in un profilo isolato, controlla due navi di cavalleria e due navi da ricognizione, raccoglie metallo, carico galleggiante e un relitto, verifica le ricompense native e conferma la ripresa dell'esplorazione. Non spedire mai le sonde.
 
+## Pericolo osservato e valutazione del percorso
+
+`mod/simulation/components/zz_local_scout_risk.js` esegue il wrapper delle modifiche di integrità native senza leggere le entità dell'aggressore. Solo gli esploratori di proprietà attiva registrano la propria posizione di danno. I record dei giocatori semplici utilizzano celle da 32 metri specifiche del dominio, tempi di scadenza della simulazione, un limite di 64 record e sfratto deterministico. Le impostazioni sono comandi sincronizzati convalidati; le vecchie impostazioni senza campi di rischio ricevono i valori predefiniti documentati.
+
+Il timer di esplorazione condivisa aggiorna gli snapshot delle minacce visibili una volta al secondo. Le query spaziali native coprono 192 metri attorno agli esploratori attivi; la visibilità effettiva deve precedere tutte le letture dei componenti nemici. Proprietà del nemico, salute, attacchi dannosi supportati, compatibilità degli attacchi nativi, portata e impronte definiscono al massimo 64 cerchi per dominio. Non interrogare le posizioni nascoste degli attaccanti e non seguire i nemici annebbiati. Gli snapshot e la memoria del rischio devono sopravvivere alla serializzazione.
+
+I test puramente circolari e dei segmenti convalidano il corridoio rettilineo proposto da ogni membro della squadra. La fuga verso l'esterno è consentita quando si è già all'interno di un cerchio; Restano escluse le destinazioni non sicure. Una squadra esposta può scegliere un punto di fuga intermedio esplorato senza richiedere una frontiera. Le squadre bloccate mantengono l'automazione e riprovano una volta al secondo. La selezione del tesoro, la raccolta attiva e il raggruppamento devono utilizzare gli stessi controlli del percorso preservando la priorità di evasione manuale, di guarigione e nativa. L'individuazione del percorso nativo può aggirare gli ostacoli; questo è un filtraggio dei waypoint piuttosto che un pathfinder sostitutivo.
+
+`tests/risk.test.cjs` copre i limiti di visibilità, proprietà, compatibilità di attacco, impronte, attraversamenti di percorsi, fuga, attesa, scadenza, limiti di stato, serializzazione e interruzione del tesoro. `tests/risk-probe.js` funziona su `random/mainland` in un profilo isolato 0 d.C. 0.28.0. Utilizza due unità di cavalleria e una vera torre di difesa nemica, controlla il rilevamento nativo, le destinazioni sicure o l'attesa della squadra, la memoria dei danni, la scadenza e la cancellazione manuale parziale. Non spedire mai le sonde.
+
 <!-- documentation-tooling:start -->
 
 ## Progettazione della documentazione

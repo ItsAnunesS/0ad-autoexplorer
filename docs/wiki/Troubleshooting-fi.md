@@ -53,3 +53,9 @@ Poista etsintäilmoitukset käytöstä tai valitse jokin muu oletustila AutoExpl
 Ota automaattinen aarrekeräys käyttöön AutoExplorerin asetuksissa ja aktivoi tutkiminen. Vain todelliset alkuperäiset aarteet kelpaavat; koristehaaksirikkoa tai tavallista luonnonvaravarastoa ei voida kerätä tällä tavalla. Kohteen on oltava tällä hetkellä näkyvissä, neutraali tai omistettu, hakusäteellä, vihollisen alueen ulkopuolella ja kyseisen tutkimusmatkailijan alkuperäisen liikeluokan tavoitettavissa. Veden poikki kulkeva arkku tarvitsee tavoitettavissa olevan merivoimien keräilijän; ratsuväki ei voi ylittää merta.
 
 Terveyttä toipuva tai vaaraa välttävä yksikkö ei kerää. Toinen oma joukkue voi jo varata kohteen. Pysähtyneiden polkujen aikakatkaisu ja odota kuusikymmentä sekuntia ennen kuin yrität uudelleen. Kilpaileva pelaaja voi kerätä saman aarteen ensin; natiivi palkkioiden käsittely estää päällekkäiset palkinnot.
+
+## Tutkijat odottavat turvallisempaa reittiä
+
+Tarkista, onko lähellä näkyviä aseellisia vihollisia tai äskettäisiä tutkimusmatkailijoiden vaurioita. Ryhmä pysyy käytössä odottaessaan ja yrittää uudelleen, kun uhka liikkuu, piiloutuu tai muistettu alue vanhenee. Arkku voidaan saavuttaa, mutta se voidaan hylätä, koska sen reitti ylittää vaaran. Natiivit manuaaliset komennot ottavat aina hallinnan välittömästi.
+
+AutoExplorerin asetukset poistavat itsenäisesti vauriomuistin ja näkyvän vihollisen välttämisen käytöstä. Muistin oletusarvo on 120 sekuntia ja 48 metriä; näkyvät viholliset saavat 24 metrin marginaalin asealueen ulkopuolelle sekä jalanjäljen etäisyyden. Pienennä näitä arvoja kapeiden kanavien kohdalla, jos haluat. Muistin poistaminen käytöstä tyhjentää sen tietueet. Toipuminen parantajaksi on etusijalla, eikä sitä ohjata uudelleen näiden etsintävartioiden avulla.

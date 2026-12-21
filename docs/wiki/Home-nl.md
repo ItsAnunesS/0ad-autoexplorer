@@ -41,6 +41,8 @@ Landsquadrons gebruiken de gesloten-kolomformatie van het spel. Marinesquadrons 
 
 Automatische schatverzameling is ingeschakeld voor actieve ontdekkingsreizigers. Een teamlid verzamelt zichtbare kisten, vracht en scheepswrakschatten in de buurt waar inheemse bewegingen bij kunnen komen, en gaat vervolgens weer op verkenning. Schakel verzameling uit in de AutoExplorer-opties. Decoratieve wrakken en gewone hulpbronnen zijn geen schatten.
 
+Het schadegeheugen en de zichtbare risicobeoordeling van de vijand helpen ontdekkingsreizigers gevaarlijke gebieden en omwegen naar schatten te vermijden. Beide zijn configureerbaar in de AutoExplorer-opties. Als er geen veilige bekende bestemming bestaat, wacht het team en probeert het opnieuw in plaats van de verkenning te beëindigen.
+
 ## Documentatietalen
 
 Engels is de standaard en canonieke documentatie. De taalkiezer biedt dezelfde zeven documentatieonderwerpen in Amerikaans Engels en alle 27 vertalingslandinstellingen die door de mod worden ondersteund, inclusief Brits Engels. Wiki-edities gebruiken de landinstellingenlijst in `docs/wiki-locales.json`, vergeleken met de daadwerkelijke mod-catalogi. Pagina's wisselen niet automatisch op basis van je GitHub of gametaal.

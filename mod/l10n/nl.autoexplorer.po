@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Geldt voor nieuw geactiveerde squadrons. Verander een actief team met de modusknop."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Vermijd zichtbare vijanden die de geselecteerde ontdekkingsreiziger kunnen beschadigen, inclusief bewapende gebouwen. Verborgen vijandelijke posities worden nooit gevolgd."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Evenwichtig"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Configureer verkenning en automatische retraite van genezers."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Duur van het gevaargeheugen in seconden"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Standaard verkenningsmodus"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Standaard: 120 seconden. Nieuwe schade vernieuwt het herinnerde gebied zonder verborgen aanvallers te lokaliseren."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Standaard: 24 meter buiten het waargenomen aanvalsbereik. Als er geen veilige bekende route bestaat, wacht de verkenning en probeert het opnieuw."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Standaard: 30%. Zonder een compatibele genezer behoudt de eenheid zijn huidige orders."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Standaard: 48 meter rond de waargenomen schadelocatie van de ontdekkingsreiziger."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Schakel het automatisch verzamelen van schatten uit"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Schakel het gevarengeheugen uit"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Schakel ontdekkingsmeldingen uit"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Schakel zichtbare risicovermijding van vijanden uit"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Veiligheidsmarge vijandelijke aanvalsbereik in meters"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Hergroepering"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Onthoud waar actieve ontdekkingsreizigers schade oplopen en vermijd deze gebieden tijdelijk. Uitschakelen wist het herinnerde gevaar."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Onthoudt de gevarenradius in meters"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Rapporteer zichtbare grondstofgebieden en vijandelijke stadscentra ontdekt door actieve ontdekkingsreizigers. Kennisgevingen zijn gegroepeerd om chatgeluid te beperken."
 
@@ -158,6 +198,10 @@ msgstr "Automatisch verkennen stoppen"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Wachten op een compatibele genezer"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Wachten op een veiliger route"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

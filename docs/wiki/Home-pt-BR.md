@@ -41,6 +41,8 @@ Os times terrestres usam a formação de coluna fechada do jogo. Os esquadrões 
 
 Exploradores ativos podem coletar baús, cargas e naufrágios coletáveis que estejam visíveis e acessíveis. Um integrante faz a coleta e depois o grupo continua a exploração. O recurso pode ser desligado nas opções do AutoExplorer. Destroços decorativos e depósitos de recursos comuns não são tesouros.
 
+A memória de danos e a avaliação de risco do inimigo visível ajudam os exploradores a evitar áreas perigosas e desvios de tesouros. Ambos são configuráveis ​​nas opções do AutoExplorer. Se não existir nenhum destino seguro conhecido, o esquadrão espera e tenta novamente em vez de encerrar a exploração.
+
 ## Idiomas de documentação
 
 O inglês é a documentação padrão e canônica. O seletor de idioma fornece os mesmos sete tópicos de documentação em inglês dos EUA e todos os 27 locais de tradução suportados pelo mod, incluindo inglês britânico. As edições Wiki usam a lista de localidades em `docs/wiki-locales.json`, verificada em relação aos catálogos de mod reais. As páginas não mudam automaticamente com base no GitHub ou no idioma do jogo.

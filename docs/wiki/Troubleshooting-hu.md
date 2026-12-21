@@ -53,3 +53,9 @@ Tiltsa le a felderítési értesítéseket, vagy válasszon másik alapértelmez
 Engedélyezze az automatikus kincsgyűjtést az AutoExplorer beállításaiban, és aktiválja a felfedezést. Csak a tényleges őshonos kincsek minősülnek; díszhajóroncs vagy közönséges nyersanyaglelet így nem gyűjthető. A célpontnak jelenleg láthatónak, semlegesnek vagy birtokoltnak kell lennie, a keresési sugáron belül, az ellenséges területen kívül, és elérhetőnek kell lennie a felfedező natív mozgásosztálya számára. A vízen átívelő ládához elérhető haditengerészeti gyűjtőre van szükség; lovasság nem kelhet át a tengeren.
 
 Az egészségét helyreállító vagy a veszélyt elkerülő egység nem gyűjt. Egy másik saját osztag már lefoglalhatja a célpontot. Az elakadt útvonalak időtúllépése, és várjon hatvan másodpercet, mielőtt újra próbálkozna. Egy versenyző játékos először összegyűjtheti ugyanazt a kincset; a natív jutalomkezelés megakadályozza a duplikált jutalmakat.
+
+## A felfedezők biztonságosabb útvonalra várnak
+
+Ellenőrizze a közelben látható fegyveres ellenségeket vagy a közelmúltbeli felfedezői sérüléseket. Az osztag engedélyezve marad várakozás közben, és újra próbálkozik, ha egy fenyegetés elmozdul, elrejtőzik vagy egy emlékezett terület lejár. Egy ládát lehet elérni, de el lehet utasítani, mert az útvonala veszélyt jelent. A natív kézi parancsok mindig azonnal átveszik az irányítást.
+
+Az AutoExplorer opciói egymástól függetlenül letiltják a sérülésmemóriát és a látható ellenséges elkerülést. A memória alapértelmezés szerint 120 másodperc és 48 méter; A látható ellenségek 24 méteres mozgásteret kapnak a fegyverek hatótávolságán túl, plusz lábnyomot. Csökkentse ezeket az értékeket szűk járatoknál, ha szükséges. A memória letiltása törli a rekordokat. A gyógyító felépülés elsőbbséget élvez, és ezek a feltárási biztosítékok nem irányítják át.

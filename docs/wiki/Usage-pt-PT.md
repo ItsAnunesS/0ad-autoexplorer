@@ -73,3 +73,21 @@ O tesouro precisa ser neutro ou teu, estar visível na visão de um explorador, 
 Depois da recolha, do desaparecimento do alvo ou do cancelamento, o esquadrão continua a exploração e se reagrupa quando necessário. Ordens manuais, recuo para cura e fuga têm prioridade. Desativar a recolha encerra os desvios em andamento.
 
 A busca ocorre uma vez por segundo de simulação por esquadrão. O desvio termina após dez segundos sem progresso ou trinta segundos no total. Alvos inacessíveis ficam suspensos por sessenta segundos antes de uma nova tentativa, com até 128 registros de espera por esquadrão.
+
+## Memória de perigo e ameaças visíveis
+
+Abra as opções do AutoExplorer para configurar ambas as proteções independentes. Ambos estão ativados por defeito. A memória de danos regista onde um explorador ativo foi ferido, mesmo que o atacante estivesse escondido; nunca localiza esse atacante. Os registros terrestres e navais são separados. Novos danos renovam o prazo da área. Desativar a memória limpa os seus registos.
+
+| Configuração | Padrão | Valores permitidos |
+| --- | --- | --- |
+| Duração da memória de danos | 120 segundos | 15 a 600 segundos |
+| Raio da área de dano | 48 metros | 16 a 128 metros |
+| Margem extra de alcance de ataque inimigo | 24 metros | 8 a 64 metros |
+
+A avaliação de risco visível considera unidades inimigas e estruturas armadas que podem danificar esse explorador, incluindo soldados individuais, grupos, torres e fortalezas. As habilidades apenas de captura e apenas abate não contam. O raio de evasão inclui o alcance da arma, os tamanhos das unidades e estruturas e a margem configurada. As ameaças móveis ou recentemente ocultadas são reavaliadas a cada segundo da simulação; posições inimigas ocultas nunca são seguidas.
+
+Os exploradores rejeitam destinos e segmentos retos de pontos de passagem que atravessam círculos de perigo. Se já estiver exposto, o esquadrão procura primeiro uma rota de saída para o terreno explorado. Se não estiver disponível nenhuma rota segura conhecida, a dica AUTO indica que está a aguardar uma rota mais segura. A exploração permanece ativada e tenta novamente uma vez por segundo à medida que as ameaças se movem ou as memórias expiram. Os desvios de tesouro e o reagrupamento utilizam as mesmas verificações de risco.
+
+Os comandos manuais e o recuo para cura mantêm a prioridade e o seu comportamento de movimento nativo. As salvaguardas aplicam-se à exploração, não às ordens que dá manualmente ou ao caminho até o curandeiro. Altere os limites ou desative qualquer uma das salvaguardas se uma passagem estreita permanecer bloqueada. A alteração da duração da memória afeta novos registos de danos; o raio também se aplica aos registos existentes.
+
+As verificações de risco utilizam inimigos atualmente visíveis até 192 metros de exploradores ativos, até 64 áreas de ameaça por tipo de exploração e um máximo de 64 áreas de dano recordadas por jogador. Os locais dos danos são fundidos em células de 32 metros. As verificações são heurísticas conservadoras para a seleção de pontos de passagem. O pathfinding nativo ainda lida com terrenos e obstáculos e pode curvar o percurso; estas verificações não garantem a sobrevivência nem prevêem reforços invisíveis.

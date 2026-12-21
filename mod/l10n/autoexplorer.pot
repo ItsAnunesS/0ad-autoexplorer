@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr ""
 
@@ -32,11 +36,27 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
 msgstr ""
 
 msgctxt "Auto Explorer"
@@ -52,7 +72,19 @@ msgid "Disable automatic treasure collection"
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
 msgstr ""
 
 msgctxt "Auto Explorer"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr ""
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr ""
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr ""
 
@@ -157,6 +197,10 @@ msgstr ""
 
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
+msgstr ""
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
 msgstr ""
 
 msgctxt "Auto Explorer"

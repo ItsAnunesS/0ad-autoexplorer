@@ -41,6 +41,8 @@ Le squadre di terra utilizzano la formazione a colonne chiuse del gioco. Le squa
 
 La raccolta automatica del tesoro è abilitata per gli esploratori attivi. Un membro della squadra raccoglie forzieri visibili, carichi e tesori di relitti nelle vicinanze che il movimento nativo può raggiungere, quindi si unisce all'esplorazione. Disabilita la raccolta nelle opzioni di AutoExplorer. I relitti decorativi e i depositi di risorse ordinarie non sono tesori.
 
+La memoria dei danni e la valutazione del rischio nemico visibile aiutano gli esploratori a evitare aree pericolose e deviazioni di tesori. Entrambi sono configurabili nelle opzioni di AutoExplorer. Se non esiste una destinazione sicura conosciuta, la squadra attende e riprova invece di terminare l'esplorazione.
+
 ## Lingue della documentazione
 
 L'inglese è la documentazione predefinita e canonica. Il selettore della lingua fornisce gli stessi sette argomenti di documentazione in inglese americano e tutte le 27 lingue di traduzione supportate dal mod, incluso l'inglese britannico. Le edizioni Wiki utilizzano l'elenco delle impostazioni locali in `docs/wiki-locales.json`, confrontato con i cataloghi mod effettivi. Le pagine non cambiano automaticamente in base al tuo GitHub o alla lingua del gioco.

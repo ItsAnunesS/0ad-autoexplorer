@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Yeni etkinleştirilen takımlar için geçerlidir. Mod düğmesiyle aktif bir kadroyu değiştirin."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Silahlı binalar da dahil olmak üzere seçilen kaşife zarar verebilecek görünür düşmanlardan kaçının. Gizli düşman konumları asla takip edilmez."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Dengeli"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Keşfi ve otomatik şifacı geri çekilmesini yapılandırın."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Saniye cinsinden tehlike hafızası süresi"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Varsayılan keşif modu"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Varsayılan: 120 saniye. Yeni hasar, gizli saldırganların yerini tespit etmeden hatırlanan alanı yeniler."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Varsayılan: Gözlemlenen saldırı menzilinin 24 metre ötesinde. Bilinen güvenli bir rota yoksa keşif bekler ve yeniden dener."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Varsayılan: %30. Uyumlu bir şifacı olmadığında birim mevcut emirlerini korur."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Varsayılan: Kaşifin gözlemlediği hasar yerinin 48 metre civarında."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Otomatik hazine toplamayı devre dışı bırak"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Tehlike hafızasını devre dışı bırak"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Keşif bildirimlerini devre dışı bırak"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Görünür düşman riskinden kaçınmayı devre dışı bırakın"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Metre cinsinden düşman saldırı menzili güvenlik marjı"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Yeniden gruplandırma"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Aktif kaşiflerin nerelerde hasar aldığını unutmayın ve bu alanlardan geçici olarak kaçının. Devre dışı bırakmak, hatırlanan tehlikeyi temizler."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Metre cinsinden hatırlanan tehlike yarıçapı"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Aktif kaşifler tarafından keşfedilen görünür kaynak alanlarını ve düşman sivil merkezlerini rapor edin. Bildirimler, sohbet gürültüsünü sınırlamak için gruplandırılmıştır."
 
@@ -158,6 +198,10 @@ msgstr "Otomatik keşfi durdur"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Uyumlu bir şifacı bekliyorum"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Daha güvenli bir rota bekliyorum"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

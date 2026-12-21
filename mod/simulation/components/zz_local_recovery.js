@@ -213,7 +213,10 @@ for (const type of Object.keys(g_Commands))
 g_Commands["local-auto-scout-settings"] = function(player, command, data)
 {
 	const settings = command.settings;
-	if (!settings || (settings.treasures !== undefined && typeof settings.treasures !== "boolean") ||
+	if (!settings || ["treasures", "dangerMemory", "riskAvoidance"].some(key =>
+		settings[key] !== undefined && typeof settings[key] !== "boolean") ||
+		[["dangerSeconds", 15, 600], ["dangerRadius", 16, 128], ["riskMargin", 8, 64]].some(([key, min, max]) =>
+			settings[key] !== undefined && (!Number.isInteger(settings[key]) || settings[key] < min || settings[key] > max)) ||
 		typeof settings.recovery !== "boolean" || typeof settings.discovery !== "boolean" ||
 		!Number.isInteger(settings.trigger) || !Number.isInteger(settings.resume) ||
 		settings.trigger < 5 || settings.trigger > 75 || settings.resume <= settings.trigger || settings.resume > 100 ||
@@ -223,8 +226,15 @@ g_Commands["local-auto-scout-settings"] = function(player, command, data)
 	const first = !component.localExplorerSettings;
 	component.localExplorerSettings = {
 		"recovery": settings.recovery, "discovery": settings.discovery, "treasures": settings.treasures !== false,
-		"trigger": settings.trigger, "resume": settings.resume, "mode": settings.mode
+		"trigger": settings.trigger, "resume": settings.resume, "mode": settings.mode,
+		"dangerMemory": settings.dangerMemory !== false, "riskAvoidance": settings.riskAvoidance !== false,
+		"dangerSeconds": settings.dangerSeconds ?? 120, "dangerRadius": settings.dangerRadius ?? 48,
+		"riskMargin": settings.riskMargin ?? 24
 	};
+	if (!component.localExplorerSettings.dangerMemory)
+		delete component.localScoutDangerMemory;
+	if (!component.localExplorerSettings.riskAvoidance)
+		delete component.localScoutVisibleRisk;
 	if (!settings.recovery)
 		for (const entity of Object.keys(component.localRecoveries || {}))
 			LocalRecovery.finish(component, entity, true);

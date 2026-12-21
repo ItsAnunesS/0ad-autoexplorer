@@ -53,3 +53,9 @@ Nonaktifkan pemberitahuan penemuan atau pilih mode default lain di opsi AutoExpl
 Aktifkan pengumpulan harta karun otomatis di opsi AutoExplorer dan aktifkan eksplorasi. Hanya harta asli asli yang memenuhi syarat; bangkai kapal dekoratif atau simpanan sumber daya biasa tidak dapat dikumpulkan dengan cara ini. Target harus terlihat saat ini, netral atau dimiliki, dalam radius pencarian, di luar wilayah musuh, dan dapat dijangkau oleh kelas pergerakan asli penjelajah tersebut. Sebuah peti di seberang air membutuhkan kolektor angkatan laut yang dapat dijangkau; kavaleri tidak bisa menyeberangi laut.
 
 Unit yang memulihkan kesehatan atau menghindari bahaya tidak akan dikumpulkan. Skuad lain mungkin sudah mencadangkan targetnya. Waktu tunggu jalur terhenti dan tunggu enam puluh detik sebelum mencoba lagi. Pemain yang bersaing boleh mengumpulkan harta yang sama terlebih dahulu; penanganan hadiah asli mencegah duplikat hadiah.
+
+## Penjelajah sedang menunggu rute yang lebih aman
+
+Periksa musuh bersenjata di sekitar yang terlihat atau kerusakan terkini pada penjelajah. Pasukan tetap aktif sambil menunggu dan mencoba lagi setelah ancaman bergerak, disembunyikan, atau area yang diingat telah habis masa berlakunya. Sebuah peti dapat dijangkau tetapi ditolak karena rutenya melintasi bahaya. Perintah manual asli selalu mengambil kendali dengan segera.
+
+Opsi AutoExplorer secara mandiri menonaktifkan memori kerusakan dan penghindaran musuh yang terlihat. Memori defaultnya adalah 120 detik dan 48 meter; musuh yang terlihat mendapat jarak 24 meter di luar jangkauan senjata ditambah jarak tapak kaki. Turunkan nilai ini untuk jalur sempit jika diinginkan. Menonaktifkan memori akan menghapus catatannya. Pemulihan menjadi penyembuh tetap menjadi prioritas dan tidak dialihkan oleh upaya perlindungan eksplorasi ini.

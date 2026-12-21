@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Berlaku untuk regu yang baru diaktifkan. Ubah skuad aktif dengan tombol modenya."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Hindari musuh yang terlihat dapat merusak penjelajah yang dipilih, termasuk bangunan bersenjata. Posisi musuh yang tersembunyi tidak pernah terlacak."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Seimbang"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Konfigurasikan eksplorasi dan retret penyembuh otomatis."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Durasi memori bahaya dalam hitungan detik"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Mode eksplorasi default"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Default: 120 detik. Kerusakan baru menyegarkan area yang diingat tanpa menemukan penyerang tersembunyi."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Default: 24 meter di luar jangkauan serangan yang diamati. Jika tidak ada rute aman yang diketahui, eksplorasi menunggu dan mencoba lagi."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Bawaan: 30%. Tanpa penyembuh yang kompatibel, unit akan mempertahankan perintahnya saat ini."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Default: 48 meter di sekitar lokasi kerusakan yang diamati penjelajah."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Nonaktifkan pengumpulan harta karun otomatis"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Nonaktifkan memori bahaya"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Nonaktifkan pemberitahuan penemuan"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Nonaktifkan penghindaran risiko musuh yang terlihat"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Margin keamanan jangkauan serangan musuh dalam meter"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Pengelompokan kembali"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Ingat di mana penjelajah aktif mengalami kerusakan dan hindari area tersebut untuk sementara. Menonaktifkan menghapus bahaya yang diingat."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Mengingat radius bahaya dalam meter"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Laporkan area sumber daya yang terlihat dan pusat sipil musuh yang ditemukan oleh penjelajah aktif. Pemberitahuan dikelompokkan untuk membatasi kebisingan obrolan."
 
@@ -158,6 +198,10 @@ msgstr "Hentikan penjelajahan otomatis"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Menunggu penyembuh yang kompatibel"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Menunggu rute yang lebih aman"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

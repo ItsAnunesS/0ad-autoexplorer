@@ -71,3 +71,21 @@ One eligible member collects while the rest of the squad waits. The closest reac
 Only neutral or own treasures currently visible within an explorer's vision, at most 64 meters away, qualify. Enemy territory is excluded. Native movement reachability keeps cavalry on land and ships on navigable water, including collecting from the edge of a large wreck when reachable. Visibility is checked before target metadata. The AUTO tooltip shows collection status.
 
 After collection, a taken or vanished target, or cancellation, the squad resumes scouting and regroups if needed. Manual commands, healer recovery, and native evasion take priority. Disabling collection ends active detours. Searches run once per simulation second per active squad using the existing exploration timer. A stalled detour is abandoned after ten seconds without progress, or thirty seconds overall; failed targets wait sixty seconds before retry, with at most 128 retry entries per squad.
+
+## Danger memory and visible threats
+
+Open AutoExplorer options to configure the two independent safeguards. Both are enabled by default. Damage memory records where an active explorer was injured, even if the attacker was hidden; it never locates that attacker. Land and water memories are separate. New damage refreshes the area. Disabling memory clears its records.
+
+| Setting | Default | Allowed values |
+| --- | --- | --- |
+| Damage memory duration | 120 seconds | 15 to 600 seconds |
+| Damage area radius | 48 meters | 16 to 128 meters |
+| Extra enemy attack range margin | 24 meters | 8 to 64 meters |
+
+Visible risk assessment considers enemy units and armed structures that can damage that explorer, including individual soldiers, groups, towers, and fortresses. Capture-only and slaughter-only abilities do not count. The avoidance radius includes weapon range, unit and structure sizes, and the configured margin. Moving or newly hidden threats are reassessed every simulation second; hidden enemy positions are never followed.
+
+Explorers reject destinations and straight waypoint segments that cross danger circles. If already exposed, the squad first looks for an outward route to explored terrain. If no safe known route is available, the AUTO tooltip reports that it is waiting for a safer route. Exploration stays enabled and retries once per second as threats move or memories expire. Treasure detours and regrouping use the same risk checks.
+
+Manual commands and healer recovery retain priority and their native movement behavior. The safeguards apply to exploration, not to orders you give manually or to the healer retreat route. Change the thresholds or disable either safeguard if a narrow passage remains blocked. Changing the memory duration affects new damage records; the radius applies to existing records too.
+
+Risk checks use currently visible enemies within 192 meters of active explorers, up to 64 threat areas per movement domain, and at most 64 remembered damage areas per player. Damage locations are merged in 32-meter cells. The checks are conservative heuristics for waypoint selection. Native pathfinding still handles terrain and obstacles and may bend a route; these checks do not guarantee survival or predict unseen reinforcements.

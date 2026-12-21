@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Koskee äskettäin aktivoituja ryhmiä. Vaihda aktiivista ryhmää sen tilapainikkeella."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Vältä näkyviä vihollisia, jotka voivat vahingoittaa valittua tutkimusmatkailijaa, mukaan lukien aseistetut rakennukset. Piilotettuja vihollisen paikkoja ei koskaan seurata."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Tasapainoinen"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Määritä etsintä ja automaattinen parantajan perääntyminen."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Vaaramuistin kesto sekunneissa"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Oletustutkimustila"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Oletus: 120 sekuntia. Uudet vauriot virkistävät muistetun alueen löytämättä piilossa olevia hyökkääjiä."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Oletus: 24 metriä havaitun hyökkäysalueen ulkopuolella. Jos turvallista tunnettua reittiä ei ole, kartoitus odottaa ja yrittää uudelleen."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Oletus: 30 %. Ilman yhteensopivaa parantajaa yksikkö säilyttää nykyiset tilauksensa."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Oletus: 48 metriä tutkijan havaitseman vauriopaikan ympärillä."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Poista automaattinen aarrekeräys käytöstä"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Poista vaaramuisti käytöstä"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Poista löytöilmoitukset käytöstä"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Poista näkyvä vihollisen riskien välttäminen käytöstä"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Vihollisen hyökkäysetäisyyden turvamarginaali metreinä"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Uudelleenryhmittely"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Muista missä aktiiviset tutkimusmatkailijat tekevät vahinkoa ja vältä niitä tilapäisesti. Poistaminen käytöstä poistaa muistetun vaaran."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Muistiin vaaran säde metreissä"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Ilmoita aktiivisten tutkimusmatkailijoiden löytämistä näkyvistä luonnonvara-alueista ja vihollisen kansalaiskeskuksista. Ilmoitukset on ryhmitelty chat-melun rajoittamiseksi."
 
@@ -158,6 +198,10 @@ msgstr "Lopeta automaattinen tutkiminen"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Odotetaan yhteensopivaa parantajaa"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Turvallisempaa reittiä odotellessa"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

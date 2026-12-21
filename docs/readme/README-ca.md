@@ -82,6 +82,8 @@ Els equips terrestres utilitzen la formació de columna tancada del joc. Els esq
 
 La recollida automàtica de tresors està activada per als exploradors actius. Un membre de l'esquadra recull cofres visibles a prop, càrrega i tresors de naufragi als quals el moviment natiu pot arribar, i després torna a l'exploració. Desactiva la recollida a les opcions de l'Explorer automàtic. Les restes decoratives i els dipòsits de recursos ordinaris no són tresors.
 
+La memòria de danys i l'avaluació del risc visible dels enemics ajuden els exploradors a evitar zones perilloses i desviaments de tresors. Tots dos es poden configurar a les opcions de l'Explorer automàtic. Si no hi ha una destinació segura coneguda, l'equip espera i torna a provar en lloc d'acabar l'exploració.
+
 ## Documentació
 
 | Documentació | Finalitat |

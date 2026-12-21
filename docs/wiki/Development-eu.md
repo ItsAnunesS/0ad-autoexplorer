@@ -70,6 +70,16 @@ Altxorraren egoera eta mugatutako berrien saiakera-epeak serializa daitezkeen ta
 
 `tests/treasures.test.cjs` aukeraketa, pribatutasuna, irisgarritasuna, taldeen koordinazioa, erreserbak, etenak, berriro saiakera eta gordetako egoera hartzen ditu. `tests/treasure-probe.js` `scenarios/treasure_islands` profil isolatu batean exekutatzen da, bi zalditeria eta bi Scout-ontzi egiaztatzen ditu, metala, flotatzen duten zama eta naufragio bat biltzen ditu, bertako sariak egiaztatzen ditu eta esplorazioa berriro hasi dela berresten du. Inoiz ez bidali zundak.
 
+## Behatutako arriskua eta ibilbidearen balorazioa
+
+`mod/simulation/components/zz_local_scout_risk.js` jatorrizko osasun-aldaketak biltzen ditu erasotzaileen entitateak irakurri gabe. Jabetza aktiboko esploratzaileek bakarrik erregistratzen dute beren kalte-posizioa. Jokalari arrunten erregistroek 32 metroko zelulak, simulazioko iraungitze denborak, 64 erregistroko muga eta desalojo deterministikoa erabiltzen dituzte. Ezarpenak baliozkotutako komando sinkronizatuak dira; Arrisku-eremurik gabeko ezarpen zaharrek dokumentatutako lehenetsiak jasotzen dituzte.
+
+Partekatutako esplorazio-tenporizadoreak mehatxuen argazkiak segundoan behin freskatzen ditu. Natiboko kontsulta espazialek 192 metro hartzen dituzte esploratzaile aktiboen inguruan; benetako ikusgarritasunak etsaiaren osagaien irakurketa guztien aurretiko behar du. Etsaien jabetzak, osasunak, onartzen diren eraso kaltegarriak, jatorrizko erasoen bateragarritasuna, irismena eta oinatzak gehienez 64 zirkulu definitzen dituzte domeinu bakoitzeko. Ez galdetu ezkutuko erasotzaileen posizioak edo jarraitu lainotutako etsaiei. Arriskuen argazkiek eta memoriak serializazioari eutsi behar diote.
+
+Zirkulu eta segmentu proba hutsak taldekide bakoitzak proposatutako korridore zuzena balioztatzen du. Kanpora ihes egiteko baimena dago jada zirkulu baten barruan dagoenean; helmuga arriskutsuak kanpoan geratzen dira. Agerian dagoen talde batek esploratutako tarteko ihes-puntu bat aukeratu dezake mugarik behar izan gabe. Blokeatutako taldeek automatizazioa mantentzen dute eta berriro saiatzen dira segundoan behin. Altxor hautaketak, bilketa aktiboa eta birtaldekatzeak ibilbide berberak erabili behar ditu eskuzko, sendatzeko eta jatorrizko ihesaren lehentasuna mantenduz. Bertako bide-bilaketak oztopoen inguruan bihur daitezke; hau bide-puntuaren iragazketa da ordezko bide-bilatzailea baino.
+
+`tests/risk.test.cjs`-k ikusgarritasun-mugak, jabetza, erasoen bateragarritasuna, aztarnak, bide-gurutzeak, ihesa, itxarotea, iraungitzea, egoera-mugak, serializazioa eta altxorraren etenaldia biltzen ditu. `tests/risk-probe.js` `random/mainland` 0 A.D. 0.28.0 profil isolatu batean exekutatzen da. Bi zalditeria eta benetako etsaien defentsa-dorre bat erabiltzen ditu, bertako detekzioa, talde-helmuga seguruak edo itxarotea egiaztatzen ditu, memoria kaltetu, iraungipena eta eskuzko baliogabetze partziala. Inoiz ez bidali zundak.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentazio diseinua

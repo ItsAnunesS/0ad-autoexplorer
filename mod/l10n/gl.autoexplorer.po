@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Aplícase aos escuadróns recentemente activados. Cambia un escuadrón activo co seu botón de modo."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Evita os inimigos visibles que poidan danar ao explorador seleccionado, incluídos os edificios armados. Nunca se rastrexan as posicións inimigas ocultas."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Equilibrado"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Configura a exploración e a retirada automática do curador."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Duración da memoria de perigo en segundos"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Modo de exploración predeterminado"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "Predeterminado: 120 segundos. Novos danos actualizan a área lembrada sen localizar atacantes ocultos."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "Valor predeterminado: 24 metros máis aló do alcance de ataque observado. Se non existe unha ruta segura coñecida, a exploración agarda e tente de novo."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "Valor predeterminado: 30 %. Sen un curador compatible, a unidade mantén as súas ordes actuais."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "Predeterminado: 48 metros ao redor da localización dos danos observados polo explorador."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Desactivar a recollida automática de tesouros"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Desactivar a memoria de perigo"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Desactiva as notificacións de descubrimento"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Desactivar a evitación de risco dos inimigos visibles"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Marxe de seguridade do alcance do ataque inimigo en metros"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Reagrupamento"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Lembra onde os exploradores activos reciben danos e evita temporalmente esas áreas. A desactivación elimina o perigo recordado."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Lembrouse o radio de perigo en metros"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Informa sobre áreas de recursos visibles e centros cívicos inimigos descubertos por exploradores activos. Os avisos agrúpanse para limitar o ruído do chat."
 
@@ -158,6 +198,10 @@ msgstr "Deter a exploración automática"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Agardando por un sanador compatible"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "Agardando por unha ruta máis segura"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

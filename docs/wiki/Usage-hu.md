@@ -71,3 +71,21 @@ Egy jogosult tag gyűjt, míg az osztag többi tagja vár. A legközelebbi elér
 Csak olyan semleges vagy saját kincsek minősülnek, amelyek jelenleg a felfedező látókörében, legfeljebb 64 méterrel láthatók. Az ellenséges terület kizárva. A natív mozgási elérhetőség lehetővé teszi, hogy a lovasság a szárazföldön, a hajók pedig hajózható vízen maradjanak, beleértve a nagy roncs széléről való gyűjtést is, amikor elérhető. A láthatóságot a cél metaadatok előtt ellenőrzik. Az AUTO eszköztipp a gyűjtés állapotát mutatja.
 
 Begyűjtés, elvitt vagy eltűnt célpont, illetve törlés után az osztag folytatja a felderítést, és szükség esetén újracsoportosul. A kézi parancsok, a gyógyító helyreállítása és a natív kijátszás elsőbbséget élveznek. A gyűjtés letiltása leállítja az aktív kitérőket. A keresések szimulációs másodpercenként egyszer futnak le aktív csapatonként a meglévő felfedezési időzítő használatával. Az elakadt kerülőutat tíz másodperces előrehaladás vagy összességében harminc másodperc után hagyják fel; a sikertelen célpontok hatvan másodpercet várnak az újrapróbálkozás előtt, osztagonként legfeljebb 128 újrapróbálkozási lehetőséggel.
+
+## Veszély memória és látható fenyegetések
+
+Nyissa meg az AutoExplorer beállításait a két független biztosíték konfigurálásához. Alapértelmezés szerint mindkettő engedélyezve van. A sérülésmemória rögzíti, ahol egy aktív felfedező megsérült, még akkor is, ha a támadót elrejtették; soha nem találja meg a támadót. A szárazföldi és a vízi emlékek különállóak. Az új sérülések felfrissítik a területet. A memória letiltása törli a rekordokat.
+
+| Beállítás | Alapértelmezett | Engedélyezett értékek |
+| --- | --- | --- |
+| Sérülési memória időtartama | 120 másodperc | 15-600 másodperc |
+| Sérülési terület sugara | 48 méter | 16-128 méter |
+| Extra ellenséges támadási távolság | 24 méter | 8-64 méter |
+
+A látható kockázatértékelés figyelembe veszi azokat az ellenséges egységeket és fegyveres szerkezeteket, amelyek károsíthatják a felfedezőt, beleértve az egyes katonákat, csoportokat, tornyokat és erődöket. A csak elfogási és csak vágási képességek nem számítanak. Az elkerülési sugár magában foglalja a fegyverek hatótávolságát, az egységek és szerkezetek méretét, valamint a konfigurált margót. A mozgó vagy újonnan rejtett fenyegetéseket minden szimulációs másodpercben újraértékelik; a rejtett ellenséges pozíciókat soha nem követik.
+
+A felfedezők elutasítják az úticélokat és az egyenes útpontszakaszokat, amelyek veszélyes köröket kereszteznek. Ha már látható, az osztag először keres egy kifelé vezető utat a felfedezett terepre. Ha nem áll rendelkezésre ismert biztonságos útvonal, az AUTO eszköztipp azt jelzi, hogy biztonságosabb útvonalra vár. A feltárás engedélyezve marad, és másodpercenként egyszer újrapróbálkozik, amikor a fenyegetések mozognak vagy a memóriák lejárnak. A kincses kitérők és az átcsoportosítások ugyanazokat a kockázati ellenőrzéseket használják.
+
+A kézi parancsok és a gyógyító helyreállítás megtartják az elsőbbséget és a natív mozgási viselkedésüket. A biztosítékok a feltárásra vonatkoznak, nem pedig a manuálisan adott parancsokra vagy a gyógyító visszavonulási útvonalára. Módosítsa a küszöbértékeket, vagy kapcsolja ki valamelyik biztosítékot, ha egy keskeny átjáró blokkolva marad. A memória időtartamának módosítása hatással van az új kárrekordokra; a sugár a meglévő rekordokra is vonatkozik.
+
+A kockázatellenőrzések az aktív felfedezők 192 méteres körzetében jelenleg látható ellenségeket, mozgási tartományonként legfeljebb 64 fenyegetett területet és játékosonként legfeljebb 64 emlékezett sebzési területet használnak. A kárhelyek 32 méteres cellákban vannak összevonva. Az ellenőrzések konzervatív heurisztikák az útpontok kiválasztásához. A natív útkeresés továbbra is kezeli a terepet és az akadályokat, és kanyaríthatja az útvonalat; ezek az ellenőrzések nem garantálják a túlélést, és nem jósolnak előre láthatatlan erősítést.

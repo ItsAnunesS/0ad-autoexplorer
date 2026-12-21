@@ -70,6 +70,16 @@ Skatttillstånd och begränsade återförsöksdeadlines är vanliga gruppfält s
 
 `tests/treasures.test.cjs` täcker urval, integritet, nåbarhet, truppkoordination, reservationer, avbrott, omförsök och sparat tillstånd. `tests/treasure-probe.js` körs på `scenarios/treasure_islands` i en isolerad profil, kontrollerar två kavalleri- och två scoutfartyg, samlar metall, flytande last och ett vrak, verifierar inhemska belöningar och bekräftar återupptagen utforskning. Skicka aldrig sonder.
 
+## Observerad fara och ruttbedömning
+
+`mod/simulation/components/zz_local_scout_risk.js` omsluter inhemska hälsoförändringar utan att läsa angriparentiteter. Endast aktiva upptäcktsresande registrerar sin egen skadeposition. Vanliga spelarposter använder domänspecifika 32-metersceller, simuleringsförfallotider, en 64-postgräns och deterministisk vräkning. Inställningar är validerade synkroniserade kommandon; gamla inställningar utan riskfält får de dokumenterade standardinställningarna.
+
+Den delade utforskningstimern uppdaterar ögonblicksbilder av synliga hot en gång per sekund. Inbyggda rumsliga frågor täcker 192 meter runt aktiva utforskare; faktisk synlighet måste föregå alla fiendens komponentläsningar. Fiendens ägande, hälsa, stödda skadliga attacker, inbyggd attackkompatibilitet, räckvidd och fotspår definierar högst 64 cirklar per domän. Fråga inte efter dolda angriparpositioner eller följ inte immiga fiender. Riskbilder och minne måste överleva serialisering.
+
+Rena cirkel- och segmenttester validerar varje lagmedlems föreslagna raka korridor. Utåtgående flykt är tillåten när du redan är inne i en cirkel; osäkra destinationer förblir uteslutna. En exponerad trupp kan välja en utforskad mellanliggande flyktpunkt utan att behöva en gräns. Blockerade grupper behåller automatiseringen och försöker igen en gång per sekund. Val av skatter, aktiv insamling och omgruppering måste använda samma ruttkontroller samtidigt som man behåller prioritet för manuell, helande och inhemsk undanflykt. Native pathfinding kan kurva runt hinder; detta är waypointfiltrering snarare än en ersättningssökvägssökare.
+
+`tests/risk.test.cjs` täcker synbarhetsgränser, ägande, attackkompatibilitet, fotspår, ruttkorsningar, flykt, väntan, utgång, tillståndsgränser, serialisering och skattavbrott. `tests/risk-probe.js` körs på `random/mainland` i en isolerad 0 A.D. 0.28.0-profil. Den använder två kavalleri och ett verkligt fiendeförsvarstorn, kontrollerar inhemsk upptäckt, säkra truppdestinationer eller väntan, skadar minnet, utgångsdatum och partiell manuell avbokning. Skicka aldrig sonder.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentationsdesign

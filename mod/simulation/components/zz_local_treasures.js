@@ -33,6 +33,7 @@ var LocalTreasures = {
 		const diplomacy = QueryPlayerIDInterface(player, IID_Diplomacy);
 		const reserved = new Set(Object.values(component.localAutoScoutGroups || {}).filter(other => other !== group)
 			.map(other => other.treasure?.target));
+		const risk = typeof LocalScoutRisk !== "undefined" ? LocalScoutRisk.context(component, entities, now) : undefined;
 		let best;
 		for (const entity of entities)
 		{
@@ -53,6 +54,8 @@ var LocalTreasures = {
 				if (owner !== 0 && owner !== player || !point?.IsInWorld() || !collector.CanCollect(target))
 					continue;
 				const destination = point.GetPosition2D();
+				if (risk && !LocalScoutRisk.routeSafe(risk, destination.x, destination.y))
+					continue;
 				const territoryOwner = territory.GetOwner(destination.x, destination.y);
 				if (territoryOwner > 0 && diplomacy.IsEnemy(territoryOwner))
 					continue;
@@ -94,6 +97,16 @@ var LocalTreasures = {
 			{
 				this.cancel(component, group, now);
 				return false;
+			}
+			if (typeof LocalScoutRisk !== "undefined")
+			{
+				const risk = LocalScoutRisk.context(component, entities, now);
+				const point = Engine.QueryInterface(state.target, IID_Position)?.GetPosition2D();
+				if (!point || !LocalScoutRisk.routeSafe(risk, point.x, point.y))
+				{
+					this.cancel(component, group, now);
+					return false;
+				}
 			}
 			const ai = Engine.QueryInterface(state.collector, IID_UnitAI);
 			const position = Engine.QueryInterface(state.collector, IID_Position).GetPosition2D();

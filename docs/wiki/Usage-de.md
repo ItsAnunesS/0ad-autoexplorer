@@ -71,3 +71,21 @@ Ein berechtigtes Mitglied kassiert, während der Rest der Truppe wartet. Der nä
 Qualifiziert sind nur neutrale oder eigene Schätze, die derzeit im Sichtfeld eines Entdeckers, höchstens 64 Meter entfernt, sichtbar sind. Feindliches Territorium ist ausgeschlossen. Durch die Erreichbarkeit einheimischer Bewegungen bleibt Kavallerie an Land und Schiffe auf schiffbarem Wasser, einschließlich der Sammlung vom Rand eines großen Wracks, wenn diese erreichbar ist. Die Sichtbarkeit wird vor den Zielmetadaten überprüft. Der AUTO-Tooltip zeigt den Sammlungsstatus an.
 
 Nach der Sammlung, einem eroberten oder verschwundenen Ziel oder der Löschung nimmt der Trupp die Aufklärung wieder auf und gruppiert sich bei Bedarf neu. Manuelle Befehle, Heiler-Wiederherstellung und natives Ausweichen haben Vorrang. Durch das Deaktivieren der Erfassung werden aktive Umleitungen beendet. Die Suchvorgänge werden einmal pro Simulationssekunde und pro aktivem Trupp unter Verwendung des vorhandenen Erkundungstimers ausgeführt. Eine blockierte Umleitung wird nach zehn Sekunden ohne Fortschritt oder nach insgesamt dreißig Sekunden abgebrochen; Fehlgeschlagene Ziele warten 60 Sekunden, bevor sie es erneut versuchen, mit höchstens 128 Wiederholungsversuchen pro Trupp.
+
+## Gefahrengedächtnis und sichtbare Bedrohungen
+
+Öffnen Sie die AutoExplorer-Optionen, um die beiden unabhängigen Schutzmaßnahmen zu konfigurieren. Beide sind standardmäßig aktiviert. Schadensspeicher zeichnet auf, wo ein aktiver Entdecker verletzt wurde, auch wenn der Angreifer versteckt war; Der Angreifer wird nie lokalisiert. Land- und Wasserspeicher sind getrennt. Neuer Schaden erfrischt das Gebiet. Durch das Deaktivieren des Speichers werden dessen Aufzeichnungen gelöscht.
+
+| Einstellung | Standard | Zulässige Werte |
+| --- | --- | --- |
+| Schadensspeicherdauer | 120 Sekunden | 15 bis 600 Sekunden |
+| Schadensbereichsradius | 48 Meter | 16 bis 128 Meter |
+| Zusätzlicher Spielraum für die Angriffsreichweite des Feindes | 24 Meter | 8 bis 64 Meter |
+
+Die Bewertung des sichtbaren Risikos berücksichtigt feindliche Einheiten und bewaffnete Strukturen, die diesem Erkunder Schaden zufügen können, einschließlich einzelner Soldaten, Gruppen, Türme und Festungen. Nur-Eroberungs- und Schlachtfähigkeiten zählen nicht. Der Ausweichradius umfasst Waffenreichweite, Einheiten- und Strukturgrößen sowie den konfigurierten Spielraum. Sich bewegende oder neu verborgene Bedrohungen werden in jeder Simulationssekunde neu bewertet; Verborgene feindliche Stellungen werden niemals verfolgt.
+
+Entdecker lehnen Ziele und gerade Wegpunktsegmente ab, die Gefahrenkreise kreuzen. Wenn die Truppe bereits exponiert ist, sucht sie zunächst nach einem Weg nach draußen in das erkundete Gelände. Wenn keine sichere bekannte Route verfügbar ist, meldet der AUTO-Tooltip, dass auf eine sicherere Route gewartet wird. Die Erkundung bleibt aktiviert und wird einmal pro Sekunde wiederholt, wenn sich Bedrohungen bewegen oder Speicher ablaufen. Für Schatzumleitungen und Umgruppierungen gelten dieselben Risikoprüfungen.
+
+Manuelle Befehle und die Wiederherstellung des Heilers behalten Priorität und ihr natives Bewegungsverhalten. Die Schutzmaßnahmen gelten für die Erkundung, nicht für Befehle, die Sie manuell erteilen, oder für die Rückzugsroute des Heilers. Ändern Sie die Schwellenwerte oder deaktivieren Sie eine der Sicherheitsmaßnahmen, wenn ein schmaler Durchgang weiterhin blockiert ist. Die Änderung der Speicherdauer wirkt sich auf neue Schadensaufzeichnungen aus; Der Radius gilt auch für bestehende Datensätze.
+
+Risikoprüfungen nutzen aktuell sichtbare Feinde im Umkreis von 192 Metern um aktive Entdecker, bis zu 64 Bedrohungsbereiche pro Bewegungsbereich und höchstens 64 gespeicherte Schadensbereiche pro Spieler. Schadensorte werden in 32-Meter-Zellen zusammengefasst. Bei den Prüfungen handelt es sich um konservative Heuristiken zur Wegpunktauswahl. Die native Wegfindung bewältigt immer noch Gelände und Hindernisse und kann eine Route verbiegen. Diese Kontrollen garantieren weder das Überleben noch sagen sie unsichtbare Verstärkungen voraus.

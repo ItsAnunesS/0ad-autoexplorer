@@ -41,6 +41,8 @@ Lurreko taldeek jokoaren zutabe itxien eraketa erabiltzen dute. Itsas kuadrillek
 
 Altxor bilketa automatikoa gaituta dago esploratzaile aktiboentzat. Taldekide batek hurbileko kutxak, zama eta naufragioen altxorrak biltzen ditu bertako mugimenduak irits ditzaketen eta, ondoren, esplorazioarekin bat egiten du. Desgaitu bilketa AutoExplorer aukeretan. Dekorazio-hondakinak eta baliabide arrunten gordailuak ez dira altxorrak.
 
+Kalteen memoriak eta ikusgai dagoen etsaien arriskuen ebaluazioak esploratzaileei eremu arriskutsuak eta altxorraren saihesbideak saihesten laguntzen die. Biak konfigura daitezke AutoExplorer aukeretan. Ez bada helmuga segururik ezagutzen, taldea itxaron eta berriro saiatuko da esplorazioa amaitu beharrean.
+
 ## Dokumentazio hizkuntzak
 
 Ingelesa dokumentazio lehenetsia eta kanonikoa da. Hizkuntza-hautatzaileak zazpi dokumentazio-gai berberak eskaintzen ditu AEBetako ingelesez eta modak onartzen dituen 27 itzulpen lokaletan, ingeles britainiarra barne. Wiki edizioek `docs/wiki-locales.json`-n tokiko zerrenda erabiltzen dute, benetako mod katalogoekin egiaztatuta. Orriak ez dira automatikoki aldatzen zure GitHub-en edo joko-hizkuntzaren arabera.

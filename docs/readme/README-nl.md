@@ -82,6 +82,8 @@ Landsquadrons gebruiken de gesloten-kolomformatie van het spel. Marinesquadrons 
 
 Automatische schatverzameling is ingeschakeld voor actieve ontdekkingsreizigers. Een teamlid verzamelt zichtbare kisten, vracht en scheepswrakschatten in de buurt waar inheemse bewegingen bij kunnen komen, en gaat vervolgens weer op verkenning. Schakel verzameling uit in de AutoExplorer-opties. Decoratieve wrakken en gewone hulpbronnen zijn geen schatten.
 
+Het schadegeheugen en de zichtbare risicobeoordeling van de vijand helpen ontdekkingsreizigers gevaarlijke gebieden en omwegen naar schatten te vermijden. Beide zijn configureerbaar in de AutoExplorer-opties. Als er geen veilige bekende bestemming bestaat, wacht het team en probeert het opnieuw in plaats van de verkenning te beëindigen.
+
 ## -documentatie
 
 | -documentatie | Doel |

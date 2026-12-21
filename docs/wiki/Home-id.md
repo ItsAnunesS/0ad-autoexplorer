@@ -41,6 +41,8 @@ Pasukan darat menggunakan formasi kolom tertutup dalam permainan. Pasukan angkat
 
 Pengumpulan harta karun otomatis diaktifkan untuk penjelajah aktif. Seorang anggota regu mengumpulkan peti, kargo, dan harta karun kapal karam di dekatnya yang dapat dijangkau oleh pergerakan penduduk asli, lalu bergabung kembali dalam penjelajahan. Nonaktifkan koleksi dalam opsi AutoExplorer. Bangkai kapal dekoratif dan simpanan sumber daya biasa bukanlah harta karun.
 
+Memori kerusakan dan penilaian risiko musuh yang terlihat membantu penjelajah menghindari area berbahaya dan jalan memutar harta karun. Keduanya dapat dikonfigurasi dalam opsi AutoExplorer. Jika tidak ada tujuan aman yang diketahui, regu menunggu dan mencoba lagi alih-alih mengakhiri eksplorasi.
+
 ## Bahasa dokumentasi
 
 Bahasa Inggris adalah dokumentasi default dan kanonik. Pemilih bahasa menyediakan tujuh topik dokumentasi yang sama dalam bahasa Inggris AS dan 27 terjemahan lokal yang didukung oleh mod, termasuk bahasa Inggris British. Edisi Wiki menggunakan daftar lokal di `docs/wiki-locales.json`, diperiksa berdasarkan katalog mod sebenarnya. Halaman tidak otomatis berpindah berdasarkan GitHub atau bahasa game Anda.

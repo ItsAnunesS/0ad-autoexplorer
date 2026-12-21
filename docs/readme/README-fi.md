@@ -82,6 +82,8 @@ Maajoukkueet käyttävät pelin suljetun sarakkeen kokoonpanoa. Merivoimien jouk
 
 Automaattinen aarteenkeruu on käytössä aktiivisille tutkimusmatkailijoille. Ryhmän jäsen kerää lähellä olevia näkyviä arkkuja, lastia ja haaksirikkoutuneita aarteita, jotka syntyperäiset liikkeet voivat saavuttaa, ja liittyy sitten uudelleen etsintään. Poista kerääminen käytöstä AutoExplorerin asetuksista. Koristehylkyt ja tavalliset luonnonvaraesiintymät eivät ole aarteita.
 
+Vahinkomuisti ja näkyvä vihollisen riskinarviointi auttavat tutkijoita välttämään vaarallisia alueita ja aarrekiertoteitä. Molemmat ovat määritettävissä AutoExplorerin asetuksissa. Jos turvallista tunnettua määränpäätä ei ole, ryhmä odottaa ja yrittää uudelleen sen sijaan, että lopettaisi tutkimisen.
+
 ## Dokumentaatio
 
 | Dokumentaatio | Tarkoitus |

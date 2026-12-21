@@ -53,3 +53,9 @@ Schakel ontdekkingsmeldingen uit of kies een andere standaardmodus in de AutoExp
 Schakel het automatisch verzamelen van schatten in de AutoExplorer-opties in en activeer verkenning. Alleen echte inheemse schatten komen in aanmerking; een decoratief scheepswrak of een gewone grondstoffenafzetting kan niet op deze manier worden verzameld. Het doel moet momenteel zichtbaar, neutraal of in eigendom zijn, binnen de zoekradius, buiten vijandelijk gebied, en bereikbaar zijn voor de eigen bewegingsklasse van die ontdekkingsreiziger. Een kist aan de overkant van het water heeft een bereikbare marineverzamelaar nodig; cavalerie kan de zee niet oversteken.
 
 Een eenheid die gezondheid herstelt of gevaar ontwijkt, verzamelt niet. Een ander eigen team kan het doel al reserveren. Vastgelopen paden krijgen een time-out en wachten zestig seconden voordat ze het opnieuw proberen. Een concurrerende speler mag eerst dezelfde schat verzamelen; native beloningsafhandeling voorkomt dubbele beloningen.
+
+## Ontdekkingsreizigers wachten op een veiliger route
+
+Controleer op zichtbare gewapende vijanden in de buurt of recente schade door ontdekkingsreizigers. Het team blijft ingeschakeld tijdens het wachten en probeert het opnieuw nadat een dreiging is verplaatst, verborgen is geraakt of een herinnerd gebied is verlopen. Een kist kan bereikbaar zijn, maar afgewezen omdat de route gevaar doorkruist. Native handmatige opdrachten nemen altijd onmiddellijk de controle over.
+
+AutoExplorer-opties schakelen onafhankelijk het schadegeheugen en het zichtbaar vermijden van vijanden uit. Het geheugen is standaard ingesteld op 120 seconden en 48 meter; zichtbare vijanden krijgen een marge van 24 meter buiten het wapenbereik plus voetafdrukruimte. Verlaag indien gewenst deze waarden voor smalle doorgangen. Als u het geheugen uitschakelt, worden de records gewist. Herstel naar een genezer behoudt voorrang en wordt niet omgeleid door deze verkenningsbeveiligingen.

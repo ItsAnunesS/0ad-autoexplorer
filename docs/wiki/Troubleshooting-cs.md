@@ -53,3 +53,9 @@ V možnostech AutoExplorer zakažte oznámení o zjišťování nebo vyberte jin
 Povolte automatické sbírání pokladů v možnostech AutoExplorer a aktivujte průzkum. Pouze skutečné přírodní poklady se kvalifikují; dekorační vrak lodi nebo obyčejný záloh na suroviny nelze tímto způsobem vybrat. Cíl musí být aktuálně viditelný, neutrální nebo vlastněný v dosahu hledání, mimo nepřátelské území a dosažitelný pro původní třídu pohybu tohoto průzkumníka. Truhla přes vodu potřebuje dosažitelný námořní sběrač; kavalérie nemůže překročit moře.
 
 Jednotka obnovující zdraví nebo vyhýbající se nebezpečí nesbírá. Jiná vlastní četa si již může zarezervovat cíl. Zablokované cesty vypršely a počkejte šedesát sekund, než to zopakují. Soutěžící hráč může sbírat stejný poklad jako první; nativní zpracování odměn zabraňuje duplicitním odměnám.
+
+## Průzkumníci čekají na bezpečnější cestu
+
+Zkontrolujte, zda v okolí nejsou viditelné ozbrojené nepřátele nebo nedávné poškození průzkumníka. Jednotka zůstane během čekání aktivní a pokus zopakuje poté, co se hrozba přesune, skryje se nebo vyprší platnost zapamatované oblasti. Truhla může být dosažitelná, ale odmítnuta, protože její cesta překračuje nebezpečí. Nativní ruční příkazy vždy okamžitě převezmou kontrolu.
+
+Možnosti AutoExplorer nezávisle deaktivují paměť poškození a viditelné vyhýbání se nepříteli. Výchozí paměť je 120 sekund a 48 metrů; viditelní nepřátelé získají vzdálenost 24 metrů za dostřel zbraní a vyčištěnou stopu. V případě potřeby snižte tyto hodnoty pro úzké průchody. Zakázání paměti vymaže její záznamy. Obnova na léčitele má prioritu a není přesměrována těmito bezpečnostními opatřeními pro průzkum.

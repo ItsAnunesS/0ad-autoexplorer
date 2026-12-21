@@ -71,3 +71,21 @@ Un membre éligible récupère pendant que le reste de l’équipe attend. Le tr
 Seuls les trésors neutres ou propres actuellement visibles dans la vision d'un explorateur, à une distance maximale de 64 mètres, sont éligibles. Le territoire ennemi est exclu. L'accessibilité aux mouvements natifs maintient la cavalerie sur terre et les navires sur les eaux navigables, y compris la collecte depuis le bord d'une grande épave lorsqu'elle est accessible. La visibilité est vérifiée avant les métadonnées cibles. L'info-bulle AUTO affiche l'état de la collecte.
 
 Après la collecte, une cible prise ou disparue, ou une annulation, l'escouade reprend les reconnaissances et se regroupe si nécessaire. Les commandes manuelles, la récupération du guérisseur et l'évasion native sont prioritaires. La désactivation de la collecte met fin aux détours actifs. Les recherches s'exécutent une fois par seconde de simulation et par équipe active en utilisant le minuteur d'exploration existant. Un détour bloqué est abandonné au bout de dix secondes sans progression, soit trente secondes au total ; Les cibles ayant échoué attendent soixante secondes avant de réessayer, avec un maximum de 128 entrées de nouvelle tentative par équipe.
+
+## Mémoire de danger et menaces visibles
+
+Ouvrez les options d'AutoExplorer pour configurer les deux protections indépendantes. Les deux sont activés par défaut. La mémoire des dommages enregistre l'endroit où un explorateur actif a été blessé, même si l'attaquant était caché ; il ne localise jamais cet attaquant. Les mémoires terrestres et aquatiques sont distinctes. De nouveaux dégâts rafraîchissent la zone. La désactivation de la mémoire efface ses enregistrements.
+
+| Paramètre | Par défaut | Valeurs autorisées |
+| --- | --- | --- |
+| Durée de la mémoire des dommages | 120 secondes | 15 à 600 secondes |
+| Rayon de la zone endommagée | 48 mètres | 16 à 128 mètres |
+| Marge de portée d'attaque ennemie supplémentaire | 24 mètres | 8 à 64 mètres |
+
+L'évaluation des risques visibles prend en compte les unités ennemies et les structures armées susceptibles d'endommager cet explorateur, notamment les soldats individuels, les groupes, les tours et les forteresses. Les capacités de capture uniquement et de massacre uniquement ne comptent pas. Le rayon d'évitement comprend la portée de l'arme, la taille des unités et des structures, ainsi que la marge configurée. Les menaces en mouvement ou nouvellement cachées sont réévaluées à chaque seconde de simulation ; les positions ennemies cachées ne sont jamais suivies.
+
+Les explorateurs rejettent les destinations et les segments de waypoints droits qui traversent des cercles dangereux. Si elle est déjà exposée, l’équipe cherche d’abord un itinéraire vers l’extérieur vers un terrain exploré. Si aucun itinéraire connu et sûr n'est disponible, l'info-bulle AUTO indique qu'elle attend un itinéraire plus sûr. L'exploration reste activée et réessaye une fois par seconde à mesure que les menaces se déplacent ou que les mémoires expirent. Les détours et les regroupements de trésors utilisent les mêmes contrôles de risque.
+
+Les commandes manuelles et la récupération du guérisseur conservent la priorité et leur comportement de mouvement natif. Les garanties s'appliquent à l'exploration, et non aux ordres que vous donnez manuellement ou à l'itinéraire de retraite du guérisseur. Modifiez les seuils ou désactivez l'une ou l'autre des protections si un passage étroit reste bloqué. La modification de la durée de la mémoire affecte les nouveaux enregistrements de dommages ; le rayon s'applique également aux enregistrements existants.
+
+Les contrôles de risque utilisent les ennemis actuellement visibles dans un rayon de 192 mètres des explorateurs actifs, jusqu'à 64 zones de menace par domaine de mouvement et au maximum 64 zones de dégâts mémorisées par joueur. Les emplacements des dégâts sont fusionnés dans des cellules de 32 mètres. Les vérifications sont des heuristiques conservatrices pour la sélection des points de cheminement. L'orientation native gère toujours le terrain et les obstacles et peut modifier un itinéraire ; ces contrôles ne garantissent pas la survie ni ne prédisent des renforts invisibles.

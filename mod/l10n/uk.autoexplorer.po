@@ -12,6 +12,10 @@ msgid "Applies to newly activated squads. Change an active squad with its mode b
 msgstr "Застосовується до щойно активованих команд. Змініть активний склад за допомогою кнопки режиму."
 
 msgctxt "Auto Explorer"
+msgid "Avoid visible enemies able to damage the selected explorer, including armed buildings. Hidden enemy positions are never tracked."
+msgstr "Уникайте видимих ​​ворогів, здатних завдати шкоди обраному досліднику, включаючи озброєні будівлі. Приховані позиції противника ніколи не відстежуються."
+
+msgctxt "Auto Explorer"
 msgid "Balanced"
 msgstr "Збалансований"
 
@@ -32,12 +36,28 @@ msgid "Configure exploration and automatic healer retreat."
 msgstr "Налаштуйте дослідження та автоматичний відступ цілителя."
 
 msgctxt "Auto Explorer"
+msgid "Danger memory duration in seconds"
+msgstr "Тривалість запам'ятовування небезпеки в секундах"
+
+msgctxt "Auto Explorer"
 msgid "Default exploration mode"
 msgstr "Режим дослідження за умовчанням"
 
 msgctxt "Auto Explorer"
+msgid "Default: 120 seconds. New damage refreshes the remembered area without locating hidden attackers."
+msgstr "За замовчуванням: 120 секунд. Нові пошкодження оновлюють запам'ятовану область, не виявляючи прихованих зловмисників."
+
+msgctxt "Auto Explorer"
+msgid "Default: 24 meters beyond observed attack range. If no safe known route exists, exploration waits and retries."
+msgstr "За замовчуванням: 24 метри за межами спостережуваної дальності атаки. Якщо відомого безпечного маршруту немає, дослідження чекає та повторює спробу."
+
+msgctxt "Auto Explorer"
 msgid "Default: 30%. Without a compatible healer, the unit keeps its current orders."
 msgstr "За замовчуванням: 30%. Без сумісного цілителя підрозділ зберігає свої поточні накази."
+
+msgctxt "Auto Explorer"
+msgid "Default: 48 meters around the explorer's observed damage location."
+msgstr "За замовчуванням: 48 метрів навколо спостережуваного місця пошкодження дослідника."
 
 msgctxt "Auto Explorer"
 msgid "Default: 85%. Must exceed the retreat threshold; invalid combinations use the defaults."
@@ -52,8 +72,20 @@ msgid "Disable automatic treasure collection"
 msgstr "Вимкнути автоматичний збір скарбів"
 
 msgctxt "Auto Explorer"
+msgid "Disable danger memory"
+msgstr "Вимкнути пам'ять про небезпеку"
+
+msgctxt "Auto Explorer"
 msgid "Disable discovery notifications"
 msgstr "Вимкнути сповіщення про відкриття"
+
+msgctxt "Auto Explorer"
+msgid "Disable visible enemy risk avoidance"
+msgstr "Вимкніть уникнення видимого ворога"
+
+msgctxt "Auto Explorer"
+msgid "Enemy attack range safety margin in meters"
+msgstr "Запас безпеки на дальності атаки противника в метрах"
 
 msgctxt "Auto Explorer"
 msgid "Evading danger"
@@ -136,6 +168,14 @@ msgid "Regrouping"
 msgstr "Перегрупування"
 
 msgctxt "Auto Explorer"
+msgid "Remember where active explorers take damage and temporarily avoid those areas. Disabling clears remembered danger."
+msgstr "Пам’ятайте, де активні дослідники отримують пошкодження, і тимчасово уникайте цих областей. Вимкнення очищає запам’ятану небезпеку."
+
+msgctxt "Auto Explorer"
+msgid "Remembered danger radius in meters"
+msgstr "Запам'ятований радіус небезпеки в метрах"
+
+msgctxt "Auto Explorer"
 msgid "Report visible resource areas and enemy civic centers discovered by active explorers. Notices are grouped to limit chat noise."
 msgstr "Повідомляти про видимі ресурси та ворожі громадські центри, виявлені активними дослідниками. Повідомлення групуються, щоб зменшити шум у чаті."
 
@@ -158,6 +198,10 @@ msgstr "Зупинити автоматичну розвідку"
 msgctxt "Auto Explorer"
 msgid "Waiting for a compatible healer"
 msgstr "Чекаю сумісного цілителя"
+
+msgctxt "Auto Explorer"
+msgid "Waiting for a safer route"
+msgstr "В очікуванні безпечнішого маршруту"
 
 msgctxt "Auto Explorer"
 msgid "Waiting for another route"

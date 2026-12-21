@@ -70,6 +70,16 @@ Treasure-tila ja rajatut uudelleenyritysten määräajat ovat tavallisia sarjoit
 
 `tests/treasures.test.cjs` kattaa valinnan, yksityisyyden, saavutettavuuden, joukkueen koordinoinnin, varaukset, keskeytykset, uudelleenyritykset ja tallennetun tilan. `tests/treasure-probe.js` toimii `scenarios/treasure_islands`:llä eristetyssä profiilissa, tarkastaa kaksi ratsuväkeä ja kaksi partiolaivaa, kerää metallia, kelluvaa lastia ja hylyn, vahvistaa alkuperäiset palkinnot ja vahvistaa tutkimusten jatkamisen. Älä koskaan lähetä antureita.
 
+## Havaittu vaara ja reitin arviointi
+
+`mod/simulation/components/zz_local_scout_risk.js` käärii alkuperäiset kuntomuutokset lukematta hyökkääjäkokonaisuuksia. Vain aktiiviset omistamat tutkimusmatkailijat tallentavat oman vahinkopaikkansa. Pelkät pelaajatietueet käyttävät verkkotunnuskohtaisia ​​32 metrin soluja, simulaation vanhenemisaikoja, 64 tietueen rajaa ja determinististä häätöä. Asetukset ovat vahvistettuja synkronoituja komentoja; vanhat asetukset ilman riskikenttiä saavat dokumentoidut oletusasetukset.
+
+Jaettu etsintäajastin päivittää näkyvät uhkakuvat kerran sekunnissa. Natiivit tilakyselyt kattavat 192 metriä aktiivisten tutkimusmatkailijoiden ympäriltä; todellisen näkyvyyden tulee edeltää kaikkia vihollisen komponenttien lukuja. Vihollisen omistus, terveys, tuetut vahingolliset hyökkäykset, natiivi hyökkäysyhteensopivuus, kantama ja jalanjäljet ​​määrittävät enintään 64 ympyrää verkkotunnusta kohden. Älä kysele piilotettuja hyökkääjän paikkoja tai seuraa hämärtyneitä vihollisia. Riskin tilannekuvien ja muistin on säilyttävä sarjoituksessa.
+
+Puhtaat ympyrä- ja segmenttitestit vahvistavat jokaisen ryhmän jäsenen ehdottaman suoran käytävän. Ulospäin poistuminen on sallittu, kun se on jo ympyrän sisällä; vaaralliset kohteet jäävät ulkopuolelle. Paljastunut ryhmä voi valita tutkitun välipakopaikan ilman rajaa. Estetyt ryhmät säilyttävät automaation ja yrittävät uudelleen kerran sekunnissa. Aarteen valinnassa, aktiivisessa keräämisessä ja uudelleenryhmittelyssä on käytettävä samoja reitin tarkistuksia säilyttäen samalla manuaalinen, parantava ja natiivi väistöprioriteetti. Alkuperäinen polunhaku voi kaartua esteiden ympäri; tämä on reittipisteiden suodatusta eikä korvaavaa polun etsintä.
+
+`tests/risk.test.cjs` kattaa näkyvyysrajat, omistajuuden, hyökkäysyhteensopivuuden, jalanjäljet, reitin ylitykset, pakenemisen, odottamisen, vanhenemisen, tilarajat, sarjoituksen ja aarteen keskeytyksen. `tests/risk-probe.js` toimii `random/mainland`:llä eristetyssä 0 A.D. 0.28.0 -profiilissa. Se käyttää kahta ratsuväkeä ja todellista vihollisen puolustustornia, tarkistaa alkuperäisen havaitsemisen, turvalliset ryhmän kohteet tai odottamisen, vahingoittaa muistia, vanhenemista ja osittaisen manuaalisen peruutuksen. Älä koskaan lähetä antureita.
+
 <!-- documentation-tooling:start -->
 
 ## Dokumentaatiosuunnittelu

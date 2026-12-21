@@ -71,3 +71,21 @@ Takımın geri kalanı beklerken uygun bir üye toplar. Ulaşılabilecek en yak�
 Yalnızca bir kaşifin görüş alanında, en fazla 64 metre uzaklıkta görülebilen tarafsız veya kendi hazineleri bu haklara hak kazanır. Düşman bölgesi hariçtir. Yerel hareketin ulaşılabilirliği, ulaşılabilir olduğunda büyük bir enkazın kenarından toplama da dahil olmak üzere, süvarileri karada ve gemileri seyrüsefere uygun sularda tutar. Görünürlük, hedef meta verilerden önce kontrol edilir. AUTO araç ipucu toplama durumunu gösterir.
 
 Toplandıktan, alınan veya kaybolan bir hedeften veya iptal edildikten sonra ekip, araştırmaya devam eder ve gerekirse yeniden toplanır. Manuel komutlar, şifacı kurtarma ve yerel kaçınma önceliklidir. Koleksiyonun devre dışı bırakılması etkin sapmaları sona erdirir. Aramalar, mevcut keşif zamanlayıcısı kullanılarak aktif takım başına simülasyon saniyesi başına bir kez gerçekleştirilir. Durmuş bir dolambaçlı yol, ilerleme olmadan on saniye veya genel olarak otuz saniye sonra terk edilir; Başarısız olan hedefler, takım başına en fazla 128 yeniden deneme girişiyle, yeniden denemeden önce altmış saniye bekler.
+
+## Tehlike hafızası ve görünür tehditler
+
+İki bağımsız korumayı yapılandırmak için AutoExplorer seçeneklerini açın. Her ikisi de varsayılan olarak etkindir. Saldırgan gizlenmiş olsa bile, aktif bir kaşifin yaralandığı hafıza kayıtlarına zarar verin; asla o saldırganın yerini bulamaz. Kara ve su hafızaları ayrıdır. Yeni hasar alanı yeniler. Belleğin devre dışı bırakılması kayıtları temizler.
+
+| Ayar | Varsayılan | İzin verilen değerler |
+| --- | --- | --- |
+| Hasar hafıza süresi | 120 saniye | 15 ila 600 saniye |
+| Hasar alanı yarıçapı | 48 metre | 16 ila 128 metre |
+| Ekstra düşman saldırı menzili marjı | 24 metre | 8 ila 64 metre |
+
+Görünür risk değerlendirmesi, bireysel askerler, gruplar, kuleler ve kaleler dahil olmak üzere, kaşiflere zarar verebilecek düşman birimlerini ve silahlı yapıları dikkate alır. Yalnızca yakalama ve yalnızca katletme yetenekleri sayılmaz. Kaçınma yarıçapı silah menzilini, birim ve yapı boyutlarını ve yapılandırılmış marjı içerir. Hareketli veya yeni gizlenmiş tehditler her simülasyon saniyesinde yeniden değerlendirilir; gizli düşman pozisyonları asla takip edilmez.
+
+Kaşifler, tehlikeli çevrelerden geçen hedefleri ve düz ara nokta bölümlerini reddeder. Zaten açığa çıkmışsa, ekip öncelikle keşfedilen araziye doğru bir dış rota arar. Bilinen güvenli bir rota yoksa, AUTO ipucu daha güvenli bir rotanın beklendiğini bildirir. Keşif etkin kalır ve tehditler hareket ettikçe veya anılar sona erdikçe saniyede bir yeniden dener. Hazine rotalarından sapmalar ve yeniden gruplandırma aynı risk kontrollerini kullanır.
+
+Manuel komutlar ve şifacı kurtarma, önceliği ve yerel hareket davranışlarını korur. Korumalar, elle verdiğiniz emirler veya şifacının geri çekilme rotası için değil, keşif için geçerlidir. Dar bir geçit hâlâ kapalıysa eşikleri değiştirin veya korumalardan birini devre dışı bırakın. Hafıza süresinin değiştirilmesi yeni hasar kayıtlarını etkiler; yarıçap mevcut kayıtlar için de geçerlidir.
+
+Risk kontrolleri, aktif kaşiflerin 192 metre yakınında halihazırda görülebilen düşmanları, hareket alanı başına 64'e kadar tehdit alanını ve oyuncu başına en fazla 64 hatırlanan hasar alanını kullanır. Hasar yerleri 32 metrelik hücrelerde birleştirilir. Kontroller ara nokta seçimi için koruyucu buluşsal yöntemlerdir. Yerel yol bulma hala araziyi ve engelleri ele alıyor ve rotayı bükebilir; bu kontroller hayatta kalmayı garanti etmez veya görünmeyen takviyeleri öngörmez.

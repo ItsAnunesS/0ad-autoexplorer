@@ -71,3 +71,21 @@ Một thành viên đủ điều kiện thu thập trong khi những người c�
 Chỉ những kho báu trung lập hoặc của riêng hiện có thể nhìn thấy trong tầm nhìn của nhà thám hiểm, cách xa tối đa 64 mét, mới đủ điều kiện. Lãnh thổ của kẻ thù bị loại trừ. Khả năng tiếp cận của phong trào bản địa giúp kỵ binh trên bộ và tàu trên mặt nước có thể điều hướng được, bao gồm cả việc thu thập từ rìa xác tàu lớn khi có thể tiếp cận được. Khả năng hiển thị được kiểm tra trước siêu dữ liệu đích. Chú giải công cụ AUTO hiển thị trạng thái thu thập.
 
 Sau khi thu thập, xác định mục tiêu đã bị bắt hoặc biến mất hoặc bị hủy bỏ, đội sẽ tiếp tục trinh sát và tập hợp lại nếu cần. Các lệnh thủ công, phục hồi người chữa lành và trốn tránh bản địa được ưu tiên. Việc tắt bộ sưu tập sẽ kết thúc các đường vòng đang hoạt động. Các tìm kiếm chạy một lần mỗi giây mô phỏng cho mỗi đội đang hoạt động bằng cách sử dụng bộ đếm thời gian khám phá hiện có. Đường vòng bị đình trệ sẽ bị hủy sau mười giây mà không tiến triển hoặc tổng cộng là ba mươi giây; các mục tiêu thất bại sẽ đợi sáu mươi giây trước khi thử lại, với tối đa 128 mục thử lại cho mỗi đội.
+
+## Bộ nhớ nguy hiểm và các mối đe dọa có thể nhìn thấy
+
+Mở tùy chọn AutoExplorer để định cấu hình hai biện pháp bảo vệ độc lập. Cả hai đều được bật theo mặc định. Bộ nhớ bị hư hỏng ghi lại nơi một nhà thám hiểm đang hoạt động bị thương, ngay cả khi kẻ tấn công đang ẩn náu; nó không bao giờ định vị được kẻ tấn công đó. Ký ức đất và nước là riêng biệt. Sát thương mới làm mới khu vực. Vô hiệu hóa bộ nhớ sẽ xóa hồ sơ của nó.
+
+| Cài đặt | Mặc định | Giá trị được phép |
+| --- | --- | --- |
+| Thiệt hại thời gian bộ nhớ | 120 giây | 15 đến 600 giây |
+| Bán kính khu vực thiệt hại | 48 mét | 16 đến 128 mét |
+| Biên độ phạm vi tấn công bổ sung của kẻ thù | 24 mét | 8 đến 64 mét |
+
+Đánh giá rủi ro có thể nhìn thấy xem xét các đơn vị và công trình vũ trang của kẻ thù có thể gây thiệt hại cho nhà thám hiểm đó, bao gồm từng binh sĩ, nhóm, tháp và pháo đài. Khả năng chỉ bắt và chỉ giết không được tính. Bán kính tránh bao gồm phạm vi vũ khí, kích thước đơn vị và cấu trúc cũng như lề được định cấu hình. Các mối đe dọa đang di chuyển hoặc mới ẩn được đánh giá lại sau mỗi giây mô phỏng; các vị trí ẩn giấu của kẻ thù không bao giờ được theo dõi.
+
+Các nhà thám hiểm từ chối các điểm đến và các đoạn đường đi thẳng băng qua vòng tròn nguy hiểm. Nếu đã bị lộ, trước tiên đội sẽ tìm đường ra bên ngoài để khám phá địa hình. Nếu không có tuyến đường an toàn nào được biết đến, chú giải công cụ AUTO sẽ báo cáo rằng nó đang chờ tuyến đường an toàn hơn. Tính năng khám phá vẫn được bật và thử lại mỗi giây một lần khi các mối đe dọa di chuyển hoặc bộ nhớ hết hạn. Việc đi đường vòng và tập hợp lại kho báu đều sử dụng các biện pháp kiểm tra rủi ro giống nhau.
+
+Các lệnh thủ công và phục hồi người chữa lành vẫn giữ nguyên mức độ ưu tiên và hành vi di chuyển vốn có của chúng. Các biện pháp bảo vệ áp dụng cho việc khám phá, không áp dụng cho các mệnh lệnh bạn đưa ra theo cách thủ công hoặc cho lộ trình rút lui của người chữa bệnh. Thay đổi ngưỡng hoặc vô hiệu hóa biện pháp bảo vệ nếu lối đi hẹp vẫn bị chặn. Việc thay đổi thời lượng bộ nhớ sẽ ảnh hưởng đến các bản ghi thiệt hại mới; bán kính cũng áp dụng cho các bản ghi hiện có.
+
+Kiểm tra rủi ro sử dụng kẻ thù hiện có thể nhìn thấy trong phạm vi 192 mét tính từ những người khám phá đang hoạt động, tối đa 64 khu vực đe dọa trên mỗi miền di chuyển và tối đa 64 khu vực thiệt hại được ghi nhớ cho mỗi người chơi. Các vị trí thiệt hại được hợp nhất trong các ô 32 mét. Việc kiểm tra là các phương pháp phỏng đoán thận trọng để lựa chọn điểm tham chiếu. Tính năng tìm đường bản địa vẫn xử lý được địa hình, chướng ngại vật và có thể bẻ cong tuyến đường; những cuộc kiểm tra này không đảm bảo khả năng sống sót hoặc dự đoán quân tiếp viện vô hình.

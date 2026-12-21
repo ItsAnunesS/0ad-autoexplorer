@@ -71,3 +71,21 @@ En kvalificerad medlem samlar in medan resten av truppen väntar. Den närmast n
 Endast neutrala eller egna skatter som för närvarande är synliga i en upptäcktsresandes vision, högst 64 meter bort, kvalificerar sig. Fientligt territorium är uteslutet. Native rörelser nåbarhet håller kavalleri på land och fartyg på farbart vatten, inklusive insamling från kanten av ett stort vrak när det kan nås. Synlighet kontrolleras före målmetadata. AUTO-verktygstipset visar insamlingsstatus.
 
 Efter insamling, ett tagna eller försvunna mål, eller avbokning, återupptar truppen scoutingen och omgrupperar om det behövs. Manuella kommandon, healer-återhämtning och inhemsk flykt har prioritet. Om du inaktiverar samlingen avslutas aktiva omvägar. Sökningar körs en gång per simuleringssekund per aktiv grupp med den befintliga utforskningstimern. En avstängd omväg överges efter tio sekunder utan framsteg, eller trettio sekunder totalt; misslyckade mål väntar sextio sekunder innan ett nytt försök, med högst 128 inträde för nya försök per lag.
+
+## Fararminne och synliga hot
+
+Öppna AutoExplorer-alternativen för att konfigurera de två oberoende säkerhetsåtgärderna. Båda är aktiverade som standard. Skademinne registrerar där en aktiv upptäcktsresande skadades, även om angriparen var gömd; den hittar aldrig den angriparen. Land- och vattenminnen är åtskilda. Ny skada fräschar upp området. Om du inaktiverar minnet rensas dess poster.
+
+| Inställning | Standard | Tillåtna värden |
+| --- | --- | --- |
+| Skada minneslängd | 120 sekunder | 15 till 600 sekunder |
+| Skadeområdes radie | 48 meter | 16 till 128 meter |
+| Extra fiendens attackavståndsmarginal | 24 meter | 8 till 64 meter |
+
+Synlig riskbedömning tar hänsyn till fiendens enheter och beväpnade strukturer som kan skada den upptäcktsresande, inklusive enskilda soldater, grupper, torn och fästningar. Förmågan att endast fånga och endast slakta räknas inte. Undvikningsradien inkluderar vapenavstånd, enhets- och strukturstorlekar och den konfigurerade marginalen. Rörliga eller nyligen dolda hot omvärderas varje simuleringssekund; dolda fiendens positioner följs aldrig.
+
+Utforskare avvisar destinationer och raka waypointsegment som korsar farocirklar. Om de redan är utsatta letar laget först efter en utåtriktad väg till utforskad terräng. Om ingen säker känd rutt är tillgänglig, rapporterar AUTO-verktygstipset att den väntar på en säkrare rutt. Utforskningen förblir aktiverad och försöker igen en gång per sekund när hot flyttas eller minnen försvinner. Skattomvägar och omgruppering använder samma riskkontroller.
+
+Manuella kommandon och healeråterställning behåller prioritet och deras inhemska rörelsebeteende. Skyddsåtgärderna gäller för utforskning, inte för order du ger manuellt eller för healers reträttväg. Ändra tröskelvärdena eller inaktivera antingen skyddet om en smal passage förblir blockerad. Ändring av minneslängden påverkar nya skadeposter; radien gäller även för befintliga poster.
+
+Riskkontroller använder för närvarande synliga fiender inom 192 meter från aktiva upptäcktsresande, upp till 64 hotområden per rörelsedomän och högst 64 minns skadade områden per spelare. Skadeplatser slås samman i 32-metersceller. Kontrollerna är konservativa heuristik för val av waypoint. Native pathfinding hanterar fortfarande terräng och hinder och kan böja en rutt; dessa kontroller garanterar inte överlevnad eller förutsäger osynliga förstärkningar.

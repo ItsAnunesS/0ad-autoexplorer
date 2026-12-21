@@ -53,3 +53,9 @@ AutoExplorer seçeneklerinde keşif bildirimlerini devre dışı bırakın veya 
 AutoExplorer seçeneklerinde otomatik hazine toplamayı etkinleştirin ve keşfi etkinleştirin. Yalnızca gerçek yerel hazineler hak kazanır; dekoratif bir gemi enkazı veya sıradan bir kaynak deposu bu şekilde toplanamaz. Hedefin halihazırda görünür, tarafsız veya sahiplenilmiş, arama yarıçapı içinde, düşman bölgesi dışında ve kaşifin yerel hareket sınıfı tarafından ulaşılabilir olması gerekir. Suyun ötesindeki bir sandığın ulaşılabilir bir deniz koleksiyoncusuna ihtiyacı vardır; süvariler denizi geçemez.
 
 Sağlığına kavuşan veya tehlikeden kaçan bir birim toplama yapmaz. Başka bir takım zaten hedefi rezerve etmiş olabilir. Durdurulan yollar zaman aşımına uğrar ve yeniden denemeden önce altmış saniye bekler. Rakip bir oyuncu aynı hazineyi ilk önce toplayabilir; Yerel ödül yönetimi, mükerrer ödülleri önler.
+
+## Kaşifler daha güvenli bir rota bekliyor
+
+Yakınlarda görülebilen silahlı düşmanları veya son kaşif hasarını kontrol edin. Ekip beklerken etkin durumda kalır ve bir tehdit hareket ettiğinde, gizlendiğinde veya hatırlanan alanın süresi dolduktan sonra yeniden dener. Bir sandığa ulaşılabilir ama yolu tehlikeyle kesiştiği için reddedilebilir. Yerel manuel komutlar her zaman kontrolü anında ele alır.
+
+AutoExplorer seçenekleri hasar hafızasını ve görünür düşmandan kaçınmayı bağımsız olarak devre dışı bırakır. Bellek varsayılan olarak 120 saniye ve 48 metredir; görünür düşmanlar, silah menzilinin ötesinde 24 metrelik bir marj artı ayak izi temizliğine sahip olur. İstenirse dar geçişler için bu değerleri düşürün. Belleğin devre dışı bırakılması kayıtları temizler. Bir şifacıya iyileşme önceliklidir ve bu keşif önlemleri tarafından yönlendirilmez.

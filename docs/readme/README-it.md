@@ -82,6 +82,8 @@ Le squadre di terra utilizzano la formazione a colonne chiuse del gioco. Le squa
 
 La raccolta automatica del tesoro è abilitata per gli esploratori attivi. Un membro della squadra raccoglie forzieri visibili, carichi e tesori di relitti nelle vicinanze che il movimento nativo può raggiungere, quindi si unisce all'esplorazione. Disabilita la raccolta nelle opzioni di AutoExplorer. I relitti decorativi e i depositi di risorse ordinarie non sono tesori.
 
+La memoria dei danni e la valutazione del rischio nemico visibile aiutano gli esploratori a evitare aree pericolose e deviazioni di tesori. Entrambi sono configurabili nelle opzioni di AutoExplorer. Se non esiste una destinazione sicura conosciuta, la squadra attende e riprova invece di terminare l'esplorazione.
+
 ## Documentazione
 
 | Documentazione | Scopo |
