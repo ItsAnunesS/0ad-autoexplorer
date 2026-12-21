@@ -28,3 +28,5 @@ assert.ok(fs.readFileSync('LICENSE', 'utf8').startsWith('MIT License'));
 console.log('Mod metadata, JavaScript syntax, and package versions are valid.');
 
 execFileSync('python3', ['scripts/translations.py'], { stdio: 'inherit' });
+
+execFileSync('python3', ['scripts/presentation.py', '--check'], { stdio: 'inherit' });

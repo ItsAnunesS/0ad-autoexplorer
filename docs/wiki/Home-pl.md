@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Polski](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/download.svg" width="180" alt="Pobieranie"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/guide.svg" width="180" alt="Przeczytaj instrukcję"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/issues.svg" width="180" alt="Zgłoś problem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/contribute.svg" width="180" alt="Wesprzyj"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pl.svg" width="34" height="26" alt="Polski" title="Polski"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Języki">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/scout.svg" width="270" alt="Jeden zwiadowca"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/squad.svg" width="270" alt="Poruszajcie się razem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pl/control.svg" width="270" alt="Masz kontrolę"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Wstępne tłumaczenie automatyczne. Nadal potrzebna jest recenzja dokonana przez biegłych mówców.
 
@@ -8,12 +26,14 @@ Auto Explorer dodaje automatyczną eksplorację posiadanej kawalerii w **0 A.D. 
 
 ## Zacznij tutaj
 
-- [Instalacja](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pl): zainstaluj mod i włącz jego zależności.
-- [Wykorzystanie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl): eksploracja samotna, korzystanie z oddziałów i wznawianie ręcznej kontroli.
-- [Aktualizacje automatyczne](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pl): opcjonalna integracja z programem uruchamiającym Linux Flatpak.
-- [Rozwiązywanie problemów](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pl): brakujące polecenia, niezgodne mody i przerwana eksploracja.
-- [Lokalizacja](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pl): tłumaczenia gier i przetłumaczone strony Wiki.
-- [Rozwój](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl): architektura, testowanie, wkłady i wydania.
+| Dokumentacja | Przeznaczenie |
+| --- | --- |
+| [Instalacja](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-pl) | zainstaluj mod i włącz jego zależności. |
+| [Wykorzystanie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-pl) | eksploracja samotna, korzystanie z oddziałów i wznawianie ręcznej kontroli. |
+| [Aktualizacje automatyczne](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-pl) | opcjonalna integracja z programem uruchamiającym Linux Flatpak. |
+| [Rozwiązywanie problemów](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-pl) | brakujące polecenia, niezgodne mody i przerwana eksploracja. |
+| [Lokalizacja](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-pl) | tłumaczenia gier i przetłumaczone strony Wiki. |
+| [Rozwój](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pl) | architektura, testowanie, wkłady i wydania. |
 
 ## Obsługiwane zachowanie
 

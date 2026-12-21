@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/download.svg" width="180" alt="Baixar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/guide.svg" width="180" alt="Ler o guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/issues.svg" width="180" alt="Relatar um problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/pt_BR/contribute.svg" width="180" alt="Contribuir"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/br.svg" width="34" height="26" alt="Português (Brasil)" title="Português (Brasil)"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Idiomas">🌐</a></p>
+
+<!-- presentation:end -->
 
 # Desenvolvimento
 
@@ -39,3 +51,18 @@ O repositório principal guarda as fontes da Wiki para revisão. Depois que as a
 A `master` é estável e a `dev` é de integração. Permaneça na branch atual sem autorização para trocá-la. Use Conventional Commits. O CI bem-sucedido na `master` usa release-it para determinar a versão, atualizar metadados e changelog, criar uma tag e publicar os arquivos. Não altere versões ou tags manualmente. Commits somente de documentação não exigem uma release do jogo.
 
 Veja as [instruções do repositório](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) e as [diretrizes de contribuição](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Design da documentação
+
+Os elementos visuais da documentação e os READMEs traduzidos são gerados a partir do manifesto de idiomas, dos textos localizados e do conteúdo da Wiki. Execute o gerador de documentação depois de editar essas fontes; a validação rejeita arquivos desatualizados. Revise todos os idiomas ao alterar textos dos cards ou a navegação.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

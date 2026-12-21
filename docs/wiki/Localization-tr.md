@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization) | [Türkçe](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-tr) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#localization)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg" width="180" alt="İndir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg" width="180" alt="Kılavuzu okuyun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg" width="180" alt="Bir sorun bildirin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg" width="180" alt="Katkıda Bulunun"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tr.svg" width="34" height="26" alt="Türkçe" title="Türkçe"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#localization" aria-label="Diller">🌐</a></p>
+
+<!-- presentation:end -->
 
 > İlk otomatik çeviri. Akıcı konuşmacıların incelemesine hala ihtiyaç vardır.
 

@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [English (United Kingdom)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-en-GB) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_GB/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_GB/download.svg" width="180" alt="Download"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-en-GB"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_GB/guide.svg" width="180" alt="Read the guide"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_GB/issues.svg" width="180" alt="Report an issue"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-en-GB"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/en_GB/contribute.svg" width="180" alt="Contribute"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-en-GB"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/gb.svg" width="34" height="26" alt="English (United Kingdom)" title="English (United Kingdom)"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Languages">🌐</a></p>
+
+<!-- presentation:end -->
 
 # Development
 
@@ -39,3 +51,18 @@ The main repository stores Wiki sources for review. After stable changes reach `
 `master` is stable and `dev` is integration. Stay on your current branch unless branch changes are authorized. Use Conventional Commits. Successful CI on `master` uses release-it to determine the version, update metadata and changelog, create a tag, and publish assets. Do not manually bump release versions or tags. Documentation-only commits do not require a game release.
 
 See [repository instructions](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) and [contribution guidelines](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Documentation design
+
+Documentation visuals and translated READMEs are generated from the locale manifest, localized copy, and Wiki content. Run the documentation generator after editing these sources; validation rejects stale output. Review every language when changing card text or navigation.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

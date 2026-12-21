@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Tiếng Việt](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/download.svg" width="180" alt="Tải xuống"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/guide.svg" width="180" alt="Đọc hướng dẫn"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/issues.svg" width="180" alt="Báo cáo sự cố"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/contribute.svg" width="180" alt="Đóng góp"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/vn.svg" width="34" height="26" alt="Tiếng Việt" title="Tiếng Việt"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Ngôn ngữ">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Bản dịch tự động ban đầu. Việc đánh giá bởi những người nói lưu loát vẫn cần thiết.
 
@@ -41,3 +53,18 @@ Kho lưu trữ chính lưu trữ các nguồn Wiki để xem xét. Sau khi các 
 `master` ổn định và `dev` được tích hợp. Ở lại chi nhánh hiện tại của bạn trừ khi thay đổi chi nhánh được cho phép. Sử dụng các cam kết thông thường. CI thành công trên `master` sử dụng bản phát hành để xác định phiên bản, cập nhật siêu dữ liệu và nhật ký thay đổi, tạo thẻ và xuất bản nội dung. Không làm xáo trộn các phiên bản hoặc thẻ phát hành theo cách thủ công. Cam kết chỉ có tài liệu không yêu cầu phát hành trò chơi.
 
 Xem [hướng dẫn kho lưu trữ](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) và [hướng dẫn đóng góp](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Tài liệu thiết kế
+
+Hình ảnh tài liệu và READMEs đã dịch được tạo từ tệp kê khai ngôn ngữ, bản sao đã bản địa hóa và nội dung Wiki. Chạy trình tạo tài liệu sau khi chỉnh sửa các nguồn này; xác nhận từ chối đầu ra cũ. Xem lại mọi ngôn ngữ khi thay đổi văn bản thẻ hoặc điều hướng.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

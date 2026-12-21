@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Svenska](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/download.svg" width="180" alt="Ladda ner"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/guide.svg" width="180" alt="Läs guiden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/issues.svg" width="180" alt="Rapportera ett problem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/contribute.svg" width="180" alt="Bidra"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/se.svg" width="34" height="26" alt="Svenska" title="Svenska"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Språk">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/scout.svg" width="270" alt="En scout"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/squad.svg" width="270" alt="Flytta ihop"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/control.svg" width="270" alt="Du behåller kontrollen"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Initial automatisk översättning. Granskning av flytande talare behövs fortfarande.
 
@@ -8,12 +26,14 @@ Auto Explorer lägger till automatisk utforskning för ägt kavalleri i **0 A.D.
 
 ## Börja här
 
-- [Installation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-sv): installera moden och aktivera dess beroenden.
-- [Användning](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv): utforska ensam, använd squads och återuppta manuell kontroll.
-- [Automatiska uppdateringar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-sv): valfri Linux Flatpak launcher integration.
-- [Felsökning](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-sv): saknade kommandon, inkompatibla moddar och avbruten utforskning.
-- [Lokalisering](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-sv): spelöversättningar och översatta Wiki-sidor.
-- [Utveckling](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv): arkitektur, testning, bidrag och releaser.
+| Dokumentation | Syfte |
+| --- | --- |
+| [Installation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-sv) | installera moden och aktivera dess beroenden. |
+| [Användning](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-sv) | utforska ensam, använd squads och återuppta manuell kontroll. |
+| [Automatiska uppdateringar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-sv) | valfri Linux Flatpak launcher integration. |
+| [Felsökning](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-sv) | saknade kommandon, inkompatibla moddar och avbruten utforskning. |
+| [Lokalisering](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-sv) | spelöversättningar och översatta Wiki-sidor. |
+| [Utveckling](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv) | arkitektur, testning, bidrag och releaser. |
 
 ## Beteende som stöds
 

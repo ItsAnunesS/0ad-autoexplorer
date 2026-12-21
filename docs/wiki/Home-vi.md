@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Tiếng Việt](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/download.svg" width="180" alt="Tải xuống"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/guide.svg" width="180" alt="Đọc hướng dẫn"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/issues.svg" width="180" alt="Báo cáo sự cố"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/contribute.svg" width="180" alt="Đóng góp"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/vn.svg" width="34" height="26" alt="Tiếng Việt" title="Tiếng Việt"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Ngôn ngữ">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/scout.svg" width="270" alt="Một trinh sát"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/squad.svg" width="270" alt="Cùng nhau di chuyển"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/vi/control.svg" width="270" alt="Bạn luôn nắm quyền kiểm soát"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Bản dịch tự động ban đầu. Việc đánh giá bởi những người nói lưu loát vẫn cần thiết.
 
@@ -8,12 +26,14 @@ Auto Explorer bổ sung khả năng thăm dò tự động cho kỵ binh thuộc
 
 ## Bắt đầu tại đây
 
-- [Cài đặt](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-vi): cài đặt mod và kích hoạt các phần phụ thuộc của nó.
-- [Cách sử dụng](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-vi): khám phá một mình, sử dụng tổ đội và tiếp tục điều khiển thủ công.
-- [Cập nhật tự động](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-vi): tích hợp trình khởi chạy Linux Flatpak tùy chọn.
-- [Khắc phục sự cố](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-vi): thiếu lệnh, mod không tương thích và quá trình khám phá bị gián đoạn.
-- [Bản địa hóa](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-vi): bản dịch trò chơi và các trang Wiki đã dịch.
-- [Phát triển](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi): kiến ​​trúc, thử nghiệm, đóng góp và phát hành.
+| Tài liệu | Mục đích của |
+| --- | --- |
+| [Cài đặt](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-vi) | cài đặt mod và kích hoạt các phần phụ thuộc của nó. |
+| [Cách sử dụng](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-vi) | khám phá một mình, sử dụng tổ đội và tiếp tục điều khiển thủ công. |
+| [Cập nhật tự động](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-vi) | tích hợp trình khởi chạy Linux Flatpak tùy chọn. |
+| [Khắc phục sự cố](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-vi) | thiếu lệnh, mod không tương thích và quá trình khám phá bị gián đoạn. |
+| [Bản địa hóa](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-vi) | bản dịch trò chơi và các trang Wiki đã dịch. |
+| [Phát triển](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-vi) | kiến ​​trúc, thử nghiệm, đóng góp và phát hành. |
 
 ## Hành vi được hỗ trợ
 

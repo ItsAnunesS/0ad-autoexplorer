@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [한국어](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/download.svg" width="180" alt="다운로드"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/guide.svg" width="180" alt="가이드 읽기"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/issues.svg" width="180" alt="문제 신고"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/contribute.svg" width="180" alt="기여"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/kr.svg" width="34" height="26" alt="한국어" title="한국어"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="언어">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/scout.svg" width="270" alt="원스카우트"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/squad.svg" width="270" alt="함께 움직이다"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/control.svg" width="270" alt="당신은 통제력을 유지합니다"></a>
+</p>
+
+<!-- presentation:end -->
 
 > 초기 자동 번역. 유창한 사용자의 검토가 여전히 필요합니다.
 
@@ -8,12 +26,14 @@ Auto Explorer는 **0 A.D. 0.28.0**에 소유한 기병대에 대한 자동 탐�
 
 ## 여기서 시작하세요
 
-- [설치](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ko): 모드를 설치하고 해당 종속성을 활성화합니다.
-- [사용법](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko): 혼자 탐색하고, 분대를 사용하고, 수동 제어를 재개합니다.
-- [자동 업데이트](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ko): 선택적 Linux Flatpak 런처 통합.
-- [문제 해결](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ko): 명령 누락, 모드 호환 안 됨, 탐색 중단.
-- [현지화](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ko): 게임 번역 및 번역된 위키 페이지.
-- [개발](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko): 아키텍처, 테스트, 기여 및 릴리스.
+| 문서 | 목적 |
+| --- | --- |
+| [설치](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ko) | 모드를 설치하고 해당 종속성을 활성화합니다. |
+| [사용법](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ko) | 혼자 탐색하고, 분대를 사용하고, 수동 제어를 재개합니다. |
+| [자동 업데이트](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ko) | 선택적 Linux Flatpak 런처 통합. |
+| [문제 해결](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ko) | 명령 누락, 모드 호환 안 됨, 탐색 중단. |
+| [현지화](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ko) | 게임 번역 및 번역된 위키 페이지. |
+| [개발](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko) | 아키텍처, 테스트, 기여 및 릴리스. |
 
 ## 지원되는 동작
 

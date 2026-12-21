@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Türkçe](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg" width="180" alt="İndir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg" width="180" alt="Kılavuzu okuyun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg" width="180" alt="Bir sorun bildirin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg" width="180" alt="Katkıda Bulunun"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tr.svg" width="34" height="26" alt="Türkçe" title="Türkçe"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Diller">🌐</a></p>
+
+<!-- presentation:end -->
 
 > İlk otomatik çeviri. Akıcı konuşmacıların incelemesine hala ihtiyaç vardır.
 
@@ -41,3 +53,18 @@ Ana depo, Wiki kaynaklarını incelenmek üzere saklar. Kararlı değişiklikler
 `master` kararlıdır ve `dev` entegrasyondur. Şube değişikliğine izin verilmediği sürece mevcut şubenizde kalın. Geleneksel Taahhütleri kullanın. `master` üzerinde başarılı CI, sürümü belirlemek, meta verileri ve değişiklik günlüğünü güncellemek, bir etiket oluşturmak ve varlıkları yayınlamak için yayın-it'i kullanır. Sürüm sürümlerini veya etiketleri manuel olarak öne çıkarmayın. Yalnızca belgelere dayalı taahhütler, oyunun yayınlanmasını gerektirmez.
 
 Bkz. [depo talimatları](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) ve [katkı yönergeleri](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Dokümantasyon tasarımı
+
+Belge görselleri ve çevrilmiş READMEs, yerel bildirimden, yerelleştirilmiş kopyadan ve Wiki içeriğinden oluşturulur. Bu kaynakları düzenledikten sonra dokümantasyon oluşturucuyu çalıştırın; doğrulama eski çıktıyı reddeder. Kart metnini veya navigasyonu değiştirirken her dili inceleyin.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

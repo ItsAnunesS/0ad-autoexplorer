@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [日本語](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/download.svg" width="180" alt="ダウンロード"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/guide.svg" width="180" alt="ガイドを読む"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/issues.svg" width="180" alt="問題を報告"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/contribute.svg" width="180" alt="開発に参加"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/jp.svg" width="34" height="26" alt="日本語" title="日本語"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="言語">🌐</a></p>
+
+<!-- presentation:end -->
 
 > 初期の自動翻訳。流暢な話者によるレビューが依然として必要です。
 
@@ -41,3 +53,18 @@ npm run build
 `master` は安定しており、`dev` は統合です。ブランチの変更が承認されない限り、現在のブランチをそのまま使用してください。従来のコミットを使用します。 `master` で成功した CI は、release-it を使用してバージョンを決定し、メタデータと変更ログを更新し、タグを作成し、アセットを公開します。リリースのバージョンやタグを手動で変更しないでください。ドキュメントのみのコミットにはゲームのリリースは必要ありません。
 
 [リポジトリの説明](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) および [貢献ガイドライン](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md) を参照してください。
+
+<!-- documentation-tooling:start -->
+
+## ドキュメントのデザイン
+
+ドキュメントの画像と翻訳済み READMEs は、言語一覧、翻訳テキスト、Wiki の内容から生成されます。これらを編集した後は生成コマンドを実行してください。検証では古い生成結果を検出します。カードの文章やナビゲーションを変更するときは、すべての言語を確認してください。
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

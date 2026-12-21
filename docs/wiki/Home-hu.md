@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Magyar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/download.svg" width="180" alt="Letöltés"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/guide.svg" width="180" alt="Olvassa el az útmutatót"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/issues.svg" width="180" alt="Hiba bejelentése"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/contribute.svg" width="180" alt="Közreműködés"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/hu.svg" width="34" height="26" alt="Magyar" title="Magyar"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Nyelvek">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/scout.svg" width="270" alt="Egy felderítő"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/squad.svg" width="270" alt="Mozogjanak együtt"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/control.svg" width="270" alt="Marad az irányítás"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Kezdeti automatizált fordítás. Továbbra is szükség van a folyékony beszélők véleményére.
 
@@ -8,12 +26,14 @@ A Auto Explorer automatikus feltárást biztosít a tulajdonában lévő lovass�
 
 ## Kezdje itt
 
-- [Telepítés](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-hu): telepítse a modot, és engedélyezze a függőségeit.
-- [Használat](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-hu): fedezze fel egyedül, használjon csapatokat, és folytassa a kézi vezérlést.
-- [Automatikus frissítések](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-hu): opcionális Linux Flatpak indítóintegráció.
-- [Hibaelhárítás](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-hu): hiányzó parancsok, inkompatibilis modok és megszakadt felfedezés.
-- [Lokalizáció](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-hu): játékfordítások és lefordított Wiki-oldalak.
-- [Fejlesztés](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu): architektúra, tesztelés, hozzájárulások és kiadások.
+| Dokumentáció | Cél |
+| --- | --- |
+| [Telepítés](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-hu) | telepítse a modot, és engedélyezze a függőségeit. |
+| [Használat](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-hu) | fedezze fel egyedül, használjon csapatokat, és folytassa a kézi vezérlést. |
+| [Automatikus frissítések](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-hu) | opcionális Linux Flatpak indítóintegráció. |
+| [Hibaelhárítás](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-hu) | hiányzó parancsok, inkompatibilis modok és megszakadt felfedezés. |
+| [Lokalizáció](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-hu) | játékfordítások és lefordított Wiki-oldalak. |
+| [Fejlesztés](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu) | architektúra, tesztelés, hozzájárulások és kiadások. |
 
 ## Támogatott viselkedés
 

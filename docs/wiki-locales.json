@@ -2,141 +2,169 @@
   {
     "locale": "en_US",
     "name": "English",
-    "suffix": ""
+    "suffix": "",
+    "flag": "us"
   },
   {
     "locale": "ca",
     "name": "Català",
-    "suffix": "-ca"
+    "suffix": "-ca",
+    "flag": "es-ct"
   },
   {
     "locale": "cs",
     "name": "Čeština",
-    "suffix": "-cs"
+    "suffix": "-cs",
+    "flag": "cz"
   },
   {
     "locale": "de",
     "name": "Deutsch",
-    "suffix": "-de"
+    "suffix": "-de",
+    "flag": "de"
   },
   {
     "locale": "el",
     "name": "Ελληνικά",
-    "suffix": "-el"
+    "suffix": "-el",
+    "flag": "gr"
   },
   {
     "locale": "en_GB",
     "name": "English (United Kingdom)",
-    "suffix": "-en-GB"
+    "suffix": "-en-GB",
+    "flag": "gb"
   },
   {
     "locale": "es",
     "name": "Español",
-    "suffix": "-es"
+    "suffix": "-es",
+    "flag": "es"
   },
   {
     "locale": "eu",
     "name": "Euskara",
-    "suffix": "-eu"
+    "suffix": "-eu",
+    "flag": "es-pv"
   },
   {
     "locale": "fi",
     "name": "Suomi",
-    "suffix": "-fi"
+    "suffix": "-fi",
+    "flag": "fi"
   },
   {
     "locale": "fr",
     "name": "Français",
-    "suffix": "-fr"
+    "suffix": "-fr",
+    "flag": "fr"
   },
   {
     "locale": "gl",
     "name": "Galego",
-    "suffix": "-gl"
+    "suffix": "-gl",
+    "flag": "es-ga"
   },
   {
     "locale": "hu",
     "name": "Magyar",
-    "suffix": "-hu"
+    "suffix": "-hu",
+    "flag": "hu"
   },
   {
     "locale": "id",
     "name": "Bahasa Indonesia",
-    "suffix": "-id"
+    "suffix": "-id",
+    "flag": "id"
   },
   {
     "locale": "it",
     "name": "Italiano",
-    "suffix": "-it"
+    "suffix": "-it",
+    "flag": "it"
   },
   {
     "locale": "ja",
     "name": "日本語",
-    "suffix": "-ja"
+    "suffix": "-ja",
+    "flag": "jp"
   },
   {
     "locale": "ko",
     "name": "한국어",
-    "suffix": "-ko"
+    "suffix": "-ko",
+    "flag": "kr"
   },
   {
     "locale": "nl",
     "name": "Nederlands",
-    "suffix": "-nl"
+    "suffix": "-nl",
+    "flag": "nl"
   },
   {
     "locale": "pl",
     "name": "Polski",
-    "suffix": "-pl"
+    "suffix": "-pl",
+    "flag": "pl"
   },
   {
     "locale": "pt_BR",
     "name": "Português (Brasil)",
-    "suffix": "-pt-BR"
+    "suffix": "-pt-BR",
+    "flag": "br"
   },
   {
     "locale": "pt_PT",
     "name": "Português (Portugal)",
-    "suffix": "-pt-PT"
+    "suffix": "-pt-PT",
+    "flag": "pt"
   },
   {
     "locale": "ru",
     "name": "Русский",
-    "suffix": "-ru"
+    "suffix": "-ru",
+    "flag": "ru"
   },
   {
     "locale": "sk",
     "name": "Slovenčina",
-    "suffix": "-sk"
+    "suffix": "-sk",
+    "flag": "sk"
   },
   {
     "locale": "sv",
     "name": "Svenska",
-    "suffix": "-sv"
+    "suffix": "-sv",
+    "flag": "se"
   },
   {
     "locale": "tr",
     "name": "Türkçe",
-    "suffix": "-tr"
+    "suffix": "-tr",
+    "flag": "tr"
   },
   {
     "locale": "uk",
     "name": "Українська",
-    "suffix": "-uk"
+    "suffix": "-uk",
+    "flag": "ua"
   },
   {
     "locale": "vi",
     "name": "Tiếng Việt",
-    "suffix": "-vi"
+    "suffix": "-vi",
+    "flag": "vn"
   },
   {
     "locale": "zh",
     "name": "简体中文",
-    "suffix": "-zh"
+    "suffix": "-zh",
+    "flag": "cn"
   },
   {
     "locale": "zh_TW",
     "name": "繁體中文",
-    "suffix": "-zh-TW"
+    "suffix": "-zh-TW",
+    "flag": "tw"
   }
 ]

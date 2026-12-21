@@ -1,1 +1,1 @@
-[Auto Explorer](https://github.com/ItsAnunesS/0ad-autoexplorer) | [MIT](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages)
+[Auto Explorer](https://github.com/ItsAnunesS/0ad-autoexplorer) · [MIT](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE) · [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages) · [flag-icons](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/assets/flags/LICENSE)

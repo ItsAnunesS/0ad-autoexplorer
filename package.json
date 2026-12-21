@@ -16,7 +16,8 @@
     "check": "node scripts/validate.mjs",
     "build": "python3 scripts/package.py",
     "release": "release-it --ci",
-    "translations:extract": "python3 scripts/translations.py --extract"
+    "translations:extract": "python3 scripts/translations.py --extract",
+    "docs:generate": "python3 scripts/presentation.py"
   },
   "devDependencies": {
     "@release-it/conventional-changelog": "12.0.2",

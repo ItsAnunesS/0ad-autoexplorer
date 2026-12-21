@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Nederlands](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/download.svg" width="180" alt="downloaden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/guide.svg" width="180" alt="Lees de handleiding"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/issues.svg" width="180" alt="Een probleem melden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/contribute.svg" width="180" alt="Draag bij"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/nl.svg" width="34" height="26" alt="Nederlands" title="Nederlands"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Talen">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/scout.svg" width="270" alt="Eén verkenner"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/squad.svg" width="270" alt="Samen bewegen"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/nl/control.svg" width="270" alt="U behoudt de controle"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Initiële automatische vertaling. Beoordeling door vloeiende sprekers is nog steeds nodig.
 
@@ -8,12 +26,14 @@ Auto Explorer voegt automatische verkenning toe voor cavalerie in eigendom in **
 
 ## Begin hier
 
-- [Installatie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-nl): installeer de mod en schakel de afhankelijkheden ervan in.
-- [Gebruik](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl): alleen verkennen, squadrons gebruiken en de handmatige bediening hervatten.
-- [Automatische updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-nl): optionele Linux Flatpak launcher-integratie.
-- [Problemen oplossen](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-nl): ontbrekende opdrachten, incompatibele mods en onderbroken verkenning.
-- [Localisatie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-nl): spelvertalingen en vertaalde Wiki-pagina's.
-- [Ontwikkeling](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl): architectuur, testen, bijdragen en releases.
+| -documentatie | Doel |
+| --- | --- |
+| [Installatie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-nl) | installeer de mod en schakel de afhankelijkheden ervan in. |
+| [Gebruik](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-nl) | alleen verkennen, squadrons gebruiken en de handmatige bediening hervatten. |
+| [Automatische updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-nl) | optionele Linux Flatpak launcher-integratie. |
+| [Problemen oplossen](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-nl) | ontbrekende opdrachten, incompatibele mods en onderbroken verkenning. |
+| [Localisatie](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-nl) | spelvertalingen en vertaalde Wiki-pagina's. |
+| [Ontwikkeling](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-nl) | architectuur, testen, bijdragen en releases. |
 
 ## Ondersteund gedrag
 

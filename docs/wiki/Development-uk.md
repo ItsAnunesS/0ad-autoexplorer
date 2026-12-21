@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Українська](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/download.svg" width="180" alt="Завантажити"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/guide.svg" width="180" alt="Прочитайте посібник"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/issues.svg" width="180" alt="Повідомити про проблему"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/contribute.svg" width="180" alt="Внести свій внесок"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ua.svg" width="34" height="26" alt="Українська" title="Українська"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Мови">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Початковий автоматизований переклад. Ще потрібен огляд вільномовцями.
 
@@ -41,3 +53,18 @@ npm run build
 `master` є стабільним, а `dev` є інтеграцією. Залишайтеся на поточній гілці, якщо зміни філії не дозволено. Використовуйте звичайні коміти. Успішний CI на `master` використовує release-it для визначення версії, оновлення метаданих і журналу змін, створення тегу та публікації активів. Не додавайте вручну версії випуску чи теги. Коміти лише для документації не вимагають випуску гри.
 
 Див. [інструкції щодо сховища](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) і [інструкції щодо внеску](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Дизайн документації
+
+Візуальні елементи документації та переклад READMEs генеруються з маніфесту мови, локалізованої копії та вмісту Wiki. Запустіть генератор документації після редагування цих джерел; перевірка відхиляє застарілий вихід. Переглядайте кожну мову під час зміни тексту картки чи навігації.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

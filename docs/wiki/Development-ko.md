@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [한국어](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/download.svg" width="180" alt="다운로드"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/guide.svg" width="180" alt="가이드 읽기"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/issues.svg" width="180" alt="문제 신고"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ko/contribute.svg" width="180" alt="기여"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/kr.svg" width="34" height="26" alt="한국어" title="한국어"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="언어">🌐</a></p>
+
+<!-- presentation:end -->
 
 > 초기 자동 번역. 유창한 사용자의 검토가 여전히 필요합니다.
 
@@ -41,3 +53,18 @@ npm run build
 `master`는 안정적이고 `dev`는 통합되어 있습니다. 분기 변경이 승인되지 않는 한 현재 분기를 유지하세요. 기존 커밋을 사용하세요. `master`의 성공적인 CI는 release-it을 사용하여 버전을 확인하고, 메타데이터 및 변경 로그를 업데이트하고, 태그를 생성하고, 자산을 게시합니다. 릴리스 버전이나 태그를 수동으로 범프하지 마십시오. 문서 전용 커밋에는 게임 출시가 필요하지 않습니다.
 
 [저장소 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 및 [기여 지침](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)을 참조하세요.
+
+<!-- documentation-tooling:start -->
+
+## 문서 디자인
+
+문서 시각적 개체 및 번역된 READMEs는 로캘 매니페스트, 현지화된 복사본 및 Wiki 콘텐츠에서 생성됩니다. 이러한 소스를 편집한 후 문서 생성기를 실행하십시오. 유효성 검사는 오래된 출력을 거부합니다. 카드 텍스트나 탐색을 변경할 때 모든 언어를 검토하세요.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

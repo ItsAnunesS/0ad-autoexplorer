@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Català](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg" width="180" alt="Descarregar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg" width="180" alt="Llegiu la guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg" width="180" alt="Informa d&#x27;un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg" width="180" alt="Contribueix"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ct.svg" width="34" height="26" alt="Català" title="Català"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Idiomes">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Traducció automàtica inicial. Encara es necessita una revisió per part de parlants fluids.
 
@@ -41,3 +53,18 @@ El repositori principal emmagatzema les fonts Wiki per a la seva revisió. Despr
 `master` és estable i `dev` és integració. Mantingueu-vos a la vostra branca actual tret que s'autoritzin canvis de branca. Utilitzeu els Conventional Commits. El CI correcte a `master` utilitza release-it per determinar la versió, actualitzar metadades i registre de canvis, crear una etiqueta i publicar recursos. No utilitzeu manualment versions o etiquetes de llançament. Les confirmacions de només documentació no requereixen un llançament del joc.
 
 Vegeu [instruccions del repositori](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) i [directrius de contribució](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Disseny de documentació
+
+Els elements visuals de la documentació i el READMEs traduït es generen a partir del manifest local, la còpia localitzada i el contingut Wiki. Executeu el generador de documentació després d'editar aquestes fonts; la validació rebutja la sortida obsoleta. Reviseu tots els idiomes quan canvieu el text de la targeta o la navegació.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

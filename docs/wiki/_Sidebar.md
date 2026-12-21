@@ -1,42 +1,32 @@
-## English
+# [Auto Explorer](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home)
 
-[Home](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home)
-[Installation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation)
-[Usage](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage)
-[Automatic Updates](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates)
-[Troubleshooting](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting)
-[Development](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development)
-[Localization](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization)
-
-## 🌐
-
-[Languages](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages)
-
-- [English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home)
-- [Català](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca)
-- [Čeština](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs)
-- [Deutsch](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-de)
-- [Ελληνικά](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-el)
-- [English (United Kingdom)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-en-GB)
-- [Español](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-es)
-- [Euskara](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-eu)
-- [Suomi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi)
-- [Français](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr)
-- [Galego](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl)
-- [Magyar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu)
-- [Bahasa Indonesia](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id)
-- [Italiano](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-it)
-- [日本語](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja)
-- [한국어](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko)
-- [Nederlands](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl)
-- [Polski](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl)
-- [Português (Brasil)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR)
-- [Português (Portugal)](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-PT)
-- [Русский](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru)
-- [Slovenčina](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sk)
-- [Svenska](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv)
-- [Türkçe](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr)
-- [Українська](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk)
-- [Tiếng Việt](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi)
-- [简体中文](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh)
-- [繁體中文](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh-TW)
+<p>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ct.svg" width="34" height="26" alt="Català" title="Català"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-cs"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cz.svg" width="34" height="26" alt="Čeština" title="Čeština"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-de"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/de.svg" width="34" height="26" alt="Deutsch" title="Deutsch"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/gr.svg" width="34" height="26" alt="Ελληνικά" title="Ελληνικά"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-en-GB"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/gb.svg" width="34" height="26" alt="English (United Kingdom)" title="English (United Kingdom)"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-es"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es.svg" width="34" height="26" alt="Español" title="Español"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-eu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-pv.svg" width="34" height="26" alt="Euskara" title="Euskara"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fi.svg" width="34" height="26" alt="Suomi" title="Suomi"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-fr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fr.svg" width="34" height="26" alt="Français" title="Français"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ga.svg" width="34" height="26" alt="Galego" title="Galego"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/hu.svg" width="34" height="26" alt="Magyar" title="Magyar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/id.svg" width="34" height="26" alt="Bahasa Indonesia" title="Bahasa Indonesia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-it"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/it.svg" width="34" height="26" alt="Italiano" title="Italiano"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/jp.svg" width="34" height="26" alt="日本語" title="日本語"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ko"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/kr.svg" width="34" height="26" alt="한국어" title="한국어"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-nl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/nl.svg" width="34" height="26" alt="Nederlands" title="Nederlands"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pl.svg" width="34" height="26" alt="Polski" title="Polski"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-BR"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/br.svg" width="34" height="26" alt="Português (Brasil)" title="Português (Brasil)"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-pt-PT"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pt.svg" width="34" height="26" alt="Português (Portugal)" title="Português (Portugal)"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ru.svg" width="34" height="26" alt="Русский" title="Русский"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/sk.svg" width="34" height="26" alt="Slovenčina" title="Slovenčina"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/se.svg" width="34" height="26" alt="Svenska" title="Svenska"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tr.svg" width="34" height="26" alt="Türkçe" title="Türkçe"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ua.svg" width="34" height="26" alt="Українська" title="Українська"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-vi"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/vn.svg" width="34" height="26" alt="Tiếng Việt" title="Tiếng Việt"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cn.svg" width="34" height="26" alt="简体中文" title="简体中文"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh-TW"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tw.svg" width="34" height="26" alt="繁體中文" title="繁體中文"></a>
+</p>

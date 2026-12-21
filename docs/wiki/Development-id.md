@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Bahasa Indonesia](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg" width="180" alt="Unduh"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg" width="180" alt="Baca panduannya"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg" width="180" alt="Laporkan masalah"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg" width="180" alt="Berkontribusi"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/id.svg" width="34" height="26" alt="Bahasa Indonesia" title="Bahasa Indonesia"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Bahasa">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Terjemahan otomatis awal. Review oleh pembicara yang fasih tetap diperlukan.
 
@@ -41,3 +53,18 @@ Repositori utama menyimpan sumber Wiki untuk ditinjau. Setelah perubahan stabil 
 `master` stabil dan `dev` adalah integrasi. Tetap di cabang Anda saat ini kecuali perubahan cabang diizinkan. Gunakan Komitmen Konvensional. CI yang berhasil di `master` menggunakan rilis-itu untuk menentukan versi, memperbarui metadata dan log perubahan, membuat tag, dan menerbitkan aset. Jangan mengubah versi atau tag rilis secara manual. Komitmen hanya dokumentasi tidak memerlukan rilis game.
 
 Lihat [petunjuk repositori](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) dan [pedoman kontribusi](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Desain dokumentasi
+
+Visual dokumentasi dan terjemahan READMEs dihasilkan dari manifes lokal, salinan yang dilokalkan, dan konten Wiki. Jalankan generator dokumentasi setelah mengedit sumber-sumber ini; validasi menolak keluaran lama. Tinjau setiap bahasa saat mengubah teks kartu atau navigasi.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

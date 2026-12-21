@@ -1,6 +1,6 @@
 # Contributing
 
-Use English for code, comments, documentation, commit messages, and source interface text. Translated gettext catalogs and Wiki pages use their target languages.
+Use English for code, comments, documentation, commit messages, and source interface text. Translated gettext catalogs, READMEs, and Wiki pages use their target languages.
 
 ## Workflow
 
@@ -72,3 +72,31 @@ git -C /tmp/autoexplorer-wiki push origin HEAD
 ```
 
 If no files changed, no commit is needed. Verify the live English Home page, every locale entry point, the topic language selector, the sidebar, and navigation to changed pages. Report any authentication or initialization blocker rather than claiming source-only edits were published. Keep Wiki content under the project's MIT License. Direct Wiki edits must be brought back into `docs/wiki/` before the next publication so a later copy does not overwrite them.
+
+## Documentation visuals and translated READMEs
+
+The documentation uses one shared SVG design with locale-specific text. `README.md` is the English entry point; `docs/readme/README-<locale>.md` provides every other supported locale. Flags link to the matching README or Wiki topic and retain native language names in their alternative text and titles.
+
+| Source | Responsibility |
+| --- | --- |
+| `docs/wiki-locales.json` | Supported locales, representative flags, and stable page suffixes |
+| `docs/presentation.json` | Translated captions, calls to action, cards, and README table text |
+| Authored Wiki content after `presentation:end` | Native guide prose, installation steps, and developer instructions |
+| `scripts/presentation.py` | Reproducible graphics, navigation, guide tables, and README composition |
+
+Edit these sources, then regenerate and verify:
+
+```sh
+npm run docs:generate
+npm run check
+npm test
+npm run build
+```
+
+Do not edit generated SVGs, README files, visual navigation blocks, or documentation-tooling blocks directly. The generator preserves authored guide prose and derives concise READMEs from each locale's own guides. Validation must fail when a locale lacks copy or generated output is stale. Every existing translation must be updated when source messages change. Initial automated translations still need review by fluent speakers.
+
+`tests/test_presentation.py` checks locale-specific asset selection, actual SVG text, readable type sizes, passive SVG content, link destinations, and stale-output detection without mutation. Also inspect the rendered English page and representative translations, including a CJK locale, at desktop and narrow widths. GitHub Markdown permits linked image assets but does not support a custom responsive stylesheet, so fixed-width buttons and cards wrap naturally.
+
+Flags are vendored from [flag-icons v7.9.0](https://github.com/lipis/flag-icons/releases/tag/v7.9.0). Their original MIT License and source metadata are stored in `docs/assets/flags/`; preserve both when updating them. These files are documentation assets and must not enter the game mod package. The custom banner, compass, cavalry emblem, and cards are original project artwork under this repository's MIT License.
+
+Publish the main repository first so raw asset URLs are available, then publish the Wiki pages using the procedure above. Verify rendered assets, links, language selection, and the matching README editions after publication.

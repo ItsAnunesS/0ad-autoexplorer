@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Galego](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/download.svg" width="180" alt="Descarga"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/guide.svg" width="180" alt="Le a guía"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/issues.svg" width="180" alt="Informar dun problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/contribute.svg" width="180" alt="Contribuír"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ga.svg" width="34" height="26" alt="Galego" title="Galego"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Idiomas">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/scout.svg" width="270" alt="Un explorador"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/squad.svg" width="270" alt="Moverse xuntos"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/gl/control.svg" width="270" alt="Mantéñase o control"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Tradución automática inicial. Aínda é necesario a revisión por parte de falantes fluídos.
 
@@ -8,12 +26,14 @@ Auto Explorer engade exploración automática para a cabalería propia en **0 A.
 
 ## Comeza aquí
 
-- [Instalación](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-gl): instala o mod e activa as súas dependencias.
-- [Uso](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl): explora só, usa escuadróns e retoma o control manual.
-- [Actualizacións automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-gl): integración opcional do lanzador Linux Flatpak.
-- [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-gl): faltan comandos, modificacións incompatibles e exploración interrompida.
-- [Localización](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-gl): traducións de xogos e páxinas Wiki traducidas.
-- [Desenvolvemento](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl): arquitectura, probas, contribucións e lanzamentos.
+| Documentación | Finalidade |
+| --- | --- |
+| [Instalación](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-gl) | instala o mod e activa as súas dependencias. |
+| [Uso](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-gl) | explora só, usa escuadróns e retoma o control manual. |
+| [Actualizacións automáticas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-gl) | integración opcional do lanzador Linux Flatpak. |
+| [Solución de problemas](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-gl) | faltan comandos, modificacións incompatibles e exploración interrompida. |
+| [Localización](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-gl) | traducións de xogos e páxinas Wiki traducidas. |
+| [Desenvolvemento](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-gl) | arquitectura, probas, contribucións e lanzamentos. |
 
 ## Comportamento compatible
 

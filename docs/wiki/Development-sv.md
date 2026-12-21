@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Svenska](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/download.svg" width="180" alt="Ladda ner"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/guide.svg" width="180" alt="Läs guiden"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/issues.svg" width="180" alt="Rapportera ett problem"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sv/contribute.svg" width="180" alt="Bidra"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sv"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/se.svg" width="34" height="26" alt="Svenska" title="Svenska"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Språk">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Initial automatisk översättning. Granskning av flytande talare behövs fortfarande.
 
@@ -41,3 +53,18 @@ Huvudarkivet lagrar Wiki-källor för granskning. Efter att stabila förändring
 `master` är stabil och `dev` är integration. Stanna kvar på din nuvarande filial om inte filialändringar är auktoriserade. Använd konventionella förpliktelser. Framgångsrik CI på `master` använder release-it för att fastställa versionen, uppdatera metadata och ändringslogg, skapa en tagg och publicera tillgångar. Bump inte manuellt versioner eller taggar. Enbart dokumentation kräver ingen spelutgåva.
 
 Se [förvarsinstruktioner](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) och [riktlinjer för bidrag](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Dokumentationsdesign
+
+Dokumentationsbilder och översatta READMEs genereras från språkmanifestet, lokaliserad kopia och Wiki-innehåll. Kör dokumentationsgeneratorn efter att ha redigerat dessa källor; validering avvisar inaktuella utdata. Granska alla språk när du byter korttext eller navigering.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

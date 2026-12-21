@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Bahasa Indonesia](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/download.svg" width="180" alt="Unduh"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/guide.svg" width="180" alt="Baca panduannya"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/issues.svg" width="180" alt="Laporkan masalah"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/contribute.svg" width="180" alt="Berkontribusi"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/id.svg" width="34" height="26" alt="Bahasa Indonesia" title="Bahasa Indonesia"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Bahasa">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/scout.svg" width="270" alt="Satu pramuka"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/squad.svg" width="270" alt="Bergerak bersama"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/id/control.svg" width="270" alt="Anda tetap memegang kendali"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Terjemahan otomatis awal. Review oleh pembicara yang fasih tetap diperlukan.
 
@@ -8,12 +26,14 @@ Auto Explorer menambahkan eksplorasi otomatis untuk kavaleri yang dimiliki di **
 
 ## Mulai di sini
 
-- [Instalasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-id): instal mod dan aktifkan dependensinya.
-- [Penggunaan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id): jelajahi sendiri, gunakan regu, dan lanjutkan kontrol manual.
-- [Pembaruan otomatis](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-id): integrasi peluncur Linux Flatpak opsional.
-- [Pemecahan Masalah](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-id): perintah hilang, mod tidak kompatibel, dan eksplorasi terhenti.
-- [Lokalisasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-id): terjemahan game dan halaman Wiki yang diterjemahkan.
-- [Pengembangan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id): arsitektur, pengujian, kontribusi, dan rilis.
+| Dokumentasi | Tujuan |
+| --- | --- |
+| [Instalasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-id) | instal mod dan aktifkan dependensinya. |
+| [Penggunaan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-id) | jelajahi sendiri, gunakan regu, dan lanjutkan kontrol manual. |
+| [Pembaruan otomatis](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-id) | integrasi peluncur Linux Flatpak opsional. |
+| [Pemecahan Masalah](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-id) | perintah hilang, mod tidak kompatibel, dan eksplorasi terhenti. |
+| [Lokalisasi](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-id) | terjemahan game dan halaman Wiki yang diterjemahkan. |
+| [Pengembangan](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-id) | arsitektur, pengujian, kontribusi, dan rilis. |
 
 ## Perilaku yang didukung
 

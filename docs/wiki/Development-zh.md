@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [简体中文](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/download.svg" width="180" alt="下载"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/guide.svg" width="180" alt="阅读指南"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/issues.svg" width="180" alt="报告问题"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/zh/contribute.svg" width="180" alt="贡献"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-zh"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cn.svg" width="34" height="26" alt="简体中文" title="简体中文"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="语言">🌐</a></p>
+
+<!-- presentation:end -->
 
 > 初始自动翻译。仍然需要流利的演讲者进行审阅。
 
@@ -41,3 +53,18 @@ npm run build
 `master` 稳定，`dev` 集成。留在当前的分支机构，除非分支机构变更获得授权。使用常规提交。 `master` 上成功的 CI 使用release-it 来确定版本、更新元数据和变更日志、创建标签并发布资产。不要手动更改发布版本或标签。仅文档提交不需要游戏发布。
 
 请参阅[存储库说明](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) 和[贡献指南](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)。
+
+<!-- documentation-tooling:start -->
+
+## 文档设计
+
+文档视觉效果和翻译后的 READMEs 是根据区域设置清单、本地化副本和 Wiki 内容生成的。编辑这些源后运行文档生成器；验证拒绝过时的输出。更改卡片文本或导航时查看每种语言。
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

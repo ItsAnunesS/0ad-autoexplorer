@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Slovenčina](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sk) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/download.svg" width="180" alt="Stiahnite si"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/guide.svg" width="180" alt="Prečítajte si príručku"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/issues.svg" width="180" alt="Nahláste problém"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/sk/contribute.svg" width="180" alt="Prispejte"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-sk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/sk.svg" width="34" height="26" alt="Slovenčina" title="Slovenčina"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Jazyky">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Počiatočný automatický preklad. Stále je potrebná kontrola plynule rečníkom.
 
@@ -41,3 +53,18 @@ Hlavné úložisko ukladá zdroje Wiki na kontrolu. Keď stabilné zmeny dosiahn
 `master` je stabilný a `dev` je integračný. Zostaňte na svojej aktuálnej pobočke, pokiaľ nebudú povolené zmeny pobočky. Použite konvenčné záväzky. Úspešné CI na `master` používa release-it na určenie verzie, aktualizáciu metadát a protokolu zmien, vytvorenie značky a zverejnenie aktív. Nenarážajte manuálne verzie alebo značky. Záväzky len s dokumentáciou nevyžadujú vydanie hry.
 
 Pozrite si [pokyny k úložisku](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) a [pokyny pre príspevky](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Návrh dokumentácie
+
+Vizuály dokumentácie a preložené READMEs sa generujú z manifestu miestneho nastavenia, lokalizovanej kópie a obsahu Wiki. Po úprave týchto zdrojov spustite generátor dokumentácie; validácia odmietne zastaraný výstup. Pri zmene textu karty alebo navigácie skontrolujte každý jazyk.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

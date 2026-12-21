@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Türkçe](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/download.svg" width="180" alt="İndir"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/guide.svg" width="180" alt="Kılavuzu okuyun"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/issues.svg" width="180" alt="Bir sorun bildirin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/contribute.svg" width="180" alt="Katkıda Bulunun"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tr.svg" width="34" height="26" alt="Türkçe" title="Türkçe"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Diller">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/scout.svg" width="270" alt="Bir izci"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/squad.svg" width="270" alt="Birlikte hareket edin"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/tr/control.svg" width="270" alt="Kontrol sizde kalsın"></a>
+</p>
+
+<!-- presentation:end -->
 
 > İlk otomatik çeviri. Akıcı konuşmacıların incelemesine hala ihtiyaç vardır.
 
@@ -8,12 +26,14 @@ Auto Explorer, **0 A.D. 0.28.0**'de sahip olunan süvariler için otomatik keşi
 
 ## Buradan başlayın
 
-- [Kurulum](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-tr): modu yükleyin ve bağımlılıklarını etkinleştirin.
-- [Kullanım](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr): tek başına keşfe çıkın, ekipleri kullanın ve manuel kontrolü sürdürün.
-- [Otomatik güncellemeler](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-tr): isteğe bağlı Linux Flatpak başlatıcı entegrasyonu.
-- [Sorun Giderme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-tr): eksik komutlar, uyumsuz modlar ve kesintiye uğrayan keşif.
-- [Yerelleştirme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-tr): oyun çevirileri ve çevrilmiş Wiki sayfaları.
-- [Geliştirme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr): mimari, test etme, katkılar ve sürümler.
+| Belgeleri | Amaç |
+| --- | --- |
+| [Kurulum](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-tr) | modu yükleyin ve bağımlılıklarını etkinleştirin. |
+| [Kullanım](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-tr) | tek başına keşfe çıkın, ekipleri kullanın ve manuel kontrolü sürdürün. |
+| [Otomatik güncellemeler](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-tr) | isteğe bağlı Linux Flatpak başlatıcı entegrasyonu. |
+| [Sorun Giderme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-tr) | eksik komutlar, uyumsuz modlar ve kesintiye uğrayan keşif. |
+| [Yerelleştirme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-tr) | oyun çevirileri ve çevrilmiş Wiki sayfaları. |
+| [Geliştirme](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-tr) | mimari, test etme, katkılar ve sürümler. |
 
 ## Desteklenen davranış
 

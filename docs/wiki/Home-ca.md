@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Català](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/download.svg" width="180" alt="Descarregar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/guide.svg" width="180" alt="Llegiu la guia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/issues.svg" width="180" alt="Informa d&#x27;un problema"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/contribute.svg" width="180" alt="Contribueix"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ct.svg" width="34" height="26" alt="Català" title="Català"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Idiomes">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/scout.svg" width="270" alt="Un explorador"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/squad.svg" width="270" alt="Mou-te junts"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ca/control.svg" width="270" alt="Manteniu el control"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Traducció automàtica inicial. Encara es necessita una revisió per part de parlants fluids.
 
@@ -8,12 +26,14 @@ Auto Explorer afegeix l'exploració automàtica per a la cavalleria pròpia a **
 
 ## Comenceu aquí
 
-- [Instal·lació](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ca): instal·leu el mod i habiliteu les seves dependències.
-- [Ús](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca): explora sol, utilitza esquadres i reprèn el control manual.
-- [Actualitzacions automàtiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ca): integració opcional del llançador Linux Flatpak.
-- [Resolució de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ca): falten ordres, modificacions incompatibles i exploració interrompuda.
-- [Localització](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ca): traduccions de jocs i pàgines Wiki traduïdes.
-- [Desenvolupament](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca): arquitectura, proves, contribucions i llançaments.
+| Documentació | Finalitat |
+| --- | --- |
+| [Instal·lació](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ca) | instal·leu el mod i habiliteu les seves dependències. |
+| [Ús](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ca) | explora sol, utilitza esquadres i reprèn el control manual. |
+| [Actualitzacions automàtiques](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ca) | integració opcional del llançador Linux Flatpak. |
+| [Resolució de problemes](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ca) | falten ordres, modificacions incompatibles i exploració interrompuda. |
+| [Localització](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ca) | traduccions de jocs i pàgines Wiki traduïdes. |
+| [Desenvolupament](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ca) | arquitectura, proves, contribucions i llançaments. |
 
 ## Comportament compatible
 

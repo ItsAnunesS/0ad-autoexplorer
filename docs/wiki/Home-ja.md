@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [日本語](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/download.svg" width="180" alt="ダウンロード"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/guide.svg" width="180" alt="ガイドを読む"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/issues.svg" width="180" alt="問題を報告"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/contribute.svg" width="180" alt="開発に参加"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/jp.svg" width="34" height="26" alt="日本語" title="日本語"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="言語">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/scout.svg" width="270" alt="1騎で探索"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/squad.svg" width="270" alt="一緒に移動"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ja/control.svg" width="270" alt="指揮はあなたの手に"></a>
+</p>
+
+<!-- presentation:end -->
 
 > 初期の自動翻訳。流暢な話者によるレビューが依然として必要です。
 
@@ -8,12 +26,14 @@ Auto Explorer は、**0 A.D. 0.28.0** の所有騎兵の自動探索を追加し
 
 ## ここから始めましょう
 
-- [インストール](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ja): MOD をインストールし、その依存関係を有効にします。
-- [使用方法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja): 単独で探索し、分隊を使用し、手動制御を再開します。
-- [自動アップデート](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ja): オプションの Linux Flatpak ランチャー統合。
-- [トラブルシューティング](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ja): コマンドの欠落、互換性のない MOD、探索の中断。
-- [ローカリゼーション](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ja): ゲームの翻訳と翻訳された Wiki ページ。
-- [開発](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja): アーキテクチャ、テスト、貢献、およびリリース。
+| ドキュメント | 内容 |
+| --- | --- |
+| [インストール](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ja) | MOD をインストールし、その依存関係を有効にします。 |
+| [使用方法](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ja) | 単独で探索し、分隊を使用し、手動制御を再開します。 |
+| [自動アップデート](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ja) | オプションの Linux Flatpak ランチャー統合。 |
+| [トラブルシューティング](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ja) | コマンドの欠落、互換性のない MOD、探索の中断。 |
+| [ローカリゼーション](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ja) | ゲームの翻訳と翻訳された Wiki ページ。 |
+| [開発](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ja) | アーキテクチャ、テスト、貢献、およびリリース。 |
 
 ## サポートされている動作
 

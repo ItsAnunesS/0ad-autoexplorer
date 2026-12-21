@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Magyar](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/download.svg" width="180" alt="Letöltés"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/guide.svg" width="180" alt="Olvassa el az útmutatót"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/issues.svg" width="180" alt="Hiba bejelentése"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/hu/contribute.svg" width="180" alt="Közreműködés"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-hu"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/hu.svg" width="34" height="26" alt="Magyar" title="Magyar"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Nyelvek">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Kezdeti automatizált fordítás. Továbbra is szükség van a folyékony beszélők véleményére.
 
@@ -41,3 +53,18 @@ A fő adattár a Wiki-forrásokat tárolja áttekintés céljából. Miután a s
 A `master` stabil, a `dev` pedig integráció. Maradjon a jelenlegi fiókjában, hacsak nincs engedélyezve a fiókváltás. Használjon hagyományos kötelezettségvállalásokat. A `master` sikeres CI-je a release-it segítségével határozza meg a verziót, frissíti a metaadatokat és a változásnaplót, létrehoz egy címkét, és közzéteszi az eszközöket. Ne érintse meg kézzel a kiadási verziókat vagy címkéket. A csak dokumentációs commitokhoz nem szükséges a játék kiadása.
 
 Lásd a [tárhelyre vonatkozó utasításokat](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) és a [hozzájárulási irányelveket](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Dokumentációs tervezés
+
+A dokumentációs vizualizációk és a lefordított READMEs a területi beállításjegyzékből, a lokalizált másolatból és a Wiki tartalomból jön létre. A források szerkesztése után futtassa a dokumentáció-generátort; az érvényesítés elutasítja az elavult kimenetet. Tekintse át az összes nyelvet, amikor módosítja a kártya szövegét vagy a navigációt.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

@@ -2,7 +2,7 @@
 
 ## Scope and language
 
-These instructions apply only to this repository. Target-language gettext catalogs and translated Wiki pages are the exceptions to the English language rule. Use English for all code, comments, commands, source UI messages, documentation, commits, issues, and pull requests.
+These instructions apply only to this repository. Target-language gettext catalogs, translated READMEs, and translated Wiki pages are the exceptions to the English language rule. Use English for all code, comments, commands, source UI messages, documentation, commits, issues, and pull requests.
 
 ## Architecture
 
@@ -13,7 +13,10 @@ These instructions apply only to this repository. Target-language gettext catalo
 - `scripts/`: validation, reproducible packaging, and release metadata preparation.
 - `updater/`: optional Linux Flatpak launcher integration; never include host updater code in the game mod archive.
 - `docs/wiki/`: canonical Wiki sources; English is the default, with locale-suffixed translations for every mod locale.
-- `docs/wiki-locales.json`: native language names and stable Wiki suffixes, checked against actual mod catalogs.
+- `docs/wiki-locales.json`: native language names, representative flag assets, and stable suffixes, checked against actual mod catalogs.
+- `docs/presentation.json`: localized documentation UI copy for every supported locale.
+- `scripts/presentation.py`: deterministic SVG, navigation, and README generator.
+- `docs/assets/presentation/` and `docs/readme/`: generated localized visual assets and READMEs.
 
 The `zz_` prefix is intentional: extensions load after the game components and session commands they extend. Reuse the game's native movement and formation APIs. Do not copy or replace large upstream components.
 
@@ -65,3 +68,11 @@ Every code change must include new meaningful automated tests for the changed be
 Every code change must also update the affected existing documentation and the relevant Wiki pages in `docs/wiki/` in the same change. For internal changes, document relevant contracts, constraints, or verification procedures. Update all translated counterparts alongside the canonical English pages. Every Wiki topic must exist in US English and every locale available in the mod, including British English. Keep `docs/wiki-locales.json`, the topic language selector, and the sidebar synchronized with the actual PO catalogs. Preserve executable examples, technical paths, and external link targets verbatim. Initial automated translations must be clearly identified and must not be presented as reviewed by fluent speakers. Keep the README, contribution guidelines, Wiki, and actual behavior consistent. Include notable changes in the changelog through the established automatic release workflow.
 
 After stable changes reach `master`, publish the reviewed Wiki sources to the separate GitHub Wiki repository and verify the live pages using the procedure in CONTRIBUTING.md. Do not report the Wiki as updated when only its source files were changed. If authentication or Wiki initialization blocks publication, complete and commit the reviewable sources, then report the precise blocker. Documentation-only changes do not need artificial runtime tests; run the Wiki checks and required repository verification.
+
+## Documentation presentation
+
+Run `npm run docs:generate` after changing presentation copy, the locale manifest, or authored Wiki content. `npm run check` rejects stale generated SVGs, navigation, and READMEs. Keep `README.md` as the English default and generate the same README sections in every mod locale. Edit Wiki content after the `presentation:end` marker; generated visual blocks and READMEs must not be edited directly. Preserve the generated documentation-tooling section in Development pages.
+
+Every card, button, banner caption, and image alternative must use the selected locale. Missing translations must fail validation rather than silently fall back to English. Brand names and technical identifiers remain unchanged. Preserve equivalent topics and executable examples across translations. Use tables for decisions and compact guide navigation, without duplicating long guide text in READMEs.
+
+Use passive, self-contained SVGs, accessible alternative text, and absolute asset URLs that render in both README previews and the GitHub Wiki. Images must wrap at small viewport widths. Preserve the vendored flag-icons MIT License and pinned source metadata. Flags are representative navigation shortcuts; keep native locale names in alternatives and titles so language identity does not depend on recognizing a flag.

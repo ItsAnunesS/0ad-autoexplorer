@@ -1,4 +1,16 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development) | [Ελληνικά](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-el) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/header.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/download.svg" width="180" alt="Λήψη"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/guide.svg" width="180" alt="Διαβάστε τον οδηγό"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/issues.svg" width="180" alt="Αναφέρετε ένα πρόβλημα"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/el/contribute.svg" width="180" alt="Συνεισφέρετε"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-el"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/gr.svg" width="34" height="26" alt="Ελληνικά" title="Ελληνικά"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#development" aria-label="Γλώσσες">🌐</a></p>
+
+<!-- presentation:end -->
 
 > Αρχική αυτοματοποιημένη μετάφραση. Απαιτείται ακόμη κριτική από άπταιστα ομιλητές.
 
@@ -41,3 +53,18 @@ npm run build
 Το `master` είναι σταθερό και το `dev` είναι ενσωμάτωση. Μείνετε στο τρέχον υποκατάστημά σας, εκτός εάν επιτρέπονται οι αλλαγές υποκαταστημάτων. Χρησιμοποιήστε συμβατικές δεσμεύσεις. Το επιτυχημένο CI στο `master` χρησιμοποιεί το release-it για να προσδιορίσει την έκδοση, να ενημερώσει τα μεταδεδομένα και το αρχείο καταγραφής αλλαγών, να δημιουργήσει μια ετικέτα και να δημοσιεύσει στοιχεία. Μην προσκρούετε με μη αυτόματο τρόπο εκδόσεις ή ετικέτες έκδοσης. Οι δεσμεύσεις μόνο για τεκμηρίωση δεν απαιτούν κυκλοφορία παιχνιδιού.
 
 Δείτε [οδηγίες αποθετηρίου](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/AGENTS.md) και [οδηγίες συνεισφοράς](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md).
+
+<!-- documentation-tooling:start -->
+
+## Σχεδιασμός τεκμηρίωσης
+
+Τα γραφικά της τεκμηρίωσης  και το μεταφρασμένο READMEs δημιουργούνται από τη δήλωση τοπικών ρυθμίσεων, το τοπικό αντίγραφο και το περιεχόμενο Wiki. Εκτελέστε τη δημιουργία τεκμηρίωσης μετά την επεξεργασία αυτών των πηγών. Η επικύρωση απορρίπτει την μπαγιάτικη έξοδο. Ελέγξτε κάθε γλώσσα όταν αλλάζετε κείμενο κάρτας ή πλοήγηση.
+
+```sh
+npm run docs:generate
+npm run check
+```
+
+`docs/presentation.json` · `docs/wiki-locales.json` · `scripts/presentation.py`
+
+<!-- documentation-tooling:end -->

@@ -1,0 +1,123 @@
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/download.svg" width="180" alt="Завантажити"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/guide.svg" width="180" alt="Прочитайте посібник"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/issues.svg" width="180" alt="Повідомити про проблему"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/contribute.svg" width="180" alt="Внести свій внесок"></a>
+</p>
+
+<details><summary>🌐 Мови</summary>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/README.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-ca.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ct.svg" width="34" height="26" alt="Català" title="Català"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-cs.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cz.svg" width="34" height="26" alt="Čeština" title="Čeština"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-de.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/de.svg" width="34" height="26" alt="Deutsch" title="Deutsch"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-el.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/gr.svg" width="34" height="26" alt="Ελληνικά" title="Ελληνικά"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-en-GB.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/gb.svg" width="34" height="26" alt="English (United Kingdom)" title="English (United Kingdom)"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-es.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es.svg" width="34" height="26" alt="Español" title="Español"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-eu.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-pv.svg" width="34" height="26" alt="Euskara" title="Euskara"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-fi.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fi.svg" width="34" height="26" alt="Suomi" title="Suomi"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-fr.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/fr.svg" width="34" height="26" alt="Français" title="Français"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-gl.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/es-ga.svg" width="34" height="26" alt="Galego" title="Galego"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-hu.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/hu.svg" width="34" height="26" alt="Magyar" title="Magyar"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-id.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/id.svg" width="34" height="26" alt="Bahasa Indonesia" title="Bahasa Indonesia"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-it.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/it.svg" width="34" height="26" alt="Italiano" title="Italiano"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-ja.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/jp.svg" width="34" height="26" alt="日本語" title="日本語"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-ko.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/kr.svg" width="34" height="26" alt="한국어" title="한국어"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-nl.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/nl.svg" width="34" height="26" alt="Nederlands" title="Nederlands"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-pl.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pl.svg" width="34" height="26" alt="Polski" title="Polski"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-pt-BR.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/br.svg" width="34" height="26" alt="Português (Brasil)" title="Português (Brasil)"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-pt-PT.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/pt.svg" width="34" height="26" alt="Português (Portugal)" title="Português (Portugal)"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-ru.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ru.svg" width="34" height="26" alt="Русский" title="Русский"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-sk.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/sk.svg" width="34" height="26" alt="Slovenčina" title="Slovenčina"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-sv.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/se.svg" width="34" height="26" alt="Svenska" title="Svenska"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-tr.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tr.svg" width="34" height="26" alt="Türkçe" title="Türkçe"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-uk.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ua.svg" width="34" height="26" alt="Українська" title="Українська"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-vi.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/vn.svg" width="34" height="26" alt="Tiếng Việt" title="Tiếng Việt"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-zh.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/cn.svg" width="34" height="26" alt="简体中文" title="简体中文"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/readme/README-zh-TW.md"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/tw.svg" width="34" height="26" alt="繁體中文" title="繁體中文"></a>
+</p>
+
+</details>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/scout.svg" width="270" alt="Один розвідник"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/squad.svg" width="270" alt="Рухайтеся разом"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/uk/control.svg" width="270" alt="Ви залишаєтесь під контролем"></a>
+</p>
+
+<!-- presentation:end -->
+
+# Auto Explorer
+
+Auto Explorer додає автоматичне дослідження для кавалерії, яка є в **0 A.D. 0.28.0**. Надішліть один кавалерійський загін на розвідку або відправте кілька разом як загін. Це незалежний мод спільноти, ліцензований під MIT.
+
+[![CI](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsAnunesS/0ad-autoexplorer/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-d7b575)](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE)
+
+## Почніть досліджувати
+
+1. Завантажте пакет `.pyromod` з [останнього випуску](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest).
+2. Відкрийте його за допомогою 0 A.D., щоб інсталювати пакет.
+3. У менеджері модів увімкніть **0 A.D. Empires Ascendant**, а потім **Auto Explorer**.
+4. Збережіть конфігурацію та перезапустіть гру.
+5. Розпочніть одиночний матч, виберіть свою кавалерію та знайдіть команду **АВТО**. Мітка та підказка відповідають мові гри.
+
+## Що робить команда
+
+| Вибір | Результат |
+| --- | --- |
+| Одна кавалерійська одиниця | Досліджує самостійно. |
+| Кілька володіли кавалерійськими підрозділами | Рухайтеся разом і перегрупуйтеся. |
+| Кавалерія з іншими підрозділами | Досліджує лише кавалерія; інші команди залишаються незмінними. |
+| Кінні трейдери або іноземні підрозділи | Не вдається активувати дослідження. |
+
+## Поведінка та обмеження
+
+Досліджувати може лише кавалерія. Кінні трейдери виключені. Змішаний відбір надсилає лише кавалерію; інші підрозділи дотримуються своїх наказів. Члени однієї активації рухаються разом і перегруповуються, коли це необхідно. Ручні накази скасовують дослідження лише для підрозділів, які їх отримують.
+
+Розвідка йде за вже дослідженими межами місцевості, не відкриваючи прихованої інформації. Вода, недоступна місцевість і активність ворога можуть перешкодити повному дослідженню. Багатокористувацька гра не перевірена; учасникам знадобиться той самий мод симуляції.
+
+## Документація
+
+| Документація | Призначення |
+| --- | --- |
+| [Встановлення](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-uk) | установіть мод і ввімкніть його залежності. |
+| [Використання](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-uk) | досліджуйте поодинці, використовуйте загони та відновіть ручне керування. |
+| [Автоматичні оновлення](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-uk) | додаткова інтеграція панелі запуску Linux Flatpak. |
+| [Усунення несправностей](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-uk) | відсутні команди, несумісні моди та перерва в дослідженні. |
+| [Локалізація](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-uk) | переклади гри та перекладені сторінки Wiki. |
+| [Розробка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk) | архітектура, тестування, внески та випуски. |
+
+## Автоматичне оновлення
+
+Додатковий зовнішній засіб оновлення підтримує **Linux Flatpak** (`com.play0ad.zeroad`) і Python 3. Інші установки можуть використовувати пакет `.pyromod` вручну. Спочатку встановіть мод за допомогою [Installation](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-uk).
+
+Завантажте `autoexplorer-updater.py` з [останнього випуску](https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest) і запустіть:
+
+```sh
+python3 autoexplorer-updater.py --install-launcher
+```
+
+## Розвиток
+
+Використовуйте Node.js 24 і Python 3. Віддайте перевагу Docker для відтворюваних локальних перевірок. Мод не має залежностей середовища виконання npm; Інструменти випуску – це закріплені залежності розробки.
+
+```sh
+npm ci --ignore-scripts
+npm run check
+npm test
+npm run build
+```
+
+[Розвиток](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-uk) · [CONTRIBUTING.md](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/CONTRIBUTING.md)
+
+## Ліцензія та кредити
+
+Auto Explorer - незалежний мод спільноти. 0 A.D. та його активи належать Wildfire Games та їхнім вкладникам.
+
+[MIT](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/LICENSE) · [0 A.D.](https://play0ad.com/) · [flag-icons](https://github.com/ItsAnunesS/0ad-autoexplorer/blob/master/docs/assets/flags/LICENSE)
+
+<sub>Нові перекладені видання створено за допомогою автоматичного перекладу та потребують перевірки вільними носіями. Перевірки покриття та навігації не підтверджують лінгвістичну точність.</sub>

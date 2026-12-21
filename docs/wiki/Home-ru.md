@@ -1,4 +1,22 @@
-[English](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home) | [Русский](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru) | [🌐](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home)
+<!-- presentation:start -->
+<p align="center"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/hero.svg" width="1100" alt="Auto Explorer"></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/releases/latest"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/download.svg" width="180" alt="Скачать"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/guide.svg" width="180" alt="Прочитать руководство"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/issues/new/choose"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/issues.svg" width="180" alt="Сообщить о проблеме"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/contribute.svg" width="180" alt="Внести вклад"></a>
+</p>
+
+<p align="center"><a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/us.svg" width="34" height="26" alt="English" title="English"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Home-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/flags/ru.svg" width="34" height="26" alt="Русский" title="Русский"></a> <a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Languages#home" aria-label="Языки">🌐</a></p>
+
+<p align="center">
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/scout.svg" width="270" alt="Один разведчик"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/squad.svg" width="270" alt="Двигайтесь вместе"></a>
+<a href="https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru"><img src="https://raw.githubusercontent.com/ItsAnunesS/0ad-autoexplorer/master/docs/assets/presentation/ru/control.svg" width="270" alt="Вы остаетесь под контролем"></a>
+</p>
+
+<!-- presentation:end -->
 
 > Первоначальный автоматический перевод. Обзор со стороны свободно говорящих ораторов по-прежнему необходим.
 
@@ -8,12 +26,14 @@ Auto Explorer добавляет автоматическое исследова
 
 ## Начните здесь
 
-- [Установка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ru): установите мод и включите его зависимости.
-- [Использование](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru): исследуйте в одиночку, используйте отряды и возобновляйте ручное управление.
-- [Автоматические обновления](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ru): дополнительная интеграция средства запуска Linux Flatpak.
-- [Устранение неполадок](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ru): отсутствующие команды, несовместимые моды и прерванное исследование.
-- [Локализация](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ru): переводы игр и переведенные страницы Wiki.
-- [Разработка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru): архитектура, тестирование, вклад и выпуски.
+| Документация | Цель |
+| --- | --- |
+| [Установка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Installation-ru) | установите мод и включите его зависимости. |
+| [Использование](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Usage-ru) | исследуйте в одиночку, используйте отряды и возобновляйте ручное управление. |
+| [Автоматические обновления](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Automatic-Updates-ru) | дополнительная интеграция средства запуска Linux Flatpak. |
+| [Устранение неполадок](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Troubleshooting-ru) | отсутствующие команды, несовместимые моды и прерванное исследование. |
+| [Локализация](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Localization-ru) | переводы игр и переведенные страницы Wiki. |
+| [Разработка](https://github.com/ItsAnunesS/0ad-autoexplorer/wiki/Development-ru) | архитектура, тестирование, вклад и выпуски. |
 
 ## Поддерживаемое поведение
 
