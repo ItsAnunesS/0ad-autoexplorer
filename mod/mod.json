@@ -1,6 +1,6 @@
 {
   "name": "local-autoscout",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "label": "Auto Explorer",
   "description": "Automatic scouting for owned cavalry, individually or together as a squad. Mixed selections send only cavalry. Manual orders cancel scouting for the commanded units.",
   "dependencies": [

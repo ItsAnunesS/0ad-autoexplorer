@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.2.0...v0.3.0) (2026-12-21)
+
+### Features
+
+* localize exploration commands in all supported game languages ([ba2a1b5](https://github.com/ItsAnunesS/0ad-autoexplorer/commit/ba2a1b5df9ae50ee749119cee4e50154de9fcbd7))
+
 ## [0.2.0](https://github.com/ItsAnunesS/0ad-autoexplorer/compare/v0.1.1...v0.2.0) (2026-12-21)
 
 ### Features
