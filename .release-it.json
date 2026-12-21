@@ -14,7 +14,7 @@
   "github": {
     "release": true,
     "releaseName": "v${version}",
-    "assets": ["dist/*.pyromod", "dist/SHA256SUMS"],
+    "assets": ["dist/*.pyromod", "dist/autoexplorer-updater.py", "dist/SHA256SUMS"],
     "comments": {"submit": false}
   },
   "hooks": {

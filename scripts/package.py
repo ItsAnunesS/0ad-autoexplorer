@@ -33,7 +33,11 @@ def build_package(root=ROOT, output=None):
             info.external_attr = 0o100644 << 16
             package.writestr(info, path.read_bytes())
     checksum = hashlib.sha256(archive.read_bytes()).hexdigest()
-    (output / "SHA256SUMS").write_text(f"{checksum}  {archive.name}\n", encoding="utf-8")
+    updater = output / "autoexplorer-updater.py"
+    updater.write_bytes((root / "updater/autoexplorer_updater.py").read_bytes())
+    updater_checksum = hashlib.sha256(updater.read_bytes()).hexdigest()
+    (output / "SHA256SUMS").write_text(
+        f"{checksum}  {archive.name}\n{updater_checksum}  {updater.name}\n", encoding="utf-8")
     return archive
 
 

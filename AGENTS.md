@@ -11,6 +11,7 @@ These instructions apply only to this repository. Use English for all code, comm
 - `mod/gui/session/zz_local_autoscout.js`: command button and selection filtering.
 - `tests/`: Node unit tests, archive tests, and a real-engine probe that must never ship.
 - `scripts/`: validation, reproducible packaging, and release metadata preparation.
+- `updater/`: optional Linux Flatpak launcher integration; never include host updater code in the game mod archive.
 
 The `zz_` prefix is intentional: extensions load after the game components and session commands they extend. Reuse the game's native movement and formation APIs. Do not copy or replace large upstream components.
 
@@ -19,6 +20,8 @@ The `zz_` prefix is intentional: extensions load after the game components and s
 Only owned cavalry can activate exploration; exclude mounted traders. Mixed selections must not change non-cavalry orders. Squads use common destinations and regroup before continuing. Manual orders always take precedence for the commanded units. Never inspect hidden terrain or reveal the map. Use simulation time, deterministic iteration, serializable state, and a shared player timer.
 
 Keep older saved scouting state readable when practical. Unit ownership changes, death, garrisoning, blocked paths, and partial squad cancellation must not permit control of invalid or foreign entities.
+
+Updater changes must preserve the installed mod on any failure, reject unsafe archives and incompatible releases, avoid updates while the game runs, and keep offline game launch working. Keep launcher overrides reversible. Do not execute downloaded host code or introduce background services.
 
 ## Branches and commits
 

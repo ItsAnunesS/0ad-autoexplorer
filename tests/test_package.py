@@ -34,7 +34,11 @@ class PackageTests(unittest.TestCase):
             b = BUILDER.build_package(output=second)
             self.assertEqual(a.read_bytes(), b.read_bytes())
             digest = hashlib.sha256(a.read_bytes()).hexdigest()
-            self.assertEqual((Path(first) / "SHA256SUMS").read_text(), f"{digest}  {a.name}\n")
+            sums = (Path(first) / "SHA256SUMS").read_text().splitlines()
+            self.assertIn(f"{digest}  {a.name}", sums)
+            updater = Path(first) / "autoexplorer-updater.py"
+            self.assertEqual(updater.read_bytes(), (ROOT / "updater/autoexplorer_updater.py").read_bytes())
+            self.assertIn(f"{hashlib.sha256(updater.read_bytes()).hexdigest()}  {updater.name}", sums)
 
 
 if __name__ == "__main__":

@@ -52,6 +52,39 @@ One cavalry unit works independently. Separate activations create separate squad
 - Incompatible mods that replace the same command or component APIs may require adaptation.
 - Game saves and replays using this mod should be opened with a compatible mod version enabled.
 
+## Automatic updates on Linux Flatpak
+
+An optional external updater checks this repository's stable GitHub Releases **before the game starts**. It supports the Linux Flatpak installation `com.play0ad.zeroad` and requires Python 3, with no additional Python packages.
+
+1. Install Auto Explorer normally first.
+2. Download `autoexplorer-updater.py` from the latest GitHub Release.
+3. Enable the launcher integration:
+
+```sh
+python3 autoexplorer-updater.py --install-launcher
+```
+
+The regular **0 A.D.** desktop entry then checks for updates before opening the game. It preserves the icon and editor action, uses a reversible per-user launcher override, and leaves the Flatpak package and graphics settings untouched. Direct `flatpak run` commands bypass the updater.
+
+The updater verifies the release checksum, validates archive paths and mod metadata, and checks compatibility with the actual installed game version. It keeps a backup before replacing the mod and restores the old directory if activation fails. Updates are postponed while any 0 A.D. instance is running, including if the game starts during a download. Network failures keep the existing version and still launch the game. It does not downgrade versions, install prereleases, change a development checkout, or update itself automatically.
+
+Manual checks and updates:
+
+```sh
+python3 ~/.local/share/0ad-autoexplorer/updater.py --check
+python3 ~/.local/share/0ad-autoexplorer/updater.py --update
+```
+
+Backups are stored in `~/.local/share/0ad-autoexplorer/backups/`. No account, token, background service, or scheduled task is required. Each launch contacts the public GitHub API when an update can be checked. Checksums detect damaged downloads; release authenticity relies on HTTPS and control of the GitHub repository.
+
+To restore the previous desktop launcher:
+
+```sh
+python3 ~/.local/share/0ad-autoexplorer/updater.py --uninstall-launcher
+```
+
+This optional updater is separate from the game's built-in mod.io downloader. Windows, macOS, and non-Flatpak users can continue installing `.pyromod` releases manually.
+
 ## Development
 
 Requires Node.js 24 and Python 3. No third-party Python packages are needed. Release tooling is a development dependency; the installed mod has no npm runtime dependencies.
@@ -63,7 +96,7 @@ npm test
 npm run build
 ```
 
-Build output is written to `dist/`, including a reproducible `.pyromod` archive and `SHA256SUMS`.
+Build output is written to `dist/`, including a reproducible `.pyromod` archive, the optional updater, and `SHA256SUMS` covering both assets.
 
 Unit tests can also run without npm dependencies:
 
@@ -91,7 +124,7 @@ Pull requests into `master` and `dev` run validation, unit tests, and package ch
 | `feat!: change saved-state format` or a `BREAKING CHANGE:` footer | Major |
 | `docs:`, `test:`, `chore:` without a release-worthy change | No release |
 
-The initial feature release starts at `0.1.0`. The workflow updates `mod.json`, package metadata, and the changelog; creates a `vX.Y.Z` tag; and publishes a GitHub Release with the mod and checksums. **Do not create release tags or edit release versions manually.** No npm publication or personal access token is required. After a release, merge `master` back into `dev` to keep generated metadata synchronized.
+The initial feature release starts at `0.1.0`. The workflow updates `mod.json`, package metadata, and the changelog; creates a `vX.Y.Z` tag; and publishes a GitHub Release with the mod, optional updater, and checksums. **Do not create release tags or edit release versions manually.** No npm publication or personal access token is required. After a release, merge `master` back into `dev` to keep generated metadata synchronized.
 
 ## Contributing and support
 
